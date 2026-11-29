@@ -1,25 +1,25 @@
-# Upkeep run — 2026-11-24 08:38–08:55 Madrid (Tuesday, weekly review day)
+# Upkeep run — 2026-11-29 18:45–19:00 Madrid (Sunday, extra run)
 
 **Checked**
-- update workflow: last 4 runs green (latest 04:21 UTC, update + publish). One failure on 23 Nov 20:19 UTC: a push race
-  with the analyst commit ("cannot lock ref"), so it was transient. The next runs were fine.
-- tests workflow: run 31 failed on 23 Nov (#/calls 404 because calls.json didn't exist until the first data run
-  after the "Our calls" commit). Re-run 32 passed. Local `pytest`: 27 passed.
-- last_run.json: no errors; finished 04:23 UTC; 13,524 matches, 7,687 referees linked; 439 estimates made or updated,
-  182 frozen. All 11 comps have events, 0 "single" checks, normal conflict counts (yellow cards); predictions 27–54 each.
-  usual: all 11 comps, 207–624 games. usual.json and calls.json are in the latest data commit (calls.json: 175
-  matches, latest finished 23 Nov 20:00 UTC, each with hits/n).
-- Live site: web fetch was blocked in this run (permission timeout), so home.json/usual.json weren't fetched live.
-  The publish job of the 04:21 UTC run succeeded.
-- Take lines and shadow: all 439 upcoming estimates updated in the last 6 h have a take_line ≥ 0.80 for every stat
-  (numbers and take), shadow "same" and a top-level `calls`.
-- Subjective views: 62 of 62 posted matches within 96 h have a sized view (9 due a match-day refresh). Spot check
-  Lyon–Lillestrøm (EL, 26 Nov): take adjust_pct matches the view (goals −2, shots −3, SoT −3). No double counting:
-  the view says Openda/Sulc are already counted and sizes only rotation before Monaco.
-- Card bans: Hoffenheim–Augsburg (29 Nov) lists Kabak "sent off last match". There's no earlier unplayed Hoffenheim
-  Bundesliga fixture, so the next-fixture rule holds.
+- update workflow: last 6 runs green (latest 16:22 UTC, update + publish). tests workflow: last run (32, 23 Nov)
+  passed. Local `pytest`: 27 passed.
+- last_run.json: no errors; finished 16:23 UTC; 13,528 matches, 546 teams, 7,791 referees linked; 349 estimates
+  made or updated, 294 frozen; team news linked 320. All 11 comps have events (108–209) and predictions (18–54).
+  Cross-check: normal (verified 82–150, single 5–9, conflict 2–12 per league). usual: all 11 comps, 225–631 games.
+  meta.json updated 16:22 UTC; usual.json in the 16:06 data commit, calls.json in the latest one.
+- Live site: web fetch blocked again in this run (permission not answered), so home.json/usual.json weren't
+  fetched live. The publish jobs of today's runs succeeded.
+- Take lines and shadow: all 344 upcoming estimates updated in the last 6 h have a take_line ≥ 0.80 for every
+  stat (numbers and take), shadow "same" and a top-level `calls`. calls.json: 282 matches, latest finished
+  29 Nov 14:05 UTC with hits/n. Today's games show n=1 (only goals scored) because football-data's corners/cards/
+  shots aren't in yet; calls are re-scored every run, so they fill in once the CSVs arrive (older matches have n=5).
+- Subjective views: 25 of 25 posted matches within 96 h have a sized view, none due a refresh. Spot check
+  Dortmund–Leverkusen (29 Nov): take adjust_pct matches the view (goals −4, SoT −3, rest 0). No double counting:
+  missing players and referee Schlager are said to be counted; the sizes rest on Leverkusen's short rest after a
+  Thursday Europa League trip (congestion is info-only, 0% in the numbers) and Dortmund's defence.
+- Card bans: Bayern–Paderborn (4 Dec) lists Kimmich "sent off last match"; no earlier unplayed Bayern Bundesliga
+  fixture, so the next-fixture rule holds.
 
 **Fixed**: nothing needed.
 
-**Weekly review**: Model 2 vs 3 identical. Held: corners 80% takes overconfident (74% of 91); missing players help
-goals. No change (the spread refit already failed the gate on 17 Nov). Watching: cards adjustments (form/referee).
+**Weekly review**: not due (last review 24 Nov 07:44 UTC, 5 days ago; next on Tuesday's run).
