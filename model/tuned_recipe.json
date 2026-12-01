@@ -21,7 +21,7 @@
  },
  "tuning": {
   "form_k": {
-   "cards": 32.0,
+   "cards": 64.0,
    "goals": 128.0,
    "corners": 128.0,
    "shots": 64.0,
@@ -37,7 +37,7 @@
   "derby_cards": 0.175,
   "stakes_cards": 0.0,
   "congestion_goals": 0.0,
-  "referee_k": 30.0,
+  "referee_k": 60.0,
   "nb_alpha": {
    "cards": 0.0401,
    "corners": 0.0194,

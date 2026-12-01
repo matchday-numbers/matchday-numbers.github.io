@@ -7,6 +7,12 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
 - (none yet)
 
 ## Held lessons, no change possible yet
+- 2026-12-01: [views] shots: lean right 47 of 117 (40%), z = −2.13, HELD (WATCH 24 Nov, 23 of 60). Route: a line
+  in "For the subjective view". Not written this week (one change per review; the cards fix had the larger |z|).
+  Queued: if it still holds next review, add the line.
+- 2026-12-01: [bias] premier-league shots_on_target: actual − expected +1.21 (n = 30, z = 2.52), HELD (WATCH 24 Nov).
+  Queued (one change per review); route would be a rating/tuning setting through the gate.
+- 2026-12-01: [bias] serie-a corners: actual − expected +1.20 (n = 30, z = 2.09), HELD. Queued, same route.
 - 2026-11-24: [take80] corners: 80% takes came true 74% of 91 (given 83%), z = −2.23, HELD (WATCH on 17 Nov).
   Misses on both sides (under 39/51, over 32/40 in calls.json), so the spread looks too narrow live, not a bias.
   The only non-owner fix (refit `nb_alpha`) was tested on 17 Nov and rejected: on 2025-26 (3,357 matches) the
@@ -17,6 +23,11 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   Working as intended; no change needed.
 
 ## Watching (not acted on yet)
+- 2026-12-01: [bias] champions-league shots on target −2.43 (n = 18, z = −3.28), goals −0.65 (n = 18); serie-a cards
+  −0.97 (n = 26, z = −3.1, WATCH twice, n < 30); primeira-liga corners +1.34 (n = 17).
+- 2026-12-01: [take80] corners 77% of 222 (given 83%), z = −1.99, back to WATCH (held 24 Nov). Cards takes now fine:
+  85% of 217 (given 84%).
+- 2026-12-01: [adjust_kind] h2h on goals helped by 0.02 per match (n = 134, z = 1.67), WATCH.
 - 2026-11-24: [adjust] cards: adjustments hurt by 0.09 per match vs base (n = 119, z = −2.07), first-time SIGNAL;
   inside it momentum on cards (n = 107, z = −2.09) and referee on cards (n = 106, z = −2.02), also first-time.
   If it holds next week, the route is a "tuning" setting (form_k / referee_k for cards) through the gate; the
@@ -33,7 +44,10 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
 - 2026-11-17: [bias] la-liga goals −1.08 (n = 10), premier-league corners −1.55 (n = 10), conference-league goals −0.60 (n = 18).
 
 ## Applied (see changelog.md)
-- (none yet)
+- 2026-12-01: [adjust] cards: adjustments hurt by 0.08 per match vs base (n = 244, z = −2.76), HELD (SIGNAL 24 Nov,
+  n = 119, z = −2.07); inside it momentum on cards (n = 226, z = −2.68) and referee on cards (n = 210, z = −2.51).
+  Fix: cards momentum and referee strengths refitted on 2024-25 WITH the owner's 2x on (the tuner had fitted them
+  without it): form_k cards 32 → 64, referee_k 30 → 60. Owner's 2x untouched. On trial.
 
 ## Rejected (tested, did not help)
 - 2026-11-17: refit the count spread (`nb_alpha`) with the owner's 2x on, fitted on 2024-25, judged on 2025-26

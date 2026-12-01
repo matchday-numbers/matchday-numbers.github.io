@@ -1,31 +1,32 @@
-# Mistake review, 2026-11-24 07:44 UTC
+# Mistake review, 2026-12-01 07:40 UTC
 
-181 scored matches (2026-11-05 to 2026-11-23). SIGNAL = n 30+ and |z| 2+; WATCH = n 10+ and |z| 1.5+.
-Compared with the review of 2026-11-17 14:17 UTC.
+312 scored matches (2026-11-05 to 2026-11-30). SIGNAL = n 30+ and |z| 2+; WATCH = n 10+ and |z| 1.5+.
+Compared with the review of 2026-11-24 07:44 UTC.
 
 ## SIGNAL (6)
-- [adjust_kind] h2h on goals: when it fired (2%+), the number got closer by 0.03 per match (n=92, z=2.25; last review: NOISE)
-- [take80] corners 80% take came true 74% of 91 times (given 83% on average) (n=91, z=-2.23; last review: WATCH; HELD - a lesson)
-- [adjust_kind] missing on goals: when it fired (2%+), the number got closer by 0.02 per match (n=126, z=2.12; last review: WATCH; HELD - a lesson)
-- [adjust_kind] momentum on cards: when it fired (2%+), the number got further by 0.10 per match (n=107, z=-2.09; last review: NOISE)
-- [adjust] cards: the adjustments hurt by 0.09 per match vs the base alone (n=119, z=-2.07; last review: NOISE)
-- [adjust_kind] referee on cards: when it fired (2%+), the number got further by 0.10 per match (n=106, z=-2.02; last review: NOISE)
+- [adjust] cards: the adjustments hurt by 0.08 per match vs the base alone (n=244, z=-2.76; last review: SIGNAL; HELD - a lesson)
+- [adjust_kind] momentum on cards: when it fired (2%+), the number got further by 0.08 per match (n=226, z=-2.68; last review: SIGNAL; HELD - a lesson)
+- [bias] premier-league shots_on_target: actual minus expected averages +1.21 over 30 matches (n=30, z=2.52; last review: WATCH; HELD - a lesson)
+- [adjust_kind] referee on cards: when it fired (2%+), the number got further by 0.08 per match (n=210, z=-2.51; last review: SIGNAL; HELD - a lesson)
+- [views] subjective view on shots: lean right 47 of 117 (40%) (n=117, z=-2.13; last review: WATCH; HELD - a lesson)
+- [bias] serie-a corners: actual minus expected averages +1.20 over 30 matches (n=30, z=2.09; last review: WATCH; HELD - a lesson)
 
-## WATCH (15)
-- [bias] serie-a cards: actual minus expected averages -1.40 over 16 matches (n=16, z=-3.43; last review: NOISE)
-- [bias] premier-league shots_on_target: actual minus expected averages +1.44 over 20 matches (n=20, z=2.22; last review: NOISE)
-- [bias] la-liga goals: actual minus expected averages -0.60 over 20 matches (n=20, z=-2.12; last review: WATCH)
-- [bias] eredivisie goals: actual minus expected averages +0.94 over 18 matches (n=18, z=2.1; last review: NOISE)
-- [bias] segunda-division cards: actual minus expected averages +0.94 over 20 matches (n=20, z=1.98; last review: NOISE)
-- [adjust] goals: the adjustments helped by 0.02 per match vs the base alone (n=146, z=1.93; last review: NOISE)
-- [adjust_kind] momentum on goals: when it fired (2%+), the number got closer by 0.02 per match (n=86, z=1.92; last review: SIGNAL)
-- [take] our take on cards: missed by 0.11 less than the numbers alone (n=11, z=1.92; last review: NOISE)
-- [views] subjective view on shots: lean right 23 of 60 (38%) (n=60, z=-1.81; last review: NOISE)
-- [bias] eredivisie shots: actual minus expected averages -1.66 over 18 matches (n=18, z=-1.79; last review: NOISE)
-- [take80] cards 80% take came true 77% of 92 times (given 84% on average) (n=92, z=-1.72; last review: SIGNAL)
-- [bias] conference-league goals: actual minus expected averages -0.60 over 18 matches (n=18, z=-1.65; last review: WATCH)
-- [bias] serie-a shots_on_target: actual minus expected averages +1.23 over 20 matches (n=20, z=1.65; last review: NOISE)
-- [bias] serie-a corners: actual minus expected averages +1.21 over 20 matches (n=20, z=1.53; last review: NOISE)
-- [views] subjective view on corners: lean right 11 of 16 (69%) (n=16, z=1.5; last review: NOISE)
+## WATCH (16)
+- [bias] champions-league shots_on_target: actual minus expected averages -2.43 over 18 matches (n=18, z=-3.28; last review: none)
+- [bias] serie-a cards: actual minus expected averages -0.97 over 26 matches (n=26, z=-3.1; last review: WATCH)
+- [bias] primeira-liga corners: actual minus expected averages +1.34 over 17 matches (n=17, z=2.59; last review: NOISE)
+- [bias] champions-league goals: actual minus expected averages -0.65 over 18 matches (n=18, z=-2.03; last review: none)
+- [take80] corners 80% take came true 77% of 222 times (given 83% on average) (n=222, z=-1.99; last review: SIGNAL)
+- [adjust_kind] derby on cards: when it fired (2%+), the number got further by 0.52 per match (n=10, z=-1.96; last review: NOISE)
+- [bias] europa-league shots: actual minus expected averages +1.70 over 35 matches (n=35, z=1.95; last review: NOISE)
+- [bias] ligue-1 shots: actual minus expected averages +1.79 over 27 matches (n=27, z=1.83; last review: NOISE)
+- [error] goals: average miss 1.35 vs league averages 1.39 (better by 0.04 per match) (n=312, z=1.82; last review: NOISE)
+- [bias] bundesliga shots: actual minus expected averages +2.66 over 27 matches (n=27, z=1.81; last review: NOISE)
+- [bias] serie-a shots_on_target: actual minus expected averages +0.98 over 30 matches (n=30, z=1.79; last review: WATCH)
+- [adjust_kind] h2h on goals: when it fired (2%+), the number got closer by 0.02 per match (n=134, z=1.67; last review: SIGNAL)
+- [take80] goals 80% take came true 81% of 262 times (given 85% on average) (n=262, z=-1.65; last review: NOISE)
+- [bias] champions-league cards: actual minus expected averages -0.82 over 18 matches (n=18, z=-1.6; last review: none)
+- [bias] europa-league shots_on_target: actual minus expected averages +0.80 over 35 matches (n=35, z=1.53; last review: NOISE)
+- [views] subjective view on corners: lean right 14 of 21 (67%) (n=21, z=1.53; last review: WATCH)
 
-NOISE: 66 findings (in review_last.json).
+NOISE: 71 findings (in review_last.json).
