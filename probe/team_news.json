@@ -1750,5 +1750,55 @@
     ]
    }
   }
+ },
+ "_squads": {
+  "premier-league/363": {
+   "status": 200,
+   "players": 30,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "premier-league/382": {
+   "status": 200,
+   "players": 28,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "la-liga/83": {
+   "status": 200,
+   "players": 35,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "la-liga/86": {
+   "status": 200,
+   "players": 36,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "serie-a/110": {
+   "status": 200,
+   "players": 33,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "bundesliga/132": {
+   "status": 200,
+   "players": 31,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "ligue-1/160": {
+   "status": 200,
+   "players": 28,
+   "flagged": [],
+   "core_injuries_count": 0
+  },
+  "champions-league/86": {
+   "status": 200,
+   "players": 36,
+   "flagged": [],
+   "core_injuries_count": 0
+  }
  }
 }
