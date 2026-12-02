@@ -171,6 +171,31 @@ function scorerBars(list, n = 10) {
     <span class="gbar"><span style="width:${(p.goals / max) * 100}%;background:${css(pick(p.team) || [27, 106, 76])}"></span></span><span class="g">${p.goals}</span><span class="as">${p.assists ? `${p.assists} ast` : ""}</span></li>`).join("")}</ol>`;
 }
 
+/* ---------------------------------------------------------------- player shooting (ESPN only; past numbers, no estimate) */
+function shooterBars(list, n = 10) {
+  const top = list.slice(0, n), max = Math.max(...top.map(p => p.shots), 1);
+  return `<ol class="scorers">${top.map((p, i) => `<li><span class="rk">${i + 1}</span><a class="who" href="#/team/${h(p.team.slug)}">${disc(p.team, "xs")}<span><b>${h(p.name)}</b><span class="sub">${h(p.team.short || p.team.name)}</span></span></a>
+    <span class="gbar"><span style="width:${(p.shots / max) * 100}%;background:${css(pick(p.team) || [27, 106, 76])}"></span></span><span class="g">${p.shots}</span><span class="as">${p.sot} on tgt</span></li>`).join("")}</ol>`;
+}
+const freqCell = (k, n) => (n ? `<td class="n">${pct(k / n)} <span class="sub">${k}/${n}</span></td>` : `<td class="n">–</td>`);
+const SHOOT_NOTE = "Past numbers only, not an estimate. Player shots come from ESPN alone, so unlike team stats they aren't checked against a second source.";
+function shootingSection(m) {
+  const S = m.shooting;
+  if (!S || !((S.home || []).length || (S.away || []).length)) return "";
+  const side = k => {
+    const ps = S[k] || [];
+    return `<div class="tscroll"><table><thead><tr><th>${h(m[k].short)}</th><th class="n">Starts</th><th class="n">Shots</th><th class="n">On target</th><th class="n">1+ shot</th><th class="n">2+ shots</th><th class="n">1+ on target</th></tr></thead><tbody>
+      ${ps.length ? ps.map(p => `<tr><td>${h(p.name)}${p.doubtful ? ' <span class="sub">(doubtful)</span>' : ""}</td><td class="n">${p.starts}</td>
+        <td class="n">${p.shots} <span class="sub">${fx(p.shots / p.starts)}/g</span></td><td class="n">${p.sot} <span class="sub">${fx(p.sot / p.starts)}/g</span></td>
+        ${freqCell(p.freq.shots_1, p.starts)}${freqCell(p.freq.shots_2, p.starts)}${freqCell(p.freq.sot_1, p.starts)}</tr>`).join("")
+        : `<tr><td colspan="7" class="sub">No regular starter with enough games yet.</td></tr>`}</tbody></table></div>`;
+  };
+  return `<section class="section"><h2>Shooting form</h2>
+    <p class="small">The regular starters' last ${10} starts (fewer if they've started fewer) in the league and the European games we cover: shots, shots on target, and in how many of those games they had at least one shot, two shots and one on target. Players listed out are left off.</p>
+    <div class="shootgrid">${side("home")}${side("away")}</div>
+    <p class="sub small" style="margin-top:8px">${SHOOT_NOTE}</p></section>`;
+}
+
 async function renderLeague(lg) {
   try { localStorage.setItem("league", lg); } catch (e) { /* private mode */ }
   const L = await get(`league-${lg}.json`);
@@ -195,6 +220,7 @@ async function renderLeague(lg) {
       ${soon.length ? fixtureGroups(soon) : `<p class="empty">No other matches in the next two weeks.</p>`}
       ${later.length ? `<details class="more"><summary>Show the rest of the month (${later.length} more)</summary>${fixtureGroups(later)}</details>` : ""}</section>
       ${(L.scorers || []).length ? `<section class="section"><h2>Top scorers</h2>${scorerBars(L.scorers)}</section>` : ""}
+      ${(L.shooters || []).length ? `<section class="section"><h2>Most shots</h2>${shooterBars(L.shooters)}<p class="sub small" style="margin-top:8px">Players with ${270}+ minutes in this competition. ${SHOOT_NOTE}</p></section>` : ""}
       <section class="section"><h2>Latest results</h2>
       ${L.recent.length ? `<ul class="results">${L.recent.slice(0, 12).map(resultItem).join("")}</ul>` : `<p class="empty">No results yet.</p>`}</section>
       <section class="section"><h2>${EUROPE.has(lg) ? "League phase table" : "Table"}</h2>${tableHtml(L.table, lg)}</section>`)}`;
@@ -555,8 +581,8 @@ async function renderMatch(id) {
   title(`${m.home.short} v ${m.away.short}`);
   setNav("league");
   if (m.status === "upcoming") {
-    app.innerHTML = matchHero(m, teams) + wrap(m.prediction ? BANNER + predictionCard(m, acc, teams)
-      : `<p class="note">${h(m.note || "")}</p>${compareSection(m, teams)}`);
+    app.innerHTML = matchHero(m, teams) + wrap((m.prediction ? BANNER + predictionCard(m, acc, teams)
+      : `<p class="note">${h(m.note || "")}</p>${compareSection(m, teams)}`) + shootingSection(m));
     return;
   }
   const colors = teamColors(m.home, m.away);
@@ -600,10 +626,14 @@ async function renderMatch(id) {
     const lu = side => {
       const L = m.lineups[side];
       const ps = (L.players || []).filter(p => p.minutes > 0).sort((a, b) => b.starter - a.starter || b.minutes - a.minutes);
-      return `<div class="tscroll"><table><thead><tr><th>${h(m[side].short)} ${L.formation ? `<span class="sub">${h(L.formation)}</span>` : ""}</th><th class="n">Min</th><th class="n">G</th><th class="n">A</th></tr></thead><tbody>
-        ${ps.map(p => `<tr><td>${h(p.name)}${p.starter ? "" : ' <span class="sub">(sub)</span>'}</td><td class="n">${p.minutes}</td><td class="n">${p.goals || ""}</td><td class="n">${p.assists || ""}</td></tr>`).join("")}</tbody></table></div>`;
+      const sh = ps.some(p => p.shots != null);
+      return `<div class="tscroll"><table><thead><tr><th>${h(m[side].short)} ${L.formation ? `<span class="sub">${h(L.formation)}</span>` : ""}</th><th class="n">Min</th><th class="n">G</th><th class="n">A</th>${sh ? `<th class="n" title="Shots">Sh</th><th class="n" title="Shots on target">On tgt</th>` : ""}</tr></thead><tbody>
+        ${ps.map(p => `<tr><td>${h(p.name)}${p.starter ? "" : ' <span class="sub">(sub)</span>'}</td><td class="n">${p.minutes}</td><td class="n">${p.goals || ""}</td><td class="n">${p.assists || ""}</td>${sh ? `<td class="n">${p.shots || ""}</td><td class="n">${p.sot || ""}</td>` : ""}</tr>`).join("")}</tbody></table></div>`;
     };
-    body += `<section class="section"><h2>Lineups</h2><div class="lineups">${lu("home")}${lu("away")}</div></section>`;
+    const SC = m.shots_check || {}, scNote = Object.entries(SC).map(([k, v]) => `${h(m[k].short)}'s players add up to ${v[0]} shots (${v[2]} on target), ESPN's team total is ${v[1] ?? "–"} (${v[3] ?? "–"})`).join("; ");
+    const anyShots = ["home", "away"].some(k => ((m.lineups[k] || {}).players || []).some(p => p.shots != null));
+    body += `<section class="section"><h2>Lineups</h2><div class="lineups">${lu("home")}${lu("away")}</div>
+      ${anyShots ? `<p class="sub small" style="margin-top:8px">Player shots: ESPN only.${scNote ? ` They don't fully add up here: ${scNote}.` : ""}</p>` : ""}</section>`;
   }
   app.innerHTML = matchHero(m, teams) + wrap(body);
 }
@@ -653,6 +683,13 @@ async function renderTeam(slug) {
     ${t.scorers.length ? `<div class="tscroll"><table><thead><tr><th>Player</th><th class="n">Goals</th><th class="n">Assists</th><th>Share of team goals</th><th class="n">Apps</th><th class="n">Min</th></tr></thead><tbody>
       ${t.scorers.map(p => `<tr><td>${h(p.name)}</td><td class="n">${p.goals}</td><td class="n">${p.assists}</td><td><span class="share"><span style="width:${Math.min(100, p.share_goals * 100)}%"></span></span>${pct(p.share_goals)} scored, ${pct(p.share_involvement)} involved</td><td class="n">${p.apps}</td><td class="n">${p.minutes}</td></tr>`).join("")}
       </tbody></table></div>` : `<p class="empty">No player data yet.</p>`}</section>
+    ${(t.shooters || []).length ? `<section class="section"><h2>Shooting</h2>
+    <div class="tscroll"><table><thead><tr><th rowspan="2">Player</th><th class="n" colspan="5">${h(LEAGUES[t.league])}</th><th class="n" colspan="3">Last starts, all our competitions</th></tr>
+      <tr><th class="n">Starts</th><th class="n">Shots</th><th class="n">On target</th><th class="n">Per 90</th><th class="n">Accuracy</th><th class="n">1+ shot</th><th class="n">2+ shots</th><th class="n">1+ on target</th></tr></thead><tbody>
+      ${t.shooters.map(p => { const r = p.recent; return `<tr><td>${h(p.name)}</td><td class="n">${p.starts}</td><td class="n">${p.shots}</td><td class="n">${p.sot}</td><td class="n">${fx(p.shots_per90)} <span class="sub">${fx(p.sot_per90)}</span></td><td class="n">${pct(p.accuracy)}</td>
+        ${r ? freqCell(r.freq.shots_1, r.starts) + freqCell(r.freq.shots_2, r.starts) + freqCell(r.freq.sot_1, r.starts) : `<td class="n">–</td><td class="n">–</td><td class="n">–</td>`}</tr>`; }).join("")}
+    </tbody></table></div>
+    <p class="sub small" style="margin-top:8px">Per 90: shots, then shots on target. Accuracy: shots on target ÷ shots. "Last starts": his last 10 starts (fewer if he has started fewer) in the league and the European games we cover. ${SHOOT_NOTE}</p></section>` : ""}
     <section class="section"><h2>Game by game</h2>
     <div class="tscroll"><table><thead><tr><th>Date</th><th>Comp</th><th>Opponent</th><th class="n">H/A</th><th class="n">Score</th><th class="n">Corners</th><th class="n">Cards</th><th class="n">Shots</th><th class="n">On target</th></tr></thead><tbody>
       ${[...t.log].reverse().map(r => `<tr><td><a href="#/match/${h(r.id)}">${h(day(r.kickoff || r.date))}</a></td><td class="sub">${h(LSHORT[r.comp] || "")}</td><td>${tlink(r.opp)}</td><td class="n">${r.venue}</td>
@@ -858,7 +895,7 @@ function renderAbout() {
   <p>Matchday Numbers shows past statistics and statistical estimates for every match in the next month in the Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga and Segunda División, and in the Champions League, Europa League and Conference League. It's an information tool: every estimate shows its inputs, its uncertainty and its track record, so you can decide how much to trust it.</p>
   <h2>Where the data comes from</h2>
   <ul><li><b>football-data.co.uk</b>: results, shots, corners and cards for every league.</li>
-  <li><b>ESPN</b>: fixtures, kick-off times, team stats for every match, European competition matches, every club's games in all competitions, lineups, goals, assists and minutes.</li>
+  <li><b>ESPN</b>: fixtures, kick-off times, team stats for every match, European competition matches, every club's games in all competitions, lineups, goals, assists and minutes, and each player's shots and shots on target (the only source for those, so they aren't cross-checked; past numbers only, no player estimates).</li>
   <li><b>Team news and referees</b>: injured and suspended players and the appointed referee, from the news reports read for each match's subjective view in the 4 days before kick-off (club and competition sites and major outlets, each linked on the match page). A player counts as out only when his club, the competition or two outlets say so. Until 1 December 2026 this came from FotMob's public feed, which has since closed to automated requests; if it reopens, it is used again.</li></ul>
   <p>The ESPN feed is public but unofficial, so they can change without notice. Every league match is covered by two sources (football-data.co.uk and ESPN), which are compared stat by stat; if they disagree by more than a corner or card (two shots), that stat is shown with both values and left out of the model for that match. Data refreshes every three hours.</p>
   <h2>The method, in plain words</h2>

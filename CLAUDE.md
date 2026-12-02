@@ -73,6 +73,17 @@ excluded from the model. State per season in `data/state/<YYZZ>/` (season Jul–
   1X2 and goals (Segunda only ~1.6%); corners ≈ average. Rule: a comp stays in PREDICTED only if it beats the average on 1X2 and goals.
 - Old model (`model/predict.py`, `views.py`, `europe.py` predictor) kept only for estimates frozen before 6 Nov 2026.
 
+## Player shooting (owner, 2 Dec 2026: "option A", no take for now) — `pipeline/shooting.py`
+Past numbers only, never an estimate, take or call (owner: "For now, don't show the our take. Maybe in a future";
+option B = per-player estimates, maybe later). ESPN per-player `shots`/`sot` (`sources.parse_summary`; single source,
+so each finished match carries `shots_check` = players' sums vs ESPN's team total when they differ). Players keyed by
+ESPN id; games per team over every covered comp. Shown: league "Most shots" (270+ min), team "Shooting" (league
+totals, per 90, accuracy + last 10 starts: % with 1+/2+ shots, 1+ on target), upcoming match "Shooting form" (regular
+starters = 3+ starts in the team's last 8 games or started the last one; keepers and players listed out left off;
+doubtful marked; last 10 starts), finished match line-ups Sh / On tgt. Recent form counts STARTS only. site_data
+guards it so it can never stop the data run (errors "player shooting ..." in last_run.json). Cached summaries from
+before 2 Dec were refetched (`run.py` SHOTS_BACKFILL 400/run; `player_shots_backfill_left` per league).
+
 ## Subjective view (KEY) — `data/overrides/analyst.json`
 ONLY for posted matches kicking off within 4 days / 96 h (owner, 18 Nov 2026; was 48 h) (`model/judgement.py` JUDGE_HOURS; run.py attaches a view only then;
 `analyst_merge.py` prunes views of matches further out or kicked off 3+ days ago or with no estimate on file).

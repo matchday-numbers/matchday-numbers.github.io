@@ -94,8 +94,13 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   times. Run it daily at 10:07am, 17,07pm, 20:07pm"). Replaces the 25 Nov schedule (weekdays 9:07 + 17:07,
   weekends + 14:07). Refresh tiers unchanged.
 
+- Player stats (2 Dec 2026): "implement A but ... showing the times he shoot on total and on target ... and percetage
+  of times he did that specific stat in the last games"; asked whether that should be a scored take: "For now, don't
+  show the "out take". Maybe in a future. This way there will not be further complications." Also "in a near future I
+  might go for B" (per-player estimates). Built as past numbers only (CLAUDE.md "Player shooting").
+
 ## Open questions they have not answered yet
-- (2 Dec 2026) Build scope A of player stats (past shots / shots on target per player)?
+- (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
   wait 2-3 days of real usage under the new schedule first ("wait 2-3 to find out how much it does consume and then
   decide", 20 Nov 2026). A usage report is scheduled for Mon 23 Nov 10:00 Madrid.
