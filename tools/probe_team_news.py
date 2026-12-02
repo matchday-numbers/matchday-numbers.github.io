@@ -81,5 +81,18 @@ for lg, cfg in LEAGUES.items():
     print(lg, [(r["kind"], r["status"], bool(r.get("officials")), len(r.get("hits") or [])) for r in rows],
           {k: v["status"] for k, v in tm.items()}, flush=True)
 
+# Whole squads: does ESPN mark any player injured / suspended?  (Big clubs, which always have someone out.)
+squads = {}
+for lg, tid in (("premier-league", "363"), ("premier-league", "382"), ("la-liga", "83"), ("la-liga", "86"),
+                ("serie-a", "110"), ("bundesliga", "132"), ("ligue-1", "160"), ("champions-league", "86")):
+    code, d = get(f"{ESPN}/{LEAGUES[lg]['espn']}/teams/{tid}/roster")
+    ath = (d or {}).get("athletes") or []
+    flagged = [{"name": a.get("displayName"), "status": (a.get("status") or {}).get("name"), "injuries": a.get("injuries")}
+               for a in ath if a.get("injuries") or (a.get("status") or {}).get("type") not in (None, "active")]
+    code2, inj = get(f"{CORE}/{LEAGUES[lg]['espn']}/teams/{tid}/injuries")
+    squads[f"{lg}/{tid}"] = {"status": code, "players": len(ath), "flagged": flagged[:10],
+                             "core_injuries_count": (inj or {}).get("count")}
+    print("squad", lg, tid, len(ath), len(flagged), (inj or {}).get("count"), flush=True)
+report["_squads"] = squads
 json.dump(report, open(f"{OUT}/team_news.json", "w"), indent=1)
 print("done")
