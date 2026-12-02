@@ -121,7 +121,8 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
 
 ## Scheduled tasks (claude.ai, Europe/Madrid)
 - "Matchday Numbers analyst view" (trig_0186ymbqezmJYibpT97Rr3P6): cron `7 10,17,20 * * *` (owner, 2 Dec 2026: every day
-  10:07, 17:07, 20:07 Madrid, more runs because team news now comes from the views; before: `7 9,14,17`, weekdays
+  10:07, 17:07, 20:07 Madrid; at most 35 matches a run, `analyst_briefs.py` MAX_PER_RUN, because a run's web
+  searches are capped at 200 for all agents and 64 at once on 2 Dec left research thin; more runs because team news now comes from the views; before: `7 9,14,17`, weekdays
   9:07 + 17:07 only, 25 Nov-2 Dec; 9,11,13,14,17,19,21 on 20-25 Nov). The prompt's step 0 (unchanged, still describes
   the old 7-slot schedule) quits when a weekday run starts in hour 11 or 14, which the new times never hit (a manual
   run then also skips). Changed with a cron-only RemoteTrigger update (no job_config needed).

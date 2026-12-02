@@ -71,6 +71,9 @@ def our_call(stat, s, usual_comp=None, comp_name="the competition"):
     return out + ")"
 
 
+MAX_PER_RUN = 35
+
+
 def due(hours, age, tiers, slack=0.75):
     """True when a view `age` hours old, for a match `hours` from kick-off, should be refreshed (tiered)."""
     for ko_hours, max_age in tiers:
@@ -158,7 +161,10 @@ def main():
                 "current_view_needs_sizes": bool(v) and not sized,
             }))
     need.sort(key=lambda x: (x[0], x[1]))
-    chosen = need[:a.max]
+    # a run's web searches are capped (200 per run, shared by every agent): more than about 35 matches leaves the
+    # last ones with thin research (2 Dec 2026: 64 at once ran out). Nearest kick-offs come first; the rest wait for
+    # the next run (3 a day).
+    chosen = need[:min(a.max, MAX_PER_RUN)]
     os.makedirs(a.outdir, exist_ok=True)
     by_comp = defaultdict(list)
     for prio, ko, lg, b in chosen:
