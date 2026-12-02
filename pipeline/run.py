@@ -199,6 +199,15 @@ def team_news(fm_side, squad, overrides_entry, today):
     return out, doubtful, known
 
 
+SHOTS_BACKFILL = 400  # cached summaries refetched per run for player shots (about 1,500 this season: ~4 runs)
+
+
+def has_player_shots(summary):
+    """True when a cached match summary already carries player shots (parsed after 2 Dec 2026)."""
+    ps = [p for side in ("home", "away") for p in ((summary.get("lineups") or {}).get(side) or {}).get("players", [])]
+    return not ps or "shots" in ps[0]
+
+
 NEWS_MAX_AGE = timedelta(days=3)
 
 
@@ -297,6 +306,7 @@ def main():
 
     # ------------------------------------------------------------ 1. ESPN fixtures & results
     events, summaries = {}, {}
+    backfilled = 0
     for lg in LEAGUES:
         path = os.path.join(sdir, f"espn_events_{lg}.json")
         ev = jload(path, {})
@@ -326,9 +336,18 @@ def main():
             if s:
                 summ[e["espn_id"]] = s
                 new += 1
+        # player shots (added 2 Dec 2026): summaries cached before then lack them; refetch a slice each run
+        stale_shots = [k for k, s in summ.items() if not has_player_shots(s)]
+        for k in sorted(stale_shots)[:max(0, SHOTS_BACKFILL - backfilled)]:
+            s = sources.espn_summary(lg, k)
+            if s:
+                summ[k] = s
+                backfilled += 1
+        shots_left = len([k for k, s in summ.items() if not has_player_shots(s)])
         jsave(spath, summ)
         summaries[lg] = summ
-        log["leagues"][lg] = {"scoreboard_months": fetched, "events": len(ev), "new_summaries": new}
+        log["leagues"][lg] = {"scoreboard_months": fetched, "events": len(ev), "new_summaries": new,
+                              "player_shots_backfill_left": shots_left}
 
     # ------------------------------------------------------------ 3. football-data.co.uk (or FotMob, for a league marked "stats": "fotmob")
     fd = {}

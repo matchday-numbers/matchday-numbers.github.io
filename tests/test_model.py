@@ -522,3 +522,46 @@ def test_team_news_from_view_replaces_fotmob():
     bad["referee"] = {"name": "X Y"}
     pr = analyst_merge.team_news_problems(bad, [])
     assert any("needs a source" in p for p in pr) and any("referee" in p for p in pr)
+
+
+def test_player_shots_parsed_and_add_up():
+    """ESPN's per-player shots (option A, 2 Dec 2026): parsed per player and checked against ESPN's team total."""
+    from pipeline import shooting
+    with open(os.path.join(ROOT, "tests", "fixtures", "espn_summary_laliga.json")) as f:
+        s = parse_summary(json.load(f))
+    for side in ("home", "away"):
+        ps = s["lineups"][side]["players"]
+        assert all("shots" in p and "sot" in p for p in ps)
+        assert sum(p["shots"] or 0 for p in ps) == int(s["teams"][side]["shots"])
+        assert sum(p["sot"] or 0 for p in ps) == int(s["teams"][side]["sot"])
+    assert shooting.adds_up(s["lineups"], s["teams"]) == {}
+    bad = json.loads(json.dumps(s["teams"]))
+    bad["home"]["shots"] = 99
+    assert shooting.adds_up(s["lineups"], bad)["home"][1] == 99
+
+
+def test_shooting_recent_form_and_match_form():
+    from pipeline import shooting
+
+    def game(i, rows, comp="la-liga"):
+        ps = [{"id": pid, "name": name, "pos": pos, "starter": st, "minutes": mins, "goals": 0, "assists": 0,
+               "yellow": 0, "red": 0, "shots": sh, "sot": so} for pid, name, pos, st, mins, sh, so in rows]
+        return {"event": str(i), "kickoff": f"2026-10-{i + 1:02d}T20:00Z", "comp": comp, "opp": "9", "venue": "H",
+                "players": ps}
+    games = []
+    for i in range(12):
+        games.append(game(i, [
+            ("1", "Robert Lewandowski", "F", True, 90, 3 if i % 2 else 1, 1 if i % 3 else 0),
+            ("2", "Pedri", "M", i % 4 != 0, 75, 1, 0),
+            ("3", "Joan Garcia", "G", True, 90, 0, 0),
+            ("4", "Fermin Lopez", "SUB", False, 10, 2, 1),   # cameos never count
+        ], comp="champions-league" if i == 11 else "la-liga"))
+    f = shooting.recent_form(games, "1")
+    assert f["starts"] == 10 and f["shots"] == 20 and f["freq"]["shots_1"] == 10 and f["freq"]["shots_2"] == 5
+    assert f["games"][0]["comp"] == "champions-league"  # newest first, every covered competition
+    assert shooting.recent_form(games, "4") is None
+    mf = shooting.match_form(games, out_names=["Pedri González"], doubtful_names=["Lewandowski"])
+    assert [p["name"] for p in mf] == ["Robert Lewandowski"]  # keeper never listed, Pedri listed out
+    assert mf[0]["doubtful"] and len(mf[0]["last"]) == 10
+    tot = shooting.season_totals(games, "la-liga")
+    assert tot["1"]["starts"] == 11 and tot["4"]["shots"] == 22 and tot["4"]["starts"] == 0

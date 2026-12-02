@@ -9,6 +9,7 @@ import unicodedata
 from datetime import timedelta
 
 from model.judgement import merged
+from pipeline import shooting
 from pipeline.predictions import aggregate, calls_record, rnd, take_record
 from pipeline.sources import DOMESTIC, EUROPE, LEAGUES, PREDICTED
 
@@ -184,6 +185,71 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
         out.sort(key=lambda p: (-p["goals"], -p["assists"], p["minutes"]))
         return out[:10]
 
+    # ---------------------------------------------------------------- player shooting (ESPN only; owner, 2 Dec 2026)
+    # never allowed to stop the data run: on any error the shooting parts are just left out (and logged)
+    try:
+        tgames = shooting.team_games(events, summaries)
+    except Exception as ex:  # noqa: BLE001
+        log.setdefault("errors", []).append(f"player shooting: {ex!r}")
+        tgames = {}
+
+    def safe(fn, default):
+        def run(*a):
+            try:
+                return fn(*a)
+            except Exception as ex:  # noqa: BLE001
+                if len([x for x in log.get("errors", []) if x.startswith("player shooting")]) < 5:
+                    log.setdefault("errors", []).append(f"player shooting {fn.__name__}: {ex!r}")
+                return default
+        return run
+
+    def key_of_espn(lg, eid):
+        if lg in DOMESTIC:
+            return next((n for n, t in team_map[lg].items() if t["espn_id"] == eid), None)
+        return eid
+
+    def league_shooters(lg):
+        out = []
+        for eid, gs in tgames.items():
+            key = key_of_espn(lg, eid)
+            if key is None:
+                continue
+            for p in shooting.season_totals(gs, lg).values():
+                if p["minutes"] >= shooting.SEASON_MIN and p["shots"]:
+                    out.append({"name": p["name"], "team": tid(lg, key), "shots": p["shots"], "sot": p["sot"],
+                                "goals": p["goals"], "minutes": p["minutes"], "shots_per90": p["shots_per90"],
+                                "sot_per90": p["sot_per90"]})
+        out.sort(key=lambda p: (-p["shots"], -p["sot"], p["minutes"]))
+        return out[:10]
+
+    _league_shooters = safe(league_shooters, [])
+
+    def match_shooting(e, pred):
+        res = {}
+        for side in ("home", "away"):
+            gs = tgames.get((e.get(side) or {}).get("espn_id")) or []
+            outs = [x["name"] for x in ((pred or {}).get("missing") or {}).get(side, [])]
+            dbt = [x["name"] for x in ((pred or {}).get("doubtful") or {}).get(side, [])]
+            res[side] = shooting.match_form(gs, outs, dbt) if gs else []
+        return res if res["home"] or res["away"] else None
+
+    match_shooting = safe(match_shooting, None)
+
+    def team_shooters(gs, comp):
+        out = []
+        for k, p in shooting.season_totals(gs, comp).items():
+            if not p["shots"]:
+                continue
+            f = shooting.recent_form(gs, k)
+            out.append({x: p[x] for x in ("name", "pos", "apps", "starts", "minutes", "shots", "sot", "goals",
+                                           "shots_per90", "sot_per90", "accuracy")} |
+                       {"recent": {x: f[x] for x in ("starts", "shots", "sot", "freq")} if f else None})
+        out.sort(key=lambda p: (-p["shots"], -p["sot"], p["name"]))
+        return out
+
+    team_shooters = safe(team_shooters, [])
+    adds_up = safe(shooting.adds_up, {})
+
     # ---------------------------------------------------------------- league files
     upcoming_all = []
     for lg in LEAGUES:
@@ -199,7 +265,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
                 u = {"id": e["espn_id"], "kickoff": e["kickoff"], "comp": lg, "home": tid(lg, hk), "away": tid(lg, ak),
                      "venue": e.get("venue"), "round": e.get("round"), "prediction": pred_summary(preds.get(e["espn_id"]))}
                 upcoming.append(u)
-                write_match_upcoming(out, u, preds.get(e["espn_id"]), lg)
+                write_match_upcoming(out, u, preds.get(e["espn_id"]), lg, match_shooting(e, preds.get(e["espn_id"])))
         upcoming_all += upcoming
         recent = []
         for m in sorted(matches[lg], key=lambda m: (m["date"], m.get("kickoff") or ""), reverse=True)[:40]:
@@ -214,6 +280,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
             "cross_check": {k: rep.get(k) for k in ("verified", "single", "conflict")} if rep else None,
             "predictions_available": lg in PREDICTED,
             "scorers": league_scorers(lg),
+            "shooters": _league_shooters(lg),
         })
 
     # ---------------------------------------------------------------- home page bundle (one small file)
@@ -270,6 +337,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
                 "home": tid(lg, m["home"]), "away": tid(lg, m["away"]), "score": [m["hg"], m["ag"]],
                 "stats": st, "checks": m.get("checks"), "conflict_values": m.get("conflict_values"),
                 "sources": m.get("sources"), "lineups": s.get("lineups"), "goals": s.get("goals"), "cards": s.get("cards"),
+                "shots_check": adds_up(s.get("lineups"), s.get("teams")),
                 "prediction": p, "retro": None if p else retro.get(m["espn_id"]),
             })
 
@@ -296,13 +364,14 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
                     "share_goals": p["goals"] / team_goals, "share_involvement": (p["goals"] + p["assists"]) / team_goals}
                    for p in scorers if p["goals"] + p["assists"] > 0][:12]
         ups = [u for u in upcoming_all if slug in (u["home"]["slug"], u["away"]["slug"])][:6]
+        shooters = team_shooters(tgames.get(i.get("espn_id")) or [], comp)
         teams_index.append({"slug": slug, "name": i["name"], "logo": i["logo"], "league": comp,
                             "color": i.get("color"), "domestic": bool(dom)})
         dump(os.path.join(out, "team", f"{slug}.json"), {
             "slug": slug, "name": i["name"], "logo": i["logo"], "color": i.get("color"), "alt_color": i.get("alt_color"),
             "league": comp, "domestic": bool(dom), "season": season,
             "averages": avg, "record": rec, "form": {"last5": form(lrows, 5), "last10": form(lrows, 10)},
-            "log": rs, "scorers": scorers, "upcoming": ups,
+            "log": rs, "scorers": scorers, "shooters": shooters[:15], "upcoming": ups,
             "europe": [r for r in rs if r["comp"] in EUROPE] if dom else [],
         })
     dump(os.path.join(out, "teams.json"), sorted(teams_index, key=lambda t: t["name"]))
@@ -403,7 +472,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
     })
 
 
-def write_match_upcoming(out, u, pred, lg):
+def write_match_upcoming(out, u, pred, lg, shooting_form=None):
     note = None
     if lg in EUROPE:
         note = (f"No estimate: {LEAGUES[lg]['name']} teams come from different leagues, and their numbers "
@@ -414,4 +483,5 @@ def write_match_upcoming(out, u, pred, lg):
         note = "The estimate appears up to a month before kick-off."
     dump(os.path.join(out, "match", f"{u['id']}.json"), {
         "id": u["id"], "comp": lg, "kickoff": u["kickoff"], "status": "upcoming", "round": u.get("round"),
-        "venue": u.get("venue"), "home": u["home"], "away": u["away"], "prediction": pred, "note": note})
+        "venue": u.get("venue"), "home": u["home"], "away": u["away"], "prediction": pred, "note": note,
+        "shooting": shooting_form})

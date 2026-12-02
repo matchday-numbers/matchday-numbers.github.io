@@ -154,6 +154,13 @@ STAT_MAP = {"wonCorners": "corners", "yellowCards": "yellow", "redCards": "red",
             "shotsOnTarget": "sot", "foulsCommitted": "fouls", "possessionPct": "possession"}
 
 
+def _int_or_none(v):
+    try:
+        return None if v is None else int(float(v))
+    except (TypeError, ValueError):
+        return None
+
+
 def parse_summary(s):
     """Team stats, lineups with minutes, goals and cards from a finished match."""
     hc = s["header"]["competitions"][0]
@@ -212,7 +219,9 @@ def parse_summary(s):
                             "pos": (p.get("position") or {}).get("abbreviation"),
                             "starter": bool(p.get("starter")), "minutes": mins,
                             "goals": int(st.get("totalGoals") or 0), "assists": int(st.get("goalAssists") or 0),
-                            "yellow": int(st.get("yellowCards") or 0), "red": int(st.get("redCards") or 0)})
+                            "yellow": int(st.get("yellowCards") or 0), "red": int(st.get("redCards") or 0),
+                            # shots and shots on target (ESPN only, no second source); None when ESPN gives none
+                            "shots": _int_or_none(st.get("totalShots")), "sot": _int_or_none(st.get("shotsOnTarget"))})
         lineups[side] = {"formation": r.get("formation"), "players": players}
     return {"teams": teams, "lineups": lineups, "goals": goals, "cards": cards,
             "venue": (s.get("gameInfo", {}).get("venue") or {}).get("fullName"),
