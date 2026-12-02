@@ -81,7 +81,17 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   information and put them as sonnet instead of opus but leaving the final view to an opus agent"). Replaces the
   23 Nov "keep opus" for research. In tools/analyst_rules.md ("Who does what").
 
+- Upkeep must really work (2 Dec 2026: "make sure the unkeep task works, if not fix it"): it now reads
+  data/state/actions_status.json written by every data run, since its own GitHub/web tools fail in scheduled runs.
+- FotMob closed (2 Dec 2026): "Do all in your hand to recover FOTMOB and if there is no way of againing access again,
+  then, yes find another source to replace it (reliable)". Recovery would mean faking FotMob's anti-bot token, so not
+  done; replaced by team news + referees researched in the analyst views (confirmed by club/competition or 2 outlets,
+  with links). FotMob is retried every run.
+- Player stats (2 Dec 2026): asked for a study with goods, bads and a verdict on adding player shots / shots on target.
+  Verdict given: yes to past player stats (scope A), no to per-player estimates for now (scope B). No decision yet.
+
 ## Open questions they have not answered yet
+- (2 Dec 2026) Build scope A of player stats (past shots / shots on target per player)?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
   wait 2-3 days of real usage under the new schedule first ("wait 2-3 to find out how much it does consume and then
   decide", 20 Nov 2026). A usage report is scheduled for Mon 23 Nov 10:00 Madrid.

@@ -28,6 +28,13 @@ Sources:
 - ESPN public JSON: fixtures, box-score stats, lineups, scorers, European games, club schedules.
 - FotMob public JSON: team news (4 days out), referees. (`pipeline/fotmob_stats.py` = generic FotMob stats source for a
   league marked "stats": "fotmob"; unused now.)
+  **FotMob refuses automated requests since 1-2 Dec 2026** (HTTP 401: its feed now needs a token only its own web page
+  makes; never get around that, the owner agreed to replace it). It is still tried once per run (`sources.BLOCKED`)
+  and used again if it reopens. Since 2 Dec team news + referees come from the analyst views' `team_news`
+  (`tools/analyst_rules.md` "Team news and referee": out only if club/competition or 2 outlets confirm, each with a URL;
+  `run.py` news_from_view, max 3 days old; `match_referee` maps names to our history's spelling; estimates store
+  `team_news_source` "news"/"FotMob"). Checked and rejected (2 Dec 2026): ESPN (no football injuries, no referees),
+  API-Football / football-data.org (need an owner sign-up; free tiers unverified: pages behind bot checks).
 Each league match is cross-checked stat by stat (fd vs ESPN); disagreeing stats are shown with both values and
 excluded from the model. State per season in `data/state/<YYZZ>/` (season Jul–Jun, current "2627"); history CSVs in
 `data/history/` (5 seasons; referees `referees_*.json`). Placeholder knockout teams ("TBD Home/Away") are skipped.

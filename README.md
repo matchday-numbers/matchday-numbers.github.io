@@ -8,12 +8,12 @@ Past match statistics and statistical estimates for upcoming matches in eight le
 
 A GitHub Actions workflow (`.github/workflows/update.yml`) runs every 3 hours:
 
-1. Downloads results and match stats from **football-data.co.uk** (a league marked `"stats": "fotmob"` in `pipeline/sources.py` would use **FotMob** instead, `pipeline/fotmob_stats.py`; none is now), fixtures, team stats, lineups, goals and European matches from **ESPN's public feed**, and team news and referees from **FotMob**.
+1. Downloads results and match stats from **football-data.co.uk** (a league marked `"stats": "fotmob"` in `pipeline/sources.py` would use **FotMob** instead, `pipeline/fotmob_stats.py`; none is now), fixtures, team stats, lineups, goals and European matches from **ESPN's public feed**, and, until 1 Dec 2026, team news and referees from **FotMob** (its feed has refused automated requests since then; it is still tried once per run).
 2. Cross-checks the two sources stat by stat (football-data.co.uk against ESPN). A stat the sources disagree on is shown with both values and left out of the model for that match.
 3. Makes predictions for every match in the next 31 days, all eleven competitions. A prediction is rewritten on each run until kick-off, then **frozen** (never touched again) and scored after the match. The git history of `data/predictions/` is the proof that each one existed before kick-off.
 4. Writes the site data (`site/data/`) and publishes `site/` to GitHub Pages.
 
-Team news (injured and suspended players) comes from **FotMob's public feed** for matches in the next 4 days. When FotMob has nothing, suspensions are worked out from cards and counted only for the team's next match in that competition. `data/overrides/injuries.json` is a manual override that is merged on top.
+Team news (injured and suspended players) and the referee for matches in the next 4 days come from the news reports read for each match's subjective view (`team_news` in `data/overrides/analyst.json`: a player counts as out only when the club, the competition or two outlets say so, each with its page; `tools/analyst_rules.md`), and from **FotMob's public feed** whenever it answers again. When FotMob has nothing, suspensions are worked out from cards and counted only for the team's next match in that competition. `data/overrides/injuries.json` is a manual override that is merged on top.
 
 ## Model
 
