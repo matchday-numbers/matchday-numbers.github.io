@@ -47,9 +47,14 @@ FOTMOB = "https://www.fotmob.com/api/data"
 FOTMOB_LEAGUE = {k: v["fotmob"] for k, v in LEAGUES.items()}
 
 CALLS = {"espn": 0, "fd": 0, "fotmob": 0, "errors": []}
+# A source that refuses us (401/403: FotMob wants a browser-signed token since 1-2 Dec 2026) is tried once per run,
+# then skipped for the rest of the run; if it ever answers again it is used again automatically.
+BLOCKED = {}
 
 
 def fetch(url, kind, retries=3, timeout=30):
+    if kind in BLOCKED:
+        return None
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "gzip"})
@@ -63,6 +68,10 @@ def fetch(url, kind, retries=3, timeout=30):
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             if isinstance(e, urllib.error.HTTPError) and e.code in (400, 404):
                 CALLS["errors"].append(f"{e.code} {url}")
+                return None
+            if isinstance(e, urllib.error.HTTPError) and e.code in (401, 403):
+                BLOCKED[kind] = f"HTTP {e.code} {url}"
+                CALLS["errors"].append(f"{kind} refused us (HTTP {e.code}); skipped for the rest of this run: {url}")
                 return None
             if attempt == retries - 1:
                 CALLS["errors"].append(f"{type(e).__name__} {url}: {e}")

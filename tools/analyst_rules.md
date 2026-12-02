@@ -85,6 +85,35 @@ and the writing are split:
 3. Then step 4 (merge) as usual. If a Sonnet researcher fails or returns empty notes for a match, the Opus writer
    researches that match itself rather than skipping it.
 
+## Team news and referee (since 2 Dec 2026: FotMob's feed is closed)
+
+FotMob's public feed, which gave the numbers their injuries, suspensions and referees, has refused automated
+requests since 1-2 Dec 2026 (it now wants a token only its own web page can make; we do not get around that).
+The numbers now take team news and the referee from the view: for every match whose brief does not say
+`"team_news_source": "FotMob"`, the view MUST carry `team_news` (format below). The next data run (minutes after the
+merge) counts the players in `out` in the numbers (missing players: their share of the team's goals + half its
+assists) and uses the referee's card record, exactly as it did with FotMob. So this is data, not opinion:
+- `out`: players confirmed unavailable for THIS match: injured, ill, suspended (red card, accumulated yellows, a
+  ban), not registered or cup-tied, away on international duty. Count a player as out only when the club, the
+  competition or the coach says so, or two different outlets report it (one of them published in the last 48 h).
+  A single unconfirmed report, "a doubt", "late fitness test", "50-50", "back in training" go in `doubtful`
+  (shown, not counted). Long-term injuries count when a report from the last 30 days still has the player out.
+  `reason` in a few words ("hamstring injury", "suspended, 5th yellow", "ill"), `source` the page that says it.
+- `doubtful`: same fields; shown on the site, not counted.
+- A team with no reliable team news after a real search: `null` for that side (unknown). The numbers then keep
+  only the bans worked out from cards. `{"out": [], "doubtful": []}` means you searched and nobody is out.
+- `referee`: `{"name", "source"}` only once the referee is officially appointed (the league's or federation's
+  appointment list, the club, or a major outlet quoting the appointment); the name as the official page writes
+  it. Otherwise `null` ("not announced yet").
+- `checked`: when you did this research (ISO time). Team news older than 3 days is ignored by the numbers, so
+  refreshed views must re-check it.
+- Use the brief's `current_team_news` as the starting point when refreshing and check every name again.
+- No double counting: the players you put in `out` and the referee WILL be in the numbers after the merge (the
+  next brief lists them in `already_counted`). Size the view as if they are already counted; only what the
+  numbers still can't see (a confirmed lineup, rotation, a doubtful star, tactics...) earns a size.
+Research subagents must report, per team, every absence and doubt with its URL and date, and the referee
+appointment with its URL, so the writer can fill `team_news`.
+
 ## Output (exact format)
 
 ```json
@@ -97,6 +126,13 @@ and the writing are split:
     "shots": {"lean": "...", "adjust_pct": 0, "call": "...", "text": "..."},
     "shots_on_target": {"lean": "...", "adjust_pct": 0, "call": "...", "text": "..."},
     "sources": ["https://...", "https://..."],
+    "team_news": {
+      "checked": "2026-12-03T08:40:00Z",
+      "home": {"out": [{"name": "Bukayo Saka", "reason": "hamstring injury", "source": "https://..."}],
+               "doubtful": [{"name": "Martin Odegaard", "reason": "late fitness test (ankle)", "source": "https://..."}]},
+      "away": {"out": [], "doubtful": []},
+      "referee": {"name": "Anthony Taylor", "source": "https://..."}
+    },
     "written_at": "2026-11-09T18:30:00Z"
   }
 }}
@@ -128,7 +164,8 @@ and the writing are split:
 - `overall`: three to five sentences with the main context of the match: league positions and what is at stake,
   form, key absences and returns on both sides (and whether the numbers count them), the managers' situation,
   rotation or congestion, the referee if named. A reader should understand the match from it alone.
-- `sources`: the pages you actually read for this match (at least one).
+- `sources`: the pages you actually read for this match (at least one); the merge adds the team news sources.
+- `team_news`: see "Team news and referee" above (required unless the brief's team news source is FotMob).
 - English, plain words, no hype. Never write "lock", "sure thing" or "guaranteed", never tell anyone to bet.
 
 Validate with `python tools/analyst_merge.py --check <file>` before merging.

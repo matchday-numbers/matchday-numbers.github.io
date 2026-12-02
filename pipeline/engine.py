@@ -204,7 +204,8 @@ def make(rec, league, fixture, home_file_key, away_file_key, info, labels, made_
         "prediction": p, "baseline": baseline(rec, ctx_key),
         "missing": {"home": info.get("home_missing") or [], "away": info.get("away_missing") or []},
         "doubtful": {"home": info.get("home_doubtful") or [], "away": info.get("away_doubtful") or []},
-        "team_news": bool(info.get("injuries_known")), "referee": info.get("referee"),
+        "team_news": bool(info.get("injuries_known")), "team_news_source": info.get("team_news_source"),
+        "referee": info.get("referee"),
         "shadow": shadow,  # model 2 (frozen 17 Nov 2026) for tools/compare_models.py; "same" = identical to this
     })
 

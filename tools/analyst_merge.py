@@ -30,6 +30,44 @@ def ts(s):
     return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
 
 
+def team_news_problems(tn, view_sources):
+    """The view's "team_news" (tools/analyst_rules.md "Team news and referee"): who is out / doubtful for each team and
+    the referee, each with the page it came from; the pipeline counts it in the numbers when FotMob has none."""
+    out = []
+    if not isinstance(tn, dict):
+        return ["team_news must be an object"]
+    try:
+        ts(tn.get("checked"))
+    except (TypeError, ValueError):
+        out.append("team_news.checked must be an ISO time")
+    for side in ("home", "away"):
+        s = tn.get(side, "missing")
+        if s is None:  # no reliable team news found for this team: unknown (the numbers keep card-based bans only)
+            continue
+        if not isinstance(s, dict):
+            out.append(f"team_news.{side} must be null or an object with out/doubtful lists")
+            continue
+        for kind in ("out", "doubtful"):
+            rows = s.get(kind, [])
+            if not isinstance(rows, list):
+                out.append(f"team_news.{side}.{kind} must be a list")
+                continue
+            for x in rows:
+                if not isinstance(x, dict) or not isinstance(x.get("name"), str) or len(x["name"].strip()) < 3:
+                    out.append(f"team_news.{side}.{kind}: each player needs a name")
+                elif not isinstance(x.get("reason"), str) or not x["reason"].strip():
+                    out.append(f"team_news.{side}.{kind}: {x['name']} needs a reason")
+                elif not isinstance(x.get("source"), str) or not x["source"].startswith("http"):
+                    out.append(f"team_news.{side}.{kind}: {x['name']} needs a source URL")
+                elif BETTING_SITE.search(x["source"]):
+                    out.append(f"team_news.{side}.{kind}: betting site as source")
+    ref = tn.get("referee")
+    if ref is not None and not (isinstance(ref, dict) and isinstance(ref.get("name"), str) and ref["name"].strip()
+                                and isinstance(ref.get("source"), str) and ref["source"].startswith("http")):
+        out.append("team_news.referee must be null or {name, source URL}")
+    return out
+
+
 def problems(e):
     out = []
     if not isinstance(e, dict):
@@ -64,6 +102,8 @@ def problems(e):
     m = FORBIDDEN.search(text)
     if m:
         out.append(f"wording not allowed: {m.group(0)!r}")
+    if "team_news" in e:
+        out += team_news_problems(e["team_news"], src if isinstance(src, list) else [])
     if e.get("written_at"):
         try:
             ts(e["written_at"])
@@ -141,6 +181,10 @@ def main():
                 print(f"{f} {mid}: " + "; ".join(pr))
             else:
                 e.setdefault("written_at", now.isoformat(timespec="seconds"))
+                tn = e.get("team_news") or {}
+                urls = [x.get("source") for side in ("home", "away") for k in ("out", "doubtful")
+                        for x in ((tn.get(side) or {}).get(k) or [])] + [(tn.get("referee") or {}).get("source")]
+                e["sources"] = list(dict.fromkeys(e["sources"] + [u for u in urls if u]))  # shown on the site too
                 good[str(mid)] = e
     print(f"{len(good)} valid views, {bad} with problems")
     if a.check:

@@ -483,3 +483,42 @@ def test_engine_stores_model2_shadow():
     assert out["shadow"]["stats"]["goals"]["total"] == 2.0 and "reasoning" not in out["shadow"]["stats"]["goals"]
     assert out["prediction"]["stats"]["goals"]["total"] == 3.0
     assert engine.make(FakeRec(3.0, shadow="same"), "la-liga", fx, "A", "B", {}, {}, "now", "v")["shadow"] == "same"
+
+
+def test_team_news_from_view_replaces_fotmob():
+    """FotMob closed on 1-2 Dec 2026: the analyst view's team_news feeds the missing players and the referee."""
+    from datetime import date, datetime, timedelta, timezone
+    from pipeline import run
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import analyst_merge
+    now = datetime(2026, 12, 3, 9, tzinfo=timezone.utc)
+    tn = {"checked": "2026-12-03T08:00:00Z",
+          "home": {"out": [{"name": "Bukayo Saka", "reason": "hamstring injury", "source": "https://example.org/a"},
+                           {"name": "Declan Rice", "reason": "suspended, 5th yellow", "source": "https://example.org/b"}],
+                   "doubtful": [{"name": "Martin Odegaard", "reason": "late fitness test", "source": "https://example.org/a"}]},
+          "away": None,
+          "referee": {"name": "Jose Maria Sanchez", "source": "https://example.org/r"}}
+    news = run.news_from_view({"team_news": tn}, now)
+    assert news["away"] is None and len(news["home"]) == 3
+    squad = {"Bukayo Saka": {"name": "Bukayo Saka", "pos": "F"}, "Declan Rice": {"name": "Declan Rice", "pos": "M"},
+             "Martin Ødegaard": {"name": "Martin Ødegaard", "pos": "M"}}
+    out, doubtful, known = run.team_news(news["home"], squad, None, date(2026, 12, 3))
+    assert known and [x["name"] for x in out] == ["Bukayo Saka", "Declan Rice"]
+    assert out[0]["reason"] == "hamstring injury" and out[1]["reason"].startswith("suspended") and out[0]["source"] == "news"
+    assert [x["name"] for x in doubtful] == ["Martin Ødegaard"]
+    out, _, known = run.team_news(news["away"], squad, None, date(2026, 12, 3))
+    assert not known and out == []  # unknown side: card-based bans only
+    assert run.news_from_view({"team_news": tn}, now + timedelta(days=4)) is None  # stale team news is ignored
+    assert run.news_from_view({}, now) is None
+    # referee spelling from the news -> the spelling in our history
+    known_refs = ["José María Sánchez Martínez", "Anthony Taylor", "Michael Oliver"]
+    assert run.match_referee("Jose Maria Sanchez", known_refs) == "José María Sánchez Martínez"
+    assert run.match_referee("anthony taylor", known_refs) == "Anthony Taylor"
+    assert run.match_referee("Taylor", known_refs) == "Taylor"  # one word: too loose, keep as written
+    # merge validation
+    assert analyst_merge.team_news_problems(tn, []) == []
+    bad = json.loads(json.dumps(tn))
+    bad["home"]["out"][0].pop("source")
+    bad["referee"] = {"name": "X Y"}
+    pr = analyst_merge.team_news_problems(bad, [])
+    assert any("needs a source" in p for p in pr) and any("referee" in p for p in pr)

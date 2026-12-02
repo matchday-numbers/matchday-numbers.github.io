@@ -176,14 +176,16 @@ def team_news(fm_side, squad, overrides_entry, today):
             rec = {"name": p["name"] if p else u["name"], "position": (p or {}).get("pos"),
                    "source": "FotMob"}
             ret = (u.get("expected_return") or "").strip()
+            if u.get("source"):  # team news read in the news by the analyst task (news_from_view)
+                rec["source"] = u["source"]
             if u.get("type") == "suspension":
-                rec["reason"] = "suspended"
+                rec["reason"] = u.get("reason") or "suspended"
             elif ret.lower() in NOT_OUT:
-                rec["reason"] = f"injury, {ret.lower()}"
+                rec["reason"] = u.get("reason") or f"injury, {ret.lower()}"
                 doubtful.append(rec)
                 continue
             else:
-                rec["reason"] = injury_text(ret)
+                rec["reason"] = u.get("reason") or injury_text(ret)
             out.append(rec)
     if overrides_entry and overrides_entry.get("checked") and \
             (today - date.fromisoformat(overrides_entry["checked"])).days <= 8:
@@ -195,6 +197,56 @@ def team_news(fm_side, squad, overrides_entry, today):
                 out.append({"name": (p or x)["name"], "position": (p or {}).get("pos"),
                             "reason": x.get("reason") or "out", "source": x.get("source") or "manual"})
     return out, doubtful, known
+
+
+NEWS_MAX_AGE = timedelta(days=3)
+
+
+def news_from_view(view, now):
+    """Team news and referee the analyst task read in the news (the view's "team_news", tools/analyst_rules.md), in the
+    shape of sources.fotmob_unavailable. Used when FotMob has none (its feed refuses us since 1-2 Dec 2026).
+    None when the view has no team news or it was checked more than NEWS_MAX_AGE ago; a side left out stays None
+    (unknown), an empty list means "nobody out"."""
+    tn = (view or {}).get("team_news")
+    if not isinstance(tn, dict) or not tn.get("checked"):
+        return None
+    try:
+        if now - datetime.fromisoformat(str(tn["checked"]).replace("Z", "+00:00")) > NEWS_MAX_AGE:
+            return None
+    except ValueError:
+        return None
+    ref = tn.get("referee")
+    out = {"referee": (ref.get("name") if isinstance(ref, dict) else ref) or None}
+    for side in ("home", "away"):
+        s = tn.get(side)
+        if not isinstance(s, dict):
+            out[side] = None
+            continue
+        rows = []
+        for x in s.get("out") or []:
+            why = (x.get("reason") or "out").strip()
+            susp = any(w in why.lower() for w in ("suspen", "ban", "sent off", "red card"))
+            rows.append({"name": x.get("name"), "type": "suspension" if susp else "injury", "expected_return": "",
+                         "reason": why, "source": "news"})
+        for x in s.get("doubtful") or []:
+            rows.append({"name": x.get("name"), "type": "injury", "expected_return": "doubtful",
+                         "reason": (x.get("reason") or "doubtful").strip(), "source": "news"})
+        out[side] = [r for r in rows if r["name"]]
+    return out
+
+
+def match_referee(name, known):
+    """A referee name from the news -> the spelling in our referee history (FotMob's), when it is clearly the same
+    person: same normalised name, or every word of the shorter name in the longer one (one candidate only)."""
+    if not name:
+        return name
+    k = norm(name)
+    by = {norm(n): n for n in known}
+    if k in by:
+        return by[k]
+    w = set(k.split())
+    cands = [n for kn, n in by.items() if w and (w <= set(kn.split()) or set(kn.split()) <= w) and len(kn.split()) > 1]
+    return cands[0] if len(cands) == 1 and len(w) > 1 else name
 
 
 def fotmob_ids(state_path, fixtures, league_of, now):
@@ -419,10 +471,16 @@ def main():
                         continue
                 else:
                     hf, af = e["home"]["espn_id"], e["away"]["espn_id"]
-                news = None
+                news, news_src = None, None
                 if ko - now < timedelta(days=4) and e["espn_id"] in fm_ids:
                     news = sources.fotmob_unavailable(fm_ids[e["espn_id"]])
-                info, known = {}, True
+                    news_src = "FotMob" if news else None
+                if news is None and ko - now < timedelta(days=4):  # FotMob has nothing: team news read in the news
+                    news = news_from_view(analyst.get(e["espn_id"]), now)
+                    news_src = "news" if news else None
+                    if news and news.get("referee"):
+                        news["referee"] = match_referee(news["referee"], rec.ref_games)
+                info, known = {"team_news_source": news_src}, True
                 if news and news.get("referee"):
                     info["referee"] = news["referee"]
                     live_refs[e["espn_id"]] = {"referee": news["referee"], "league": lg}
@@ -452,6 +510,7 @@ def main():
                             info[f"{side}_rest_days"] = (ko.date() - lko.date()).days
                             info[f"{side}_europe_midweek"] = "UEFA" in (last[1] or "") and (ko - lko).days <= 4 and lg in DOMESTIC
                 info["injuries_known"] = known
+                info["team_news_source"] = news_src if known else None
                 info["derby"] = lg in DOMESTIC and is_derby(hf, af)
                 info["stakes"] = ("Playoff match" if "playoff" in (e.get("season_slug") or "")
                                   else engine.stakes_now(lg, tables.get(lg, []), hf, af, e["kickoff"]))

@@ -118,6 +118,8 @@ def main():
                 prio = 1 if hours <= 24 else 2
             elif a.redo_hours is not None and age >= a.redo_hours:
                 prio = 2
+            elif "team_news" not in v:  # written before team news moved into the view (FotMob closed, 2 Dec 2026)
+                prio = 2
             else:
                 continue
             p = jload(os.path.join(ROOT, "data", "predictions", season, lg["key"], f"{u['id']}.json"), None)
@@ -144,6 +146,10 @@ def main():
                 "numbers": numbers,
                 "missing": {side: [f"{x['name']} ({x.get('reason') or 'out'})" for x in (p.get("missing") or {}).get(side, [])] for side in ("home", "away")},
                 "team_news_included": bool(p.get("team_news")), "referee": p.get("referee"), "flags": flags,
+                # FotMob's team news feed closed on 1-2 Dec 2026: unless this says "FotMob", the view must carry
+                # "team_news" (tools/analyst_rules.md "Team news and referee"), which the numbers then count
+                "team_news_source": p.get("team_news_source") or ("FotMob" if p.get("team_news") else None),
+                "current_team_news": (v or {}).get("team_news"),
                 # what the numbers already moved for (missing players, referee, momentum, derby...): never size these again
                 "already_counted": [f"{a_['stat']} {a_.get('side') or 'both'} {a_['kind']} {a_['effect_pct']:+.1f}%: {a_.get('detail') or ''}".strip()
                                     for a_ in P.get("adjustments", []) if a_.get("effect_pct")],
