@@ -1,0 +1,2598 @@
+{
+ "espn": {
+  "premier-league": [
+   {
+    "event": "401879320",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 6.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "6"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 5.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "5",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Josko Gvardiol",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401879321",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 26.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "26",
+       "sot": "8"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 9.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "9",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Nathan Collins",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 1.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "401879322",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 21.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "21",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Nobel Mendy",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "704584",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 5.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "5",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 14.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "14",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Jake O'Brien",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250405"
+   }
+  ],
+  "la-liga": [
+   {
+    "event": "401882924",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 4.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "4",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Iago Aspas",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401882925",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 6.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "6"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 5.0,
+      "sum_player_sot": 1.0,
+      "team_box": {
+       "shots": "5",
+       "sot": "1"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "D\u00e1vid Hancko",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 1.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 3.0
+     }
+    }
+   },
+   {
+    "event": "401882926",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 44,
+    "with_shots": 44,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 18.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "18",
+       "sot": "8"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 6.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "6",
+       "sot": "2"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Nahuel Tenaglia",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 3.0
+     }
+    }
+   },
+   {
+    "event": "704912",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "9",
+       "sot": "6"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 10.0,
+      "sum_player_sot": 6.0,
+      "team_box": {
+       "shots": "10",
+       "sot": "6"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Ladislav Krejc\u00ed",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 1.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "serie-a": [
+   {
+    "event": "401875067",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 22.0,
+      "sum_player_sot": 10.0,
+      "team_box": {
+       "shots": "22",
+       "sot": "10"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 12.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "12",
+       "sot": "2"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Scott McTominay",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 3.0,
+      "totalGoals": 1.0,
+      "totalShots": 7.0
+     }
+    }
+   },
+   {
+    "event": "401875081",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 50,
+    "with_shots": 50,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 21.0,
+      "sum_player_sot": 10.0,
+      "team_box": {
+       "shots": "21",
+       "sot": "10"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 14.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "14",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Ilario Monterisi",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401875095",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 20.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "8"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Jamil Siebert",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 4.0
+     }
+    }
+   },
+   {
+    "event": "712381",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 17.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "18",
+       "sot": "3"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "2"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Sead Kolasinac",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 1.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "bundesliga": [
+   {
+    "event": "401884815",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 25.0,
+      "sum_player_sot": 11.0,
+      "team_box": {
+       "shots": "25",
+       "sot": "11"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Castello Lukeba",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401884816",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 20.0,
+      "sum_player_sot": 6.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "6"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Felix Nmecha",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "401884817",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 21.0,
+      "sum_player_sot": 9.0,
+      "team_box": {
+       "shots": "21",
+       "sot": "9"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 11.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Dayot Upamecano",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "711646",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 19.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Benedikt Gimber",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 4.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 3.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 4.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "ligue-1": [
+   {
+    "event": "401876491",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 26.0,
+      "sum_player_sot": 7.0,
+      "team_box": {
+       "shots": "26",
+       "sot": "7"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Antoine Rabillard",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 2.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401876492",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 14.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "14",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 7.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "7"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Simon Ebonog",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 3.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401876493",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 20.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 11.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "8"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Jacques Ekomie",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "706641",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 12.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "12",
+       "sot": "3"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 16.0,
+      "sum_player_sot": 9.0,
+      "team_box": {
+       "shots": "16",
+       "sot": "9"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Yvann Ma\u00e7on",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "eredivisie": [
+   {
+    "event": "401875653",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 20.0,
+      "sum_player_sot": 10.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "10"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 1.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "1"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Joris Kramer",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401875654",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 27.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "27",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 8.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Brayann Pereira",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 3.0
+     }
+    }
+   },
+   {
+    "event": "401875655",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 11.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 18.0,
+      "sum_player_sot": 9.0,
+      "team_box": {
+       "shots": "18",
+       "sot": "9"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Jamal Amofa",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 4.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "705415",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 18.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "19",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 7.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "8",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Victor Jensen",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 1.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "primeira-liga": [
+   {
+    "event": "401885490",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 6.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "6",
+       "sot": "2"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Weverson",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401885491",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 14.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "14",
+       "sot": "3"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 6.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "6",
+       "sot": "2"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Isma Sierra",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "401885492",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 9.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "9",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "8"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Bernardo Schappo",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "712817",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 40,
+    "with_shots": 40,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 14,
+      "sum_player_shots": 16.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "16",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Z\u00e9 Vitor",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 3.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "segunda-division": [
+   {
+    "event": "401883316",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 12.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "12",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Andr\u00e9s Anta\u00f1\u00f3n",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401883317",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 9.0,
+      "team_box": {
+       "shots": "10",
+       "sot": "7"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 17.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "17",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Anxo Rodr\u00edguez",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 1.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401883318",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 16.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "16",
+       "sot": "3"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 5.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "5",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Javier Castro",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "709589",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 15.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "15",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 16.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "16",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Alberto",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 4.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 1.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250301"
+   }
+  ],
+  "champions-league": [
+   {
+    "event": "401915450",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 6.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "6",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 20.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "20",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Alexsandro",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 3.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 1.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "401915451",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 44,
+    "with_shots": 44,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 16.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "16",
+       "sot": "8"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 21.0,
+      "sum_player_sot": 7.0,
+      "team_box": {
+       "shots": "21",
+       "sot": "7"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Ibrahima Konat\u00e9",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401915452",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 43,
+    "with_shots": 43,
+    "sides": {
+     "home": {
+      "players_played": 14,
+      "sum_player_shots": 18.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "18",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 14,
+      "sum_player_shots": 11.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "3"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Filipe Relvas",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   },
+   {
+    "event": "733604",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 10.0,
+      "sum_player_sot": 3.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 17.0,
+      "sum_player_sot": 6.0,
+      "team_box": {
+       "shots": "17",
+       "sot": "8"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Alexsandro",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 2.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 2.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    },
+    "history": "20250312"
+   }
+  ],
+  "europa-league": [
+   {
+    "event": "401915593",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 11.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "11",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 23.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "23",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Paul-Friedrich Koller",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 1.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 1.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401915594",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 2.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "2"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 23.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "23",
+       "sot": "8"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Alexandros Malis",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 1.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 4.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401915611",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 15,
+      "sum_player_shots": 10.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "10",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 19.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "19",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Senou Coulibaly",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 2.0
+     }
+    }
+   }
+  ],
+  "conference-league": [
+   {
+    "event": "401915859",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 42,
+    "with_shots": 42,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 12.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "12",
+       "sot": "5"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 13.0,
+      "sum_player_sot": 5.0,
+      "team_box": {
+       "shots": "13",
+       "sot": "5"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Guillem Jaime",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 3.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401915860",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 46,
+    "with_shots": 46,
+    "sides": {
+     "home": {
+      "players_played": 14,
+      "sum_player_shots": 22.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "22",
+       "sot": "4"
+      }
+     },
+     "away": {
+      "players_played": 16,
+      "sum_player_shots": 4.0,
+      "sum_player_sot": 1.0,
+      "team_box": {
+       "shots": "4",
+       "sot": "1"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Mamadou Diallo",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 2.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 1.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 0.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 0.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   },
+   {
+    "event": "401915861",
+    "stat_names": [
+     "appearances",
+     "foulsCommitted",
+     "foulsSuffered",
+     "goalAssists",
+     "goalsConceded",
+     "offsides",
+     "ownGoals",
+     "redCards",
+     "saves",
+     "shotsFaced",
+     "shotsOnTarget",
+     "subIns",
+     "totalGoals",
+     "totalShots",
+     "yellowCards"
+    ],
+    "players": 45,
+    "with_shots": 45,
+    "sides": {
+     "home": {
+      "players_played": 16,
+      "sum_player_shots": 14.0,
+      "sum_player_sot": 8.0,
+      "team_box": {
+       "shots": "14",
+       "sot": "8"
+      }
+     },
+     "away": {
+      "players_played": 15,
+      "sum_player_shots": 12.0,
+      "sum_player_sot": 4.0,
+      "team_box": {
+       "shots": "12",
+       "sot": "4"
+      }
+     }
+    },
+    "sample_player": {
+     "name": "Dario Maresic",
+     "stats": {
+      "appearances": 1.0,
+      "foulsCommitted": 0.0,
+      "foulsSuffered": 0.0,
+      "ownGoals": 0.0,
+      "redCards": 0.0,
+      "subIns": 0.0,
+      "yellowCards": 0.0,
+      "goalsConceded": 1.0,
+      "shotsFaced": 0.0,
+      "goalAssists": 0.0,
+      "offsides": 0.0,
+      "shotsOnTarget": 1.0,
+      "totalGoals": 0.0,
+      "totalShots": 1.0
+     }
+    }
+   }
+  ]
+ },
+ "fotmob": []
+}
