@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-02T14:31:19+00:00",
+ "written_at": "2026-12-02T14:40:40+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-02T11:34:54Z",
+  "latest_at": "2026-12-02T14:31:04Z",
   "failed": [],
   "runs": [
+   {
+    "id": 46903505881,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T14:31:04Z",
+    "title": "Upkeep: each update run records recent workflow runs and live-site st\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46903505881",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 46872614297,
     "event": "schedule",
@@ -96,29 +109,28 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 46699620075,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-01T17:08:32Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46699620075",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-01T07:46:02Z",
+  "latest_at": "2026-12-02T14:31:04Z",
   "failed": [
    45261846351
   ],
   "runs": [
+   {
+    "id": 46903505859,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T14:31:04Z",
+    "title": "Upkeep: each update run records recent workflow runs and live-site st\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46903505859",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 46601074159,
     "event": "push",
@@ -154,24 +166,12 @@
     "jobs": {
      "test": "failure"
     }
-   },
-   {
-    "id": 44371956616,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-18T18:38:44Z",
-    "title": "Subjective view window: 4 days (96 h) before kick-off instead of 48 h",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/44371956616",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-02T11:35:08.150036+00:00",
-  "live_meta_updated_at": "2026-12-02T11:35:08.150036+00:00",
+  "repo_meta_updated_at": "2026-12-02T14:31:19.551367+00:00",
+  "live_meta_updated_at": "2026-12-02T14:31:19.551367+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
