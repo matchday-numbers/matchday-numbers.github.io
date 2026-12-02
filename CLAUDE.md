@@ -109,7 +109,12 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
   (20-25 Nov) it ran 9,11,13,14,17,19,21. Changed with a cron-only RemoteTrigger update (no job_config needed).
   It was paused once from the app (12 Nov) — check it's enabled if coverage drops.
 - "Matchday Numbers upkeep" (trig_011wZXp3AA8i8evwSxf7ccge): Tue & Fri 8:38; health check, writes
-  `data/state/upkeep_last.md`. Early runs quit in <1 min; it works since 12 Nov.
+  `data/state/upkeep_last.md`. Early runs quit in <1 min; it works since 12 Nov. Its runs often lack the mcp__github__
+  tools and web fetch is blocked (no one answers the permission), so since 2 Dec 2026 every update run writes
+  `data/state/actions_status.json` first (`tools/actions_status.py`, called from `pipeline/run.py`: last update/tests
+  runs with job results, live meta.json vs the last committed one) and the upkeep prompt reads it. Workflow files
+  can't be pushed from the Mac (gh token has no `workflow` scope). Runs are skipped when the weekly usage limit is hit
+  (27-29 Nov 2026: Friday upkeep and all weekend analyst runs).
 - The WEEKLY REVIEW runs as step 10 of "Matchday Numbers upkeep": the Tuesday 8:38 run (or any run once
   review_last.json is 6+ days old). It always sends the owner a push notification starting "📊 Matchday Numbers ·
   Weekly review (scheduled)" (owner's choice, 17 Nov 2026). Separate weekly tasks created from a session (Monday,
