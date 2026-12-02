@@ -6358,6 +6358,733 @@
     "referee": null
    },
    "written_at": "2026-12-02T16:18:51Z"
+  },
+  "401876380": {
+   "overall": "A Breton derby between a Rennes side in crisis and a Brest side flying. Rennes (11th) dismissed Franck Haise on 27 Nov after one win in eight, lost 3-2 at Toulouse two days later and will be led again by interim coach Sebastien Tambouret, now with a full week of training. Brest (4th) have won four league games in a row, all without conceding, under Julien Lachuer with a compact block, and come in rested after playing on 27 Nov. Rennes are without goalkeeper Brice Samba (hip surgery), with Mahdi Camara and Benjamin Rongier doubtful; Brest captain Brendan Chardonnet is a doubt, and Brest team news is thin overall. No referee has been named yet.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -6,
+    "call": "Around 3.2 goals",
+    "text": "The numbers say 3.4 goals, which is a lot against a Brest side that has kept four clean sheets in a row with a deep, compact block. Rennes have scored only 7 in their last six and are on their second interim week after Haise's dismissal; the numbers already trim their recent form a little, but not the way Brest now defend. I go about 6% lower, to about 3.2."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 corners",
+    "text": "The numbers expect 10.4 corners, most of them Rennes', because Brest have won only 12 corners in their last six while conceding plenty. A Brest side that sits deep and counters should keep feeding Rennes corners, and the numbers already count both trends through recent form. I stay at about 10.4."
+   },
+   "cards": {
+    "lean": "higher",
+    "adjust_pct": 6,
+    "call": "Around 4.3 cards",
+    "text": "The numbers say 4.1 cards and do not treat this as a derby, but Rennes v Brest is the Breton derby and Rennes are a frustrated side under an interim coach. Brest's game is about winning the ball back quickly and breaking up play. With no referee named yet, I add a mild 6% for the derby edge, to about 4.3."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29.3 shots, with Rennes taking almost 18 of them; their recent volume (98 shots in six) is already counted. Brest's low block tends to allow plenty of long-range attempts while limiting good chances, so the total shot count need not drop. I stay at about 29.3."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -5,
+    "call": "Around 8.6 on target",
+    "text": "The numbers say 9.1 shots on target. Brest have conceded only 22 on target in their last six and defend the box well, and Rennes have been short of quality chances in a run of six games without a win. I go 5% lower, to about 8.6."
+   },
+   "sources": [
+    "https://www.dailymercato.com/news/mercato-stade-rennais-sebastien-tambouret-interim-brest-succession-haise",
+    "https://www.footmercato.net/a1557734460453008216-sebastien-tambouret-et-les-dernieres-24-heures-un-peu-folles-du-stade-rennais",
+    "https://www.foot01.com/rennes/rennes-a-trouve-son-coach-pour-le-derby-contre-brest",
+    "https://www.footmercato.net/live/4002710903395072867-rennes-vs-brest",
+    "https://www.footmercato.net/a2706401857683016658-brest-est-en-train-de-dejouer-tous-les-pronostics-en-ligue-1",
+    "https://www.ouest-france.fr/sport/football/stade-rennais/stade-rennais-blesse-a-la-hanche-brice-samba-va-etre-opere-et-absent-plusieurs-semaines-0e19e5de-ee41-11f1-abac-4b71c6510ef6"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Brice Samba",
+       "reason": "hip injury, to be operated, out several weeks",
+       "source": "https://www.ouest-france.fr/sport/football/stade-rennais/stade-rennais-blesse-a-la-hanche-brice-samba-va-etre-opere-et-absent-plusieurs-semaines-0e19e5de-ee41-11f1-abac-4b71c6510ef6"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Mahdi Camara",
+       "reason": "injured, status for Brest not confirmed",
+       "source": "https://www.dailymercato.com/news/mercato-stade-rennais-sebastien-tambouret-interim-brest-succession-haise"
+      },
+      {
+       "name": "Benjamin Rongier",
+       "reason": "injury doubt",
+       "source": "https://www.footmercato.net/live/4002710903395072867-rennes-vs-brest"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Brendan Chardonnet",
+       "reason": "injured, missed Paris FC game, return expected",
+       "source": "https://www.footmercato.net/a2706401857683016658-brest-est-en-train-de-dejouer-tous-les-pronostics-en-ligue-1"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401879209": {
+   "overall": "The north London derby: Arsenal top with 29 points and in a title race, Tottenham 8th but much improved under Roberto De Zerbi, with five wins in their last six league games and four clean sheets in five. Both sides play midweek (Spurs host Fulham on Thursday, three days before; Arsenal went to Brentford on Wednesday), so legs and rotation matter. Arsenal are without Bukayo Saka (thigh) and Martin Zubimendi (hamstring), with Declan Rice a doubt; Spurs miss Savio, Xavi Simons and Wilson Odobert, with Mathys Tel, Mykhaylo Mudryk, Lucas Bergvall and Tosin Adarabioyo doubtful. These absences were not in the numbers before this view and will be counted from the next run. No referee is officially appointed yet; the derby is already counted in the cards.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.6 goals. Spurs have become hard to score against (four clean sheets in five) and Arsenal lose two key creators in Saka and Zubimendi, which the numbers will take off once the absences are counted; on top of that, Spurs play Fulham only three days earlier and big derbies between two sound defences are often cagey. I go 4% lower, to about 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 corners",
+    "text": "The numbers expect 10.5 corners and already count Spurs' recent run of winning corners (46 in six). Arsenal without Saka lose some of their wide threat, but they remain a side that pins teams back and Spurs under De Zerbi attack with width. I stay at about 10.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 6.3 cards",
+    "text": "The numbers say 6.3 cards, which already includes a large derby boost (+39%) and both sides' recent card counts. No referee is officially named yet (one site lists Michael Oliver, unconfirmed), so there is nothing new to add. I stay at about 6.3."
+   },
+   "shots": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 24.6 shots",
+    "text": "The numbers expect 25.6 shots and already count Spurs' busy recent attacking form (+20%). With Spurs three days after a Fulham game, Arsenal missing Saka's dribbling and Rice possibly short of fitness, I expect a little less end-to-end play than the numbers, 4% lower at about 24.6."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 7.4 on target",
+    "text": "The numbers say 7.7 shots on target. Spurs have conceded only 14 on target in their last six and Arsenal lose their main creator from the right, which the numbers will count once Saka's absence is in; the tiredness from a Thursday game is not counted. I go 4% lower, to about 7.4."
+   },
+   "sources": [
+    "https://northlondonnews.co.uk/sports/tottenham-hotspur/tottenham-injury-update-savio-tel-bergvall-return-dates-tottenham-2026/",
+    "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html",
+    "https://www.beinsports.com/en-us/soccer/premier-league/articles/no-north-london-derby-distractions-for-de-zerbi-with-spurs-focus-on-fulham-2026-12-02",
+    "https://northlondonnews.co.uk/sports/arsenal-fc/arsenal-injury-update-declan-rice-bukayo-saka-martin-zubimendi-london-2026/",
+    "https://www.nowarsenal.com/latest-news/arsenal-handed-injury-update-on-three-key-stars-ahead-of-brentford-trip/",
+    "https://arseblog.news/2026/11/arsenal-lose-zubimendi-to-injury-saka-a-month-from-returning/"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Savio",
+       "reason": "hamstring injury, out until January",
+       "source": "https://northlondonnews.co.uk/sports/tottenham-hotspur/tottenham-injury-update-savio-tel-bergvall-return-dates-tottenham-2026/"
+      },
+      {
+       "name": "Xavi Simons",
+       "reason": "ACL injury, out until about February",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      },
+      {
+       "name": "Wilson Odobert",
+       "reason": "ACL injury, out until 2027",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Mathys Tel",
+       "reason": "ankle injury, possible return",
+       "source": "https://northlondonnews.co.uk/sports/tottenham-hotspur/tottenham-injury-update-savio-tel-bergvall-return-dates-tottenham-2026/"
+      },
+      {
+       "name": "Mykhaylo Mudryk",
+       "reason": "ankle/foot injury, possible return",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      },
+      {
+       "name": "Lucas Bergvall",
+       "reason": "illness",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      },
+      {
+       "name": "Tosin Adarabioyo",
+       "reason": "calf injury, back in training",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Bukayo Saka",
+       "reason": "thigh injury, target return 20 Dec",
+       "source": "https://northlondonnews.co.uk/sports/arsenal-fc/arsenal-injury-update-declan-rice-bukayo-saka-martin-zubimendi-london-2026/"
+      },
+      {
+       "name": "Martin Zubimendi",
+       "reason": "hamstring injury, target return 13 Dec",
+       "source": "https://northlondonnews.co.uk/sports/arsenal-fc/arsenal-injury-update-declan-rice-bukayo-saka-martin-zubimendi-london-2026/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Declan Rice",
+       "reason": "dead leg / quad tightness",
+       "source": "https://www.nowarsenal.com/latest-news/arsenal-handed-injury-update-on-three-key-stars-ahead-of-brentford-trip/"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401884710": {
+   "overall": "Elversberg, 13th in their first Bundesliga season, have lost four of their last five and were beaten 5-0 at Koln on Saturday, so the relegation places are getting closer. Stuttgart (9th) won 2-1 against Dresden in the DFB-Pokal on Tuesday with a rotated side (Undav, Leweling, Hendriks and Promel started on the bench), so their first-choice players should be fresh; they host Lille in Europe next. Stuttgart lose centre-back Julian Chabot for the rest of the year (club-confirmed) and Finn Jeltsch is a doubt; Elversberg miss Luis Seifert and Nicholas Mickelson, with Noah Darvich and Francis Campbell doubtful. These absences were not in the numbers before this view and will be counted next run. No referee has been named yet.",
+   "goals": {
+    "lean": "higher",
+    "adjust_pct": 4,
+    "call": "Around 3.6 goals",
+    "text": "The numbers say 3.5 goals, already a high total. Stuttgart are without two first-choice centre-backs in Chabot and probably Jeltsch, which the numbers' missing-player count (based on goals and assists) barely notices, and Elversberg's defence just shipped five at Koln. I add a mild 4%, to about 3.6."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11 corners",
+    "text": "The numbers expect 11.4 corners and already count Elversberg's recent run of winning corners and Stuttgart conceding plenty of them. Nothing in the news points to a change in how either side plays. I stay at about 11.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.3 cards",
+    "text": "The numbers say 3.3 cards and already count Stuttgart's recent rise in bookings. There is no derby or bad blood here and no referee named yet; Elversberg under pressure could tackle harder but that is only a hunch. I stay at about 3.3."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 34 shots",
+    "text": "The numbers expect 34.3 shots, already a lot, with Elversberg's recent shot volume (+22%) counted. Stuttgart's rested starters should keep their usual output, and nothing suggests the game will be more or less open than that. I stay at about 34.3."
+   },
+   "shots_on_target": {
+    "lean": "higher",
+    "adjust_pct": 3,
+    "call": "Around 10.5 on target",
+    "text": "The numbers say 10.2 shots on target. A Stuttgart back line missing Chabot and possibly Jeltsch against an Elversberg side that has been conceding heavily points to a slightly more open game in front of goal. I go 3% higher, to about 10.5."
+   },
+   "sources": [
+    "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel",
+    "https://www.ligainsider.de/finn-jeltsch_36816/jeltsch-droht-gegen-elversberg-auszufallen-421546/",
+    "https://magazin.comunio.de/sv-elversberg-vfb-stuttgart-voraussichtliche-aufstellungen/",
+    "https://www.ligainsider.de/sv-07-elversberg/1331/",
+    "https://www.kicker.de/stuttgart-gegen-dresden-2026-dfb-pokal-5275749/spielbericht",
+    "https://sport.sky.de/fussball/koeln-vs-elversberg/spielbericht/563399"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Luis Seifert",
+       "reason": "syndesmosis injury, long-term",
+       "source": "https://www.ligainsider.de/sv-07-elversberg/1331/"
+      },
+      {
+       "name": "Nicholas Mickelson",
+       "reason": "knee ligament injury, about 2 weeks",
+       "source": "https://magazin.comunio.de/sv-elversberg-vfb-stuttgart-voraussichtliche-aufstellungen/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Noah Darvich",
+       "reason": "muscle problems",
+       "source": "https://magazin.comunio.de/sv-elversberg-vfb-stuttgart-voraussichtliche-aufstellungen/"
+      },
+      {
+       "name": "Francis Campbell",
+       "reason": "doubt",
+       "source": "https://magazin.comunio.de/sv-elversberg-vfb-stuttgart-voraussichtliche-aufstellungen/"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Julian Chabot",
+       "reason": "thigh muscle injury, out for the rest of 2026",
+       "source": "https://www.kicker.de/schwerer-schlag-fuer-stuttgart-kalenderjahr-fuer-chabot-gelaufen-1277187/artikel"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Finn Jeltsch",
+       "reason": "muscle complaint from cup game",
+       "source": "https://www.ligainsider.de/finn-jeltsch_36816/jeltsch-droht-gegen-elversberg-auszufallen-421546/"
+      },
+      {
+       "name": "Spalt",
+       "reason": "muscle injury (one report)",
+       "source": "https://magazin.comunio.de/sv-elversberg-vfb-stuttgart-voraussichtliche-aufstellungen/"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401875006": {
+   "overall": "Juventus (7th) host Udinese (17th, nine points) three days after a Coppa Italia knockout tie with Sassuolo on Thursday, for which Spalletti is expected to rotate, so his main side should be fresher for Sunday. Juve are without Randal Kolo Muani (two-match ban, already counted), Kenan Yildiz (broken foot), Manuel Locatelli and Khephren Thuram (long-term) and keeper Kamil Grabara, with Kelly a doubt; Nico Gonzalez and Milik are back. Udinese miss Jakub Piotrowski, Idrissa Gueye and Bertola, while striker Keinan Davis and Ebosse are doubtful. Yildiz and the Udinese absences were not in the numbers before this view and will be counted next run. No referee has been named yet.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.4 goals",
+    "text": "The numbers say 2.5 goals and already take off Kolo Muani's ban (-9% on Juve's goals); Yildiz's absence will be counted from the next run. What they cannot see is that Udinese's main striker Keinan Davis is only a doubt after a muscle problem and his club is aiming for the 11 Dec game, which would leave Udinese even blunter away from home. I go 4% lower, to about 2.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 corners",
+    "text": "The numbers expect 10.5 corners, most of them Juve's against a Udinese side that sits in a back five. That pattern is already in the numbers, and a Juve team without Yildiz still plays through wing-backs like Cambiaso. I stay at about 10.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.2 cards",
+    "text": "The numbers say 3.2 cards and already count both sides' low recent card counts. Karlstrom is one booking from a ban, which may make him a little careful, and no referee is named yet. I stay at about 3.2."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.6 shots",
+    "text": "The numbers expect 28.6 shots and already count Udinese's recent rise in shots. Juve's rested starters after a cup rotation should keep their usual volume against a deep block, so I see no reason to move. I stay at about 28.6."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 8.7 on target",
+    "text": "The numbers say 9.0 shots on target. Without Yildiz and Kolo Muani, Juve lose their two most direct attackers, and Udinese may lack Davis up front; the numbers count Kolo Muani's ban but not a weaker attack on both sides overall. I go 3% lower, to about 8.7."
+   },
+   "sources": [
+    "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577",
+    "https://www.mondoudinese.it/udinese/news-udinese/udinese-tegola-piotrowski-niente-juventus-il-polacco-rischia-di-rivedere-il-campo-solo-nel-2027/",
+    "https://www.tuttoudinese.it/l-avversario/juventus-kolo-muani-udinese-yildiz-infortunio-squalifica-1-dicembre-2026-186799",
+    "https://www.bianconeranews.it/altre-notizie/juventus-infortunati-squalificati-indisponibili-2026-2027-131118",
+    "https://news.fantapazz.com/14-turno-punto-sugli-infortunati-squalificati-7/",
+    "https://news.fantapazz.com/udinese-davis-piotrowski-dubbio-juventus-461f3638cc/",
+    "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152989428/spalletti_la_juve_alla_lavagna_il_carro_kolo_muani_e_il_caso_cambiaso_un_falso_un_bugiardo_chi_"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Randal Kolo Muani",
+       "reason": "suspended, 2-match ban after red card",
+       "source": "https://www.tuttoudinese.it/l-avversario/juventus-kolo-muani-udinese-yildiz-infortunio-squalifica-1-dicembre-2026-186799"
+      },
+      {
+       "name": "Kenan Yildiz",
+       "reason": "fractured foot, operated",
+       "source": "https://www.tuttoudinese.it/l-avversario/juventus-kolo-muani-udinese-yildiz-infortunio-squalifica-1-dicembre-2026-186799"
+      },
+      {
+       "name": "Manuel Locatelli",
+       "reason": "knee meniscus surgery, out until 2027",
+       "source": "https://www.bianconeranews.it/altre-notizie/juventus-infortunati-squalificati-indisponibili-2026-2027-131118"
+      },
+      {
+       "name": "Khephren Thuram",
+       "reason": "knee injury, operated, back early 2027",
+       "source": "https://www.bianconeranews.it/altre-notizie/juventus-infortunati-squalificati-indisponibili-2026-2027-131118"
+      },
+      {
+       "name": "Kamil Grabara",
+       "reason": "ACL tear",
+       "source": "https://www.bianconeranews.it/altre-notizie/juventus-infortunati-squalificati-indisponibili-2026-2027-131118"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Kelly",
+       "reason": "injury doubt",
+       "source": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152989428/spalletti_la_juve_alla_lavagna_il_carro_kolo_muani_e_il_caso_cambiaso_un_falso_un_bugiardo_chi_"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Jakub Piotrowski",
+       "reason": "muscle injury, about 3 weeks",
+       "source": "https://www.mondoudinese.it/udinese/news-udinese/udinese-tegola-piotrowski-niente-juventus-il-polacco-rischia-di-rivedere-il-campo-solo-nel-2027/"
+      },
+      {
+       "name": "Idrissa Gueye",
+       "reason": "ankle surgery, out until the new year",
+       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
+      },
+      {
+       "name": "Bertola",
+       "reason": "thigh muscle injury",
+       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Keinan Davis",
+       "reason": "muscle problem, aiming for 11 Dec",
+       "source": "https://news.fantapazz.com/udinese-davis-piotrowski-dubbio-juventus-461f3638cc/"
+      },
+      {
+       "name": "Ebosse",
+       "reason": "ankle problem",
+       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401882782": {
+   "overall": "A relegation six-pointer: Getafe (17th) and Valencia (16th) are level on 13 points, and both have scored very little (Getafe 8, Valencia 10 in 14 games). Bordalás's Getafe drew 0-0 at Espanyol and have a full week to prepare before their next Conference League game on 10 Dec, while Valencia (1-1 with Osasuna) also have a Copa del Rey tie with Real Jaén this week, date not confirmed. Valencia lose Guido Rodríguez to a fifth-yellow ban (already counted) and Diego López (knee), with striker Umar Sadiq, Jesús Vázquez, Dimitri Foulquier and Sergi Canós doubtful; Getafe miss Christantus Uche, Juanmi and Carvajal, with Mario Martín a doubt. The new absences will be counted from the next run; no referee has been named yet.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -5,
+    "call": "Around 1.7 goals",
+    "text": "The numbers say 1.8 goals, already low for two of the league's weakest attacks. Valencia's most-used striker Umar Sadiq is a doubt with a thigh knock and Corberán has no other proven scorer, while Bordalás himself says Getafe struggle to create; with this much at stake, neither side will open up. I go 5% lower, to about 1.7."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers expect 9.0 corners. Getafe play direct and lean on set pieces, Valencia have conceded plenty of corners lately, and the numbers already count both through recent form. I stay at about 9.0."
+   },
+   "cards": {
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 5.8 cards",
+    "text": "The numbers say 5.5 cards and already count Getafe's usual card-heavy style and Valencia's recent bookings, but not the stakes: this is a straight fight between two teams level on points near the bottom. Bordalás sides break the game up with fouls, and Valencia lose their calm head in midfield with Guido Rodríguez banned. I add 5%, to about 5.8; no referee is named yet."
+   },
+   "shots": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 22 shots",
+    "text": "The numbers expect 22.7 shots and already count Getafe's recent rise in shots. A tense, scrappy game with lots of fouls and few clear chances is likely, and Valencia may be without Sadiq. I go 3% lower, to about 22.0."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 6.4 on target",
+    "text": "The numbers say 6.7 shots on target. Getafe have failed to score in five of their last six games (league and Europe), and Valencia's attack may lack its main striker, which the numbers do not count while he is only a doubt. I go 4% lower, to about 6.4."
+   },
+   "sources": [
+    "https://www.comuniate.com/partido/5/15/getafe-valencia",
+    "https://www.fotmob.com/matches/getafe-vs-valencia/2uos8v",
+    "https://www.futbolfantasy.com/laliga/equipos/valencia",
+    "https://www.valenciacf.com/cronica-empate-del-valencia-cf-ante-ca-osasuna-1-1",
+    "https://www.telemadrid.es/noticias/deportes/getafe-resiste-cornella_1_2850058.html",
+    "https://www.futbolfantasy.com/laliga/noticias/156007-bordalas-valora-la-solidez-recuperada-senala-las-carenci",
+    "https://www.comuniate.com/noticias/39240/bordalas-recupera-a-zaid-romero-confirma-las-bajas-de-gudelj-y-uche-y-descarta-rotaciones-ante-el-atletico",
+    "https://www.skysports.com/football/getafe-vs-valencia/563068"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Christantus Uche",
+       "reason": "cruciate ligament injury, out for the season",
+       "source": "https://www.comuniate.com/noticias/39240/bordalas-recupera-a-zaid-romero-confirma-las-bajas-de-gudelj-y-uche-y-descarta-rotaciones-ante-el-atletico"
+      },
+      {
+       "name": "Juanmi Jiménez",
+       "reason": "knee injury, no return date",
+       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
+      },
+      {
+       "name": "Daniel Carvajal",
+       "reason": "left leg muscle injury",
+       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Mario Martín",
+       "reason": "knock from the Espanyol game, pending checks",
+       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Guido Rodríguez",
+       "reason": "suspended, 5th yellow",
+       "source": "https://www.valenciacf.com/cronica-empate-del-valencia-cf-ante-ca-osasuna-1-1"
+      },
+      {
+       "name": "Diego López",
+       "reason": "cruciate ligament injury",
+       "source": "https://www.futbolfantasy.com/laliga/equipos/valencia"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Umar Sadiq",
+       "reason": "thigh contusion",
+       "source": "https://www.futbolfantasy.com/laliga/equipos/valencia"
+      },
+      {
+       "name": "Jesús Vázquez",
+       "reason": "adductor injury",
+       "source": "https://www.futbolfantasy.com/laliga/equipos/valencia"
+      },
+      {
+       "name": "Dimitri Foulquier",
+       "reason": "muscle discomfort",
+       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
+      },
+      {
+       "name": "Sergi Canós",
+       "reason": "returning from cruciate ligament injury",
+       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401882292": {
+   "overall": "Ceuta are bottom with 5 points from 16 games, eight straight defeats and about 10 points from safety; Sergio Lobera has lost all three games since taking over, the latest 3-1 at Granada. Albacete (17th) beat Tenerife 4-0 last weekend and have won four of their last five, scoring freely under Joseba Etxeberria. Ceuta miss Jordi Escobar (injured, club report) and also have a Copa del Rey tie with Cádiz this week; news was thin, with no injury news found for Albacete and no preview with line-ups yet. No referee has been named.",
+   "goals": {
+    "lean": "higher",
+    "adjust_pct": 3,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.7 goals and already count Ceuta's leaky recent form (16 conceded in six) and Albacete's scoring run. What they cannot see is a side eight defeats deep, with a new coach still searching for answers, that tends to collapse once it goes behind. I add a mild 3%, to about 2.8."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11 corners",
+    "text": "The numbers expect 10.8 corners and already count both sides winning many corners recently (Ceuta 41, Albacete 42 in their last six). Ceuta at home under Lobera try to play forward, which fits that. I stay at about 10.8."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.2 cards",
+    "text": "The numbers say 5.2 cards and already count both teams' high recent card counts (Ceuta 20, Albacete 17 in six). Ceuta's desperation could add a little, but that is already in their recent record, and no referee is named. I stay at about 5.2."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 30 shots",
+    "text": "The numbers expect 30.4 shots and already count Ceuta's recent shot volume (+16%). Ceuta keep creating at home even while losing, and Albacete are in form, so I see nothing to move. I stay at about 30.4."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 on target",
+    "text": "The numbers say 9.1 shots on target, with Ceuta's poor defending (36 on target conceded in six) already counted. Team news is thin for both sides, so I have nothing that the numbers can't see. I stay at about 9.1."
+   },
+   "sources": [
+    "https://adceutafc.com/3-1-el-ceuta-se-queda-sin-recompensa-en-granada-tras-una-buena-reaccion/",
+    "https://elfarodeceuta.es/deportes/jornada-16-liga-hypermotion-albacete-vuela-aterrizar-murube/",
+    "https://www.elperiodicodeceuta.es/ad-ceuta-albacete-jornada-17/",
+    "https://www.5maseldescuento.es/2026/11/cronica-el-alba-se-da-un-festin-y-sale-del-descenso-4-0/",
+    "https://www.infobae.com/espana/agencias/2026/11/29/3-1-cuarto-triunfo-seguido-en-casa-del-granada-y-octava-derrota-consecutiva-del-ceuta/"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Jordi Escobar",
+       "reason": "injured",
+       "source": "https://adceutafc.com/3-1-el-ceuta-se-queda-sin-recompensa-en-granada-tras-una-buena-reaccion/"
+      }
+     ],
+     "doubtful": []
+    },
+    "away": null,
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401882290": {
+   "overall": "Sporting (10th, 23 points) have slipped badly, without a win in four after a strong run in early November, and lost 1-0 at Almería last time; they also played a Copa del Rey tie at Sabadell on Wednesday. Granada (3rd, 30 points) come in on a run of four wins and a draw under Pacheta, though they too have a Copa tie with Almería this week. Sporting carry several muscle doubts (César Gelabert, Antonio Casas, Konrad de la Fuente, Pablo García, Iker Martínez, Manu Rodríguez); Granada's Rubén Alcaraz may be banned after a fifth yellow (our card count says so, but no outlet confirms it) and Owen Emeka may be away. Sporting's team news is thin and from one source, and no referee has been named.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -5,
+    "call": "Around 2.4 goals",
+    "text": "The numbers say 2.5 goals. Sporting have scored only 5 in their last six and several of their attacking options (Gelabert, Casas, Konrad) are doubts with muscle injuries, which the numbers do not count while they are only doubtful. Granada are solid and have conceded just 3 in six. I go 5% lower, to about 2.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers expect 9.1 corners and already count Granada's very low recent corner count (13 in six) and Sporting at home winning a fair share. Nothing in the news changes how either side plays. I stay at about 9.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.1 cards",
+    "text": "The numbers say 5.1 cards. Sporting have had three red cards this season and Granada none, but both sides' recent card counts are already in the numbers, and no referee is named. I stay at about 5.1."
+   },
+   "shots": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 24.5 shots",
+    "text": "The numbers expect 25.3 shots and already count Sporting's recent rise in shots. With Sporting short of several attackers and both sides coming off midweek cup ties, I go 3% lower, to about 24.5."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 8.5 on target",
+    "text": "The numbers say 8.9 shots on target. Sporting's doubts are concentrated in attack and Granada have kept the opposition quiet lately, so I go 4% lower, to about 8.5. If Alcaraz is not banned, Granada's midfield is a little stronger, which the numbers would then add back."
+   },
+   "sources": [
+    "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n",
+    "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-real-sporting-granada-cf-17",
+    "https://www.vavel.com/es/futbol/2026/11/29/granada-cf/1281412-el-granada-sufre-pero-vence-a-un-ceuta-en-situacion-critica.html",
+    "https://www.soysportinguista.com/2026/11/rueda-de-prensa-de-nicolas-larcamon_0256816560.html"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "César Gelabert",
+       "reason": "muscle injury, possibly a partial meniscus tear",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      },
+      {
+       "name": "Antonio Casas",
+       "reason": "hamstring injury",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      },
+      {
+       "name": "Konrad de la Fuente",
+       "reason": "muscle injury",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      },
+      {
+       "name": "Pablo García",
+       "reason": "muscle injury",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      },
+      {
+       "name": "Iker Martínez",
+       "reason": "muscle injury",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      },
+      {
+       "name": "Manu Rodríguez",
+       "reason": "muscle injury, 1-2 weeks",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Rubén Alcaraz",
+       "reason": "possible ban for a 5th yellow, not confirmed",
+       "source": "https://www.vavel.com/es/futbol/2026/11/29/granada-cf/1281412-el-granada-sufre-pero-vence-a-un-ceuta-en-situacion-critica.html"
+      },
+      {
+       "name": "Owen Emeka",
+       "reason": "possibly away on international duty",
+       "source": "https://www.fotmob.com/matches/granada-vs-sporting-gijon/2lrp9n"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
+  },
+  "401885381": {
+   "overall": "Estoril are bottom with 2 points from 11 games, the only side without a win, and lost 4-1 at Gil Vicente in João Gião's first game as their third coach of the season. Vitória (14th, 10 points) are having their worst start in years and drew 1-1 with Estrela last time; they lose left-back João Mendes for the season, with Francisco Dias and keeper Lucas Furtado doubtful. Our card count has Vitória forward Gustavo da Silva banned for a fifth yellow, but no outlet confirms it, so he is listed as doubtful. Estoril news was thin (a headline says Ricard Sánchez, Amissah and Xeka are coming back), and no referee has been named.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.6 goals, counting Gustavo da Silva as banned; with no outlet confirming the ban he is now only a doubt, so the numbers will put back most of his share (16% of Vitória's goals and assists). I take a little off for that doubt, and for two struggling sides where Estoril have scored just 6 all season. I go 4% lower, to about 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers expect 9.2 corners, split evenly. A new coach at Estoril has not shown a clear change of style yet, and Vitória's left-back changes after Mendes's injury do not obviously change their wide play. I stay at about 9.2."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.7 cards",
+    "text": "The numbers say 4.7 cards and already count both sides' recent cards. Vitória's club has been complaining publicly about refereeing, which can add some edge, but nothing firm points either way and no referee is named. I stay at about 4.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26 shots",
+    "text": "The numbers expect 25.8 shots and already count both sides' busy recent shooting. Estoril at home under a new coach should push, and Vitória shoot a lot against weak defences, so I see no reason to move. I stay at about 25.8."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 8.3 on target",
+    "text": "The numbers say 8.6 shots on target and already count Estoril's poor defending (38 on target conceded in six). If Gustavo da Silva is banned Vitória lose one of their most direct finishers, which the numbers will no longer count once he is only listed as doubtful. I go 3% lower, to about 8.3."
+   },
+   "sources": [
+    "https://diadejogo.pt/noticias/estoril-praia-a-unica-equipa-sem-vitorias-na-liga-2026-11-30",
+    "https://observador.pt/2026/11/26/estoril-praia-contrata-joao-giao-para-tentar-salvar-epoca-de-pesadelo-na-i-liga/",
+    "https://estorilpraia.pt/calendario/equipa-principal",
+    "https://www.abola.pt/noticias/vitoria-de-guimaraes-mais-uma-baixa-para-a-rececao-ao-estrela-da-amadora-2026112716202958659",
+    "https://www.abola.pt/noticias/vitoria-de-guimaraes-fim-de-epoca-para-um-dos-indiscutiveis-2026112516353805108",
+    "https://www.abola.pt/noticias/vitoria-de-guimaraes-juventude-e-hora-de-brilhar-2026112615505498593",
+    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes?content_id=854500",
+    "https://starting11.com/fixtures/estoril-vs-vitoria-sc"
+   ],
+   "team_news": {
+    "checked": "2026-12-02T19:20:00Z",
+    "home": null,
+    "away": {
+     "out": [
+      {
+       "name": "João Mendes",
+       "reason": "ACL injury, out for the season",
+       "source": "https://www.abola.pt/noticias/vitoria-de-guimaraes-fim-de-epoca-para-um-dos-indiscutiveis-2026112516353805108"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Gustavo da Silva",
+       "reason": "possible ban for a 5th yellow, not confirmed",
+       "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes?content_id=854500"
+      },
+      {
+       "name": "Francisco Dias",
+       "reason": "foot sprain",
+       "source": "https://www.abola.pt/noticias/vitoria-de-guimaraes-juventude-e-hora-de-brilhar-2026112615505498593"
+      },
+      {
+       "name": "Lucas Furtado",
+       "reason": "ankle sprain",
+       "source": "https://www.abola.pt/noticias/vitoria-de-guimaraes-mais-uma-baixa-para-a-rececao-ao-estrela-da-amadora-2026112716202958659"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "written_at": "2026-12-02T19:20:00Z"
   }
  }
 }
