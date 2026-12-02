@@ -72,8 +72,9 @@ and the writing are split:
    subagent started with the Agent tool's `model: "sonnet"` (run them in parallel). Each one reads this file's
    "Research" section and the briefs of its matches, does the research (web search/fetch, at least 3 pages from 2+
    outlets per match, one a preview/team-news page for that match, both teams, cross-check), and writes FACTS ONLY to
-   `/tmp/research/<batch>_<group>.md`: per match the injuries/bans/lineups found (and how they differ from the brief's
-   missing players and `already_counted`), rotation, manager, motivation, tactics, referee, weather, what changed since
+   `/tmp/research/<batch>_<group>.md`: per match and per team every absence and doubt found (name, reason, whether the
+   club/competition or two outlets confirm it, URL and date of each page), the referee appointment (name + URL, or
+   "not announced"), lineups (and how all this differs from the brief's missing players and `already_counted`), rotation, manager, motivation, tactics, referee, weather, what changed since
    `current_view` if any, and every source as title + URL + outlet + date. No leans, no sizes, no views. It replies with
    one line: the file path and the matches done.
 2. **View = Opus.** When a batch's research files exist, give the batch to ONE subagent started with `model: "opus"`
