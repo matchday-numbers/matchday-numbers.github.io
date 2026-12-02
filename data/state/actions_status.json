@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-02T15:32:22+00:00",
+ "written_at": "2026-12-02T15:36:25+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-02T14:50:27Z",
+  "latest_at": "2026-12-02T15:32:08Z",
   "failed": [],
   "runs": [
+   {
+    "id": 46915766554,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T15:32:08Z",
+    "title": "Player shooting data (option A, owner 2 Dec 2026): ESPN per-player sh\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46915766554",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 46907309780,
     "event": "push",
@@ -96,27 +109,26 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 46796792495,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-02T02:40:11Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46796792495",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-02T14:50:27Z",
+  "latest_at": "2026-12-02T15:32:08Z",
   "failed": [],
   "runs": [
+   {
+    "id": 46915766205,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T15:32:08Z",
+    "title": "Player shooting data (option A, owner 2 Dec 2026): ESPN per-player sh\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46915766205",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 46907309412,
     "event": "push",
@@ -152,24 +164,12 @@
     "jobs": {
      "test": "success"
     }
-   },
-   {
-    "id": 45262231315,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-11-23T20:43:01Z",
-    "title": "tests",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/45262231315",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-02T14:50:53.629053+00:00",
-  "live_meta_updated_at": "2026-12-02T14:50:53.629053+00:00",
+  "repo_meta_updated_at": "2026-12-02T15:32:22.615316+00:00",
+  "live_meta_updated_at": "2026-12-02T15:32:22.615316+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
