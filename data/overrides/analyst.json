@@ -1,329 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401878753": {
-   "overall": "Leaders Arsenal (28 points) host third-placed Manchester City (22) in the big game of the weekend. Arsenal threw away leads in a 2-2 at Newcastle and a 1-1 with Dortmund on Tuesday; Bukayo Saka (quad, about four weeks) and Martin Zubimendi (hamstring) are out, William Saliba is back, and David Raya's shoulder is still unclear, with Kepa as cover. City, in Enzo Maresca's first season, have one point from their last four league games and drew 2-2 with Napoli on Tuesday; Antoine Semenyo (knee) is out. The numbers now count Saka and Semenyo as out (about -10% on each side's goals) and referee John Brooks' high card rate, so my earlier goals cut for them is removed.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.3 goals",
-    "text": "The numbers say 2.3 goals: 1.4 for Arsenal and 0.9 for City, and they now take about 10% off each side for Saka and Semenyo. My earlier 5% cut was for those absences, so it is gone. Zubimendi's absence and Raya's doubt pull in opposite directions (less control for Arsenal, a weaker back-up keeper), so I stay at about 2.3."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers expect 10.0 corners, about even, already counting City's high corner count lately. Arsenal pile on pressure and win corners even without Saka, and City's open play gives up chances out wide, so nothing points clearly either way and I stay at about 10."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Around 4 or 5 cards",
-    "text": "The numbers expect 4.3 cards, already including John Brooks' high rate (4.4 a game) and Arsenal's rising card count. A title clash with City struggling against counter-attacks tends to bring tactical fouls, which the numbers have no stakes flag for, so I add a small 3%, to about 4.4."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 24 or 25 shots",
-    "text": "The numbers expect 24.5 shots, about even, and already count City allowing more shots than usual lately. Arsenal still take plenty of shots without Saka (30 against Dortmund), while City's possession game should limit them somewhat, so I stay at about 24.5."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 7 or 8 on target",
-    "text": "The numbers expect 7.8 shots on target. Arsenal have been taking many low-quality shots (4 of 30 on target against Dortmund, a game the league numbers do not see), and without Zubimendi, whom the numbers do not list, they lack a player who sets up clean chances, so I take about 3% off, to about 7.6."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/arsenal/injury-news/news/mikel-arteta-drops-fresh-david-raya-injury-update-ahead-of-arsenal-vs-man-city-clash_609800.html",
-    "https://arsenalnews.co.uk/2026/11/26/arsenal-vs-manchester-city-preview-kick-off-time-tv-channel-form-and-team-news/",
-    "https://www.timeslive.co.za/sport/soccer/2026-11-24-arsenal-keeper-raya-out-of-dortmund-clash-maresca-says-man-city-in-a-reset/",
-    "https://www.skysports.com/football/news/13616234/arsenal-and-manchester-citys-problems-analysed-as-both-set-to-meet-in-bumper-premier-league-clash-this-weekend"
-   ],
-   "written_at": "2026-11-26T16:50:00Z"
-  },
-  "401884725": {
-   "overall": "Mid-table, level on 12 points: Hoffenheim (11th) host Augsburg (10th) on Sunday evening. Hoffenheim came back to beat Sturm Graz 3-1 in the Europa League on Thursday with goals from substitutes, but Wouter Burger limped off and is a doubt, and their defence is stripped: Ozan Kabak is banned, and Robin Hranáč (knee operation, weeks out), Albian Hajdari, Valentin Gendrey and Nathan De Cat are injured; the numbers list them but only add for Kabak. Augsburg ended a seven-game winless run by beating Mainz 3-1 (Gregoritsch twice, seven league goals), had a full week off, and coach Manuel Baum was sent off in that game, so he is banned from the bench; their injury list (Gouweleeuw, Massengo, Matsima, Mounié, Banks, Sakar) comes from the brief and could not be rechecked. Dr. Matthias Jöllenbeck referees (counted). News was thin: no dedicated preview for this match was found.",
-   "goals": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Around 3.6 goals",
-    "text": "The numbers say 3.5 goals and already add about 6% to Augsburg for Kabak's ban. They don't add anything for Hranáč, who now needs weeks after a knee operation rather than returning in late November, or for Hajdari, leaving Christian Ilzer without his usual centre-backs against an Augsburg side that has scored 12 in six. Augsburg's own back line is patched up too, so I add a small 3%, to about 3.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 10.2 corners and already count recent corner form (Hoffenheim forcing plenty, Augsburg conceding few). Hoffenheim's switch to a 4-2-3-1 in Graz and Wimmer's return don't change their wide play much, so I stay at 10.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.4 cards",
-    "text": "The numbers say 4.4 cards and already add for both teams' recent bookings and for Jöllenbeck (5.2 a game, but from only four games). Augsburg's last game was heated enough for Baum to be sent off, and he will be off the bench here, but there is no rivalry, so I stay at 4.4."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 34 shots",
-    "text": "The numbers say 34.2 shots, already well above average because both teams have been shooting a lot (Augsburg 118 in six, +21%). Hoffenheim's Thursday game and Burger's knock could cost them a little, while their makeshift defence may let Augsburg shoot more; these roughly cancel, so I stay at 34.2."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.6 on target",
-    "text": "The numbers say 10.6 shots on target and already add for Augsburg's sharp recent shooting (40 on target in six). Hoffenheim's thin back line could allow a few more clear chances, but I have put that into goals, so I stay at 10.6."
-   },
-   "sources": [
-    "https://www.ligainsider.de/tsg-hoffenheim/10/",
-    "https://bulinews.com/hoffenheim-substitutes-deliver-comeback-triumph-over-sturm-graz",
-    "https://bulinews.com/augsburg-end-seven-game-winless-run-3-1-victory-over-mainz",
-    "https://bulinews.com/showed-character-hutter-and-koch-happy-frankfurt-win-over-hoffenheim"
-   ],
-   "written_at": "2026-11-26T23:03:46Z"
-  },
-  "401874769": {
-   "overall": "Second-placed Roma (30 points, unbeaten, four straight league wins with 17 goals) host Monza, 14th with 10 points, who ended a four-game losing run by beating Fiorentina 3-0 but have only one point away from home. Roma drew 2-2 at PSG on Wednesday and Gasperini said several players finished very tired; La Gazzetta expects several changes, mostly in defence and on the right (Ghilardi, Lulli), with Dybala, Malen and Soule fresh to start after coming off the bench in Paris. Pellegrini and Rensch are out (counted by the numbers). Monza's Ivan Juric, Roma coach for a short spell in 2024, has Folorunsho, Ngonge and Ciurria still being assessed rather than ruled out, and Pessina is back from knee surgery. Referee Giuseppe Collu (4.3 cards a game) is already counted.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 3.5 goals",
-    "text": "The numbers say 3.6 goals, already boosted by Roma's 21 goals in their last six. I said -5% before when Monza's Folorunsho and Ngonge looked out; they are now only doubts, so I cut the lean to -3%, about 3.5, for Roma's tired legs and a reshuffled defence three days after Paris. Dybala, Malen and Soule starting fresh up front keeps it small."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers say 9.1 corners, already lifting Roma for their 36 corners in six and trimming Monza for their 20. Juric's Monza play a 3-4-2-1 with wing-backs and defend deep away from home, which feeds Roma's corners, but the numbers already see that pattern; I stay at about 9.1."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 cards",
-    "text": "The numbers say 4.4 cards, raised about 13% for referee Giuseppe Collu (4.3 a game) and trimmed for both sides' slightly quiet recent records. Juric's return to the Olimpico adds a little edge, but no suspensions or new tensions show up in the previews, so I stay at about 4.4."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 27.5 shots",
-    "text": "The numbers say 28.3 shots, already raising Roma by 12% for their 101 shots in six. Gasperini said several players came off very tired in Paris and he will change part of the team, and Monza's Ngonge, Folorunsho and Ciurria are all doubts, so I lean slightly lower, about 27.5."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 10.5 on target",
-    "text": "The numbers say 11.0 shots on target, already lifted strongly for Roma's 43 on target in six (+18%). With fatigue after Paris and Monza's attacking doubts, I lean a little lower, about 10.6; Varela, the league's top scorer, keeps Monza's share from falling far."
-   },
-   "sources": [
-    "https://www.thestatszone.com/roma-vs-monza-preview-team-news-prediction-241584",
-    "https://www.fiumicino-online.it/rubriche/sapevi-che/roma-monza-gasp-ritrova-juric",
-    "https://www.teleradiostereo.it/roma-monza-dybala-malen-soule-lulli-ghilardi/",
-    "https://www.monza-news.it/news/316423441926/monza-pessina-roma-mercato-ekhator-camarda"
-   ],
-   "written_at": "2026-11-26T23:03:05Z"
-  },
-  "401882795": {
-   "overall": "Celta (15th, 13 points, four games without a win and a point above the drop zone) host Villarreal (11th, 15 points), so a home win would draw them level. Both played in Europe this week: Villarreal won 1-0 at Slavia Prague on Wednesday, while Claudio Giráldez's Celta lost 2-1 at home to Bournemouth on Thursday night, and both have a Copa del Rey tie three days later, so some rotation is likely. Celta are without Yoel Lago (banned, counted), Hugo González and Miguel Román, but top scorer Borja Iglesias and Starfelt are back in the squad after long injuries; Iñigo Pérez's Villarreal lose Pau Navarro (banned) and Saliba, plus Foyth and Akhomach, while Gerard Moreno is cleared to return. Jon Ander González Esteban referees (about 4.9 cards a game, already counted).",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals, already raised for the high-scoring past meetings and for Lago missing in Celta's defence, and trimmed for both sides' poor recent scoring. Last time I leaned lower because Borja Iglesias and Gerard Moreno looked unavailable; both are now back in the squads (Iglesias probably from the bench), and Villarreal lose Foyth at the back, so I drop that cut and stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers say 9.0 corners, already lifting Celta about 9% for their 32 corners in six and Villarreal's habit of conceding them. Celta's wing-back play with Carreira and Javi Galán fits that, and rotation on both sides changes little for corners, so I stay at 9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards, already adding about 6% for referee González Esteban (5.0 yellows a game this season) and a little for past meetings, while trimming Celta's quiet record. Celta are close to the drop and Villarreal admit some anxiety, but neither is a rivalry nor a bad-tempered fixture, so I stay at 4.5."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 25 shots",
-    "text": "The numbers say 25.7 shots, already raising Celta about 12% for 87 shots in their last six. Celta played on Thursday night and both sides face a cup tie on Wednesday, so tired legs and rotated line-ups should take a little tempo out; I trim to about 24.9."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8 on target",
-    "text": "The numbers say 8.3 shots on target, already lowering Villarreal for poor recent accuracy (23 on target in six). Borja Iglesias and Gerard Moreno returning add finishing, while fatigue pulls the other way, so I stay at about 8.3."
-   },
-   "sources": [
-    "https://www.elgoldigital.com/futbol/rc-celta-de-vigo/celta-villarreal-hoy-previa-borja-iglesias-giraldez-jornada-14",
-    "https://www.infobae.com/espana/agencias/2026/11/28/el-celta-examina-sus-urgencias-ante-el-villarreal/",
-    "https://castellonplaza.com/castellonplaza/deportes4966/el-villarreal-buscara-aprovechar-la-confianza-de-praga-para-vencer-a-un-celta-en-horas-bajas",
-    "https://starting11.com/fixtures/celta-vigo-vs-villarreal",
-    "https://statz.ai/h2h/19732611"
-   ],
-   "written_at": "2026-11-29T16:25:00Z"
-  },
-  "401883105": {
-   "overall": "Cádiz (17th-18th, 14 points, a point above the drop zone) host Córdoba (9th, 23 points, unbeaten in six league games) in an Andalusian derby at Nuevo Mirandilla. Borja Jiménez's Cádiz have picked up with a draw at Eibar and a 3-0 win at Real Sociedad B but have won only twice at home; Iván Ania's Córdoba score and concede plenty (28 for, 25 against) and beat Oviedo 3-0 last time. Córdoba miss captain Cristian Carracedo (banned, counted) and also Diarra (on loan from Cádiz), Fomeyem and Adilson Mendes; Cádiz get Sergio Arribas back from a ban and miss Tabatadze (counted). Gorka Etayo Herrera referees (4.9 cards a game, counted), and both sides have a cup tie in midweek.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals, already taking about 7% off Córdoba for Carracedo's ban and counting their 14 goals in the last six. Córdoba's other absentees are squad players and Cádiz get Arribas back, which roughly balance, so I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11 corners",
-    "text": "The numbers say 10.7 corners, already adding about 10% to Córdoba for 51 corners in their last six. Carracedo's ban takes a wide player away, but their wide play has carried their corner counts all season and Cádiz have been conceding plenty, so I stay at 10.7."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 4,
-    "call": "About 5.5 cards",
-    "text": "The numbers say 5.3 cards, already raised about 10% for Córdoba's 23 bookings in six and cut about 8% for referee Etayo's lower record. I add 4%, to about 5.5, because this is an Andalusian derby the numbers do not flag, with Cádiz fighting relegation and Córdoba chasing the play-offs; it stays small because the rivalry is not among the fiercest."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers say 28.0 shots, with Córdoba expected to take more (16.1). Córdoba's open style and Cádiz's recent shot counts are in the numbers, and a possible bit of rotation before the cup on both sides cancels out, so I stay at 28."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 on target",
-    "text": "The numbers say 9.3 shots on target, already nudging Córdoba up for 38 on target in their last six. Cádiz's main threat Antoñito Cordero (6 goals, 4 assists) is fit, and nothing else changes either attack, so I stay at 9.3."
-   },
-   "sources": [
-    "https://www.elgoldigital.com/futbol/cadiz-cf/cadiz-cordoba-hoy-previa-borja-jimenez-ania-jornada-16",
-    "https://www.cordobabn.com/deportes/cordoba-cf-busca-continuar-racha-positiva-cadiz-irregular-liga-hypermotion/20261129095248275861.html",
-    "https://www.cadizdirecto.com/cadiz/el-cadiz-cf-quiere-confirmar-ante-el-cordoba-cf-en-casa-su-mejoria-y-alejarse-del-descenso",
-    "https://starting11.com/es/fixtures/cadiz-vs-cordoba",
-    "https://futboltotal.futbol/partido/cadiz-vs-cordoba-segunda-division-2026-11-29"
-   ],
-   "written_at": "2026-11-29T16:25:00Z"
-  },
-  "401885390": {
-   "overall": "Gil Vicente (7th, 18 points, unbeaten in three) host bottom side Estoril (2 points from 10 games, no win) in Barcelos. Estoril are on their third coach of the season: João Gião, appointed on 25 Nov, makes his debut after three training sessions and says points must come now. Estoril also lose Xeka, Ricard Sánchez and Amissah, all sent off in the cup defeat at Felgueiras; the numbers count Ricard Sánchez's ban but not the other two. Luís Pinto's Gil Vicente, who have not played a league game for three weeks, have Weverson back and miss Tchaptchet (counted). Anzhony Rodrigues referees; his low record over three games is already in the numbers.",
-   "goals": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "About 2.7 goals",
-    "text": "The numbers say 2.6 goals, 1.7 for Gil Vicente, already taking Ricard Sánchez off Estoril's attack and adding a little to Gil Vicente for his absence at the back. They do not count the bans for midfielder Xeka and Amissah, which leave a weak defence (19 conceded in 10) thinner still, so I lean slightly higher, to about 2.7."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 corners",
-    "text": "The numbers say 8.5 corners, already trimming Gil Vicente a little for few recent corners. Gil Vicente should have more of the ball at home against the bottom side, but nothing in the news changes how either team plays wide, so I stay at 8.5."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 4,
-    "call": "About 3.7 cards",
-    "text": "The numbers say 3.6 cards, low for this league, after taking about 8% off for Anzhony Rodrigues's low record and more for both sides' quiet recent run. Estoril just had three players sent off in one cup game and play for a new coach who is asking for fight, so I add a little, to about 3.7."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 27 shots",
-    "text": "The numbers say 27.9 shots, already adding about 17% to Gil Vicente and 12% to Estoril for a high-volume run of games. A new coach's first game after three sessions usually starts from a more compact, cautious shape, and Gil Vicente may be rusty after three weeks without a league game, so I trim to about 26.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8 on target",
-    "text": "The numbers say 8.1 shots on target, 4.6 for Gil Vicente, with little change for recent accuracy. Estoril's weakened defence could give Gil Vicente cleaner chances, while a compact new-coach set-up pulls the other way, so I stay at about 8."
-   },
-   "sources": [
-    "https://www.abola.pt/noticias/joao-giao-projeta-estreia-pelo-estoril-tempo-urge-e-temos-de-obter-pontos-2026112813275964730",
-    "https://www.abola.pt/noticias/luis-pinto-antecipa-rececao-ao-estoril-e-quase-um-trabalho-duplo-2026112817424620389",
-    "https://diadejogo.pt/noticias/luis-pinto-sobre-giao-ha-caracteristicas-diferentes-2026-11-28",
-    "https://diadejogo.pt/noticias/joao-giao-e-o-novo-treinador-do-estoril-2026-11-25"
-   ],
-   "written_at": "2026-11-29T16:25:00Z"
-  },
-  "401884727": {
-   "overall": "League leaders Dortmund (24 points from 10, unbeaten, seven conceded) host fifth-placed Leverkusen (19 points, three wins in a row in all competitions, five wins in their last six away games). Dortmund drew 1-1 at Arsenal on Wednesday, while Kasper Hjulmand's Leverkusen won in Zagreb on Thursday, so they have a day less to recover and a flight. Niko Kovač's side miss Emre Can, Konstantelias, Lerma and Inácio (counted), and Serhou Guirassy, back from muscle trouble, is an option to start; Leverkusen miss Terrier, Eichhorn and probably Lucas Vázquez (counted), and Schick has scored in nine of ten league games. Daniel Schlager referees (4.2 cards a game, counted).",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 3.1 goals",
-    "text": "The numbers say 3.2 goals, 1.9 for Dortmund. Dortmund have the league's best defence and win tight games, and Leverkusen arrive three days after a Europa League trip that the numbers do not count; Guirassy being only just fit keeps Dortmund's attack short of full strength, so I trim to about 3.1."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.8 corners, already adding a little for Leverkusen's 41 corners in their last six. Leverkusen's possession game and Dortmund's controlled style are both in their ratings, and the news changes neither, so I stay at 9.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards, already adding 12% for Leverkusen's 16 cards in six, trimming Dortmund for only six, and adding about 9% for Schlager. A top game between two possession sides is not a grudge match, so I stay at 4.7."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 27 shots",
-    "text": "The numbers say 27.2 shots, already lifted for Dortmund's 92 shots in six. Leverkusen's shorter rest could cost them a few shots, but Dortmund at home with Guirassy available may take a few more, so I stay at about 27."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 9 on target",
-    "text": "The numbers say 9.2 shots on target, 5.3 for Dortmund. Dortmund allow few clear chances (25 on target against in six) and Leverkusen may tire late after Thursday, so I trim slightly, to about 8.9."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/borussia-dortmund/preview/dortmund-vs-b-leverkusen-prediction-team-news-lineups_610060.html",
-    "https://www.bvb.de/de/en/news/news-overview/news.html/2026/11/27/Kovac-Ahead-of-Leverkusen-Its-Tough-to-Play-Against-Dortmund.html",
-    "https://www.tufutbolero.com/en/news/dortmund-leverkusen-dortmund-arrive-with-four-absences-fcccf1"
-   ],
-   "written_at": "2026-11-29T16:25:00Z"
-  },
-  "401875533": {
-   "overall": "NEC (12th-14th, 14 points) host FC Twente (3rd, 27 points), who could climb to second or even top depending on Sunday's other results. Both played on Thursday: Dick Schreuder's NEC beat Rennes 3-1 at home in the Europa League, while John van den Brom's Twente lost 2-1 at Freiburg to a stoppage-time goal and travelled back. Twente's squad is thin, with Unnerstall, Bruns, Thorvaldsen, Van den Belt and Kurowski all out until the winter break (mostly counted); NEC miss Nuytinck, Emre Mor and probably Schuurs (counted), and one preview also lists defender Sandler out. Sander van der Eijk's high card record is already counted; NEC have not kept a clean sheet this season and both sides scored in four of the last five meetings.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.1 goals",
-    "text": "The numbers say 3.1 goals, 1.8 for Twente, raised for Twente's 19 goals in their last six and lowered for NEC's absences (Schuurs, Mor). I had trimmed for Twente's tiredness, but NEC may also lose defender Sandler, have no clean sheet all season and Twente average three goals a game away, so the two cancel and I stay at 3.1."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.8 corners, 5.2 for NEC, already moved for NEC winning plenty lately and Twente conceding very few. Tired legs could cut attacking volume a little, but corners depend more on how the game goes, so I stay at about 9.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 cards",
-    "text": "The numbers say 4.2 cards, already raised about 20% for Sander van der Eijk (3.6 a game over 55 games). Fatigue after Thursday can bring late fouls but can also flatten a game, and nothing points to a heated match, so I stay at about 4.2."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 27.5 shots",
-    "text": "The numbers say 28.7 shots, with a big boost for Twente's 134 shots in their last six (+11.8%). Twente have used the same eleven twice in four days with only 18 fit outfielders and travelled back from Freiburg, and NEC also played on Thursday, so I trim to about 27.6."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 10 on target",
-    "text": "The numbers say 10.3 shots on target, already raising Twente for 52 on target in six. The same tiredness that costs volume usually costs some sharpness, so I trim slightly, to about 10.0."
-   },
-   "sources": [
-    "https://www.twenteinsite.nl/fc-twente-nieuws/fc-twente-mist-vijf-spelers-in-cruciaal-uitduel-met-nec",
-    "https://www.sportsmole.co.uk/football/nec/preview/nijmegen-vs-fc-twente-prediction-team-news-lineups_610018.html",
-    "https://www.voetbalzone.nl/nieuws/waar-je-NEC-vs-FC%20Twente-kunt-kijken-tv-zender-online-livestream-aanvangstijdstip-en-recente-vorm-van-beide-teams/blta95e1a7d8a43bc21",
-    "https://nec-nijmegen.nl/nieuws/nieuws/n.e.c.-verslaat-ook-stade-rennes-in-uefa-europa-league.htm",
-    "https://www.forzanec.nl/nieuws/ambitieus-fc-twente-komt-naar-de-goffert-we-willen-prijzen-winnen/",
-    "https://www.vi.nl/nieuws/fc-twente-kampt-met-personele-problemen-in-aanloop-naar-duel-met-freiburg"
-   ],
-   "written_at": "2026-11-29T16:25:00Z"
-  },
   "401874994": {
    "overall": "Fifth-placed Como (26 points, four wins in five) host seventh-placed Juventus (21 points) in a top-six game that Italian press call more than a play-off: Juve cannot afford to drop further behind the Champions League places. Como played on Tuesday and Juventus on Thursday (a hard-fought win over Omonia), so Cesc Fàbregas' side have two more days of rest. Como miss Kean and Jesús Rodríguez (Kean counted), with Diao back only on the bench and Caqueret, Addai, Chalobah and Ramón recovered; Douvikas (11 goals) leads the line. Spalletti's Juventus miss Yildiz, Locatelli, Thuram, Grabara and Nico González, with Kalulu back. Maurizio Mariani referees (3.9 cards a game, counted).",
    "goals": {
@@ -1203,12 +880,12 @@
    "written_at": "2026-12-02T16:25:00Z"
   },
   "401879223": {
-   "overall": "Bournemouth (5th, 21 points) have won 11 in a row in all competitions, the latest 2-1 at Fulham, and meet Brighton (3rd, 22 points), so the winner goes into the top four. Bournemouth miss Kluivert (banned after a second yellow, counted) and long-term Toth and Juanlu Sánchez, with Araujo and Gannon-Doak doubts. Brighton have lost twice without scoring and their back line is stretched: Boscagli is banned and Ferguson injured (counted), while Dunk, Vušković and Wieffer are doubts and one report says Mitoma misses out. Tony Harrington is listed as referee.",
+   "overall": "Bournemouth (5th, 21 points) have won 11 in a row in all competitions, the latest 2-1 at Fulham, and meet Brighton (3rd, 22 points), so the winner goes into the top four. Bournemouth miss Kluivert (banned, counted) and long-term Toth and Juanlu Sánchez, with Araujo and Gannon-Doak doubts. Late news hurts Brighton: Hürzeler says captain Dunk won't be available and Mitoma (hamstring) is now listed out, on top of Boscagli's ban and Ferguson's injury; both are now in the team news, so the numbers will count them. Tony Harrington is the referee. Confirmed line-ups were not yet published in the pages I could reach about an hour before kick-off, so this rests on the latest team news.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.6 goals",
-    "text": "The numbers say 2.6 goals, Bournemouth's already cut 13% for Kluivert. Brighton's patched defence (Dunk a doubt) helps Bournemouth, but Brighton without Mitoma (one report) and scoreless in two lose some threat; the two roughly cancel, so I stay at 2.6."
+    "text": "The numbers say 2.6 goals, Bournemouth's already cut 13% for Kluivert. Dunk and Mitoma are now confirmed out and will be counted, which roughly cancels out (a weaker Brighton defence, a lighter Brighton attack); I stay at about 2.6."
    },
    "corners": {
     "lean": "same",
@@ -1220,7 +897,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 2.5 cards",
-    "text": "The numbers say 4.6 cards, raised 10% for Brighton's recent bookings and trimmed for Harrington. A high-intensity game between top-four rivals is likely, but that is close to what the numbers expect; about 4.6."
+    "text": "The numbers say 4.6 cards, raised 10% for Brighton's recent bookings and trimmed for Harrington. A high-intensity game between top-four rivals with Brighton's back line patched up without Dunk and Boscagli is likely, but that is close to what the numbers expect; about 4.6."
    },
    "shots": {
     "lean": "same",
@@ -1232,16 +909,17 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 5.5 shots on target",
-    "text": "The numbers say 8.6 shots on target; Tavernier and Evanilson (six league goals each) play, Kluivert's absence is counted. About 8.6."
+    "text": "The numbers say 8.6 shots on target; Tavernier and Evanilson (six league goals each) play, Kluivert's absence is counted. Mitoma's absence takes some threat off Brighton's left but is now in the numbers; about 8.6."
    },
+   "written_at": "2026-12-02T19:16:52Z",
    "sources": [
-    "https://premierleaguenewsnow.com/2026/12/02/bournemouth-predicted-lineup-vs-brighton/",
-    "https://thefalse9.com/2026/12/bournemouth-vs-brighton-predicted-lineup-team-news-2-december.html",
+    "https://starting11.com/fixtures/bournemouth-vs-brighton",
     "https://premierleaguenewsnow.com/2026/11/30/brighton-predicted-lineup-bournemouth-struijk/",
-    "https://sports.yahoo.com/soccer/articles/premier-league-midweek-fixtures-full-123537891.html"
+    "https://premierleaguenewsnow.com/2026/12/02/bournemouth-predicted-lineup-vs-brighton/",
+    "https://thefalse9.com/2026/12/bournemouth-vs-brighton-predicted-lineup-team-news-2-december.html"
    ],
    "team_news": {
-    "checked": "2026-12-02T16:25:00Z",
+    "checked": "2026-12-02T19:16:52Z",
     "home": {
      "out": [
       {
@@ -1284,19 +962,19 @@
        "name": "Evan Ferguson",
        "reason": "ankle injury",
        "source": "https://premierleaguenewsnow.com/2026/11/30/brighton-predicted-lineup-bournemouth-struijk/"
-      }
-     ],
-     "doubtful": [
+      },
       {
        "name": "Lewis Dunk",
-       "reason": "hip knock",
-       "source": "https://premierleaguenewsnow.com/2026/11/30/brighton-predicted-lineup-bournemouth-struijk/"
+       "reason": "injury, coach says not available",
+       "source": "https://starting11.com/fixtures/bournemouth-vs-brighton"
       },
       {
        "name": "Kaoru Mitoma",
-       "reason": "injury (one report says out)",
-       "source": "https://premierleaguenewsnow.com/2026/11/30/brighton-predicted-lineup-bournemouth-struijk/"
-      },
+       "reason": "hamstring injury",
+       "source": "https://starting11.com/fixtures/bournemouth-vs-brighton"
+      }
+     ],
+     "doubtful": [
       {
        "name": "Igor Vušković",
        "reason": "ankle",
@@ -1310,11 +988,10 @@
      ]
     },
     "referee": null
-   },
-   "written_at": "2026-12-02T16:25:00Z"
+   }
   },
   "401878751": {
-   "overall": "Aston Villa (13th, 15 points) have drawn four league games in a row, the latest 2-2 at Ipswich, and Unai Emery wants more in the final third. Everton (10th, 17 points) drew 1-1 with Liverpool on Sunday and have a day less rest. Everton captain Tarkowski serves the second game of a three-match ban and Norgaard is out with Achilles pain; Villa miss Onana and Ruggeri, with Cash back at right-back and Wan-Bissaka and Garnacho doubtful. All confirmed absences are now in the team news, so the numbers will count them; Thomas Bramall, slightly below average for cards, is the referee.",
+   "overall": "Aston Villa (13th, 15 points) have drawn four league games in a row, the latest 2-2 at Ipswich, and Unai Emery wants more in the final third. Everton (10th, 17 points) drew 1-1 with Liverpool on Sunday and have a day less rest. Everton captain Tarkowski serves the second game of a three-match ban and Norgaard is out with Achilles pain; Villa miss Onana and Ruggeri, with Wan-Bissaka and Garnacho doubtful and one late report listing Cash out with concussion. All confirmed absences are now in the team news, so the numbers will count them; Thomas Bramall, slightly below average for cards, is the referee. Confirmed line-ups were not yet published in the pages I could reach about an hour before kick-off, so this rests on the latest team news.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1325,7 +1002,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 6.5 corners",
-    "text": "The numbers say 10.4 corners, Villa's 6.2 already up for Everton conceding 40 in six. Nothing new; about 10.4."
+    "text": "The numbers say 10.4 corners, Villa's 6.2 already up for Everton conceding 40 in six. If Cash misses out (one report says concussion), Villa lose some width on the right, but Maatsen and Wan-Bissaka can push on; about 10.4."
    },
    "cards": {
     "lean": "same",
@@ -1345,14 +1022,15 @@
     "call": "Under 11.5 shots on target, around 8.6",
     "text": "The numbers say 8.6 shots on target. Tarkowski's absence, which I sized yesterday, will now be in the numbers, so I go back to 8.6."
    },
+   "written_at": "2026-12-02T19:16:52Z",
    "sources": [
-    "https://thefalse9.com/2026/12/aston-villa-vs-everton-predicted-lineup-team-news-2-december.html",
+    "https://starting11.com/fixtures/aston-villa-vs-everton",
     "https://premierleaguenewsnow.com/2026/12/02/everton-predicted-lineup-aston-villa-hackney-keane/",
     "https://readastonvilla.com/2026/12/02/aston-villa-everton-emery-consistency-problem/",
-    "https://starting11.com/fixtures/aston-villa-vs-everton"
+    "https://thefalse9.com/2026/12/aston-villa-vs-everton-predicted-lineup-team-news-2-december.html"
    ],
    "team_news": {
-    "checked": "2026-12-02T16:25:00Z",
+    "checked": "2026-12-02T19:16:52Z",
     "home": {
      "out": [
       {
@@ -1376,6 +1054,11 @@
        "name": "Alejandro Garnacho",
        "reason": "bench at most",
        "source": "https://thefalse9.com/2026/12/aston-villa-vs-everton-predicted-lineup-team-news-2-december.html"
+      },
+      {
+       "name": "Matty Cash",
+       "reason": "concussion (one report)",
+       "source": "https://starting11.com/fixtures/aston-villa-vs-everton"
       }
      ]
     },
@@ -1398,16 +1081,15 @@
      "name": "Thomas Bramall",
      "source": "https://starting11.com/fixtures/aston-villa-vs-everton"
     }
-   },
-   "written_at": "2026-12-02T16:25:00Z"
+   }
   },
   "401878750": {
-   "overall": "Leaders Arsenal (29 points, six clear) drew 2-2 with Manchester City on Sunday and play the North London derby four days after this game, so rotation is expected; Arteta serves a touchline ban, Saka and Zubimendi are out until nearer Christmas and Rice is unlikely to be risked after a dead leg. Brentford (6th, 20 points) have won their last two 4-0, but Igor Thiago serves the last game of his ban and Callum Wilson is injured, so Schade should lead the line; Hickey, Collins, Henry, Furo, Milambo and Dasilva are also out. All confirmed absences are now in the team news and will be counted by the numbers. Samuel Barrott, average for cards, is listed as referee.",
+   "overall": "Leaders Arsenal (29 points, six clear) drew 2-2 with Manchester City on Sunday and play the North London derby four days after this game, so rotation is expected; Arteta serves a touchline ban, Saka and Zubimendi are out, Arteta says Rice misses out and Raya is a doubt with a shoulder problem. Brentford (6th, 20 points) have won their last two 4-0, but Igor Thiago serves the last game of his ban and Callum Wilson is injured, so Schade should lead the line; Hickey, Collins, Henry, Furo, Milambo and Dasilva are also out. All confirmed absences, Rice now included, are in the team news and will be counted by the numbers. Samuel Barrott, average for cards, is the referee. Confirmed line-ups were not yet published in the pages I could reach about an hour before kick-off, so this rests on the latest team news.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.6 goals. Brentford's missing strikers (Thiago, Wilson) and Saka will now be counted through the team news, so I don't size them; what's left is Arsenal rotating before the derby and Rice probably rested, so I trim 3% to about 2.5."
+    "call": "Around 2.2 goals",
+    "text": "The numbers say 2.3 goals, already lower for Thiago, Wilson and Saka. Rice is now confirmed out and will be counted, so I no longer size him; what's left is Arsenal rotating before the derby, so I keep a 3% trim to about 2.2."
    },
    "corners": {
     "lean": "same",
@@ -1431,16 +1113,17 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 10.5 shots on target",
-    "text": "The numbers say 7.4 shots on target, already modest; the forwards' absences will be counted. About 7.4."
+    "text": "The numbers say 7.4 shots on target, already modest; the forwards' absences and Rice will be counted. If Raya's shoulder keeps him out, a backup goalkeeper changes little for shot counts; about 7.4."
    },
+   "written_at": "2026-12-02T19:16:52Z",
    "sources": [
-    "https://www.sportsmole.co.uk/football/arsenal/preview/brentford-vs-arsenal-prediction-team-news-lineups_610203.html",
+    "https://starting11.com/fixtures/brentford-vs-arsenal",
     "https://readarsenal.com/2026/12/02/brentford-vs-arsenal-preview-team-news-predicted-lineup",
     "https://thehardtackle.com/round-up/2026/12/01/brentford-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-    "https://starting11.com/fixtures/brentford-vs-arsenal"
+    "https://www.sportsmole.co.uk/football/arsenal/preview/brentford-vs-arsenal-prediction-team-news-lineups_610203.html"
    ],
    "team_news": {
-    "checked": "2026-12-02T16:25:00Z",
+    "checked": "2026-12-02T19:16:52Z",
     "home": {
      "out": [
       {
@@ -1503,14 +1186,14 @@
        "name": "Martín Zubimendi",
        "reason": "hamstring injury",
        "source": "https://www.sportsmole.co.uk/football/arsenal/preview/brentford-vs-arsenal-prediction-team-news-lineups_610203.html"
+      },
+      {
+       "name": "Declan Rice",
+       "reason": "muscle injury, coach says he misses out",
+       "source": "https://starting11.com/fixtures/brentford-vs-arsenal"
       }
      ],
      "doubtful": [
-      {
-       "name": "Declan Rice",
-       "reason": "dead leg, may be rested",
-       "source": "https://readarsenal.com/2026/12/02/brentford-vs-arsenal-preview-team-news-predicted-lineup"
-      },
       {
        "name": "William Saliba",
        "reason": "fitness doubt",
@@ -1520,6 +1203,11 @@
        "name": "Riccardo Calafiori",
        "reason": "fitness doubt",
        "source": "https://thehardtackle.com/round-up/2026/12/01/brentford-vs-arsenal-preview-prediction-probable-lineups-tactics-team-news-key-stats/"
+      },
+      {
+       "name": "David Raya",
+       "reason": "shoulder, a doubt per the coach",
+       "source": "https://starting11.com/fixtures/brentford-vs-arsenal"
       }
      ]
     },
@@ -1527,11 +1215,10 @@
      "name": "Samuel Barrott",
      "source": "https://starting11.com/fixtures/brentford-vs-arsenal"
     }
-   },
-   "written_at": "2026-12-02T16:25:00Z"
+   }
   },
   "401879217": {
-   "overall": "Manchester United are 19th with 8 points, ten games without a win and conceding four in each of their last two league games, and Mauricio Pochettino is still looking for his first win. Newcastle (12th, 16 points) won 1-0 at Brighton on Sunday under Matthias Jaissle, countering through Elanga and Barnes, and have won their last four home games against United. United miss Maguire (fifth-booking ban, counted), Baleba, Ugarte and Sesko, while Mazraoui (illness) and Rashford (hip) are doubts; Newcastle miss Joelinton and goalkeeper Jaouen, with Steur and Fernández-Pardo doubtful. Darren England, slightly above average for cards, is the appointed referee.",
+   "overall": "Manchester United are 19th with 8 points, ten games without a win and conceding four in each of their last two league games, and Mauricio Pochettino is still looking for his first win. Newcastle (12th, 16 points) won 1-0 at Brighton on Sunday under Matthias Jaissle, countering through Elanga and Barnes, and have won their last four home games against United. United miss Maguire (fifth-booking ban, counted), Baleba, Ugarte and Sesko, while Mazraoui (illness), Rashford (hip, one report now says out), Diallo and, late on, Bruno Fernandes (illness) are doubts; Newcastle miss Joelinton and goalkeeper Jaouen, with Steur, Fernández-Pardo, Hall and Willock doubtful. Darren England, slightly above average for cards, is the appointed referee. Confirmed line-ups were not yet published in the pages I could reach about an hour before kick-off, so this rests on the latest team news.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1557,20 +1244,21 @@
     "text": "The numbers say 30.7 shots, with United's 15.9 already up for their recent shooting. Nothing new; about 31."
    },
    "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Over 6.5 shots on target",
-    "text": "The numbers say 9.7 shots on target. Mbeumo, Cunha and Fernandes are expected back in United's XI; about 9.7."
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Over 6.5 shots on target, around 9.4",
+    "text": "The numbers say 9.7 shots on target. Bruno Fernandes, United's main creator and shooter, is a late illness doubt and Rashford may also miss out; neither is counted because neither is confirmed, so I trim 3% to about 9.4."
    },
+   "written_at": "2026-12-02T19:16:52Z",
    "sources": [
-    "https://www.vavel.com/en/football/2026/12/02/premier-league/1281817-newcastle-united-vs-manchester-united-premier-league-preview-gameweek-13-2026.html",
-    "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-utd-prediction-team-news-lineups_610227.html",
+    "https://starting11.com/fixtures/newcastle-vs-manchester-united",
     "https://www.101greatgoals.com/match-previews/premier-league-matches/newcastle-v-manchester-united-preview-expected-line-ups-stats-stream-where-to-watch/",
     "https://www.newcastleunited.com/en/news/match-officials-revealed-for-magpies-premier-league-visit-of-man-united",
-    "https://readmanutd.com/2026/12/01/darren-england-newcastle-vs-manchester-united-referee/"
+    "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-utd-prediction-team-news-lineups_610227.html",
+    "https://www.vavel.com/en/football/2026/12/02/premier-league/1281817-newcastle-united-vs-manchester-united-premier-league-preview-gameweek-13-2026.html"
    ],
    "team_news": {
-    "checked": "2026-12-02T16:25:00Z",
+    "checked": "2026-12-02T19:16:52Z",
     "home": {
      "out": [
       {
@@ -1594,6 +1282,16 @@
        "name": "Sean Steur",
        "reason": "illness, back in training",
        "source": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-utd-prediction-team-news-lineups_610227.html"
+      },
+      {
+       "name": "Lewis Hall",
+       "reason": "injury",
+       "source": "https://starting11.com/fixtures/newcastle-vs-manchester-united"
+      },
+      {
+       "name": "Joe Willock",
+       "reason": "injury",
+       "source": "https://starting11.com/fixtures/newcastle-vs-manchester-united"
       }
      ]
     },
@@ -1628,8 +1326,18 @@
       },
       {
        "name": "Marcus Rashford",
-       "reason": "hip injury",
+       "reason": "hip injury (one report says out)",
        "source": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-utd-prediction-team-news-lineups_610227.html"
+      },
+      {
+       "name": "Bruno Fernandes",
+       "reason": "illness",
+       "source": "https://starting11.com/fixtures/newcastle-vs-manchester-united"
+      },
+      {
+       "name": "Amad Diallo",
+       "reason": "injury",
+       "source": "https://starting11.com/fixtures/newcastle-vs-manchester-united"
       }
      ]
     },
@@ -1637,8 +1345,7 @@
      "name": "Darren England",
      "source": "https://www.newcastleunited.com/en/news/match-officials-revealed-for-magpies-premier-league-visit-of-man-united"
     }
-   },
-   "written_at": "2026-12-02T16:25:00Z"
+   }
   },
   "401882698": {
    "overall": "Real Sociedad (6th, 22 points) have lost three in a row, the latest 4-2 at home to Sevilla, and Real Madrid (3rd, 33 points) lost 2-1 at Alavés on Saturday after ten straight wins, six points behind Barcelona, who play Atlético later tonight. Madrid's club squad list leaves out Konaté (calf), Rodrygo, Endrick and Asencio; Bellingham travelled but his red card stands unless the sports tribunal (TAD) grants a last-minute suspension of the ban, so he is listed as doubtful and the numbers keep him out as a ban. Sociedad miss Aramburu (banned), Barrenetxea, Odriozola and Yangel Herrera, and Oskarsson is a doubt; all confirmed absences are in this view's team news, so the numbers will count them. Madrid start three away games in about eight days and changes are expected (Diomande and Bernardo likely start); José María Sánchez Martínez is reported as referee.",
@@ -1752,12 +1459,12 @@
    "written_at": "2026-12-02T16:25:00Z"
   },
   "401882700": {
-   "overall": "Leaders Barcelona (39 points) host second-placed Atlético (34) in a game moved forward for the Supercopa: a home win puts Barça eight clear, a defeat cuts the lead to two. It is the best attack against the best defence: Barça scored 23 in their last six and won 5-1 at Deportivo, Atlético have won nine of their last ten league games and seven straight away. Barça miss Frenkie de Jong, Fermín López (banned), Espart and Bardghji, with Balde back and Raphinha up front; Atlético miss Pubill (banned), Sørloth, Lookman and Cuti Romero. All confirmed absences are now in the team news and will be counted; no referee appointment was found in the pages read, and the numbers already add a large derby effect on cards.",
+   "overall": "Leaders Barcelona (39 points) host second-placed Atlético (34) in a game moved forward for the Supercopa: a home win puts Barça eight clear, a defeat cuts the lead to two. It is the best attack against the best defence: Barça scored 23 in their last six and won 5-1 at Deportivo, Atlético have won nine of their last ten league games and seven straight away. Barça miss Frenkie de Jong, Fermín López (banned), Espart and Bardghji, with Balde and Christensen doubts and a late report listing Lamine Yamal out with an ankle problem, which no other page confirms; Atlético miss Pubill (banned), Sørloth, Lookman and Cuti Romero. All confirmed absences are now in the team news and will be counted; no referee appointment was found in the pages read, and the numbers already add a large derby effect on cards. Confirmed line-ups were not yet published in the pages I could reach about an hour before kick-off, so this rests on the latest team news.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -5,
-    "call": "About 3.6 goals, over 1.5",
-    "text": "The numbers say 3.8 goals, Barça 2.7. Fermín and Lookman will now be counted through the team news, so I no longer size them; but a top-two game in a title race against Simeone's best-in-the-league defence tends to be tighter than form alone suggests, so I trim 5% to about 3.6."
+    "call": "About 3.2 goals, over 1.5",
+    "text": "The numbers say 3.4 goals, Barça 2.3 after Fermín's ban is counted. A top-two game in a title race against Simeone's best-in-the-league defence tends to be tighter than form alone suggests, and Yamal is a late doubt, so I trim 5% to about 3.2."
    },
    "corners": {
     "lean": "same",
@@ -1781,18 +1488,20 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 6.5 shots on target, around 10",
-    "text": "The numbers say 10.1 shots on target. Raphinha (18 league goals) and Yamal start; nothing new, about 10.1."
+    "text": "The numbers say 10.1 shots on target. Raphinha (18 league goals) leads the line; Yamal is a late doubt in one report but not confirmed out, so I hold at about 10.1 and fold that risk into the goals trim."
    },
+   "written_at": "2026-12-02T19:16:52Z",
    "sources": [
+    "https://starting11.com/fixtures/barcelona-vs-atletico-madrid",
+    "https://socblaugrana.com/masculino/barca-atletico-las-claves-del-partidazo/",
+    "https://www.beinsports.com/es-us/football/la-liga/articles/el-posible-xi-del-atl%C3%A9tico-de-madrid-para-enfrentarse-al-barcelona-en-laliga-2026-12-02",
+    "https://www.catalunyapress.es/articulo/deportes/2026-12-02/6117874-barca-busca-dar-otro-golpe-laliga-ante-atletico-lanzado-duelo-clave-camp-nou",
     "https://www.diez.hn/internacionales/liga-de-espana/barcelona-ateletico-bajas-laliga-partido-convocatoria-simeone-II32812039",
     "https://www.estoesatleti.es/liga/previa-atletico-madrid-barca-duelo-estilos-goles/20261202120000043750.html",
-    "https://www.beinsports.com/es-us/football/la-liga/articles/el-posible-xi-del-atl%C3%A9tico-de-madrid-para-enfrentarse-al-barcelona-en-laliga-2026-12-02",
-    "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026",
-    "https://www.catalunyapress.es/articulo/deportes/2026-12-02/6117874-barca-busca-dar-otro-golpe-laliga-ante-atletico-lanzado-duelo-clave-camp-nou",
-    "https://socblaugrana.com/masculino/barca-atletico-las-claves-del-partidazo/"
+    "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026"
    ],
    "team_news": {
-    "checked": "2026-12-02T16:25:00Z",
+    "checked": "2026-12-02T19:16:52Z",
     "home": {
      "out": [
       {
@@ -1836,6 +1545,11 @@
        "name": "Joan García",
        "reason": "minor discomfort",
        "source": "https://socblaugrana.com/masculino/barca-atletico-las-claves-del-partidazo/"
+      },
+      {
+       "name": "Lamine Yamal",
+       "reason": "ankle (one report lists him out)",
+       "source": "https://starting11.com/fixtures/barcelona-vs-atletico-madrid"
       }
      ]
     },
@@ -1871,8 +1585,7 @@
      ]
     },
     "referee": null
-   },
-   "written_at": "2026-12-02T16:25:00Z"
+   }
   },
   "401878749": {
    "overall": "Tottenham (8th, 18 points) have won four of their last five league games under Roberto De Zerbi, most recently 2-0 at a Sunderland side down to ten men, and host Arsenal three days later; De Zerbi says the focus is on Fulham but he keeps rotating (six changes at Sunderland, about 40 league lineup changes this season). De Zerbi confirmed Savio, Mudryk and Tel are out, Maddison will be assessed and Kulusevski is not ready to start, while Adarabioyo and Bergvall are available; Simons and Odobert are still reported out by one outlet. Fulham (17th, 11 points) are four league games without a win; Alvaro Arbeloa confirmed Oscar Bobb had groin surgery and is out until January or February, and Smith Rowe and Andersen are ruled out, so his side will be 'organised' and pick their moments to press. The confirmed absences go into the numbers after this update; Paul Tierney is listed as referee but no page we read confirms the appointment.",
