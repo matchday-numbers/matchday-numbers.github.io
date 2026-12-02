@@ -222,12 +222,25 @@ def fotmob_ids(state_path, fixtures, league_of, now):
     return ids
 
 
+def record_actions_status():
+    """In GitHub Actions only: write data/state/actions_status.json (recent workflow runs + live site) for the
+    upkeep task, before site/data/meta.json is rewritten. Never stops the run."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    import subprocess
+    try:
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools", "actions_status.py")], cwd=ROOT, timeout=120)
+    except Exception as e:  # noqa: BLE001
+        print("actions_status:", e)
+
+
 def main():
     now = sources.now_utc()
     today = now.date()
     season = sources.season_code(now)
     sdir = os.path.join(DATA, "state", season)
     log = {"started": now.isoformat(), "season": season, "errors": [], "leagues": {}}
+    record_actions_status()
     roll_history(season, sdir)
 
     # ------------------------------------------------------------ 1. ESPN fixtures & results
