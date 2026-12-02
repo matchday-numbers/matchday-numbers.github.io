@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-02T15:39:50+00:00",
+ "written_at": "2026-12-02T15:43:11+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-02T15:36:06Z",
+  "latest_at": "2026-12-02T15:39:35Z",
   "failed": [],
   "runs": [
+   {
+    "id": 46917284753,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T15:39:35Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46917284753",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 46916582814,
     "event": "workflow_dispatch",
@@ -83,40 +96,26 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 46845585081,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-02T08:53:43Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46845585081",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 46840990754,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-02T08:24:30Z",
-    "title": "Analyst views: 36 written or refreshed (2 Dec 9:07 run)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46840990754",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-02T15:32:08Z",
+  "latest_at": "2026-12-02T15:40:16Z",
   "failed": [],
   "runs": [
+   {
+    "id": 46917420735,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-02T15:40:16Z",
+    "title": "Player shooting pages (owner approved, 2 Dec 2026)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46917420735",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 46915766205,
     "event": "push",
@@ -152,24 +151,12 @@
     "jobs": {
      "test": "success"
     }
-   },
-   {
-    "id": 46601074159,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-01T07:46:02Z",
-    "title": "Weekly review 2026-12-01: cards momentum/referee strength refit with \u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46601074159",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-02T15:36:25.924060+00:00",
-  "live_meta_updated_at": "2026-12-02T15:36:25.924060+00:00",
+  "repo_meta_updated_at": "2026-12-02T15:39:50.379392+00:00",
+  "live_meta_updated_at": "2026-12-02T15:39:50.379392+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
