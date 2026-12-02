@@ -90,6 +90,10 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Player stats (2 Dec 2026): asked for a study with goods, bads and a verdict on adding player shots / shots on target.
   Verdict given: yes to past player stats (scope A), no to per-player estimates for now (scope B). No decision yet.
 
+- More analyst runs now that team news comes from the views (2 Dec 2026: "change the scheduled task to run it more
+  times. Run it daily at 10:07am, 17,07pm, 20:07pm"). Replaces the 25 Nov schedule (weekdays 9:07 + 17:07,
+  weekends + 14:07). Refresh tiers unchanged.
+
 ## Open questions they have not answered yet
 - (2 Dec 2026) Build scope A of player stats (past shots / shots on target per player)?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to

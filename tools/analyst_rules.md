@@ -14,8 +14,8 @@ track record; our take is scored separately against them.
 
 A view is written when a match enters the 4-day window and then refreshed more often as kick-off nears (owner,
 20 Nov 2026): every 24 h while the match is 48-96 h away, every 12 h at 24-48 h, and every 6 h in the last 24 h and every 3 h in the last 6 h
-(match day: the latest team news, expected lineups and the referee). Runs (25 Nov 2026): weekdays 9:07 and 17:07,
-Saturday-Sunday also 14:07 (Madrid). When a brief carries
+(match day: the latest team news, expected lineups and the referee). Runs (2 Dec 2026): every day 10:07, 17:07 and
+20:07 (Madrid). When a brief carries
 `current_view`, start from it but re-research: keep what still holds, change the lean, size or call where
 the news changed (a key player back or injured, a manager sacked, rotation announced), and say what changed.
 A brief with `current_view_needs_sizes: true` is an older view without sizes: redo it with sizes.
