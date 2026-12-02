@@ -1,25 +1,30 @@
-# Upkeep run — 2026-12-01 08:39–09:05 Madrid (Tuesday, weekly review day)
+# Upkeep run — 2026-12-02 15:35–15:50 Madrid (Wednesday)
+
+Previous report: 1 Dec 08:39 (1 day old, not stale). Weekly review: not due (review_last.json made 1 Dec).
 
 **Checked**
-- Workflow runs: could NOT be read this run (no GitHub Actions API tools in the session; `gh api` refused for this
-  repo). Inferred from main instead: data commits every ~3 h (latest "Data update 2026-12-01T05:27Z"), so update
-  jobs are running. Local `pytest`: 27 passed (before and after the review change).
-- last_run.json: no errors; finished 05:27 UTC; 13,534 matches, 546 teams, 7,815 referees linked; 336 estimates
-  made or updated, 312 frozen; team news linked 327. All 11 comps have events (108–264) and predictions (18–60).
-  Cross-check normal (verified 91–159, single 0–2, conflict 2–13; conflicts are yellow-card counts as usual).
-  usual: all 11 comps, 225–635 games. meta.json 05:26 UTC; usual.json last changed in the 02:21 data commit (content
-  unchanged since), calls.json + home.json in the latest one. Live site not fetched (no web fetch in this run).
-- Take lines and shadow: all 336 upcoming estimates updated in the last 6 h have take_line ≥ 0.80 for every stat
-  (numbers and take), a shadow and top-level `calls`. calls.json: 306 matches, latest 30 Nov 20:15 UTC with hits/n.
-- Subjective views: 12 of 18 posted matches within 96 h have a sized view; the 6 missing entered the window
-  overnight, the analyst task (enabled, last run 30 Nov 17:07 succeeded) runs at 9:07 today. Spot check Real
-  Sociedad–Real Madrid (2 Dec): take matches the view (goals −2, rest 0). No double counting: the −2 rests on news
-  that Konaté is NOT banned (earlier yellow withdrawn) although the numbers treat him as out — allowed (news differs).
-- Card bans: Freiburg–Hoffenheim (5 Dec) lists Rots "sent off last match"; both teams' earlier Bundesliga games
-  (29 Nov) are played, so it's their next fixture. Rule holds.
+- actions_status.json (written 14:31 UTC): last 8+ update runs success (update + publish), tests latest success
+  (1 Dec; the 23 Nov failure was fixed later), live_site ok (live meta.json = committed 11:35 UTC).
+  Job logs / workflow dispatch unavailable this run (no GitHub Actions API tools; `gh api` refused for this repo).
+- last_run.json (finished 14:34 UTC): 13,503 matches, 546 teams, 7,816 referees linked, 340 estimates made/updated,
+  313 frozen. All 11 comps have events (108–264) and predictions (18–61); cross-check normal (single 0–1,
+  conflict 2–13). usual: all 11 comps, 225–635 games. usual.json and calls.json in the latest data commit.
+- Take lines / shadow / calls: all 342 upcoming estimates have take_line ≥0.80 for every stat (numbers and take),
+  a shadow and top-level calls.
+- Subjective views: 53 of 64 posted matches within 96 h have a sized view (10 due a match-day refresh; next
+  analyst run 17:07). Spot check Chelsea–Liverpool (5 Dec): take = view (goals −3, rest 0); the −3 rests on
+  injuries the numbers do NOT know (see below), so no double counting.
+- Card bans: 60 card-based bans/sendings-off on upcoming estimates, none with an earlier unplayed fixture of the
+  same team in that competition. Rule holds. `pytest`: 27 passed.
 
-**Fixed**: nothing needed.
+**Found — NOT fixed (needs the owner)**
+- **FotMob's API returns HTTP 401 Unauthorized on every call since 1 Dec ~11:36 UTC** (all 10 runs since;
+  0 successful FotMob calls). Effect: no team news (injuries) and no new referees for upcoming matches. All 64
+  estimates within 4 days now have team_news false: only card-based suspensions count as missing players, and
+  matches not already linked to a referee get no referee adjustment. Site keeps working (graceful fallback).
+  `team_news_linked` (327) only counts cached FotMob ids, so it hides the outage.
+  Not fixed: FotMob now requires an authorization the public feed no longer gives; getting around it would break
+  the "no scraping beyond the public feeds" rule. If it lasts, a replacement team-news/referee source is an owner
+  decision. Analyst views still research injuries from news pages and now size them (not in already_counted).
 
-**Weekly review**: model 2 vs 3 identical (199 matches); 6 findings held; changed cards momentum/referee strength
-(form_k cards 32→64, referee_k 30→60, refit with the owner's 2x on; backtest cards 0.6197→0.6143, 1X2/goals
-unchanged everywhere). On trial. Shots-view lesson, PL shots-on-target and Serie A corners biases queued.
+**Fixed**: nothing.
