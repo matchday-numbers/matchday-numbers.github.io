@@ -1388,79 +1388,87 @@
    }
   },
   "401878749": {
-   "overall": "Tottenham (18 points from 12 games) have won their last two league games 2-0, against Ipswich and at a ten-man Sunderland, and their games have produced the fewest goals in the division with six clean sheets; they host Arsenal on Sunday and De Zerbi is weighing rotation. Savio, Mudryk and Tel are out (De Zerbi), and Xavi Simons and Wilson Odobert are out with knee (cruciate) injuries per several outlets, all counted by the numbers; Maddison, who scored twice at Sunderland, will be assessed and Kulusevski is only building up, while Bergvall and Adarabioyo are available again. Fulham (17th, 11 points) are winless in four after losing 2-1 to Bournemouth, have scored exactly one goal in each of their last eight league games and score little away; Alvaro Arbeloa, reported under growing pressure, is without Oscar Bobb (groin surgery), Smith Rowe, Andersen and backup keeper Lecomte, also counted. Fulham have won the last three league meetings. Previews mention Paul Tierney, but no official appointment was found, so the referee is left unconfirmed.",
+   "overall": "Tottenham (11th, 18 points from 12 games) have won their last two league games 2-0 and their matches have been among the lowest-scoring in the division; they host Arsenal on Sunday, so some rotation is possible. Savio, Mudryk, Tel, Xavi Simons and Wilson Odobert are out and counted by the numbers; Maddison is a fitness doubt, Kulusevski is still building up, and Bergvall, who missed the Sunderland trip ill, is now listed as a doubt rather than fully back, while Adarabioyo is a minor doubt after a calf problem. Fulham (17th, 11 points) are winless in four, have scored once in each of their last eight league games and are without Oscar Bobb (groin), Smith Rowe, Andersen and backup keeper Lecomte, all counted. Previews mention Paul Tierney, but no official appointment was found, so the referee is left unconfirmed. News on this refresh was thin (two pages from two outlets, no confirmed lineups yet), so the view changes little from this morning.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 2.2 goals",
-    "text": "The numbers say 2.3 goals, already taking off Tel and Bobb, with Simons, Odobert, Smith Rowe and Andersen counted after this update. What they see only partly is the style of both sides: Spurs' games have the fewest goals in the league with six clean sheets, Fulham have scored exactly once in each of their last eight and have one of the weakest away attacks, and Spurs may rotate before the Arsenal derby with Maddison a doubt; I trim 3% to about 2.2."
+    "text": "The numbers say 2.3 goals, already taking off Tel and Bobb and counting Simons, Odobert, Smith Rowe and Andersen. What they see only partly is the style of both sides: Spurs' games have been low-scoring with many clean sheets, Fulham have scored exactly once in each of their last eight, and Spurs may rotate before the Arsenal derby with Maddison and Bergvall both doubts; I trim 3% to about 2.2."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 7.5 corners",
-    "text": "The numbers say 11.2 corners, already raised for Spurs' 46 corners in their last six. Spurs dominated territory at Sunderland and should again have most of the ball against a Fulham side that has to defend first, which fits the 6.4 to 4.8 split; losing Bobb takes width from Fulham but the numbers count him, so I stay at 11.2."
+    "text": "The numbers say 11.2 corners, already raised for Spurs' 46 corners in their last six. Spurs should have most of the ball against a Fulham side that has to defend first, which fits the 6.4 to 4.8 split; losing Bobb takes width from Fulham but the numbers count him, and nothing new points either way, so I stay at 11.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 1.5 cards",
-    "text": "The numbers say 3.9 cards, already raised for Fulham's 18 cards in their last six; Paul Tierney (3.7 a game) is named only by previews, not officially, so his slight trim may drop out. Captain Van de Ven is one booking from a ban before the Arsenal derby and could start on the bench, while a Fulham side under pressure may have to foul to slow Spurs; these roughly cancel, so I stay at 3.9."
+    "text": "The numbers say 3.9 cards, already raised for Fulham's 18 cards in their last six; Paul Tierney (3.7 a game) is named only by previews, not officially, so his slight trim may drop out. Captain Van de Ven is one booking from a ban before the Arsenal derby and a struggling Fulham may need to foul to slow Spurs down; these roughly cancel, so I stay at 3.9."
    },
    "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 30.5 shots",
-    "text": "The numbers say 24.5 shots, with Fulham's low recent output already cut by about 12%. Rotation before the derby and a cautious Fulham pull slightly down, but Spurs shoot a lot against deep blocks and Bergvall is back to add drive in midfield, so nothing clear moves this and I stay at 24.5."
+    "lean": "lower",
+    "adjust_pct": -2,
+    "call": "Around 24 shots",
+    "text": "The numbers say 24.5 shots, with Fulham's low recent output already cut by about 12%. Since this morning Bergvall has moved from available to a doubt after illness, and with Maddison also uncertain and Arsenal next, Spurs' midfield drive may be lighter, while Fulham are likely to sit deep; I trim 2% to about 24.0."
    },
    "shots_on_target": {
     "lean": "lower",
     "adjust_pct": -2,
     "call": "Around 7.7 shots on target",
-    "text": "The numbers say 7.9 shots on target, already lowered for Fulham's quiet attack and Spurs' tight defence (14 on target allowed in six). Fulham's front line without Bobb and Smith Rowe has been blunt, and Spurs may be without Maddison and rest players, so clear chances look a bit rarer: 2% lower, about 7.7."
+    "text": "The numbers say 7.9 shots on target, already lowered for Fulham's quiet attack and Spurs' tight defence (14 on target allowed in six). Fulham's front line without Bobb and Smith Rowe has been blunt, and Spurs may be without Maddison and Bergvall or rest players, so clear chances look a bit rarer: 2% lower, about 7.7."
    },
    "sources": [
-    "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html",
-    "https://dave.sport/news/tottenham-vs-fulham-team-news-december-2026/",
-    "https://tothelaneandback.com/2026/12/02/tottenham-vs-fulham-preview-team-news-lineup-prediction/",
-    "https://www.101greatgoals.com/match-previews/premier-league-matches/tottenham-v-fulham-preview-expected-line-ups-stats-stream-where-to-watch/",
-    "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
+    "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471",
+    "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html",
+    "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
    ],
    "team_news": {
-    "checked": "2026-12-03T09:20:00Z",
+    "checked": "2026-12-03T16:16:18Z",
     "home": {
      "out": [
       {
        "name": "Savio",
-       "reason": "injured, confirmed by De Zerbi",
-       "source": "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
+       "reason": "muscle injury, out for weeks (De Zerbi)",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
       },
       {
        "name": "Mykhailo Mudryk",
-       "reason": "injured, confirmed by De Zerbi",
-       "source": "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
+       "reason": "ankle injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
       },
       {
        "name": "Mathys Tel",
-       "reason": "injured, confirmed by De Zerbi",
-       "source": "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
+       "reason": "ankle injury, two or three weeks (De Zerbi)",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
       },
       {
        "name": "Xavi Simons",
-       "reason": "knee injury (cruciate)",
-       "source": "https://www.101greatgoals.com/match-previews/premier-league-matches/tottenham-v-fulham-preview-expected-line-ups-stats-stream-where-to-watch/"
+       "reason": "knee injury",
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
       },
       {
        "name": "Wilson Odobert",
-       "reason": "knee injury (cruciate)",
-       "source": "https://dave.sport/news/tottenham-vs-fulham-team-news-december-2026/"
+       "reason": "knee injury",
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
       }
      ],
      "doubtful": [
       {
        "name": "James Maddison",
-       "reason": "to be assessed before kick-off",
-       "source": "https://dave.sport/news/tottenham-vs-fulham-team-news-december-2026/"
+       "reason": "fitness doubt",
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
+      },
+      {
+       "name": "Lucas Bergvall",
+       "reason": "illness, missed last game",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
+      },
+      {
+       "name": "Tosin Adarabioyo",
+       "reason": "minor doubt, calf",
+       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
       },
       {
        "name": "Dejan Kulusevski",
@@ -1473,18 +1481,18 @@
      "out": [
       {
        "name": "Oscar Bobb",
-       "reason": "groin surgery, out for the rest of 2026",
-       "source": "https://www.101greatgoals.com/match-previews/premier-league-matches/tottenham-v-fulham-preview-expected-line-ups-stats-stream-where-to-watch/"
+       "reason": "groin injury",
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
       },
       {
        "name": "Emile Smith Rowe",
        "reason": "hip injury",
-       "source": "https://www.101greatgoals.com/match-previews/premier-league-matches/tottenham-v-fulham-preview-expected-line-ups-stats-stream-where-to-watch/"
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
       },
       {
        "name": "Joachim Andersen",
-       "reason": "injured, sidelined",
-       "source": "https://tothelaneandback.com/2026/12/02/tottenham-vs-fulham-preview-team-news-lineup-prediction/"
+       "reason": "injured",
+       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
       },
       {
        "name": "Benjamin Lecomte",
@@ -1496,7 +1504,7 @@
     },
     "referee": null
    },
-   "written_at": "2026-12-03T09:20:00Z"
+   "written_at": "2026-12-03T16:16:18Z"
   },
   "401875522": {
    "overall": "Telstar (16th, 10 points, one win in their last five) host Groningen (11th, 16 points, winless in seven league and cup games, last out 1-1 against Willem II) in a game between two leaky defences: Groningen conceded 18 in their last six and Telstar 15, which the numbers already count through momentum. Groningen are without goalkeeper Rijk Janse (cruciate), midfielder Travis Hernes (knee, until January) and now also defender Malcolm Jeng (Achilles), listed out by two outlets; all three go to the numbers, with Vaessen expected in goal. Telstar have no confirmed absentees: Seedorf, Oudsten and Owusu are doubts, though Owusu is in the expected line-up. The KNVB has appointed Marc Nagtegaal, whose low card record the numbers use; Groningen have won four of the last five meetings. News was thin (no club press conference found), so every stat stays with the numbers.",
