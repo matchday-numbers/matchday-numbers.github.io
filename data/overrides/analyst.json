@@ -1,47 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401875095": {
-   "overall": "Lecce (15th, 10 points, one point from their last five) host Atalanta (12th, 15 points, unbeaten in four of their last five) on Monday evening, and the numbers make Atalanta clear favourites; Atalanta are also unbeaten in six Serie A meetings and won their last three visits to Lecce 9-0 on aggregate, which the numbers count as head-to-head. Eusebio Di Francesco's Lecce still miss Kaba, Ilic and Pierotti (counted), and the latest probable line-ups have Maleh starting in midfield with Berisha on the bench, Geubbels up front and Fatah narrowly ahead of Monteiro on the left. Maurizio Sarri's Atalanta played in Europe on Thursday and are without Carnesecchi and Raspadori (counted) and also centre-backs Hien and Kossounou plus Pompei, which the numbers do not know, so Scalvini and Kristensen should pair up in front of Sportiello, with ex-Lecce striker Krstovic leading the line. Mattia Drigo referees; I found nothing on his card style beyond what the numbers use. No confirmed line-ups were out when this was written.",
-   "goals": {
-    "lean": "higher",
-    "adjust_pct": 5,
-    "call": "About 2.8 goals",
-    "text": "The numbers say 2.7 goals, 1.8 for Atalanta, already counting both sides' leaky recent form, Ilic out for Lecce and Raspadori and Carnesecchi out for Atalanta. Atalanta's first-choice centre-backs Hien and Kossounou are still missing (not in the numbers), leaving a makeshift Scalvini-Kristensen pairing with Sportiello in goal, so I keep a small lean higher (+5%), about 2.8; Berisha dropping to the bench for Maleh stops me going further."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 to 10 corners",
-    "text": "The numbers say 9.4 corners, already nudged up because Atalanta have conceded 31 in their last six. Lecce's 4-3-3 with N'Dri and Fatah wide and Atalanta's attacking full-backs Bellanova and Zappacosta are their usual shapes, and the missing centre-backs change little about how the ball reaches the flanks, so I stay at about 9.4."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 4.5 cards, around 3",
-    "text": "The numbers say 3.1 cards, raised for the bookings Atalanta's recent opponents picked up and trimmed for a calm head-to-head. Lecce are fighting relegation at home and Siebert and Danilo Veiga are one booking from a ban, but there is no rivalry here and nothing new on referee Mattia Drigo, so I stay at about 3.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers say 27.6 shots, already lifted about 13% for Lecce's 82 shots in six against an Atalanta side that allows plenty. Atalanta's attack (Kessie, De Ketelaere, Krstovic) should be fresh after Thursday's rotation, while Lecce's forwards have struggled to get near goal and Berisha is expected on the bench; these pull both ways, so I stay at about 27.6."
-   },
-   "shots_on_target": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "About 9.5 on target",
-    "text": "The numbers say 9.2 shots on target, already raised for Lecce's 31 on target in six and Atalanta's sharp recent shooting. With Hien and Kossounou out (not in the numbers) and a reshuffled back line in front of Sportiello, Lecce should find a few clearer looks, so I keep a small lean higher (+3%), about 9.5."
-   },
-   "sources": [
-    "https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892074/lecce-atalanta_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming",
-    "https://www.leccenews24.it/sport/calcio/lecce-atalanta-probabili-formazioni-dove-vederla.htm",
-    "https://www.fantamagazine.com/probabili-formazioni/lecce-atalanta-le-probabili-formazioni-fatah-avanti-nel-tridente/",
-    "https://www.sportivo24.it/notizie/calcio/serie-a/204890-via-del-mare-lecce-e-atalanta-primo-posticipo-del-lunedi-di-serie-a/",
-    "https://www.fantacalcio.it/serie-a/calendario/13/2026-27/lecce-atalanta/18079"
-   ],
-   "written_at": "2026-11-30T16:19:01Z"
-  },
   "401875019": {
    "overall": "Cagliari (11th, 16 points, five defeats in six league games, the latest 2-0 at Como) host AC Milan (5th, 27 points, three straight league wins), and a win would lift Milan past Como into fourth; the numbers make Milan clear favourites. Ruben Amorim's Milan won 4-2 at Olympiacos on Thursday and the latest reports have them switching to a back three with Hutchinson at right wing-back and a changed midfield (Musah, Jashari, Moreira); Goncalo Ramos has shaken off a shin knock and should start, while Pavlovic and Modric (counted) plus Gabbia, Bartesaghi, Loftus-Cheek, Chukwueze and Saelemaekers are out. Fabio Pisacane's Cagliari miss Felici and Liteta (counted) but have Mina, Idrissi, Winks, Adopo and Mendy available again; reports still split between a 3-5-2 and a 4-3-2-1, and Deiola is one booking from a ban. Referee Marco Di Bello gives few cards (2.8 a game), which the numbers already count. No confirmed line-ups were out when this was written.",
    "goals": {
@@ -1388,44 +1347,45 @@
    }
   },
   "401878749": {
-   "overall": "Tottenham (11th, 18 points from 12 games) have won their last two league games 2-0 and their matches have been among the lowest-scoring in the division; they host Arsenal on Sunday, so some rotation is possible. Savio, Mudryk, Tel, Xavi Simons and Wilson Odobert are out and counted by the numbers; Maddison is a fitness doubt, Kulusevski is still building up, and Bergvall, who missed the Sunderland trip ill, is now listed as a doubt rather than fully back, while Adarabioyo is a minor doubt after a calf problem. Fulham (17th, 11 points) are winless in four, have scored once in each of their last eight league games and are without Oscar Bobb (groin), Smith Rowe, Andersen and backup keeper Lecomte, all counted. Previews mention Paul Tierney, but no official appointment was found, so the referee is left unconfirmed. News on this refresh was thin (two pages from two outlets, no confirmed lineups yet), so the view changes little from this morning.",
+   "overall": "Tottenham (11th, 18 points from 12 games) have won their last two league games 2-0 and host Arsenal on Sunday, and the confirmed line-up shows rotation: James Maddison, who scored both goals at Sunderland, is not in the squad, while Solanke, Kudus, Bergvall and Kulusevski start on the bench, with Marmoush leading the line. Savio, Mudryk, Tel, Xavi Simons and Wilson Odobert are out and counted by the numbers; Maddison will be counted after this update. Van de Ven starts and captains despite being one booking from a ban for the derby. Fulham (17th, 11 points) are winless in four, have scored once in each of their last eight league games and start Muniz up front, without Oscar Bobb, Smith Rowe, Andersen and Lecomte (all counted). The match-day line-up page names Paul Tierney as referee with Andrew Kitchen on VAR, which matches the previews; his slightly low card record is already in the numbers.",
    "goals": {
     "lean": "lower",
-    "adjust_pct": -3,
+    "adjust_pct": -5,
     "call": "Around 2.2 goals",
-    "text": "The numbers say 2.3 goals, already taking off Tel and Bobb and counting Simons, Odobert, Smith Rowe and Andersen. What they see only partly is the style of both sides: Spurs' games have been low-scoring with many clean sheets, Fulham have scored exactly once in each of their last eight, and Spurs may rotate before the Arsenal derby with Maddison and Bergvall both doubts; I trim 3% to about 2.2."
+    "text": "The numbers say 2.3 goals, already taking off Tel and Bobb; Maddison's absence will also be taken off once he is counted. What they cannot see is the rest of the rotation: Solanke and Kudus are on the bench, so Spurs start without their usual striker and right winger, and Fulham have scored only once in each of their last eight. I trim 5% to about 2.2."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 7.5 corners",
-    "text": "The numbers say 11.2 corners, already raised for Spurs' 46 corners in their last six. Spurs should have most of the ball against a Fulham side that has to defend first, which fits the 6.4 to 4.8 split; losing Bobb takes width from Fulham but the numbers count him, and nothing new points either way, so I stay at 11.2."
+    "text": "The numbers say 11.2 corners, already raised for Spurs' 46 corners in their last six. Spurs should still have most of the ball against a Fulham side that defends first, and wing-backs Porro and Udogie starting gives them width even with Kudus benched; nothing points clearly either way, so I stay at 11.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 1.5 cards",
-    "text": "The numbers say 3.9 cards, already raised for Fulham's 18 cards in their last six; Paul Tierney (3.7 a game) is named only by previews, not officially, so his slight trim may drop out. Captain Van de Ven is one booking from a ban before the Arsenal derby and a struggling Fulham may need to foul to slow Spurs down; these roughly cancel, so I stay at 3.9."
+    "text": "The numbers say 3.9 cards, raised for Fulham's 18 cards in their last six and trimmed slightly for Paul Tierney (3.7 a game), now named on the match-day line-up page. Van de Ven starts one booking from a derby ban and is likely to be careful, while a struggling Fulham may foul to slow Spurs down; these roughly cancel, so I stay at 3.9."
    },
    "shots": {
     "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 24 shots",
-    "text": "The numbers say 24.5 shots, with Fulham's low recent output already cut by about 12%. Since this morning Bergvall has moved from available to a doubt after illness, and with Maddison also uncertain and Arsenal next, Spurs' midfield drive may be lighter, while Fulham are likely to sit deep; I trim 2% to about 24.0."
+    "adjust_pct": -4,
+    "call": "Around 23.5 shots",
+    "text": "The numbers say 24.5 shots, with Fulham's low recent output already cut by about 12%. Spurs start without Maddison, Solanke and Kudus, three of their main shooters, with an eye on Sunday's derby, while Fulham are likely to sit deep; I trim 4% to about 23.5."
    },
    "shots_on_target": {
     "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 7.7 shots on target",
-    "text": "The numbers say 7.9 shots on target, already lowered for Fulham's quiet attack and Spurs' tight defence (14 on target allowed in six). Fulham's front line without Bobb and Smith Rowe has been blunt, and Spurs may be without Maddison and Bergvall or rest players, so clear chances look a bit rarer: 2% lower, about 7.7."
+    "adjust_pct": -4,
+    "call": "Around 7.6 shots on target",
+    "text": "The numbers say 7.9 shots on target, already lowered for Fulham's quiet attack and Spurs' tight defence (14 on target allowed in six). A rotated Spurs front line without Maddison, Solanke and Kudus from the start and a blunt Fulham attack without Bobb point to fewer clear chances: 4% lower, about 7.6."
    },
    "sources": [
-    "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471",
+    "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html",
+    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/van-de-ven-dropped-amid-ban-risk-how-spurs-could-line-up-against-fulham_610270.html",
     "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html",
-    "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
+    "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
    ],
    "team_news": {
-    "checked": "2026-12-03T16:16:18Z",
+    "checked": "2026-12-03T19:20:00Z",
     "home": {
      "out": [
       {
@@ -1452,37 +1412,21 @@
        "name": "Wilson Odobert",
        "reason": "knee injury",
        "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      }
-     ],
-     "doubtful": [
+      },
       {
        "name": "James Maddison",
-       "reason": "fitness doubt",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      },
-      {
-       "name": "Lucas Bergvall",
-       "reason": "illness, missed last game",
-       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
-      },
-      {
-       "name": "Tosin Adarabioyo",
-       "reason": "minor doubt, calf",
-       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
-      },
-      {
-       "name": "Dejan Kulusevski",
-       "reason": "building up fitness, not ready to start",
-       "source": "https://thefalse9.com/2026/12/spurs-news-today-3-december-2026.html"
+       "reason": "not in matchday squad (confirmed line-ups)",
+       "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
       }
-     ]
+     ],
+     "doubtful": []
     },
     "away": {
      "out": [
       {
        "name": "Oscar Bobb",
-       "reason": "groin injury",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
+       "reason": "groin surgery",
+       "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
       },
       {
        "name": "Emile Smith Rowe",
@@ -1502,9 +1446,12 @@
      ],
      "doubtful": []
     },
-    "referee": null
+    "referee": {
+     "name": "Paul Tierney",
+     "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
+    }
    },
-   "written_at": "2026-12-03T16:16:18Z"
+   "written_at": "2026-12-03T19:20:00Z"
   },
   "401875522": {
    "overall": "Telstar (16th, 10 points, one win in their last five) host Groningen (11th, 16 points, winless in seven league and cup games, last out 1-1 against Willem II) in a game between two leaky defences: Groningen conceded 18 in their last six and Telstar 15, which the numbers already count through momentum. Groningen are without goalkeeper Rijk Janse (cruciate), midfielder Travis Hernes (knee, until January) and now also defender Malcolm Jeng (Achilles), listed out by two outlets; all three go to the numbers, with Vaessen expected in goal. Telstar have no confirmed absentees: Seedorf, Oudsten and Owusu are doubts, though Owusu is in the expected line-up. The KNVB has appointed Marc Nagtegaal, whose low card record the numbers use; Groningen have won four of the last five meetings. News was thin (no club press conference found), so every stat stays with the numbers.",
