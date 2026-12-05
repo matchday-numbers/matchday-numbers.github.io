@@ -1,48 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401879221": {
-   "overall": "Coventry (16th) and Ipswich (15th) are level on 12 points from 12 games, so tonight is a lower-half six-pointer, and Ipswich won the last five meetings, all in the Championship. Coventry lost 3-0 at Leeds on Saturday but have won three of their last four home league games; they are without Amenda, Eccles, Woolfenden and Haji Wright (Lampard: 'a few more weeks'), and most reports also rule out Taiwo Awoniyi with his ankle injury, with Caleb Yirenkyi fit according to one report and doubtful according to three. What changed since this morning's view: the numbers no longer take Awoniyi off (no missing players are on file), so both absent forwards are now outside the numbers and I move goals and shots on target down a little more. Ipswich under Gary O'Neil are winless in six league games and have kept no clean sheet this season; they report no new fitness issues (one report has Jack Taylor out), and the predicted line-ups disagree on their keeper. Both sides had three days' rest after Saturday, and Andrew Kitchen, light on cards so far (already counted), referees.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -7,
-    "call": "Around 3.2 goals",
-    "text": "The numbers say 3.4 goals, and they no longer take anything off for Awoniyi, who most reports say is out with his ankle injury (one says for the rest of 2026). With Haji Wright also out, 19-year-old Sidiki Cherif is expected to lead the line again, so I take 7% off to about 3.2. I keep it at that because both defences leak: Ipswich have no clean sheet all season and Coventry conceded 13 in their last six (already in the numbers)."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers say 8.7 corners, already a bit lower for Ipswich winning few corners lately (18 in six). Coventry push on at home with Sakamoto and Gboho wide, and Lampard's switch between a back four and five changes little here. Nothing new points either way, so I stay at 8.7."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 cards",
-    "text": "The numbers say 3.0 cards, already lowered for referee Andrew Kitchen (3.2 per game against a 4.0 average) and for both sides' recent card counts. It is a tense game between two sides level on points, but neither has a ban or a discipline problem in the news, so I stay at 3.0."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Over 21.5 shots",
-    "text": "The numbers say 27.9 shots, with Coventry's busy recent attacking at home already added. With Awoniyi and Wright both out and neither counted, Coventry's front line is young and thin, so I trim slightly to about 27.3. Rudoni and the attacking midfielders still create, and Ipswich have allowed 99 shots in six games, so the cut stays small."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "Around 8.4 shots on target",
-    "text": "The numbers say 8.7 shots on target. Ipswich's attack has been quiet on target lately (19 in six, already counted), and Coventry lose their two senior strikers, which the numbers do not know about, so I take 4% off to about 8.4. Ipswich keep conceding chances, so I do not go further."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/coventry-city/team-news/coventry-city-vs-ipswich-town-injury-suspension-list-predicted-xis_610151.html",
-    "https://www.sportsmole.co.uk/football/coventry-city/preview/coventry-vs-ipswich-prediction-team-news-lineups_610158.html",
-    "https://www.rotowire.com/soccer/article/coventry-vs-ipswich-prediction-lineups-team-news-149453",
-    "https://www.livescore.com/en/news/football/premier-league/predictions/coventry-ipswich-predictions-premier-league/",
-    "https://www.soccernews.com/prediction-coventry-city-vs-ipswich-town/409066/",
-    "https://news.7msport.com/news/newsdata/20261130/276972.shtml"
-   ],
-   "written_at": "2026-12-01T16:21:11Z"
-  },
   "401879222": {
    "overall": "Chelsea (11th, 16 points) have lost three league games in a row, the latest 3-2 at Nottingham Forest, and Xabi Alonso is under pressure; bottom side Crystal Palace (7 points) have lost six in a row under Thomas Frank and have a day less rest. Chelsea miss Joao Pedro, Reece James, Lacroix and Hato (each confirmed by two outlets, now in the team news, so the numbers will count them), with Gittens back in training but not ready. Palace get Mateta and Pino back from bans but cannot use on-loan Disasi against his parent club; Sarr (groin) and Riad (knee) are reported out by one outlet and Tomiyasu is not back yet, so those three are listed as doubtful and not counted. Thomas Kirk, a little below average for cards, is listed as referee.",
    "goals": {
@@ -1885,47 +1843,46 @@
    "written_at": "2026-12-04T16:55:00Z"
   },
   "401879213": {
-   "overall": "Chelsea (9th, 19 points) and Liverpool (3rd, 25 points) both won late on Wednesday night, so both come into this Saturday lunchtime game with under three days' rest. At his Friday press conference Xabi Alonso confirmed Joao Pedro is still not ready, so Chelsea's main striker misses a seventh straight game, while Reece James, Lacroix and Hato are 'getting closer' but out, and Aaron Anselmino is injured again; Jamie Gittens is back in contention after his ankle injury. Liverpool are without Ekitike, Gravenberch, Bradley and Leoni, and Gakpo (calf) has not been confirmed fit, so he stays a doubt. All confirmed absences, Joao Pedro now included, go into the numbers with this update; Gakpo's doubt and the short turnaround do not. Simon Hooper referees and his higher-than-average card record is already counted.",
+   "overall": "Chelsea (9th, 19 points) host Liverpool (3rd, 25 points) at lunchtime, both under three days after late wins on Wednesday. The confirmed line-ups show Xabi Alonso making three changes: Palestra and Acheampong come into the defence and Danny Welbeck leads the line again, while Estevao, Gusto, Henderson and the fit-again Gittens start on the bench; Joao Pedro, Reece James, Lacroix, Hato and Anselmino are out and already counted. Liverpool start Alisson, Araujo, Jacquet, Van Dijk, Kerkez, Mac Allister, Szoboszlai, Wirtz, Barcola, Isak and Munoz, with Gakpo now ruled out alongside Ekitike, Gravenberch, Bradley and Leoni, and Frimpong missing from the squad; Gakpo and Frimpong go into the numbers with this update. Simon Hooper referees and his higher-than-average card record is already counted; Mac Allister and Barcola are one booking from a ban.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
-    "call": "Around 3.1 goals",
-    "text": "The numbers say 3.2 goals, already lifted by Liverpool's 15 goals in their last six and, from this update, trimmed for Joao Pedro, now confirmed out by Alonso, as well as Hato, Lacroix and Gravenberch. I lean slightly lower, to about 3.1, for what they cannot see: Gakpo is still a doubt and both sides played on Wednesday. Gittens being back gives Chelsea another wide option, which keeps the move small."
+    "call": "Around 2.9 goals, over 1.5",
+    "text": "The numbers say 3.0 goals, already lifted for Liverpool's 15 goals in their last six and trimmed for Joao Pedro (-15.5%), Hato, Lacroix and Gravenberch; Gakpo and Frimpong, now confirmed out, are added by this update. I trim 3% more to about 2.9 for what the numbers cannot see: Alonso benches Estevao and goes with Welbeck up front, and both sides played on Wednesday."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.5 corners",
-    "text": "The numbers say 10.5 corners, already raised for Liverpool winning 57 corners in their last six against an expected 37. Both teams attack through wide players (Estevao and Neto, now perhaps Gittens, for Chelsea; Barcola and Ngumoha for Liverpool) whoever plays up front, so nothing in the team news moves corners and I stay at 10.5."
+    "text": "The numbers say 10.5 corners, already raised for Liverpool's 57 corners in their last six against an expected 37. Liverpool still attack wide through Barcola and Kerkez with Gakpo and Frimpong out, and Chelsea have Neto and Rogers wide with Estevao on the bench, so nothing in the line-ups clearly moves the count and I stay at 10.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Under 7.5 cards",
-    "text": "The numbers say 5.1 cards, which already includes Simon Hooper's record (4.6 a game in 41 games, +12%) and Chelsea's 21 cards drawn from opponents in their last six. Neither side has a suspension issue and a big game between two tired teams points neither way on fouls, so I stay at 5.1."
+    "call": "Under 7.5 cards, around 5",
+    "text": "The numbers say 5.1 cards, which already include Simon Hooper's record (4.6 a game in 41 games, +12%) and Chelsea's 21 cards drawn from opponents in their last six. Mac Allister and Barcola are one yellow from a ban and may hold back a little, while a big game between two tired sides can turn scrappy, so these cancel and I stay at 5.1."
    },
    "shots": {
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 30 shots",
-    "text": "The numbers say 31.1 shots, pushed up mainly by Liverpool's 131 shots in their last six. I trim to about 30.2: Chelsea have no fit first-choice striker with Joao Pedro out (the numbers take him off goals, not shots), Gakpo is doubtful and tired legs after Wednesday point the same way. It stays a small move because Liverpool's recent shot volume already came without Ekitike."
+    "text": "The numbers say 31.1 shots, pushed up mainly by Liverpool's 131 shots in their last six. I trim to about 30.2: Chelsea start Welbeck rather than a first-choice striker and leave Estevao on the bench, Liverpool lose Gakpo and Frimpong, and both sides played on Wednesday. It stays small because Isak and Wirtz start and Liverpool's recent volume already came without Ekitike."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Over 6.5 shots on target",
-    "text": "The numbers say 10.1 shots on target, already raised for both sides' recent accuracy (Chelsea 34 on target in their last six, Liverpool 39). The missing strikers trim volume more than accuracy, and a Chelsea defence still without Lacroix, James and Hato cuts the other way, so I stay at 10.1."
+    "call": "Over 6.5 shots on target, around 10",
+    "text": "The numbers say 10.1 shots on target, already raised for both sides' recent accuracy (Chelsea 34 on target in their last six, Liverpool 39). The missing forwards trim volume more than accuracy, and a Chelsea back line with Palestra and Acheampong in for the injured James, Lacroix and Hato cuts the other way, so I stay at 10.1."
    },
    "sources": [
+    "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-liverpool-dec-5",
+    "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html",
+    "https://starting11.com/fixtures/chelsea-vs-liverpool",
     "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27",
-    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-injured-again-chelsea-player-to-return-vs-liverpool-another-out-for-a-while_610530.html",
-    "https://dave.sport/news/chelsea-vs-liverpool-injuries/",
-    "https://britbrief.co.uk/sports/football/liverpool-xi-vs-chelsea-gakpo-doubt-gravenberch-out.html",
-    "https://thefalse9.com/2026/12/fpl-gw14-injury-news.html",
     "https://www.liverpoolfc.com/news/chelsea-v-liverpool-referee-and-match-officials-confirmed"
    ],
    "team_news": {
-    "checked": "2026-12-04T16:55:00Z",
+    "checked": "2026-12-05T11:50:00Z",
     "home": {
      "out": [
       {
@@ -1936,17 +1893,17 @@
       {
        "name": "Reece James",
        "reason": "knee, getting closer but out",
-       "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-injured-again-chelsea-player-to-return-vs-liverpool-another-out-for-a-while_610530.html"
+       "source": "https://starting11.com/fixtures/chelsea-vs-liverpool"
       },
       {
        "name": "Maxence Lacroix",
        "reason": "hamstring, getting closer but out",
-       "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-injured-again-chelsea-player-to-return-vs-liverpool-another-out-for-a-while_610530.html"
+       "source": "https://starting11.com/fixtures/chelsea-vs-liverpool"
       },
       {
        "name": "Jorrel Hato",
        "reason": "lower back, getting closer but out",
-       "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-injured-again-chelsea-player-to-return-vs-liverpool-another-out-for-a-while_610530.html"
+       "source": "https://starting11.com/fixtures/chelsea-vs-liverpool"
       },
       {
        "name": "Aaron Anselmino",
@@ -1954,51 +1911,49 @@
        "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27"
       }
      ],
-     "doubtful": [
-      {
-       "name": "Jamie Gittens",
-       "reason": "back from ankle injury, in contention (Alonso)",
-       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27"
-      }
-     ]
+     "doubtful": []
     },
     "away": {
      "out": [
       {
        "name": "Hugo Ekitike",
        "reason": "Achilles, back around January",
-       "source": "https://dave.sport/news/chelsea-vs-liverpool-injuries/"
+       "source": "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html"
       },
       {
        "name": "Ryan Gravenberch",
        "reason": "heel",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-chelsea-gakpo-doubt-gravenberch-out.html"
+       "source": "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html"
       },
       {
        "name": "Conor Bradley",
        "reason": "knee, needs match minutes first",
-       "source": "https://dave.sport/news/chelsea-vs-liverpool-injuries/"
+       "source": "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html"
       },
       {
        "name": "Giovanni Leoni",
        "reason": "knee, final rehab phase",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-chelsea-gakpo-doubt-gravenberch-out.html"
-      }
-     ],
-     "doubtful": [
+       "source": "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html"
+      },
       {
        "name": "Cody Gakpo",
-       "reason": "calf, fitness not confirmed",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-chelsea-gakpo-doubt-gravenberch-out.html"
+       "reason": "calf injury",
+       "source": "https://sports.yahoo.com/soccer/articles/liverpool-confirmed-xi-vs-chelsea-111700519.html"
+      },
+      {
+       "name": "Jeremie Frimpong",
+       "reason": "muscle bruise, not in matchday squad",
+       "source": "https://starting11.com/fixtures/chelsea-vs-liverpool"
       }
-     ]
+     ],
+     "doubtful": []
     },
     "referee": {
      "name": "Simon Hooper",
      "source": "https://www.liverpoolfc.com/news/chelsea-v-liverpool-referee-and-match-officials-confirmed"
     }
    },
-   "written_at": "2026-12-04T16:55:00Z"
+   "written_at": "2026-12-05T11:50:00Z"
   },
   "401879216": {
    "overall": "Bournemouth (5th, 22 points) had a long winning run ended by a 0-0 against Brighton on Wednesday and get Justin Kluivert back from his ban; Marco Rose said Alex Scott only has a dead leg and Tavernier is getting over a sickness bug, while Araujo, Toth and Sanchez are still out, and five of his players are one booking from a ban. Hull (11th, 18 points) drew 1-1 with Forest on Wednesday and are badly stretched: top scorer Oli McBurnie is banned after his fifth booking, Gelhardt, Iroegbunam, Morita, Matazo and Targett are injured, and two outlets say Robinio Vaz is not involved while he trains alone. Elliot Stroud (calf) is a major doubt (one report has him out), Giles, Coyle, Norton-Cuffy, Mendy and Crooks are doubts too, and Sergej Jakirovic said 'a big question mark for me is who will play'; a 5-4-1 with Cho alone up front is expected. The confirmed absences, including McBurnie's ban, are in the numbers; the long list of doubts and Hull's defensive shape are not. John Brooks referees (VAR Peter Banks), and his record goes into the numbers with this update.",
