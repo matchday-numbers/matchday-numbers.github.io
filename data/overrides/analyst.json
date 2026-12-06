@@ -6931,7 +6931,7 @@
    "written_at": "2026-12-06T16:12:45Z"
   },
   "401874995": {
-   "overall": "Milan (4th, 30 points) have won four in a row and take 15 points from 18 at San Siro, with Rabiot on six league goals; Parma (19th, 8 points) have lost three straight and six of their last eight under Gilardino, though they beat Milan here in February. Milan miss Gabbia, Saelemaekers, Chukwueze and Loftus-Cheek; Modric, Pavlovic and Bartesaghi are back from injury but may not start, and the two previews disagree on Gila. Parma are without David Romero (shoulder) and Britschgi (thigh), who did not travel per Sports Mole, with Drobnic a doubt. The numbers count the confirmed absences after this update. Daniele Chiffi referees; his low card record (3.1 a game) already trims the cards.",
+   "overall": "Milan (4th, 30 points) have won four in a row and take 15 points from 18 at San Siro, with Rabiot on six league goals; Parma (19th, 8 points) have lost three straight and six of their last eight under Gilardino, though they beat Milan here in February. Milan miss Gabbia, Saelemaekers, Chukwueze and Loftus-Cheek; Modric, Pavlovic and Bartesaghi are back from injury but may not start, and the two previews disagree on Gila. Parma are without David Romero (shoulder) and Britschgi (thigh), who did not travel per Sports Mole, with Drobnic a doubt. The numbers count the confirmed absences after this update. Daniele Chiffi referees; his low card record (3.1 a game) already trims the cards. Confirmed line-ups (Pianeta Milan): Amorim starts Modric after his thigh strain, with Tomori in for the injured Gila and Bartesaghi back on the left; Pavlovic is only on the bench; Ramos leads the line with Rabiot and Pulisic behind. Parma's Gilardino starts Diego Carlos and Ordonez after their doubts, with Lontani and Elphege up front. None of this changes what the numbers assume, so the sizes stay as they were.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -6963,13 +6963,14 @@
     "text": "The numbers say 9.0 shots on target, already raised for Parma allowing 45 on target in six. Milan's attack around Ramos, Pulisic and Rabiot is intact and Modric may return to the squad, but that is close to what the numbers expect, so I stay at 9.0."
    },
    "sources": [
+    "https://www.pianetamilan.it/partite/formazioni-ufficiali/milan-parma-le-formazioni-ufficiali-amorim-ritrova-modric-tomori-per-gila/",
     "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html",
-    "https://www.fantamaster.it/probabili-formazioni-milan-parma-14-giornata-seriea-2026-2027/",
     "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g",
+    "https://www.fantamaster.it/probabili-formazioni-milan-parma-14-giornata-seriea-2026-2027/",
     "https://www.ilmilanista.it/news-milan/milan-parma-laia-sceglie-chiffi-13-vittorie-rossonere-su-17-con-lui/"
    ],
    "team_news": {
-    "checked": "2026-12-06T16:19:00Z",
+    "checked": "2026-12-06T19:32:03Z",
     "home": {
      "out": [
       {
@@ -6991,6 +6992,11 @@
        "name": "Ruben Loftus-Cheek",
        "reason": "thigh injury",
        "source": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html"
+      },
+      {
+       "name": "Mario Gila",
+       "reason": "knee problem, not in squad",
+       "source": "https://www.pianetamilan.it/partite/formazioni-ufficiali/milan-parma-le-formazioni-ufficiali-amorim-ritrova-modric-tomori-per-gila/"
       }
      ],
      "doubtful": [
@@ -7052,10 +7058,10 @@
      "source": "https://www.ilmilanista.it/news-milan/milan-parma-laia-sceglie-chiffi-13-vittorie-rossonere-su-17-con-lui/"
     }
    },
-   "written_at": "2026-12-06T16:19:00Z"
+   "written_at": "2026-12-06T19:32:03Z"
   },
   "401876383": {
-   "overall": "Two in-form sides a point apart: Marseille (5th, 21 points) won 2-0 at Auxerre and Nice (7th, 20 points) beat Troyes 4-1 with a Wahi hat-trick; both have won four of their last five. Bruno Genesio is without Cornelius (hip) and Emerson Palmieri (knee), with Kondogbia a doubt; Nice miss Abergel and Mendy (cruciate ligaments) and Bombito (leg fracture), with Abdul Samed (knock) and Abdelmonem (hamstring) doubts per Sports Mole. The numbers count the confirmed absences after this update. French media treat OM-Nice as a derby, which the numbers do not flag. Ruddy Buquet referees and his low card record (3.3 a game) already trims the cards; fresh news was thin this run (one new page).",
+   "overall": "Two in-form sides a point apart: Marseille (5th, 21 points) won 2-0 at Auxerre and Nice (7th, 20 points) beat Troyes 4-1 with a Wahi hat-trick; both have won four of their last five. Bruno Genesio is without Cornelius (hip) and Emerson Palmieri (knee), with Kondogbia a doubt; Nice miss Abergel and Mendy (cruciate ligaments) and Bombito (leg fracture), with Abdul Samed (knock) and Abdelmonem (hamstring) doubts per Sports Mole. The numbers count the confirmed absences after this update. French media treat OM-Nice as a derby, which the numbers do not flag. Ruddy Buquet referees and his low card record (3.3 a game) already trims the cards; fresh news was thin this run (one new page). Confirmed line-ups (Foot Mercato, Foot01): Genesio's Marseille in a 4-2-3-1 with Gouiri up front and Paixao, Abdelli and Harit behind him; Nice in a 3-4-2-1 with Wahi, Amoura and Hein in attack. Both are full-strength attacking line-ups, as the numbers expected, so the sizes stay as they were.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7087,12 +7093,13 @@
     "text": "The numbers say 10.3 shots on target, already raised 7% for Nice's 33 on target in their last six. Wahi's finishing streak and Gouiri leading Marseille's line are in those figures, and nothing new points either way, so I stay at 10.3."
    },
    "sources": [
+    "https://www.footmercato.net/a517173218463318326-om-nice-les-compositions-officielles",
     "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html",
     "https://www.lephoceen.fr/infos-om/saison/om-un-retour-se-dessine-pour-genesio-avant-la-reception-de-nice-239951",
     "https://footballclubdemarseille.fr/om-actualites/om-nice-ruddy-buquet-arbitre-porte-bonheur-om.html"
    ],
    "team_news": {
-    "checked": "2026-12-06T16:19:00Z",
+    "checked": "2026-12-06T19:32:03Z",
     "home": {
      "out": [
       {
@@ -7150,10 +7157,10 @@
      "source": "https://footballclubdemarseille.fr/om-actualites/om-nice-ruddy-buquet-arbitre-porte-bonheur-om.html"
     }
    },
-   "written_at": "2026-12-06T16:19:00Z"
+   "written_at": "2026-12-06T19:32:03Z"
   },
   "401882784": {
-   "overall": "A top-four meeting: Atlético (3rd, 34 points) lost at Barcelona in midweek and host Betis (4th, 27 points) before a Champions League trip to PSV, while Betis play Como in the Champions League on Wednesday; the one preview we could read (Comuniate, 4 Dec) expects some rotation from both Simeone and Pellegrini. Atlético are without Lookman (knee, back in January per Simeone) and Sørloth (calf), with Cuti Romero a doubt and Pubill back from suspension; the numbers count Lookman and Sørloth after this update. For Betis, an earlier report had Lo Celso out until after Christmas and Ceballos short of fitness, but no second outlet confirmed it this time, so both are shown as doubts and not counted. News was thin this run (one fresh page) and no referee appointment was found, so the numbers use the average.",
+   "overall": "A top-four meeting: Atlético (3rd, 34 points) lost at Barcelona in midweek and host Betis (4th, 27 points) before a Champions League trip to PSV, while Betis play Como in the Champions League on Wednesday; the one preview we could read (Comuniate, 4 Dec) expects some rotation from both Simeone and Pellegrini. Atlético are without Lookman (knee, back in January per Simeone) and Sørloth (calf), with Cuti Romero a doubt and Pubill back from suspension; the numbers count Lookman and Sørloth after this update. For Betis, an earlier report had Lo Celso out until after Christmas and Ceballos short of fitness, but no second outlet confirmed it this time, so both are shown as doubts and not counted. News was thin this run (one fresh page) and no referee appointment was found, so the numbers use the average. Confirmed line-ups (Comuniate): Simeone starts Jonathan David up front, with Baena and Kang-In Lee wide; Betis start Cucho Hernandez and Abde with Isco and Fornals behind. Nothing here changes the numbers' picture, so the sizes stay as they were.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7185,13 +7192,14 @@
     "text": "The numbers say 9.9 shots on target. Atlético have fewer finishers without Lookman and Sørloth, which the numbers count after this update, and Julián Álvarez carries the attack; nothing else points either way, so I stay at 9.9."
    },
    "sources": [
-    "https://www.comuniate.com/noticias/39469/atletico-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga",
+    "https://www.comuniate.com/noticias/39558/alineaciones-confirmadas-del-atletico-betis-de-la-jornada-15",
     "https://www.comuniate.com/noticias/39431/simeone-fija-el-regreso-de-lookman-para-enero-y-habla-de-cuti-romero-le-normand-julian-alvarez-y-sorloth",
+    "https://www.comuniate.com/noticias/39469/atletico-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga",
     "https://www.futbolfantasy.com/laliga/noticias/156180-posibles-alineaciones-y-previa-fantasy-del-atletico-betis",
     "https://mundobetis.com/2026/12/01/un-betis-renovadisimo-y-sin-margen-de-error-en-almendralejo/"
    ],
    "team_news": {
-    "checked": "2026-12-06T16:19:00Z",
+    "checked": "2026-12-06T19:32:03Z",
     "home": {
      "out": [
       {
@@ -7230,7 +7238,7 @@
     },
     "referee": null
    },
-   "written_at": "2026-12-06T16:19:00Z"
+   "written_at": "2026-12-06T19:32:03Z"
   },
   "401883097": {
    "overall": "Girona (5th, 27 points) are in the play-off places but lost 3-2 at Eldense, where Pishchur was sent off; his ban is already in the numbers. Valladolid (11th, 22 points) beat Real Sociedad B 3-1 and have scored 11 in their last six, five points off the play-offs. News is thin: we found no fresh team-news or preview page for this match; one earlier preview listed Bonar, Furtado, Bryan Gil, Jastin Garcia and Sarasa as doubts for Girona and Guille Bueno and Trilli for Valladolid, unconfirmed, so they are shown as doubts only. LaLiga's match page names Gorka Etayo Herrera as referee, whose record the numbers use after this update. Neither side had a midweek game.",
