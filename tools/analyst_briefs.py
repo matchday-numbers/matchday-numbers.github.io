@@ -123,6 +123,10 @@ def main():
                 prio = 2
             elif "team_news" not in v:  # written before team news moved into the view (FotMob closed, 2 Dec 2026)
                 prio = 2
+            elif hours <= 48 and age >= 1 and not (v.get("team_news") or {}).get("referee"):
+                # no referee 48 h out is almost always a miss (owner, 6 Dec 2026: Atlético-Betis kicked off without
+                # Cordero Vega, named on 5 Dec): redo it at every run until a referee is found
+                prio = 1 if hours <= 24 else 2
             else:
                 continue
             p = jload(os.path.join(ROOT, "data", "predictions", season, lg["key"], f"{u['id']}.json"), None)

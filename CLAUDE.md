@@ -89,7 +89,7 @@ ONLY for posted matches kicking off within 4 days / 96 h (owner, 18 Nov 2026; wa
 `analyst_merge.py` prunes views of matches further out or kicked off 3+ days ago or with no estimate on file).
 Per stat: {lean higher/lower/same, adjust_pct (−25..25, sign must match lean), call, text} + overall, sources, written_at.
 No double counting (17 Nov 2026): briefs carry `already_counted` (every adjustment the numbers made: missing players,
-referee, momentum, h2h, derby, stakes); the view sizes only what is NOT on it (rules in `tools/analyst_rules.md`). Matches kicking off within 3 h are refreshed first by the main session and pushed before any subagent work; never skip one because kick-off is near (owner, 6 Dec 2026).
+referee, momentum, h2h, derby, stakes); the view sizes only what is NOT on it (rules in `tools/analyst_rules.md`). Matches kicking off within 3 h are refreshed first by the main session and pushed before any subagent work; never skip one because kick-off is near (owner, 6 Dec 2026). A view within 48 h with no referee is due again at every run until one is found (`analyst_briefs.py`).
 Without a view a stat's verdict line is labelled "The numbers:", with one "Our take:".
 It moves the numbers ("our take", above). Written when a match enters the window, then refreshed on a tiered rule (owner,
 20 Nov 2026; briefs `--tiers 6:3,24:6,48:12,96:24`, 45 min slack): every 24 h at 48–96 h before kick-off, every 12 h at 24–48 h,
