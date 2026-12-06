@@ -14,7 +14,7 @@ track record; our take is scored separately against them.
 
 A view is written when a match enters the 4-day window and then refreshed more often as kick-off nears (owner,
 20 Nov 2026): every 24 h while the match is 48-96 h away, every 12 h at 24-48 h, and every 6 h in the last 24 h and every 3 h in the last 6 h
-(match day: the latest team news, expected lineups and the referee). Runs (2 Dec 2026): every day 10:07, 17:07 and
+(match day: the latest team news, who seems to play and the referee). Runs (2 Dec 2026): every day 10:07, 17:07 and
 20:07 (Madrid). A run takes at most 35 matches, nearest kick-offs first (`analyst_briefs.py` MAX_PER_RUN): the
 run's web searches are capped at 200 for all agents together, and 64 matches at once left the last ones with thin research. When a brief carries
 `current_view`, start from it but re-research: keep what still holds, change the lean, size or call where
@@ -76,11 +76,11 @@ depend on (`tools/view_inputs.py`):
 | home team news | 96 h before kick-off | goals, shots, shots on target, corners, cards | `team_news.home` |
 | away team news | 96 h | goals, shots, shots on target, corners, cards | `team_news.away` |
 | referee | 48 h | cards (his record) | `team_news.referee` |
-| line-ups | 6 h (confirmed ones about 1 h before kick-off) | every stat | `inputs.lineups` |
+| probable line-ups (soft) | 48 h | every stat | `inputs.lineups` |
 
 Every view also carries `inputs`, one entry per input, saying what was done:
 `"inputs": {"home": {"searched": "..."}, "away": {...}, "referee": {"searched": "..."}, "lineups": {"status":
-"confirmed" | "expected" | "not found", "source": "https://...", "searched": "..."}}`.
+"probable" | "confirmed" | "not found", "source": "https://...", "searched": "..."}}`.
 - An input that is found needs only its normal place (team news, referee with source; line-ups with status and source).
 - An input that is NOT found at the distance where it is needed must say in `inputs.<input>.searched` what was
   searched (queries and pages, at least the competition's own appointment/news page) and why nothing was found
@@ -94,8 +94,13 @@ Every view also carries `inputs`, one entry per input, saying what was done:
   "match officials" (BBC, Sky); Bundesliga: DFB "Schiedsrichteransetzungen" (Kicker); Eredivisie: KNVB "scheidsrechters"
   (VI); Primeira Liga: Conselho de Arbitragem FPF "nomeações" (Record, A Bola, O Jogo); UEFA: uefa.com match page /
   "referee appointments" (2 days before; national outlets of both clubs).
-- Line-ups: "formazioni ufficiali", "compos officielles", "alineaciones confirmadas", "onzes iniciais",
-  "Aufstellungen", "opstellingen", "confirmed line-ups" + teams + date. ESPN pages are blocked to web fetch.
+- Line-ups are SOFT (owner, 6 Dec 2026: "don't care too much about line-ups because they are discovered only one hour
+  before each game, but maybe you can investigate on who seems to play"). From 48 h, research who seems to play:
+  probable XIs from previews and press conferences ("probabili formazioni", "compos probables", "posibles
+  alineaciones", "onzes prováveis", "voraussichtliche Aufstellung", "verwachte opstelling", "predicted line-ups" + teams),
+  rotation hints, returning players. Write it as `inputs.lineups` {"status": "probable", "source", "searched"} (or
+  "confirmed" if the official XIs are already out when you write) and use it in the texts. Never a gap: a missing
+  line-up is not rejected, re-run or alerted. Do not chase confirmed XIs. ESPN pages are blocked to web fetch.
 
 ## Matches about to kick off come first (owner, 6 Dec 2026)
 
@@ -103,7 +108,7 @@ Never skip a match because kick-off is near: every briefed match that has not ki
 starts in a few minutes (owner: "fresh the games that are even played before the 70 minute mark"). On 6 Dec a run did
 the 4-day batches first and five match-day games kicked off before their turn. So, before starting any subagent:
 1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no subagents): find every input
-   in the brief's `input_gaps` (line-ups, referee, team news; table above), start from `current_view`, update team
+   in the brief's `input_gaps` (referee, team news; table above) and the probable line-ups, start from `current_view`, update team
    news, `inputs`, texts, `overall` and sizes only where the news differs from what the numbers assume.
 2. Merge, commit and push them straight away, then start the subagents for the rest.
 A match that has already kicked off is left as it is (estimates freeze at kick-off).
@@ -199,7 +204,7 @@ appointment with its URL, so the writer can fill `team_news`.
       "home": {"searched": "club site + Sky Sports preview, 3 Dec"},
       "away": {"searched": "BBC preview + club press conference, 3 Dec"},
       "referee": {"searched": "premierleague.com match officials, round 14"},
-      "lineups": {"status": "expected", "source": "https://...", "searched": "Sky Sports predicted line-ups"}
+      "lineups": {"status": "probable", "source": "https://...", "searched": "Sky Sports predicted line-ups"}
     },
     "written_at": "2026-11-09T18:30:00Z"
   }

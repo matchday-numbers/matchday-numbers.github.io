@@ -109,6 +109,8 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   for every statistic, not only for referees. This is a serious mistake that you make sure won't happen in a future."
   Also: asked to see the plan first ("Don't apply it yet. im serious") — for fixes after a mistake, propose before
   applying.
+- Line-ups (6 Dec 2026): "don't care too much about line-ups because their are discovered only one hour before each
+  game but maybe you can investigate on who seems to play" = probable XIs researched, never a gap or alert.
 
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?

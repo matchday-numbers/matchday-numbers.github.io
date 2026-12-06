@@ -12,7 +12,8 @@ def test_gaps_by_distance():
     v = {"team_news": {"home": None, "away": {"out": []}, "referee": None}}
     assert view_inputs.gaps(v, 90) == ["home"]
     assert view_inputs.gaps(v, 40) == ["home", "referee"]
-    assert view_inputs.gaps(v, 2) == ["home", "referee", "lineups"]
+    assert view_inputs.gaps(v, 2) == ["home", "referee"]  # line-ups are soft
+    assert view_inputs.soft_missing(v, 2) == ["lineups"]
     assert view_inputs.gaps(FULL, 1) == []
 
 

@@ -6,7 +6,11 @@ him and nothing checked. The owner asked that this can't happen again, for every
   input      needed from   counts for (stats)                              ok when
   home/away  96 h          goals, shots, shots on target, corners, cards   team_news.<side> is an object (null = unknown)
   referee    48 h          cards                                           team_news.referee has a name
-  lineups    6 h           goals, shots, shots on target, corners, cards   inputs.lineups.status confirmed/expected + source
+  lineups    48 h, SOFT    goals, shots, shots on target, corners, cards   inputs.lineups: who seems to play (probable XI)
+
+Line-ups are soft (owner, 6 Dec 2026: "don't care too much about line-ups because they are discovered only one hour
+before each game, but maybe you can investigate on who seems to play"): research the probable XIs from 48 h, but a
+missing one is never a gap (no rejection, no re-run, no alert); `soft_missing` only lists it.
 
 A gap is allowed only with `inputs.<input>.searched` saying what was searched (checked by analyst_merge.py), and it
 stays a gap: analyst_briefs.py makes the view due again at every run, the coverage line counts it, and
@@ -26,9 +30,10 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATS = ["goals", "corners", "cards", "shots", "shots_on_target"]
-NEEDED_FROM = {"home": 96, "away": 96, "referee": 48, "lineups": 6}  # hours before kick-off
+NEEDED_FROM = {"home": 96, "away": 96, "referee": 48}  # hard inputs: hours before kick-off
+SOFT_FROM = {"lineups": 48}  # researched, never a gap (owner, 6 Dec 2026)
 COUNTS_FOR = {"home": STATS, "away": STATS, "referee": ["cards"], "lineups": STATS}
-LINEUP_OK = ("confirmed", "expected")
+LINEUP_OK = ("confirmed", "expected", "probable")
 
 
 def ts(s):
@@ -49,6 +54,11 @@ def present(view, name):
 def gaps(view, hours):
     """Inputs this view should have at `hours` before kick-off but does not."""
     return [n for n, h in NEEDED_FROM.items() if hours <= h and not present(view, n)]
+
+
+def soft_missing(view, hours):
+    """Soft inputs (probable line-ups) not in the view yet: shown, never enforced."""
+    return [n for n, h in SOFT_FROM.items() if hours <= h and not present(view, n)]
 
 
 def unexplained(view, hours):
