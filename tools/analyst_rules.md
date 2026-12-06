@@ -72,7 +72,10 @@ the 4-day batches first and five match-day games kicked off before their turn. S
 1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no Sonnet/Opus split): search
    the confirmed line-ups ("formazioni ufficiali", "compos officielles", "alineaciones confirmadas", "onzes
    iniciais" + teams + date; ESPN pages are blocked to web fetch), start from `current_view`, update team news,
-   texts, `overall` and sizes only where the line-ups or news differ from what the numbers assume.
+   texts, `overall` and sizes only where the line-ups or news differ from what the numbers assume. If the brief has
+   no referee, search the appointment too ("árbitro"/"arbitro"/"arbitre"/"referee" + teams + round): leagues publish
+   it 1-3 days before, so a match-day view without one is almost always a miss (6 Dec: Atlético-Betis had
+   Cordero Vega named on 5 Dec, but no view carried him).
 2. Merge, commit and push them straight away, then start the subagents for the rest.
 A match that has already kicked off is left as it is (estimates freeze at kick-off).
 

@@ -1,113 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401878749": {
-   "overall": "Tottenham (11th, 18 points from 12 games) have won their last two league games 2-0 and host Arsenal on Sunday, and the confirmed line-up shows rotation: James Maddison, who scored both goals at Sunderland, is not in the squad, while Solanke, Kudus, Bergvall and Kulusevski start on the bench, with Marmoush leading the line. Savio, Mudryk, Tel, Xavi Simons and Wilson Odobert are out and counted by the numbers; Maddison will be counted after this update. Van de Ven starts and captains despite being one booking from a ban for the derby. Fulham (17th, 11 points) are winless in four, have scored once in each of their last eight league games and start Muniz up front, without Oscar Bobb, Smith Rowe, Andersen and Lecomte (all counted). The match-day line-up page names Paul Tierney as referee with Andrew Kitchen on VAR, which matches the previews; his slightly low card record is already in the numbers.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -5,
-    "call": "Around 2.2 goals",
-    "text": "The numbers say 2.3 goals, already taking off Tel and Bobb; Maddison's absence will also be taken off once he is counted. What they cannot see is the rest of the rotation: Solanke and Kudus are on the bench, so Spurs start without their usual striker and right winger, and Fulham have scored only once in each of their last eight. I trim 5% to about 2.2."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Over 7.5 corners",
-    "text": "The numbers say 11.2 corners, already raised for Spurs' 46 corners in their last six. Spurs should still have most of the ball against a Fulham side that defends first, and wing-backs Porro and Udogie starting gives them width even with Kudus benched; nothing points clearly either way, so I stay at 11.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Over 1.5 cards",
-    "text": "The numbers say 3.9 cards, raised for Fulham's 18 cards in their last six and trimmed slightly for Paul Tierney (3.7 a game), now named on the match-day line-up page. Van de Ven starts one booking from a derby ban and is likely to be careful, while a struggling Fulham may foul to slow Spurs down; these roughly cancel, so I stay at 3.9."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "Around 23.5 shots",
-    "text": "The numbers say 24.5 shots, with Fulham's low recent output already cut by about 12%. Spurs start without Maddison, Solanke and Kudus, three of their main shooters, with an eye on Sunday's derby, while Fulham are likely to sit deep; I trim 4% to about 23.5."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "Around 7.6 shots on target",
-    "text": "The numbers say 7.9 shots on target, already lowered for Fulham's quiet attack and Spurs' tight defence (14 on target allowed in six). A rotated Spurs front line without Maddison, Solanke and Kudus from the start and a blunt Fulham attack without Bobb point to fewer clear chances: 4% lower, about 7.6."
-   },
-   "sources": [
-    "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html",
-    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/van-de-ven-dropped-amid-ban-risk-how-spurs-could-line-up-against-fulham_610270.html",
-    "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html",
-    "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-   ],
-   "team_news": {
-    "checked": "2026-12-03T19:20:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Savio",
-       "reason": "muscle injury, out for weeks (De Zerbi)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
-      },
-      {
-       "name": "Mykhailo Mudryk",
-       "reason": "ankle injury",
-       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
-      },
-      {
-       "name": "Mathys Tel",
-       "reason": "ankle injury, two or three weeks (De Zerbi)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html"
-      },
-      {
-       "name": "Xavi Simons",
-       "reason": "knee injury",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      },
-      {
-       "name": "Wilson Odobert",
-       "reason": "knee injury",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      },
-      {
-       "name": "James Maddison",
-       "reason": "not in matchday squad (confirmed line-ups)",
-       "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
-      }
-     ],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Oscar Bobb",
-       "reason": "groin surgery",
-       "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
-      },
-      {
-       "name": "Emile Smith Rowe",
-       "reason": "hip injury",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      },
-      {
-       "name": "Joachim Andersen",
-       "reason": "injured",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      },
-      {
-       "name": "Benjamin Lecomte",
-       "reason": "injured, out for the season",
-       "source": "https://www.thestatszone.com/tottenham-vs-fulham-preview-team-news-prediction-243471"
-      }
-     ],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Paul Tierney",
-     "source": "https://thefalse9.com/2026/12/tottenham-vs-fulham-confirmed-lineups-3-december.html"
-    }
-   },
-   "written_at": "2026-12-03T19:20:00Z"
-  },
   "401875522": {
    "overall": "Telstar (16th, 10 points, LWDLL) host Groningen (11th, 16 points), who have not won in seven league and cup games; coach Dick Lukkien says too many individual mistakes have cost them points. Groningen confirmed on Thursday that defender Mark Csinger (physical complaints) misses the trip along with the long-term injured Malcolm Jeng, Rijk Janse and Travis Hernes, and that the rest of the squad is available; all four are now in the numbers, which is why their goals against went up. For Telstar no new news turned up today: Jelani Seedorf, Rojendro Oudsten and top scorer Tyrone Owusu remain fitness doubts from earlier reports, not counted. The KNVB appointed Marc Nagtegaal, whose low card record (2.7 a game) is in the numbers. With no line-ups or new Telstar news found, every stat stays with the numbers.",
    "goals": {
@@ -7160,7 +7053,7 @@
    "written_at": "2026-12-06T19:32:03Z"
   },
   "401882784": {
-   "overall": "A top-four meeting: Atlético (3rd, 34 points) lost at Barcelona in midweek and host Betis (4th, 27 points) before a Champions League trip to PSV, while Betis play Como in the Champions League on Wednesday; the one preview we could read (Comuniate, 4 Dec) expects some rotation from both Simeone and Pellegrini. Atlético are without Lookman (knee, back in January per Simeone) and Sørloth (calf), with Cuti Romero a doubt and Pubill back from suspension; the numbers count Lookman and Sørloth after this update. For Betis, an earlier report had Lo Celso out until after Christmas and Ceballos short of fitness, but no second outlet confirmed it this time, so both are shown as doubts and not counted. News was thin this run (one fresh page) and no referee appointment was found, so the numbers use the average. Confirmed line-ups (Comuniate): Simeone starts Jonathan David up front, with Baena and Kang-In Lee wide; Betis start Cucho Hernandez and Abde with Isco and Fornals behind. Nothing here changes the numbers' picture, so the sizes stay as they were.",
+   "overall": "A top-four meeting: Atlético (3rd, 34 points) lost at Barcelona in midweek and host Betis (4th, 27 points) before a Champions League trip to PSV, while Betis play Como in the Champions League on Wednesday; the one preview we could read (Comuniate, 4 Dec) expects some rotation from both Simeone and Pellegrini. Atlético are without Lookman (knee, back in January per Simeone) and Sørloth (calf), with Cuti Romero a doubt and Pubill back from suspension; the numbers count Lookman and Sørloth after this update. For Betis, an earlier report had Lo Celso out until after Christmas and Ceballos short of fitness, but no second outlet confirmed it this time, so both are shown as doubts and not counted. News was thin this run (one fresh page) and the referee appointment (Adrián Cordero Vega, reported by DAZN and Esto es Atleti on 5 Dec) was only added at kick-off, so the frozen numbers use the average referee. Confirmed line-ups (Comuniate): Simeone starts Jonathan David up front, with Baena and Kang-In Lee wide; Betis start Cucho Hernandez and Abde with Isco and Fornals behind. Nothing here changes the numbers' picture, so the sizes stay as they were.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7196,7 +7089,9 @@
     "https://www.comuniate.com/noticias/39431/simeone-fija-el-regreso-de-lookman-para-enero-y-habla-de-cuti-romero-le-normand-julian-alvarez-y-sorloth",
     "https://www.comuniate.com/noticias/39469/atletico-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga",
     "https://www.futbolfantasy.com/laliga/noticias/156180-posibles-alineaciones-y-previa-fantasy-del-atletico-betis",
-    "https://mundobetis.com/2026/12/01/un-betis-renovadisimo-y-sin-margen-de-error-en-almendralejo/"
+    "https://mundobetis.com/2026/12/01/un-betis-renovadisimo-y-sin-margen-de-error-en-almendralejo/",
+    "https://www.dazn.com/es-ES/news/futbol/quien-es-adrian-cordero-vega-arbitro-atletico-madrid-vs-real-betis-jornada-15-laliga/1m3fynv3i8wem1oaheiahbtsa0",
+    "https://www.estoesatleti.es/noticias/arbitro-buen-recuerdo-atletico-madrid-betis/20261205180000043845.html"
    ],
    "team_news": {
     "checked": "2026-12-06T19:32:03Z",
@@ -7236,7 +7131,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Adrián Cordero Vega",
+     "source": "https://www.dazn.com/es-ES/news/futbol/quien-es-adrian-cordero-vega-arbitro-atletico-madrid-vs-real-betis-jornada-15-laliga/1m3fynv3i8wem1oaheiahbtsa0"
+    }
    },
    "written_at": "2026-12-06T19:32:03Z"
   },
