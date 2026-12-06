@@ -27,6 +27,8 @@ sys.path.insert(0, ROOT)
 from model.judgement import JUDGE_HOURS, MAX_PCT  # noqa: E402
 from model.core import TAKE_P  # noqa: E402
 from model.usual import pick_take, rate  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import view_inputs  # noqa: E402
 STATS = ["goals", "corners", "cards", "shots", "shots_on_target"]
 LABEL = {"goals": "goals", "corners": "corners", "cards": "cards", "shots": "shots", "shots_on_target": "shots on target"}
 
@@ -123,9 +125,9 @@ def main():
                 prio = 2
             elif "team_news" not in v:  # written before team news moved into the view (FotMob closed, 2 Dec 2026)
                 prio = 2
-            elif hours <= 48 and age >= 1 and not (v.get("team_news") or {}).get("referee"):
-                # no referee 48 h out is almost always a miss (owner, 6 Dec 2026: Atlético-Betis kicked off without
-                # Cordero Vega, named on 5 Dec): redo it at every run until a referee is found
+            elif age >= 1 and view_inputs.gaps(v, hours):
+                # an input a stat needs is missing (team news, referee, line-ups; tools/view_inputs.py): redo the view at
+                # every run until it is found (owner, 6 Dec 2026: Atlético-Betis kicked off without its referee)
                 prio = 1 if hours <= 24 else 2
             else:
                 continue
@@ -163,6 +165,9 @@ def main():
                 "current_view_written_at": (v or {}).get("written_at"),
                 "current_view": {k: (v or {}).get(k) for k in ("overall", "goals", "corners", "cards", "shots", "shots_on_target")} if v else None,
                 "current_view_needs_sizes": bool(v) and not sized,
+                # inputs every stat needs at this distance from kick-off that the current view lacks: find them first
+                "input_gaps": (view_inputs.gaps(v, hours) if v else [n for n, h_ in view_inputs.NEEDED_FROM.items() if hours <= h_]),
+                "current_inputs": (v or {}).get("inputs"),
             }))
     need.sort(key=lambda x: (x[0], x[1]))
     # a run's web searches are capped (200 per run, shared by every agent): more than about 35 matches leaves the

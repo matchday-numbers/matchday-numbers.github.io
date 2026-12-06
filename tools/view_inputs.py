@@ -1,0 +1,141 @@
+"""What every stat of a subjective view needs before kick-off, and which of it a view is missing (owner, 6 Dec 2026).
+
+On 6 Dec 2026 Atlético-Betis kicked off without its referee (Cordero Vega, named on 5 Dec) because the research missed
+him and nothing checked. The owner asked that this can't happen again, for every stat, not only the referee:
+
+  input      needed from   counts for (stats)                              ok when
+  home/away  96 h          goals, shots, shots on target, corners, cards   team_news.<side> is an object (null = unknown)
+  referee    48 h          cards                                           team_news.referee has a name
+  lineups    6 h           goals, shots, shots on target, corners, cards   inputs.lineups.status confirmed/expected + source
+
+A gap is allowed only with `inputs.<input>.searched` saying what was searched (checked by analyst_merge.py), and it
+stays a gap: analyst_briefs.py makes the view due again at every run, the coverage line counts it, and
+`python tools/view_inputs.py --alert 3` lists matches about to kick off with gaps (the run then notifies the owner).
+`python tools/view_inputs.py --history 7` counts the matches that kicked off with gaps (weekly review).
+
+  python tools/view_inputs.py [--within H]     gaps of posted matches kicking off within H hours (default 96)
+  python tools/view_inputs.py --alert H        same, exit 1 when any (for the end-of-run alert)
+  python tools/view_inputs.py --history DAYS   matches that kicked off in the last DAYS without referee / team news
+"""
+import argparse
+import glob
+import json
+import os
+import sys
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STATS = ["goals", "corners", "cards", "shots", "shots_on_target"]
+NEEDED_FROM = {"home": 96, "away": 96, "referee": 48, "lineups": 6}  # hours before kick-off
+COUNTS_FOR = {"home": STATS, "away": STATS, "referee": ["cards"], "lineups": STATS}
+LINEUP_OK = ("confirmed", "expected")
+
+
+def ts(s):
+    return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+
+
+def present(view, name):
+    """True when the view carries this input."""
+    tn = (view or {}).get("team_news") or {}
+    if name in ("home", "away"):
+        return isinstance(tn.get(name), dict)
+    if name == "referee":
+        return isinstance(tn.get("referee"), dict) and bool((tn["referee"].get("name") or "").strip())
+    lu = ((view or {}).get("inputs") or {}).get("lineups") or {}
+    return lu.get("status") in LINEUP_OK and str(lu.get("source") or "").startswith("http")
+
+
+def gaps(view, hours):
+    """Inputs this view should have at `hours` before kick-off but does not."""
+    return [n for n, h in NEEDED_FROM.items() if hours <= h and not present(view, n)]
+
+
+def unexplained(view, hours):
+    """Gaps without `inputs.<name>.searched` (what was searched and why nothing was found): a view with these is
+    rejected by analyst_merge.py --check."""
+    inp = (view or {}).get("inputs") or {}
+    return [n for n in gaps(view, hours)
+            if not (isinstance(inp.get(n), dict) and len(str(inp[n].get("searched") or "").strip()) >= 20)]
+
+
+def stats_hit(names):
+    return sorted({s for n in names for s in COUNTS_FOR[n]}, key=STATS.index)
+
+
+def posted():
+    meta = json.load(open(os.path.join(ROOT, "site", "data", "meta.json")))
+    out = {}
+    for lg in meta["leagues"]:
+        try:
+            L = json.load(open(os.path.join(ROOT, "site", "data", f"league-{lg['key']}.json")))
+        except (OSError, ValueError):
+            continue
+        for u in L.get("upcoming", []):
+            if u.get("prediction"):
+                out[u["id"]] = (u["kickoff"], f"{u['home']['name']} v {u['away']['name']}", lg["name"])
+    return out
+
+
+def report(within, now=None):
+    now = now or datetime.now(timezone.utc)
+    views = json.load(open(os.path.join(ROOT, "data", "overrides", "analyst.json"))).get("matches", {})
+    rows = []
+    for mid, (ko, name, comp) in posted().items():
+        h = (ts(ko) - now).total_seconds() / 3600
+        if 0 < h <= within:
+            g = gaps(views.get(mid), h) if mid in views else ["view"]
+            if g:
+                rows.append((h, mid, name, comp, g))
+    return sorted(rows)
+
+
+def history(days):
+    now = datetime.now(timezone.utc)
+    n = no_ref = no_news = 0
+    rows = []
+    for f in glob.glob(os.path.join(ROOT, "data", "predictions", "*", "*", "*.json")):
+        try:
+            p = json.load(open(f))
+            ko = ts(p["kickoff"])
+        except (OSError, ValueError, KeyError):
+            continue
+        if not (now - timedelta(days=days) <= ko <= now):
+            continue
+        n += 1
+        miss = []
+        if not p.get("referee"):
+            no_ref += 1
+            miss.append("referee")
+        if not p.get("team_news"):
+            no_news += 1
+            miss.append("team news")
+        if miss:
+            rows.append(f"{p['kickoff'][:16]} {p.get('league')} {p['id']}: no {', no '.join(miss)}")
+    return n, no_ref, no_news, sorted(rows)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--within", type=float, default=96)
+    ap.add_argument("--alert", type=float)
+    ap.add_argument("--history", type=int)
+    a = ap.parse_args()
+    if a.history:
+        n, r, t, rows = history(a.history)
+        print(f"last {a.history} days: {n} matches kicked off; {r} without a referee, {t} without team news")
+        for x in rows:
+            print("  " + x)
+        return
+    within = a.alert if a.alert is not None else a.within
+    rows = report(within)
+    for h, mid, name, comp, g in rows:
+        hit = stats_hit([x for x in g if x != "view"]) if g != ["view"] else STATS
+        print(f"{h:5.1f} h  {comp}: {name} ({mid}) missing {', '.join(g)} -> affects {', '.join(hit)}")
+    print(f"{len(rows)} matches kicking off within {within:g} h with missing inputs")
+    if a.alert is not None and rows:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

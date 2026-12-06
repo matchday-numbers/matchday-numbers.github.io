@@ -32,6 +32,10 @@ not only in the backtest. Every change this loop makes must live in `model/tuned
 
 ## Weekly review (the steps, in order)
 1. `python tools/review_mistakes.py`, then read review_last.md, lessons.md, changelog.md, owner_profile.md.
+   Also run `python tools/view_inputs.py --history 7` (owner, 6 Dec 2026): how many matches kicked off this week
+   without a referee or team news. Put that line in review_report.md every week; if any match within the last 7
+   days lacks one, list them and check in the analyst task's runs why (no search, nothing published, wrong spelling).
+   This is a process check, not a model lesson: it needs no held finding and does not use the one-change budget.
 2. **Model 2 vs model 3:** `python tools/compare_models.py` → data/learning/model_compare.md. If the overall
    verdict is "model 2 better", revert "rating"/"tuning" in `model/tuned_recipe.json` to the snapshot's values
    (owner settings untouched), mark every changelog entry "reverted (model 2 better live)", and make no new

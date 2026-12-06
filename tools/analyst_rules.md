@@ -64,43 +64,88 @@ league-wide roundup). Roundups are a good start, not the whole job. Look at both
 search, fewer than 3 useful pages exist (small leagues), list what you read and say in `overall` that news
 was thin. Take the time this needs; depth matters more than speed.
 
+## Inputs every stat needs (owner, 6 Dec 2026: "for every statistic ... make sure it won't happen in a future")
+
+On 6 Dec 2026 Atlético-Betis kicked off without its referee: Cordero Vega had been named on 5 Dec, the research
+missed him, nothing checked, and the cards number used an average referee. A check of the past week then showed 22 of
+89 matches kicking off without a referee. So every view must carry, by the time each is needed, every input its stats
+depend on (`tools/view_inputs.py`):
+
+| input | needed from | counts for | where it goes |
+|---|---|---|---|
+| home team news | 96 h before kick-off | goals, shots, shots on target, corners, cards | `team_news.home` |
+| away team news | 96 h | goals, shots, shots on target, corners, cards | `team_news.away` |
+| referee | 48 h | cards (his record) | `team_news.referee` |
+| line-ups | 6 h (confirmed ones about 1 h before kick-off) | every stat | `inputs.lineups` |
+
+Every view also carries `inputs`, one entry per input, saying what was done:
+`"inputs": {"home": {"searched": "..."}, "away": {...}, "referee": {"searched": "..."}, "lineups": {"status":
+"confirmed" | "expected" | "not found", "source": "https://...", "searched": "..."}}`.
+- An input that is found needs only its normal place (team news, referee with source; line-ups with status and source).
+- An input that is NOT found at the distance where it is needed must say in `inputs.<input>.searched` what was
+  searched (queries and pages, at least the competition's own appointment/news page) and why nothing was found
+  ("LaLiga designations for round 15 not published yet as of 09:10"). `analyst_merge.py --check` rejects a view
+  with an unexplained missing input.
+- A missing input stays a gap even when explained: `analyst_briefs.py` makes the view due again at every run
+  (`input_gaps` in the brief lists what to find first) and the coverage line counts it.
+- Where to look for referees: La Liga / Segunda: RFEF/LaLiga "designaciones arbitrales" (published 1-3 days before,
+  reported by AS, Marca, Mundo Deportivo, DAZN, club sites); Serie A: AIA "designazioni" (2 days before; Gazzetta,
+  TuttoMercatoWeb); Ligue 1: LFP "désignations" (L'Equipe, Foot Mercato); Premier League: premierleague.com
+  "match officials" (BBC, Sky); Bundesliga: DFB "Schiedsrichteransetzungen" (Kicker); Eredivisie: KNVB "scheidsrechters"
+  (VI); Primeira Liga: Conselho de Arbitragem FPF "nomeações" (Record, A Bola, O Jogo); UEFA: uefa.com match page /
+  "referee appointments" (2 days before; national outlets of both clubs).
+- Line-ups: "formazioni ufficiali", "compos officielles", "alineaciones confirmadas", "onzes iniciais",
+  "Aufstellungen", "opstellingen", "confirmed line-ups" + teams + date. ESPN pages are blocked to web fetch.
+
 ## Matches about to kick off come first (owner, 6 Dec 2026)
 
 Never skip a match because kick-off is near: every briefed match that has not kicked off gets refreshed, even if it
 starts in a few minutes (owner: "fresh the games that are even played before the 70 minute mark"). On 6 Dec a run did
 the 4-day batches first and five match-day games kicked off before their turn. So, before starting any subagent:
-1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no Sonnet/Opus split): search
-   the confirmed line-ups ("formazioni ufficiali", "compos officielles", "alineaciones confirmadas", "onzes
-   iniciais" + teams + date; ESPN pages are blocked to web fetch), start from `current_view`, update team news,
-   texts, `overall` and sizes only where the line-ups or news differ from what the numbers assume. If the brief has
-   no referee, search the appointment too ("árbitro"/"arbitro"/"arbitre"/"referee" + teams + round): leagues publish
-   it 1-3 days before, so a match-day view without one is almost always a miss (6 Dec: Atlético-Betis had
-   Cordero Vega named on 5 Dec, but no view carried him).
+1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no subagents): find every input
+   in the brief's `input_gaps` (line-ups, referee, team news; table above), start from `current_view`, update team
+   news, `inputs`, texts, `overall` and sizes only where the news differs from what the numbers assume.
 2. Merge, commit and push them straight away, then start the subagents for the rest.
 A match that has already kicked off is left as it is (estimates freeze at kick-off).
 
-## Who does what: Sonnet researches, Opus writes (owner, 26 Nov 2026)
+## Who does what: Sonnet 5.5 researches, Opus 5.5 writes (owner, 26 Nov and 6 Dec 2026)
 
-This section overrides the scheduled task's step 3 on how subagents are used (it is there to cut usage). The research
-and the writing are split:
+This section overrides the scheduled task's step 3 on how subagents are used (it is there to cut usage). Models
+(owner, 6 Dec 2026: "use the 5.5 of each for every run"): researchers Sonnet 5.5 (`claude-sonnet-5-5`), writers Opus
+5.5 (`claude-opus-5-5`). Start them with the Agent tool's `subagent_type: "matchday-researcher"` /
+`"matchday-writer"` (`.claude/agents/`, pinned to those exact models). If those types are not available, use
+`subagent_type: "general-purpose"` with `model: "sonnet"` / `model: "opus"`. Every subagent's reply starts with
+"model: <id>": if any reports a model other than `claude-sonnet-5-5` (researchers) or `claude-opus-5-5` (writers),
+redo its work yourself, say so in the final line and send the owner a push notification "Matchday Numbers: analyst
+subagent ran on <id>, not 5.5".
 
-1. **Research = Sonnet subagents.** Split each batch file into groups of at most 5 matches and give each group to a
-   subagent started with the Agent tool's `model: "sonnet"` (run them in parallel). Each one reads this file's
-   "Research" section and the briefs of its matches, does the research (web search/fetch, at least 3 pages from 2+
-   outlets per match, one a preview/team-news page for that match, both teams, cross-check), and writes FACTS ONLY to
-   `/tmp/research/<batch>_<group>.md`: per match and per team every absence and doubt found (name, reason, whether the
-   club/competition or two outlets confirm it, URL and date of each page), the referee appointment (name + URL, or
-   "not announced"), lineups (and how all this differs from the brief's missing players and `already_counted`), rotation, manager, motivation, tactics, referee, weather, what changed since
-   `current_view` if any, and every source as title + URL + outlet + date. No leans, no sizes, no views. It replies with
-   one line: the file path and the matches done.
-2. **View = Opus.** When a batch's research files exist, give the batch to ONE subagent started with `model: "opus"`
-   (batches in parallel). It reads this whole file, the "For the subjective view" section of
-   `data/learning/lessons.md`, the batch's briefs and the research notes, and writes the views (leans, `adjust_pct`,
-   calls, texts, `overall`, sources from the notes) to `/tmp/views/out_<batch>.json`, checked with
-   `python tools/analyst_merge.py --check <file>`. It may do a quick extra search only to settle a gap or a conflict
-   in the notes. All judgement (no double counting, sizes, wording) is the Opus writer's job.
-3. Then step 4 (merge) as usual. If a Sonnet researcher fails or returns empty notes for a match, the Opus writer
-   researches that match itself rather than skipping it.
+1. **Research = Sonnet 5.5.** Split each batch file into groups of at most 5 matches, one researcher per group (in
+   parallel). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
+   the briefs of its matches, does the research (web search/fetch, at least 3 pages from 2+ outlets per match, one a
+   preview/team-news page for that match, both teams, cross-check), and writes FACTS ONLY to
+   `/tmp/research/<batch>_<group>.md`. Per match it starts with an **inputs checklist**, one line per input the
+   match needs now (table above; the brief's `input_gaps` first): found (with URL and date) or not found (with the
+   exact queries and pages tried, including the competition's own page). Then per team every absence and doubt
+   (name, reason, whether the club/competition or two outlets confirm it, URL and date of each page), line-ups (and
+   how all this differs from the brief's missing players and `already_counted`), rotation, manager, motivation,
+   tactics, weather, what changed since `current_view` if any, and every source as title + URL + outlet + date. No
+   leans, no sizes, no views. Reply: "model: <id>", then one line: the file path and the matches done.
+2. **View = Opus 5.5.** When a batch's research files exist, give the batch to ONE writer (batches in parallel). It
+   reads this whole file, the "For the subjective view" section of `data/learning/lessons.md`, the batch's briefs and
+   the research notes, and writes the views (leans, `adjust_pct`, calls, texts, `overall`, sources, `team_news`,
+   `inputs`) to `/tmp/views/out_<batch>.json`, checked with `python tools/analyst_merge.py --check <file>`. For every
+   input the notes did not find (or found from thin research: fewer than 3 pages for that match), the writer searches
+   for it itself before writing it as missing. All judgement (no double counting, sizes, wording) is the writer's job.
+3. Then step 4 (merge) as usual. If a researcher fails or returns empty notes for a match, the writer researches that
+   match itself rather than skipping it.
+
+## End of every run: input check and alert (owner, 6 Dec 2026)
+
+After the merge and push, run `python tools/view_inputs.py --alert 3`. It lists every match kicking off within 3 hours
+that still misses an input (or has no view), with the stats it affects. If it lists any, first try once more to find
+them yourself (search, update the view, merge, push), run it again, and if anything is still listed send the owner one
+push notification: "Matchday Numbers: <n> match(es) kick off within 3 h without <inputs>: <match> (<what was
+searched>)". Add the coverage line (it now ends with "missing inputs: ...") to the run's final line.
 
 ## Team news and referee (since 2 Dec 2026: FotMob's feed is closed)
 
@@ -150,6 +195,12 @@ appointment with its URL, so the writer can fill `team_news`.
       "away": {"out": [], "doubtful": []},
       "referee": {"name": "Anthony Taylor", "source": "https://..."}
     },
+    "inputs": {
+      "home": {"searched": "club site + Sky Sports preview, 3 Dec"},
+      "away": {"searched": "BBC preview + club press conference, 3 Dec"},
+      "referee": {"searched": "premierleague.com match officials, round 14"},
+      "lineups": {"status": "expected", "source": "https://...", "searched": "Sky Sports predicted line-ups"}
+    },
     "written_at": "2026-11-09T18:30:00Z"
   }
 }}
@@ -183,6 +234,7 @@ appointment with its URL, so the writer can fill `team_news`.
   rotation or congestion, the referee if named. A reader should understand the match from it alone.
 - `sources`: the pages you actually read for this match (at least one); the merge adds the team news sources.
 - `team_news`: see "Team news and referee" above (required unless the brief's team news source is FotMob).
+- `inputs`: see "Inputs every stat needs" above (required; a missing input must say what was searched).
 - English, plain words, no hype. Never write "lock", "sure thing" or "guaranteed", never tell anyone to bet.
 
 Validate with `python tools/analyst_merge.py --check <file>` before merging.

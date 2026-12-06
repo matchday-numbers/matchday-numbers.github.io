@@ -103,6 +103,13 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   games that are even played before the 70 minute mark." = never skip a match because kick-off is near; matches within
   3 h are refreshed first, by the main session, and pushed before the rest (tools/analyst_rules.md).
 
+- Models (6 Dec 2026): "from now on use the 5.5 of each for every run" = researchers Sonnet 5.5, writers and
+  main sessions Opus 5.5 (.claude/agents/ pins them).
+- Missing inputs (6 Dec 2026), after Atlético-Betis kicked off without its referee: "Apply the model and the plan but
+  for every statistic, not only for referees. This is a serious mistake that you make sure won't happen in a future."
+  Also: asked to see the plan first ("Don't apply it yet. im serious") — for fixes after a mistake, propose before
+  applying.
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to

@@ -26,6 +26,10 @@ BETTING_SITE = re.compile(r"(bet365|betexplorer|oddschecker|oddsportal|williamhi
                           r"tipster|betting|freebet|bettingexpert|forebet|predictz|windrawwin)", re.I)
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import view_inputs  # noqa: E402  what every stat needs before kick-off (owner, 6 Dec 2026)
+
+
 def ts(s):
     return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
 
@@ -146,8 +150,15 @@ def coverage(views):
     unsized = [i for i in ps if i in views and not all(isinstance((views[i].get(s) or {}).get("adjust_pct"), (int, float)) for s in STATS)]
     stale = [i for i, ko in ps.items() if i in views and ts(ko) - now <= timedelta(hours=24)
              and now - ts(views[i].get("written_at") or "2000-01-01T00:00:00+00:00") >= timedelta(hours=6 - 0.75)]  # briefs tier: within 24 h, refresh when 6 h old
+    gap = {}
+    for i, ko in ps.items():
+        if i in views:
+            for n in view_inputs.gaps(views[i], (ts(ko) - now).total_seconds() / 3600):
+                gap[n] = gap.get(n, 0) + 1
+    gap_txt = ", ".join(f"{n} {c}" for n, c in sorted(gap.items())) or "none"
     print(f"coverage: {len(ps) - len(missing)} of {len(ps)} posted matches kicking off within {JUDGE_HOURS} h have a subjective view; "
-          f"{len(missing)} missing, {len(unsized)} without sizes, {len(stale)} due a match-day refresh (kick-off within 24 h, view 6+ h old)")
+          f"{len(missing)} missing, {len(unsized)} without sizes, {len(stale)} due a match-day refresh (kick-off within 24 h, view 6+ h old); "
+          f"missing inputs: {gap_txt} (python tools/view_inputs.py lists them)")
     return missing, stale
 
 
@@ -166,6 +177,7 @@ def main():
     if a.prune:
         a.files = []
     now = datetime.now(timezone.utc)
+    ko_all = kickoffs()
     good, bad = {}, 0
     for f in a.files:
         try:
@@ -176,6 +188,11 @@ def main():
             continue
         for mid, e in (data.get("matches") or {}).items():
             pr = problems(e)
+            k = ko_all.get(str(mid))
+            if k and isinstance(e, dict):  # an input missing at this distance from kick-off must say what was searched
+                h = (ts(k) - now).total_seconds() / 3600
+                for n in view_inputs.unexplained(e, h):
+                    pr.append(f"{n} missing {h:.0f} h before kick-off: fill it, or say what was searched in inputs.{n}.searched")
             if pr:
                 bad += 1
                 print(f"{f} {mid}: " + "; ".join(pr))
