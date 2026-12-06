@@ -64,6 +64,18 @@ league-wide roundup). Roundups are a good start, not the whole job. Look at both
 search, fewer than 3 useful pages exist (small leagues), list what you read and say in `overall` that news
 was thin. Take the time this needs; depth matters more than speed.
 
+## Matches about to kick off come first (owner, 6 Dec 2026)
+
+Never skip a match because kick-off is near: every briefed match that has not kicked off gets refreshed, even if it
+starts in a few minutes (owner: "fresh the games that are even played before the 70 minute mark"). On 6 Dec a run did
+the 4-day batches first and five match-day games kicked off before their turn. So, before starting any subagent:
+1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no Sonnet/Opus split): search
+   the confirmed line-ups ("formazioni ufficiali", "compos officielles", "alineaciones confirmadas", "onzes
+   iniciais" + teams + date; ESPN pages are blocked to web fetch), start from `current_view`, update team news,
+   texts, `overall` and sizes only where the line-ups or news differ from what the numbers assume.
+2. Merge, commit and push them straight away, then start the subagents for the rest.
+A match that has already kicked off is left as it is (estimates freeze at kick-off).
+
 ## Who does what: Sonnet researches, Opus writes (owner, 26 Nov 2026)
 
 This section overrides the scheduled task's step 3 on how subagents are used (it is there to cut usage). The research

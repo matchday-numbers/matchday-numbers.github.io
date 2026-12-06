@@ -99,6 +99,10 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   show the "out take". Maybe in a future. This way there will not be further complications." Also "in a near future I
   might go for B" (per-player estimates). Built as past numbers only (CLAUDE.md "Player shooting").
 
+- Match-day refreshes (6 Dec 2026): after a run let five games kick off unrefreshed, "For now and for after me fresh the
+  games that are even played before the 70 minute mark." = never skip a match because kick-off is near; matches within
+  3 h are refreshed first, by the main session, and pushed before the rest (tools/analyst_rules.md).
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
