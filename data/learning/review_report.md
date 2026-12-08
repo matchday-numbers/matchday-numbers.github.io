@@ -1,38 +1,43 @@
-# Weekly review, 1 Dec 2026
+# Weekly review, 8 Dec 2026
 
 ## Model 2 vs model 3 (live)
-| Stat | Verdict |
-|---|---|
-| goals | identical (no change yet) |
-| corners | identical (no change yet) |
-| cards | identical (no change yet) |
-| shots | identical (no change yet) |
-| shots on target | identical (no change yet) |
+| Stat | Verdict | Model 3 gain in average miss (z, matches) | 80% takes came true: model 2 / model 3 |
+|---|---|---|---|
+| goals | too early (identical) | 0.000 (n 88) | 81.8% / 81.8% |
+| corners | too early (identical) | 0.000 (n 88) | 79.5% / 79.5% |
+| cards | **model 3 better** | +0.058 cards per match (z 3.46, n 82) | 78.0% / 82.9% |
+| shots | too early (identical) | 0.000 (n 88) | 81.8% / 81.8% |
+| shots on target | too early (identical) | 0.000 (n 87) | 90.8% / 90.8% |
 
-199 scored matches carry the shadow; all identical, because no setting had changed until today. From now on cards
-differ (see "Changed"), so the comparison starts counting.
+**Overall: model 3 better** — the first verdict. 287 scored matches carry the shadow; 88 differ (cards only, since
+the 1 Dec change). On those, the new cards settings are closer to what happened and their 80% takes came true more
+often. Model 3 stays.
 
 ## What was checked
-312 scored matches (5 to 30 Nov), about 90 checks: bias, error, how often the 80% takes came true, the adjustments
-and the subjective views.
+400 scored matches (5 Nov to 7 Dec), about 90 checks: bias, error, how often the 80% takes came true, the
+adjustments and the subjective views. Also the inputs check: in the last 7 days 89 matches kicked off, 22 without a
+named referee and 4 without team news. All of them kicked off on or before 6 Dec at 20:00 UTC, i.e. before the
+"every stat needs its inputs" rule went in that evening; none since.
 
 ## What held (a pattern seen two weeks running)
-- **Cards adjustments made the cards numbers slightly worse** than the base alone: by 0.08 cards per match over
-  244 matches. Both the recent-form (momentum) and the referee adjustment do it. Acted on (below).
-- **Subjective view on shots:** the lean was right only 47 of 117 times (40%). Queued for next week (one change a week).
-- **Premier League shots on target come out higher than expected** (+1.2 per match, 30 matches) and **Serie A
-  corners too** (+1.2 per match, 30 matches). Queued.
+- **Subjective view on shots leans the wrong way:** right only 55 of 144 times (38%). It almost always leaned
+  "lower" (121 times) and was wrong 75 of those. Our take on shots ended up a bit further off than the numbers
+  alone (0.21 shots per match, 107 matches). Acted on (below).
+- **Cards adjustments** still look slightly harmful over the whole month (0.08 cards per match, 325 matches), but most
+  of those were made before last week's fix; the live comparison above says the fix helps. Kept on trial one more week.
+- Queued (one change a week): Bundesliga shots come out higher than expected (+3.2 per match, 36 matches), Ligue 1
+  shots too (+2.0, 36), Serie A corners (+1.2, 40), Premier League shots on target (+0.9, 49), Serie A cards lower
+  (−0.6, 36). Corners 80% takes came true 78% of 310 (we said 83%); the one fix available was tested on 17 Nov and
+  did not help.
+- Good news: goals estimates beat the league averages (0.04 goals closer per match, 400 matches).
 
 ## Changed
-Cards only: the form and referee adjustments for cards were measured without your 2x amplification, so with the
-2x on they were too strong. I re-measured them on 2024-25 with your 2x applied and they come out about half as
-strong (settings form 32 → 64, referee 30 → 60; bigger means weaker). Tested on all of 2025-26 (3,357 matches):
-cards estimates closer in 10 of 11 competitions (average miss 1.76 → 1.74 cards), win/draw/loss and goals
-exactly the same everywhere. Your 2x stays as it is. It's on trial: if the live cards numbers aren't better at
-the next two reviews, it gets reverted.
+One line for the subjective view (lessons.md, read by the analyst task): keep shots at "same" unless a concrete new
+fact, not already in the numbers, points to fewer shots. No model setting changed this week.
 
 ## Watching
-- Champions League shots on target and goals lower than expected (18 matches, too few yet).
-- Serie A cards lower than expected (26 matches); corners 80% takes 77% vs 83% given (better than last week's 74%).
+Champions League shots on target and goals lower than expected (18 matches, too few yet); the derby adjustment on
+cards (13 matches); Europa League shots higher (35 matches).
 
-Honest hit rates of the 80% takes: goals 81%, corners 77%, cards 85%, shots 84%, shots on target 84%.
+## Waiting for you
+Nothing.

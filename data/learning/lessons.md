@@ -4,9 +4,22 @@ Kept by the matchday-self-review skill (.claude/skills/matchday-self-review/SKIL
 evidence: finding kind/key, n, z and the review date. Newest first in each section.
 
 ## For the subjective view (the analyst view task reads this before writing views)
-- (none yet)
+- 2026-12-08 — SHOTS: do not lean "lower" on shots by default. Evidence: [views] shots, lean right 55 of 144 (38%),
+  z = −2.83, HELD (SIGNAL 1 Dec, 47 of 117; WATCH 24 Nov). Almost all leans were "lower" (121 of 144) and those were
+  wrong 75 of 121 times (62%); "higher" was wrong 14 of 23. Our take on shots also missed by 0.21 more than the
+  numbers alone (n = 107, z = −2.5). The numbers already run LOW on shots in some leagues (Bundesliga +3.2 per match,
+  n = 36; Ligue 1 +2.0, n = 36). So: keep shots at "same, 0" unless a concrete fact NOT on `already_counted` points to
+  fewer shots (a confirmed rotated/weakened attack, a stated low-block plan); a hunch about rotation, fatigue, a tight
+  game or "both sides cautious" is not enough. Explain the circumstances in the text as always.
 
 ## Held lessons, no change possible yet
+- 2026-12-08: still held, queued (one change per review; the shots-view line above took this week's change):
+  [bias] bundesliga shots +3.18 (n = 36, z = 2.66); serie-a corners +1.18 (n = 40, z = 2.56, held 3rd time);
+  ligue-1 shots +1.97 (n = 36, z = 2.18); premier-league shots on target +0.85 (n = 49, z = 2.11, held again);
+  serie-a cards −0.62 (n = 36, z = −2.04); [take80] corners 78% of 310 (given 83%), z = −2.08 (nb_alpha refit
+  already rejected 17 Nov; no new fix to test); [error] goals better than league averages by 0.04 (n = 400, z = 2.08:
+  good news, nothing to fix). [adjust] cards (n = 325, z = −3.49), momentum on cards (z = −3.29) and referee on
+  cards (z = −2.93) are the on-trial change's target (see changelog; most of these 325 matches predate the 1 Dec change).
 - 2026-12-01: [views] shots: lean right 47 of 117 (40%), z = −2.13, HELD (WATCH 24 Nov, 23 of 60). Route: a line
   in "For the subjective view". Not written this week (one change per review; the cards fix had the larger |z|).
   Queued: if it still holds next review, add the line.
@@ -23,6 +36,10 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   Working as intended; no change needed.
 
 ## Watching (not acted on yet)
+- 2026-12-08: [take] shots: take missed by 0.21 more than numbers (n = 107, z = −2.5), first-time SIGNAL (tied to the
+  shots-view lesson above). [error] shots: numbers better than league averages by 0.26 (n = 400, z = 2.16), first time.
+  WATCH: champions-league shots on target −2.43 (n = 18), goals −0.65 (n = 18); derby on cards hurt 0.53 (n = 13);
+  europa-league shots +1.70 (n = 35, z = 1.95); bundesliga cards −0.59 (n = 31); goals 80% takes 81% of 350 (given 85%).
 - 2026-12-01: [bias] champions-league shots on target −2.43 (n = 18, z = −3.28), goals −0.65 (n = 18); serie-a cards
   −0.97 (n = 26, z = −3.1, WATCH twice, n < 30); primeira-liga corners +1.34 (n = 17).
 - 2026-12-01: [take80] corners 77% of 222 (given 83%), z = −1.99, back to WATCH (held 24 Nov). Cards takes now fine:
@@ -44,6 +61,8 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
 - 2026-11-17: [bias] la-liga goals −1.08 (n = 10), premier-league corners −1.55 (n = 10), conference-league goals −0.60 (n = 18).
 
 ## Applied (see changelog.md)
+- 2026-12-08: [views] shots (n = 144, z = −2.83, held): line added to "For the subjective view" (lean lower on shots
+  only with a concrete new fact). Check: the views-on-shots finding at the next 2 reviews (15 and 22 Dec).
 - 2026-12-01: [adjust] cards: adjustments hurt by 0.08 per match vs base (n = 244, z = −2.76), HELD (SIGNAL 24 Nov,
   n = 119, z = −2.07); inside it momentum on cards (n = 226, z = −2.68) and referee on cards (n = 210, z = −2.51).
   Fix: cards momentum and referee strengths refitted on 2024-25 WITH the owner's 2x on (the tuner had fitted them

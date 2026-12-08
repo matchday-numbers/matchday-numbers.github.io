@@ -1,24 +1,89 @@
 {
- "matches": 199,
+ "matches": 287,
  "same": 199,
- "differ": 0,
+ "differ": 88,
  "stats": {
   "goals": {
-   "verdict": "identical (no change yet)"
+   "miss": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "1x2": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "lines": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "take80_model2": 0.818,
+   "take80_model3": 0.818,
+   "verdict": "too early"
   },
   "corners": {
-   "verdict": "identical (no change yet)"
+   "miss": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "lines": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "take80_model2": 0.795,
+   "take80_model3": 0.795,
+   "verdict": "too early"
   },
   "cards": {
-   "verdict": "identical (no change yet)"
+   "miss": {
+    "model3_gain": 0.0578,
+    "z": 3.46,
+    "n": 82
+   },
+   "lines": {
+    "model3_gain": 0.0062,
+    "z": 2.98,
+    "n": 82
+   },
+   "take80_model2": 0.78,
+   "take80_model3": 0.829,
+   "verdict": "model 3 better"
   },
   "shots": {
-   "verdict": "identical (no change yet)"
+   "miss": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "lines": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 88
+   },
+   "take80_model2": 0.818,
+   "take80_model3": 0.818,
+   "verdict": "too early"
   },
   "shots_on_target": {
-   "verdict": "identical (no change yet)"
+   "miss": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 87
+   },
+   "lines": {
+    "model3_gain": 0.0,
+    "z": 0.0,
+    "n": 87
+   },
+   "take80_model2": 0.908,
+   "take80_model3": 0.908,
+   "verdict": "too early"
   }
  },
- "overall": "identical (no change yet)",
- "made_at": "2026-12-01 07:45 UTC"
+ "overall": "model 3 better",
+ "made_at": "2026-12-08 07:39 UTC"
 }
