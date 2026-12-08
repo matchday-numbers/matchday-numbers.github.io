@@ -4,7 +4,7 @@ On 6 Dec 2026 Atlético-Betis kicked off without its referee (Cordero Vega, name
 him and nothing checked. The owner asked that this can't happen again, for every stat, not only the referee:
 
   input      needed from   counts for (stats)                              ok when
-  home/away  96 h          goals, shots, shots on target, corners, cards   team_news.<side> is an object (null = unknown)
+  home/away  48 h          goals, shots, shots on target, corners, cards   team_news.<side> is an object (null = unknown)
   referee    48 h          cards                                           team_news.referee has a name
   lineups    48 h, SOFT    goals, shots, shots on target, corners, cards   inputs.lineups: who seems to play (probable XI)
 
@@ -17,7 +17,7 @@ stays a gap: analyst_briefs.py makes the view due again at every run, the covera
 `python tools/view_inputs.py --alert 3` lists matches about to kick off with gaps (the run then notifies the owner).
 `python tools/view_inputs.py --history 7` counts the matches that kicked off with gaps (weekly review).
 
-  python tools/view_inputs.py [--within H]     gaps of posted matches kicking off within H hours (default 96)
+  python tools/view_inputs.py [--within H]     gaps of posted matches kicking off within H hours (default 72)
   python tools/view_inputs.py --alert H        same, exit 1 when any (for the end-of-run alert)
   python tools/view_inputs.py --history DAYS   matches that kicked off in the last DAYS without referee / team news
 """
@@ -30,7 +30,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATS = ["goals", "corners", "cards", "shots", "shots_on_target"]
-NEEDED_FROM = {"home": 96, "away": 96, "referee": 48}  # hard inputs: hours before kick-off
+NEEDED_FROM = {"home": 48, "away": 48, "referee": 48}  # hard inputs: hours before kick-off (team news 96 -> 48 on 8 Dec 2026: views at 72-48 h are light, no research)
 SOFT_FROM = {"lineups": 48}  # researched, never a gap (owner, 6 Dec 2026)
 COUNTS_FOR = {"home": STATS, "away": STATS, "referee": ["cards"], "lineups": STATS}
 LINEUP_OK = ("confirmed", "expected", "probable")
@@ -127,7 +127,7 @@ def history(days):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--within", type=float, default=96)
+    ap.add_argument("--within", type=float, default=72)
     ap.add_argument("--alert", type=float)
     ap.add_argument("--history", type=int)
     a = ap.parse_args()

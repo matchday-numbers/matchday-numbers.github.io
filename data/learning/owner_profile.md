@@ -112,6 +112,11 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Line-ups (6 Dec 2026): "don't care too much about line-ups because their are discovered only one hour before each
   game but maybe you can investigate on who seems to play" = probable XIs researched, never a gap or alert.
 
+- Usage (8 Dec 2026), after one analyst run measured at +5 pts of the weekly limit (3 runs a day ran out before the
+  reset): asked for a plan that maximises output and minimises usage. Answers: priority "accurate numbers", window
+  "72 h", "same depth for all" competitions, "I only care about not running out before it resets". Applied: stages
+  light/full/final/gaps with research budgets, writers don't search, 17:07 run only within 6 h, usage pace check.
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to

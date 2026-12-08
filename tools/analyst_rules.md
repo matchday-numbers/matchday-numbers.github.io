@@ -1,8 +1,10 @@
 # Subjective view: how to write it
 
 The subjective view is human-style judgement on top of the statistical numbers. It is written ONLY for
-matches the site posts that kick off within the next 4 days (96 hours) (`model/judgement.py` JUDGE_HOURS); matches
-further away get no view. For each stat it gives a lean and a size (`adjust_pct`), and the site moves the
+matches the site posts that kick off within the next 3 days (72 hours) (`model/judgement.py` JUDGE_HOURS; owner,
+8 Dec 2026, was 96 h); matches further away get no view. Where this file and the scheduled task's prompt differ
+(the prompt still says 4 days / 96 h and asks every subagent to search), this file wins.
+For each stat it gives a lean and a size (`adjust_pct`), and the site moves the
 numbers by that size to show **our take**: the expected number, the likely range and every line percentage
 are worked out again from the moved number. So the size matters: it changes what the site shows.
 
@@ -10,16 +12,26 @@ It is shown at the top of the match page, and in each stat's "Our take" line and
 reasoning, the base, the adjustments and the numbers alone). The numbers alone are kept and scored in the
 track record; our take is scored separately against them.
 
-## Views follow the news
+## Views follow the news, in stages (owner, 8 Dec 2026: cut usage, keep the numbers accurate)
 
-A view is written when a match enters the 4-day window and then refreshed more often as kick-off nears (owner,
-20 Nov 2026): every 24 h while the match is 48-96 h away, every 12 h at 24-48 h, and every 6 h in the last 24 h and every 3 h in the last 6 h
-(match day: the latest team news, who seems to play and the referee). Runs (2 Dec 2026): every day 10:07, 17:07 and
-20:07 (Madrid). A run takes at most 35 matches, nearest kick-offs first (`analyst_briefs.py` MAX_PER_RUN): the
-run's web searches are capped at 200 for all agents together, and 64 matches at once left the last ones with thin research. When a brief carries
-`current_view`, start from it but re-research: keep what still holds, change the lean, size or call where
-the news changed (a key player back or injured, a manager sacked, rotation announced), and say what changed.
-A brief with `current_view_needs_sizes: true` is an older view without sizes: redo it with sizes.
+A run's usage is mostly web research, and the weekly usage limit ran out before the reset. So each match is researched
+properly once, two days out, and checked once more just before kick-off. Each brief says its `mode` and its `budget`
+(web searches / page fetches for that match, for the researchers; `tools/analyst_briefs.py`):
+
+| mode | when | what | budget per match |
+|---|---|---|---|
+| `light` | 72-48 h, once | the view from the brief, `current_team_news` and pages already read this run. NO new searches or fetches, no researcher. Say in `overall` that full research comes two days before kick-off. | 0 / 0 |
+| `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, context) | 3 / 4 |
+| `final` | last 6 h, once | changes only: referee if missing, probable or confirmed line-ups, late injuries. Start from `current_view`; change sizes only where the news changed. | 2 / 2 |
+| `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
+
+Budgets are a ceiling, not a target: stop when the facts are found. Re-use a page across matches (one league-wide
+injury list or one referee appointments page covers every match on it). Nearest kick-offs come first; a run takes at
+most 35 matches (`MAX_PER_RUN`). The 17:07 run only does matches kicking off within 6 h. When
+`data/state/usage_mode.json` says "lean" (weekly usage ahead of pace), briefs cover only kick-offs within 24 h;
+"hold" means no briefs until the weekly reset. When a brief carries `current_view`, start from it: keep what still
+holds and change the lean, size or call only where the news changed, and say what changed. A brief with
+`current_view_needs_sizes: true` is an older view without sizes: redo it with sizes.
 
 ## Input
 
@@ -58,11 +70,12 @@ Cross-check anything important (an injury, a ban, a sacking) with a second sourc
 it, say so ("one report says ..."). Do not invent facts. If you find nothing for a match, say the view rests
 on form and context and lean "same" where nothing points either way.
 
-Research every match properly (owner, 18 Nov 2026): read **at least 3 pages per match, from at least 2
-different outlets**, and at least one of them a preview or team-news page for THIS match (not only a
-league-wide roundup). Roundups are a good start, not the whole job. Look at both teams. If, after a real
-search, fewer than 3 useful pages exist (small leagues), list what you read and say in `overall` that news
-was thin. Take the time this needs; depth matters more than speed.
+Research a `full` match properly (owner, 18 Nov 2026; budget 8 Dec 2026): read **at least 3 pages per match, from
+at least 2 different outlets**, and at least one of them a preview or team-news page for THIS match (not only a
+league-wide roundup), within its budget (3 searches, 4 fetches). A page that covers both teams (a match preview)
+counts for both. Look at both teams. If fewer than 3 useful pages turn up within the budget (small leagues), list
+what you read and say in `overall` that news was thin; do not keep searching. Never search for something the brief
+already has (`already_counted`, `current_team_news` checked in the last 24 h) unless it is the point of the refresh.
 
 ## Inputs every stat needs (owner, 6 Dec 2026: "for every statistic ... make sure it won't happen in a future")
 
@@ -73,8 +86,8 @@ depend on (`tools/view_inputs.py`):
 
 | input | needed from | counts for | where it goes |
 |---|---|---|---|
-| home team news | 96 h before kick-off | goals, shots, shots on target, corners, cards | `team_news.home` |
-| away team news | 96 h | goals, shots, shots on target, corners, cards | `team_news.away` |
+| home team news | 48 h before kick-off (96 h until 8 Dec 2026) | goals, shots, shots on target, corners, cards | `team_news.home` |
+| away team news | 48 h | goals, shots, shots on target, corners, cards | `team_news.away` |
 | referee | 48 h | cards (his record) | `team_news.referee` |
 | probable line-ups (soft) | 48 h | every stat | `inputs.lineups` |
 
@@ -86,8 +99,11 @@ Every view also carries `inputs`, one entry per input, saying what was done:
   searched (queries and pages, at least the competition's own appointment/news page) and why nothing was found
   ("LaLiga designations for round 15 not published yet as of 09:10"). `analyst_merge.py --check` rejects a view
   with an unexplained missing input.
-- A missing input stays a gap even when explained: `analyst_briefs.py` makes the view due again at every run
-  (`input_gaps` in the brief lists what to find first) and the coverage line counts it.
+- A missing input stays a gap even when explained: `analyst_briefs.py` makes the view due again in `gaps` mode at
+  most every 12 h, and in `final` mode in the last 6 h (`input_gaps` lists what to find); the coverage line counts it.
+- Referee (8 Dec 2026): ONE fetch per competition per run of the official appointment page below (or the outlet
+  that reprints it), shared by every match of that competition; search for it only if that page has no list yet.
+  Not published yet is a normal answer at 48 h: write what was fetched and when.
 - Where to look for referees: La Liga / Segunda: RFEF/LaLiga "designaciones arbitrales" (published 1-3 days before,
   reported by AS, Marca, Mundo Deportivo, DAZN, club sites); Serie A: AIA "designazioni" (2 days before; Gazzetta,
   TuttoMercatoWeb); Ligue 1: LFP "désignations" (L'Equipe, Foot Mercato); Premier League: premierleague.com
@@ -107,7 +123,8 @@ Every view also carries `inputs`, one entry per input, saying what was done:
 Never skip a match because kick-off is near: every briefed match that has not kicked off gets refreshed, even if it
 starts in a few minutes (owner: "fresh the games that are even played before the 70 minute mark"). On 6 Dec a run did
 the 4-day batches first and five match-day games kicked off before their turn. So, before starting any subagent:
-1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no subagents): find every input
+1. Take every brief kicking off within 3 hours and do those matches YOURSELF at once (no subagents), within each
+   brief's `budget`: find every input
    in the brief's `input_gaps` (referee, team news; table above) and the probable line-ups, start from `current_view`, update team
    news, `inputs`, texts, `overall` and sizes only where the news differs from what the numbers assume.
 2. Merge, commit and push them straight away, then start the subagents for the rest.
@@ -126,8 +143,9 @@ subagent ran on <id>, not 5.5".
 
 1. **Research = Sonnet 5.5.** Split each batch file into groups of at most 5 matches, one researcher per group (in
    parallel). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
-   the briefs of its matches, does the research (web search/fetch, at least 3 pages from 2+ outlets per match, one a
-   preview/team-news page for that match, both teams, cross-check), and writes FACTS ONLY to
+   the briefs of its matches, does the research within each brief's `budget` (`full`: at least 3 pages from 2+
+   outlets, one a preview/team-news page for that match, both teams, cross-check; `final` and `gaps`: only what the
+   mode asks for), and writes FACTS ONLY to
    `/tmp/research/<batch>_<group>.md`. Per match it starts with an **inputs checklist**, one line per input the
    match needs now (table above; the brief's `input_gaps` first): found (with URL and date) or not found (with the
    exact queries and pages tried, including the competition's own page). Then per team every absence and doubt
@@ -138,11 +156,12 @@ subagent ran on <id>, not 5.5".
 2. **View = Opus 5.5.** When a batch's research files exist, give the batch to ONE writer (batches in parallel). It
    reads this whole file, the "For the subjective view" section of `data/learning/lessons.md`, the batch's briefs and
    the research notes, and writes the views (leans, `adjust_pct`, calls, texts, `overall`, sources, `team_news`,
-   `inputs`) to `/tmp/views/out_<batch>.json`, checked with `python tools/analyst_merge.py --check <file>`. For every
-   input the notes did not find (or found from thin research: fewer than 3 pages for that match), the writer searches
-   for it itself before writing it as missing. All judgement (no double counting, sizes, wording) is the writer's job.
-3. Then step 4 (merge) as usual. If a researcher fails or returns empty notes for a match, the writer researches that
-   match itself rather than skipping it.
+   `inputs`) to `/tmp/views/out_<batch>.json`, checked with `python tools/analyst_merge.py --check <file>`. Writers
+   do NOT search or fetch (8 Dec 2026: they repeated the researchers' searches on Opus): an input the notes did not
+   find is written as missing, with the researcher's `searched` text. All judgement (no double counting, sizes,
+   wording) is the writer's job. `light` briefs need no researcher: give them straight to a writer.
+3. Then step 4 (merge) as usual. If a researcher fails or returns empty notes for a match, start ONE new researcher
+   for those matches (same budget) before the writer starts; never skip a match.
 
 ## End of every run: input check and alert (owner, 6 Dec 2026)
 
