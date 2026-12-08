@@ -5822,12 +5822,12 @@
    "written_at": "2026-12-08T16:25:00Z"
   },
   "401915284": {
-   "overall": "Bayern are only 15th with 8 points, two outside the top 8, and need a home win; Slavia Prague are 35th with 1 point and nearly out, though they lead the Czech league by a distance. Vincent Kompany is without Kane, Neuer, Musiala, Laimer and Saibari (counted), and Davies and Gnabry are now listed out by three pages, so they join the numbers; Upamecano is expected to play per Max Eberl but faces a late test, Urbig is doubtful and Ulreich is set to start in goal. Jindrich Trpisovsky's Slavia are without Chaloupek, Sturm, Moses and Ouanda, Provod is out per two pages and Tomas Chory is left out for disciplinary reasons, all now counted; Diakite is a doubt. Bayern have scored only 7 in their last six, which the numbers already see, and Georgia's Goga Kikacheishvili referees. With absences on both sides now counted I stay with the numbers on every stat.",
+   "overall": "Bayern are only 15th with 8 points, two outside the top 8, and need a home win; Slavia Prague are 35th with 1 point and nearly out, though they lead the Czech league by a distance. Vincent Kompany is without Kane, Neuer, Musiala, Laimer, Saibari, Davies and Gnabry, all counted (Kompany hinted Davies and Gnabry are close, but not for a date); Upamecano is expected to play per Max Eberl, while Urbig (head bruising) is day by day with Ulreich ready in goal. Jindrich Trpisovsky's Slavia are without Chaloupek, Sturm, Moses, Ouanda, Provod and Tomas Chory (disciplinary), all counted; Diakite is a doubt. Bayern have scored only 7 in their last six, which the numbers already see, and Georgia's Goga Kikacheishvili referees. The final check found no new absences, so I stay with the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.7 goals",
-    "text": "The numbers say 3.7 goals, 3.1 of them Bayern's, already cut for Kane (-15%), Saibari, Musiala and Laimer and a little for Bayern's poor scoring run. Davies and Gnabry come into the numbers for Bayern and Chory, Provod and others for Slavia with this view, which roughly offset, so I stay at 3.7."
+    "text": "The numbers say 3.4 goals, 3.0 of them Bayern's, already cut for Kane (-15%), Saibari, Musiala, Laimer, Davies and Gnabry and a little for Bayern's poor scoring run; Slavia's 0.4 is cut hard for Sturm and Provod. Nothing changed in the final check, so I stay at 3.4."
    },
    "corners": {
     "lean": "same",
@@ -5845,7 +5845,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 33 shots",
-    "text": "The numbers say 33.3 shots, 24.4 for Bayern, with Slavia already up about 11% for 95 shots in their last six. A Slavia side missing Chory and Provod may struggle to keep up that volume, but those absences go into the numbers with this view, so I stay at 33.3."
+    "text": "The numbers say 33.3 shots, 24.4 for Bayern, with Slavia already up about 11% for 95 shots in their last six. A Slavia side missing Chory and Provod may struggle to keep up that volume, but those absences are already in the numbers and nothing new points to fewer shots, so following the lesson on shots I stay at 33.3."
    },
    "shots_on_target": {
     "lean": "same",
@@ -5853,16 +5853,8 @@
     "call": "Around 12 on target",
     "text": "The numbers say 11.9 shots on target; Bayern's accuracy dip (30 on target in six against 40 expected) is already in through momentum, with Lennart Karl expected up front in Kane's place. Nothing else new points either way, so I stay at 11.9."
    },
-   "sources": [
-    "https://fcbayern.com/en/news/2026/12/slavia-prague-last-chance-saloon-for-czech-champions",
-    "https://www.volksstimme.de/panorama/upamecano-vor-ruckkehr-gegen-prag-urbig-einsatz-offen-4368407",
-    "https://thehardtackle.com/round-up/2026/12/07/bayern-munich-vs-slavia-praha-preview-prediction-probable-lineups-tactics-team-news-stats/",
-    "https://sports.yahoo.com/soccer/articles/bayern-munich-vs-slavia-prague-050700905.html",
-    "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha",
-    "https://www.uefa.com/uefachampionsleague/match/2049643--bayern-munchen-vs-slavia-praha/matchinfo/"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -5982,10 +5974,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "dpa via Volksstimme 5 Dec, The Hard Tackle 7 Dec, Yahoo Sports 8 Dec, starting11 8 Dec, fcbayern.com 5 Dec"
+     "searched": "Final refresh 8 Dec: dpa via Volksstimme 6 Dec (Upamecano expected available, Urbig day by day, Davies and Gnabry could return soon with no date) and fcbayern.com 5 Dec; nothing newer found; earlier The Hard Tackle 7 Dec, Yahoo 8 Dec, starting11 8 Dec"
     },
     "away": {
-     "searched": "The Hard Tackle 7 Dec, Yahoo Sports 8 Dec, starting11 8 Dec, fcbayern.com opponent preview 5 Dec; no Czech club page found"
+     "searched": "Final refresh 8 Dec: no Slavia page found within budget; team news kept from The Hard Tackle 7 Dec, Yahoo Sports 8 Dec and starting11 8 Dec"
     },
     "referee": {
      "searched": "uefa.com match info page 2049643 (Goga Kikacheishvili, GEO; VAR Dennis Higler), starting11 8 Dec"
@@ -5993,13 +5985,22 @@
     "lineups": {
      "status": "probable",
      "source": "https://sports.yahoo.com/soccer/articles/bayern-munich-vs-slavia-prague-050700905.html",
-     "searched": "The Hard Tackle 7 Dec and Yahoo 8 Dec probable XIs (identical for Bayern)"
+     "searched": "The Hard Tackle 7 Dec and Yahoo 8 Dec probable XIs; final refresh query 'Bayern Munich Slavia Prague team news line-ups Upamecano Urbig' found no newer XIs (UEFA page has squad lists only)"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://fcbayern.com/en/news/2026/12/slavia-prague-last-chance-saloon-for-czech-champions",
+    "https://www.volksstimme.de/panorama/upamecano-vor-ruckkehr-gegen-prag-urbig-einsatz-offen-4368407",
+    "https://thehardtackle.com/round-up/2026/12/07/bayern-munich-vs-slavia-praha-preview-prediction-probable-lineups-tactics-team-news-stats/",
+    "https://sports.yahoo.com/soccer/articles/bayern-munich-vs-slavia-prague-050700905.html",
+    "https://starting11.com/fixtures/bayern-munich-vs-slavia-praha",
+    "https://www.uefa.com/uefachampionsleague/match/2049643--bayern-munchen-vs-slavia-praha/matchinfo/",
+    "https://www.volksstimme.de/panorama/hoffnungsvolle-bayern-nachrichten-vor-spiel-gegen-prag-4369077"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915285": {
-   "overall": "A top-8 race match: Barcelona are 4th with 12 points after five straight Champions League wins and beat Celta 4-1 on Saturday, while Manchester City are 8th with 10 after drawing three of their last four, most recently 1-1 at Brentford. Hansi Flick is without Yamal, Pedri (groin, club medical update), de Jong, Bardghji, Espart and Abdelkarim, all counted, and Christensen is now ruled out by two outlets and joins them in the numbers; Bernal, Balde, Kounde and Cancelo are doubts, though Kounde and Cancelo are in three predicted XIs, and Raphinha is expected to lead the line. Enzo Maresca's City have Semenyo back and Kovacic a doubt after going off at Brentford; Rodri faces his old club for the first time. Clement Turpin (FRA) referees and his record is in the numbers. I lean a little higher on cards for a direct rivals' game and a little lower on Barcelona's shots on target without Yamal and Pedri; I drop my shots cut, following the review's lesson on shots.",
+   "overall": "A top-8 race match: Barcelona are 4th with 12 points after five straight Champions League wins and beat Celta 4-1 on Saturday, while Manchester City are 8th with 10 after drawing three of their last four, most recently 1-1 at Brentford. Hansi Flick is without Yamal, Pedri, de Jong, Christensen, Bardghji, Espart and Abdelkarim, all counted; Cancelo and Bernal are expected to be fine, Kounde is in the predicted XI with no doubt reported, and Raphinha is expected to lead the line ahead of Gabriel Jesus. Enzo Maresca's City report no injuries: Semenyo is back and Kovacic's knock is not serious, though Bouaddi is likely to start; Rodri faces his old club for the first time. Clement Turpin (FRA) referees and his record is in the numbers. I keep a little higher on cards for a direct rivals' game and a little lower on Barcelona's shots on target without Yamal and Pedri.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -6010,7 +6011,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 to 10 corners",
-    "text": "The numbers say 9.4 corners, split almost evenly. Both teams attack through wide areas (Raphinha, Adeyemi and Gordon for Barcelona, Doku and Semenyo for City), which the numbers already reflect, and the doubts at full-back for Barcelona do not clearly move it, so I keep 9.4."
+    "text": "The numbers say 9.4 corners, split almost evenly. Both teams attack through wide areas (Raphinha, Adeyemi and Gordon for Barcelona, Doku and Semenyo for City), which the numbers already reflect, and Barcelona's full-backs Kounde and Cancelo look set to play, so I keep 9.4."
    },
    "cards": {
     "lean": "higher",
@@ -6028,17 +6029,10 @@
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 10.7 on target",
-    "text": "The numbers say 11.0 shots on target, Barcelona 6.1 after a +7% lift for recent accuracy. Without Yamal, their main creator, and Pedri, Barcelona's chances are likely to be harder ones, which the goals-only missing-player count does not carry into accuracy; Raphinha remains, so the cut is small: 11.0 x 0.97 = about 10.7."
+    "text": "The numbers say 11.0 shots on target, Barcelona 6.1 after a +7% lift for recent accuracy. Without Yamal, their main creator, and Pedri, Barcelona's chances are likely to be harder ones, which the goals-only missing-player count does not carry into accuracy; Raphinha starts up front, so the cut stays small: 11.0 x 0.97 = about 10.7."
    },
-   "sources": [
-    "https://www.goal.com/en/news/barcelona-manchester-city-uefa-champions-league-preview/bltc914bd228dc747fd",
-    "https://thefalse9.com/2026/12/barcelona-vs-man-city-predicted-lineup-team-news-8-december.html",
-    "https://www.101greatgoals.com/match-previews/champions-league-matches/barcelona-v-manchester-city-preview-expected-line-ups-stats-where-to-watch/",
-    "https://starting11.com/fixtures/barcelona-vs-manchester-city",
-    "https://www.uefa.com/uefachampionsleague/match/2049644--barcelona-vs-man-city/matchinfo/"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -6080,8 +6074,8 @@
      "doubtful": [
       {
        "name": "Marc Bernal",
-       "reason": "hip, could return",
-       "source": "https://www.101greatgoals.com/match-previews/champions-league-matches/barcelona-v-manchester-city-preview-expected-line-ups-stats-where-to-watch/"
+       "reason": "hip, back in training, expected to be fine",
+       "source": "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
       },
       {
        "name": "Alejandro Balde",
@@ -6089,14 +6083,9 @@
        "source": "https://starting11.com/fixtures/barcelona-vs-manchester-city"
       },
       {
-       "name": "Jules Kounde",
-       "reason": "doubtful (one report; in predicted XIs)",
-       "source": "https://starting11.com/fixtures/barcelona-vs-manchester-city"
-      },
-      {
        "name": "Joao Cancelo",
-       "reason": "doubtful (one report; in predicted XIs)",
-       "source": "https://starting11.com/fixtures/barcelona-vs-manchester-city"
+       "reason": "discomfort against Celta, expected to be fine; in predicted XI",
+       "source": "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
       }
      ]
     },
@@ -6105,8 +6094,8 @@
      "doubtful": [
       {
        "name": "Mateo Kovacic",
-       "reason": "went off at Brentford, fitness doubt",
-       "source": "https://thefalse9.com/2026/12/barcelona-vs-man-city-predicted-lineup-team-news-8-december.html"
+       "reason": "knock at Brentford, not serious, travelled; Bouaddi expected to start",
+       "source": "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
       }
      ]
     },
@@ -6117,29 +6106,37 @@
    },
    "inputs": {
     "home": {
-     "searched": "Goal 8 Dec, TheFalse9 7 Dec, 101greatgoals 7 Dec, starting11 8 Dec"
+     "searched": "Sports Mole Barcelona-Man City team news (upd. 8 Dec 10:38): Yamal, Pedri, de Jong, Christensen, Bardghji, Espart, Abdelkarim out; Cancelo and Bernal expected fine; Kounde in XI with no doubt; earlier Goal, TheFalse9, 101greatgoals, starting11"
     },
     "away": {
-     "searched": "Goal, TheFalse9, 101greatgoals (Kovacic doubt, Semenyo back); starting11's Semenyo/Anderson 'out' contradicts its own XI, not used"
+     "searched": "Sports Mole (upd. 8 Dec 10:38): no City injuries, Semenyo back, Kovacic's knock not serious and he travelled; earlier Goal, TheFalse9, 101greatgoals"
     },
     "referee": {
      "searched": "uefa.com match info page 2049644 (Clement Turpin, FRA; VAR Jerome Brisard), 101greatgoals 7 Dec, starting11 8 Dec"
     },
     "lineups": {
      "status": "probable",
-     "source": "https://thefalse9.com/2026/12/barcelona-vs-man-city-predicted-lineup-team-news-8-december.html",
-     "searched": "TheFalse9, Goal and 101greatgoals predicted XIs (agree except Rodri/Gavi and Olmo/Fermin)"
+     "source": "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html",
+     "searched": "Sports Mole predicted XIs (8 Dec); TheFalse9, Goal and 101greatgoals predicted XIs (7-8 Dec)"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://www.goal.com/en/news/barcelona-manchester-city-uefa-champions-league-preview/bltc914bd228dc747fd",
+    "https://thefalse9.com/2026/12/barcelona-vs-man-city-predicted-lineup-team-news-8-december.html",
+    "https://www.101greatgoals.com/match-previews/champions-league-matches/barcelona-v-manchester-city-preview-expected-line-ups-stats-where-to-watch/",
+    "https://starting11.com/fixtures/barcelona-vs-manchester-city",
+    "https://www.uefa.com/uefachampionsleague/match/2049644--barcelona-vs-man-city/matchinfo/",
+    "https://www.sportsmole.co.uk/football/barcelona/champions-league/preview/barcelona-vs-man-city-prediction-team-news-lineups_610623.html"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915286": {
-   "overall": "Aston Villa, 11th with 9 points, host Paris Saint-Germain, 2nd with 13 and unbeaten in 15 Champions League games, with PSG chasing a direct top-8 place and Villa the play-offs or better. The news has moved on PSG's side: Fabian Ruiz is not in Luis Enrique's 22-man travelling squad and is recovering individually (club squad, two outlets), so he now goes into the numbers beside Doue and Kvaratskhelia; Hakimi, Dembele and Ferran Torres travelled, while one page lists Nuno Mendes out with a thigh problem, which the second page does not confirm, so he is a doubt. Unai Emery's Villa are without Onana and Ruggeri (counted), with Kamara (knee) and Mings (hamstring) doubts and Wan-Bissaka fit again. Spain's Alejandro Hernandez Hernandez referees and his record is in the numbers. With the absences counted and doubts pulling both ways, I stay with the numbers on every stat.",
+   "overall": "Aston Villa, 11th with 9 points, host Paris Saint-Germain, 2nd with 13 and unbeaten in 15 Champions League games, with PSG chasing a direct top-8 place and Villa the play-offs or better. PSG are without Doue, Kvaratskhelia, Fabian Ruiz (not in the travelling squad) and Longoni, all in the numbers, with Nuno Mendes a thigh doubt; Hakimi, Dembele and Ferran Torres travelled. Unai Emery's Villa are without Onana and Ruggeri (counted), with Kamara (knee) and Mings (hamstring) doubts. Spain's Alejandro Hernandez Hernandez referees and his record is in the numbers. A final check a few hours before kick-off found nothing newer than this morning's team news, so with the absences counted and the doubts pulling both ways I stay with the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.2 goals (1.8 Villa, 1.4 PSG), already about 8% lower for PSG without Doue and Kvaratskhelia, and Fabian Ruiz's absence goes into the numbers with this view. Mendes' and Kamara's doubts pull in opposite directions, so I stay at 3.2."
+    "text": "The numbers say 3.1 goals (1.8 Villa, 1.3 PSG), already about 10% lower for PSG without Doue, Kvaratskhelia and Fabian Ruiz. Mendes' and Kamara's doubts pull in opposite directions and no later news changed them, so I stay at 3.1."
    },
    "corners": {
     "lean": "same",
@@ -6165,14 +6162,8 @@
     "call": "Around 10 to 11 on target",
     "text": "The numbers say 10.7 shots on target; PSG's sharp recent finishing (45 on target in six) and Villa's dip are already counted. Dembele is in PSG's squad to lead the attack, so I stay at 10.7."
    },
-   "sources": [
-    "https://starting11.com/es/fixtures/aston-villa-vs-paris-saint-germain",
-    "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/283221-champions-league-aston-villa-vs-paris-saint-germain-which-channel-is-it-on-and-what-time-does-it-start",
-    "https://frenchfootballweekly.com/2026/12/06/champions-league-a-spanish-referee-appointed-for-aston-villa-psg/",
-    "https://www.flashscore.com/news/soccer-ligue-1-psg-confirm-desire-doue-ruptured-acl/23go6T7C/"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -6237,35 +6228,41 @@
    },
    "inputs": {
     "home": {
-     "searched": "starting11 (es) 8 Dec: Onana, Ruggeri out, Kamara/Mings doubtful, Wan-Bissaka fit; queries on Villa team news and Emery press conference returned only 2025 or August 2026 pages"
+     "searched": "Final refresh 8 Dec: queries 'Aston Villa PSG team news Champions League Kamara Mings Nuno Mendes line-ups' and 'Aston Villa vs PSG 8 December 2026 Villa Park injury news predicted XI Emery Luis Enrique' returned only 2025 and August 2026 pages; team news kept from starting11 (es) 8 Dec (checked 09:00Z), not re-verified"
     },
     "away": {
-     "searched": "Sortiraparis 8 Dec quoting PSG's 22-man squad (Fabian Ruiz absent, Kvaratskhelia/Doue/Longoni in treatment), starting11 8 Dec (Mendes out)"
+     "searched": "Final refresh 8 Dec: same queries; culturepsg team-news page blocked; Sports Mole page found was the August Super Cup preview (not used); team news kept from Sortiraparis (PSG squad list) and starting11 8 Dec, not re-verified"
     },
     "referee": {
-     "searched": "French Football Weekly and ParisFans 6 Dec (earlier view), starting11 8 Dec: Alejandro Hernandez Hernandez"
+     "searched": "French Football Weekly 6 Dec: Alejandro Hernandez Hernandez; not re-checked in the final refresh"
     },
     "lineups": {
      "status": "probable",
      "source": "https://khelnow.com/football/aston-villa-vs-psg-preview-champions-league-202612",
-     "searched": "khelnow predicted XIs 6 Dec (earlier view); starting11 formation shapes only on 8 Dec"
+     "searched": "khelnow predicted XIs 6 Dec (earlier view); final refresh 8 Dec found no newer predicted XIs"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://starting11.com/es/fixtures/aston-villa-vs-paris-saint-germain",
+    "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/283221-champions-league-aston-villa-vs-paris-saint-germain-which-channel-is-it-on-and-what-time-does-it-start",
+    "https://frenchfootballweekly.com/2026/12/06/champions-league-a-spanish-referee-appointed-for-aston-villa-psg/",
+    "https://www.flashscore.com/news/soccer-ligue-1-psg-confirm-desire-doue-ruptured-acl/23go6T7C/"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915287": {
-   "overall": "Napoli are 28th with 4 points, two short of the play-off places, and need a home win; Club Brugge are 13th with 9 points, one off the top eight, but have lost three straight across competitions, including 3-0 to Liverpool and a cup exit at Beveren. Massimiliano Allegri is under pressure (9th in Serie A, one win in seven, a 1-0 home loss to Lecce on Saturday) and still misses Meret, Buongiorno, Vergara, Lobotka and Alisson Santos (counted); De Bruyne is back in group training after muscle fatigue but his start is uncertain, one page also lists Neres out, while Di Lorenzo and Anguissa are in the predicted XIs. Ivan Leko's Brugge are without Joel Ordonez (two previews), now counted. Germany's Felix Zwayer referees and his high card record is in the numbers. With De Bruyne closer to playing I shrink my small cuts on goals and shots on target; Italian club news for this match could not be read, so news was thin on Napoli's side.",
+   "overall": "Napoli are 28th with 4 points, two short of the play-off places, and need a home win; Club Brugge are 13th with 9 points, one off the top eight, but have lost three straight across competitions, including 3-0 to Liverpool and a cup exit at Beveren. Massimiliano Allegri is under pressure (9th in Serie A, one win in seven, a 1-0 home loss to Lecce on Saturday) and still misses Meret, Buongiorno, Vergara, Lobotka and Alisson Santos (counted); De Bruyne is back in full training but not in the predicted XIs, while Neres, whom one page had listed out, and Anguissa are expected to start and Marin returns from his UEFA ban. Ivan Leko's Brugge are without only Joel Ordonez, counted. Germany's Felix Zwayer referees and his high card record is in the numbers. With Neres expected to play I shrink my goals cut and keep a small trim on shots on target for De Bruyne's likely spell on the bench.",
    "goals": {
     "lean": "lower",
-    "adjust_pct": -3,
+    "adjust_pct": -2,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.1 goals (Napoli 1.6, Brugge 1.5), already cut for Vergara and Lobotka. De Bruyne, Napoli's main creator, is back in group training but may not start, and Neres is listed out by one page; the numbers see neither, so I keep a smaller trim than before: 3.1 x 0.97 = about 3.0."
+    "text": "The numbers say 3.1 goals (Napoli 1.6, Brugge 1.5), already cut for Vergara and Lobotka. De Bruyne, Napoli's main creator, is back in training but not in the predicted XIs, which the numbers cannot see; Neres, listed out by one page earlier, is now expected to start, so I shrink the trim: 3.1 x 0.98 = about 3.0."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers say 9.3 corners, Napoli 6.0 and Brugge 3.3, already lifted for both sides' recent corners (Napoli 44 in six). Napoli at home needing a win should push wide through Politano and Lang, but that matches their recent pattern, so I stay at 9.3."
+    "text": "The numbers say 9.3 corners, Napoli 6.0 and Brugge 3.3, already lifted for both sides' recent corners (Napoli 44 in six). Napoli at home needing a win should push wide through Neres and Lang, but that matches their recent pattern, so I stay at 9.3."
    },
    "cards": {
     "lean": "same",
@@ -6283,16 +6280,10 @@
     "lean": "lower",
     "adjust_pct": -2,
     "call": "Around 11 on target",
-    "text": "The numbers say 11.3 shots on target, Napoli 7.1, already up about 12% for Napoli's recent accuracy. With De Bruyne possibly on the bench and Lobotka out, Napoli's chance quality may dip a little: 11.3 x 0.98 = about 11.1."
+    "text": "The numbers say 11.3 shots on target, Napoli 7.1, already up about 12% for Napoli's recent accuracy. With De Bruyne likely on the bench and Lobotka out, Napoli's chance quality may dip a little: 11.3 x 0.98 = about 11.1."
    },
-   "sources": [
-    "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/",
-    "https://www.thestatszone.com/napoli-vs-club-brugge-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-247367",
-    "https://www.uefa.com/uefachampionsleague/match/2049648--napoli-vs-club-brugge/matchinfo/",
-    "https://www.napolimagazine.com/in-evidenza/articolo/repubblica-napoli-otto-giocatori-out-per-infortunio-ecco-i-possibili-tempi-di-rientro-03-12-2026"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -6324,17 +6315,17 @@
      "doubtful": [
       {
        "name": "Kevin De Bruyne",
-       "reason": "muscle fatigue, back in group training, start uncertain",
-       "source": "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/"
+       "reason": "muscle fatigue, back in full training, not in predicted XIs",
+       "source": "https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html"
       },
       {
        "name": "David Neres",
-       "reason": "muscle (one report lists him out)",
+       "reason": "muscle (one report lists him out; in Sports Mole's predicted XI)",
        "source": "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/"
       },
       {
        "name": "Frank Anguissa",
-       "reason": "fitness monitored; in predicted XI",
+       "reason": "fitness monitored; in predicted XIs",
        "source": "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/"
       }
      ]
@@ -6356,35 +6347,42 @@
    },
    "inputs": {
     "home": {
-     "searched": "Hooligan Soccer 7 Dec, The Stats Zone 7 Dec, Repubblica via Napoli Magazine 3 Dec; two Italian queries for this match returned only older matches"
+     "searched": "Sports Mole Napoli-Brugge team news (6 Dec): Santos, Lobotka, Buongiorno, Vergara, Meret out, De Bruyne back in full training but not in XI, Marin back from ban, Neres and Anguissa in XI; final refresh found nothing newer; earlier Hooligan Soccer, The Stats Zone, Napoli Magazine"
     },
     "away": {
-     "searched": "Hooligan Soccer 7 Dec and The Stats Zone 7 Dec (Ordonez only absence)"
+     "searched": "Sports Mole (6 Dec): Ordonez out, nobody else; Hooligan Soccer and The Stats Zone 7 Dec"
     },
     "referee": {
      "searched": "uefa.com match info page 2049648 fetched 8 Dec: Felix Zwayer (GER), VAR Robert Schroeder"
     },
     "lineups": {
      "status": "probable",
-     "source": "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/",
-     "searched": "Hooligan Soccer and The Stats Zone predicted XIs 7 Dec (differ only Marin/Beukema)"
+     "source": "https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html",
+     "searched": "Sports Mole predicted XIs (6 Dec); Hooligan Soccer and The Stats Zone 7 Dec; UEFA line-ups page has squad lists only"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://hooligan-soccer.com/napoli-vs-club-brugge-ucl-preview/",
+    "https://www.thestatszone.com/napoli-vs-club-brugge-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-247367",
+    "https://www.uefa.com/uefachampionsleague/match/2049648--napoli-vs-club-brugge/matchinfo/",
+    "https://www.napolimagazine.com/in-evidenza/articolo/repubblica-napoli-otto-giocatori-out-per-infortunio-ecco-i-possibili-tempi-di-rientro-03-12-2026",
+    "https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915288": {
-   "overall": "Roma are 25th with 5 points, one short of the top 24, and need a home win after losing 1-0 at Bologna on Friday; Sporting are 9th with 10 points, a point off the top eight, under Paulo Fonseca, who took over in early November (A Bola, UEFA's squad page). Gasperini is without wing-back Wesley, Pellegrini and Rensch (all counted), with Hermoso a doubt, and one team-news page lists Malen as doubtful with a foot problem: he took a stamp on the heel against Monza that Gasperini called a matter of days, and he played at Bologna, so he stays a doubt only. Sporting miss Nuno Santos, and A Bola still has Ioannidis doubtful, leaving Suarez with only young Rafael Nel as cover. Istvan Kovacs (ROU) is appointed per UEFA's match page; his record is in the numbers. Roma also have the Rome derby on Sunday; fresh news on 8 December was limited to a team-news page, A Bola and two Italian injury reports, so I keep only my small corners cut for Roma's lost wing-backs.",
+   "overall": "Roma are 25th with 5 points, one short of the top 24, and need a home win after losing 1-0 at Bologna on Friday; Sporting are 9th with 10 points, a point off the top eight, under Paulo Fonseca, who took over in early November. Gasperini is without wing-back Wesley, Pellegrini and Rensch (all counted), but Hermoso and Kone are expected back, and Malen, who played the second half at Bologna with a minor heel problem, is in the predicted XI; Soule may come in for Dybala after Dybala's full 90 on Friday. Sporting look set to be without Ioannidis again (doubtful, not confirmed out), while Nuno Santos is back in full training and could be in the squad, so he no longer counts as missing; Suarez leads the line. Istvan Kovacs (ROU) referees and his record is in the numbers. Roma also have the Rome derby on Sunday; the late news is mostly good for Roma's availability, so I keep only my small corners cut for their lost wing-backs.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals, Roma 1.7 and Sporting 1.2, already a little up for Roma's 16 goals in their last six and down for Wesley. Malen's foot is a doubt on one page only and he played at Bologna, and Ioannidis' absence barely changes Sporting's attack while Suarez is fit, so I stay at 3.0."
+    "text": "The numbers say 3.0 goals, Roma 1.7 and Sporting 1.2, already a little up for Roma's 16 goals in their last six and down for Wesley. Malen is expected to start despite a minor heel problem, Kone and Hermoso return, and Ioannidis' likely absence barely changes Sporting's attack while Suarez is fit, so I stay at 3.0."
    },
    "corners": {
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 8.5 corners",
-    "text": "The numbers say 8.8 corners, Roma 5.6, already up about 4% for Roma's recent corners. Gasperini's 3-4-2-1 gets much of its width from the wing-backs, and with Wesley and Rensch out the right flank falls to 19-year-old Lulli; the missing-player count only touches goals, so I keep my small cut: 8.8 x 0.97 = about 8.5."
+    "text": "The numbers say 8.8 corners, Roma 5.6, already up about 4% for Roma's recent corners. Gasperini's 3-4-2-1 gets much of its width from the wing-backs, and with Wesley and Rensch out the flanks fall to Lulli and Molina in the predicted XI; the missing-player count only touches goals, so I keep my small cut: 8.8 x 0.97 = about 8.5."
    },
    "cards": {
     "lean": "same",
@@ -6396,26 +6394,16 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29 shots",
-    "text": "The numbers say 29.0 shots, with Roma's 17.9 already up about 16% for 107 shots in their last six. Roma need the win at home and should keep that volume; Malen's doubt is not a confirmed weaker attack, so following the lesson on shots I stay at 29.0."
+    "text": "The numbers say 29.0 shots, with Roma's 17.9 already up about 16% for 107 shots in their last six. Roma need the win at home and should keep that volume, with Malen expected to start; a possible Soule-for-Dybala swap is not a weaker attack, so following the lesson on shots I stay at 29.0."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 on target",
-    "text": "The numbers say 9.8 shots on target, Roma 5.8 and Sporting 4.1. Malen, Dybala and Soule were the expected Roma front three and Suarez leads Sporting's line; with Malen only a doubt I stay at 9.8."
+    "text": "The numbers say 9.8 shots on target, Roma 5.8 and Sporting 4.1. Malen leads Roma's line with Soule and Mora behind him in the predicted XI, and Suarez leads Sporting's; nothing new points either way, so I stay at 9.8."
    },
-   "sources": [
-    "https://starting11.com/fixtures/roma-vs-sporting-cp",
-    "https://www.abola.pt/noticias/sporting-duas-mas-noticias-e-uma-boa-para-paulo-fonseca-2026120515531376130",
-    "https://www.sosfanta.com/news/roma-niente-grave-malen-gestione-bologna-derby/amp/",
-    "https://www.calciomercato.com/notizie/roma-problema-al-piede-per-malen/blt211a162d75474b3c",
-    "https://www.uefa.com/uefachampionsleague/match/2049645--roma-vs-sporting-cp/lineups/",
-    "https://www.365scores.com/it/news/serie-a/roma-wesley-lesione-adduttore-salta-sporting-e-derby/",
-    "https://www.vocegiallorossa.it/le-probabili-formazioni/probabili-formazioni-roma-sporting-cp-287743",
-    "https://www.uefa.com/uefachampionsleague/match/2049645--roma-vs-sporting-cp/matchinfo/"
-   ],
    "team_news": {
-    "checked": "2026-12-08T10:30:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -6436,30 +6424,24 @@
      ],
      "doubtful": [
       {
-       "name": "Mario Hermoso",
-       "reason": "missed Bologna, not in good condition",
-       "source": "https://www.vocegiallorossa.it/le-probabili-formazioni/probabili-formazioni-roma-sporting-cp-287743"
-      },
-      {
        "name": "Donyell Malen",
-       "reason": "foot/heel knock from the Monza game (one report lists him doubtful; played at Bologna)",
-       "source": "https://starting11.com/fixtures/roma-vs-sporting-cp"
+       "reason": "minor heel problem, played the second half at Bologna, in predicted XI",
+       "source": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
       }
      ]
     },
     "away": {
-     "out": [
-      {
-       "name": "Nuno Santos",
-       "reason": "injury, out since May",
-       "source": "https://www.abola.pt/noticias/sporting-duas-mas-noticias-e-uma-boa-para-paulo-fonseca-2026120515531376130"
-      }
-     ],
+     "out": [],
      "doubtful": [
       {
        "name": "Fotis Ioannidis",
-       "reason": "muscle problem, still doubtful, may recover in time",
-       "source": "https://www.abola.pt/noticias/sporting-duas-mas-noticias-e-uma-boa-para-paulo-fonseca-2026120515531376130"
+       "reason": "muscle problem; A Bola still doubtful, Sports Mole expects him to miss out",
+       "source": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
+      },
+      {
+       "name": "Nuno Santos",
+       "reason": "back in full training, could be called up (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
       }
      ]
     },
@@ -6470,35 +6452,46 @@
    },
    "inputs": {
     "home": {
-     "searched": "starting11 8 Dec (Rensch, Pellegrini, Wesley out, Malen doubtful), sosfanta 1 Dec and calciomercato 29 Nov (Malen heel knock); query 'Roma Sporting Champions League team news Gasperini Hermoso' and 'Malen Roma Sporting infortunio piede' (8 Dec); forzaroma/vocegiallorossa re-fetch blocked"
+     "searched": "Sports Mole Roma-Sporting team news (upd. 8 Dec 13:45): Wesley, Pellegrini, Rensch out; Hermoso and Kone expected back; Malen minor heel problem, in XI; earlier starting11, 365scores, sosfanta, calciomercato"
     },
     "away": {
-     "searched": "A Bola 5 Dec (Nuno Santos out, Ioannidis doubtful, coach Paulo Fonseca), starting11 8 Dec; query 'Sporting convocados Roma Liga dos Campeoes' (8 Dec)"
+     "searched": "Sports Mole (upd. 8 Dec 13:45): Ioannidis set to miss out, Nuno Santos back in full training, no suspensions; A Bola 5 Dec (Ioannidis doubtful)"
     },
     "referee": {
      "searched": "uefa.com match info page 2049645 (earlier view: Istvan Kovacs, ROU); starting11 8 Dec shows the same"
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.vocegiallorossa.it/le-probabili-formazioni/probabili-formazioni-roma-sporting-cp-287743",
-     "searched": "vocegiallorossa probable XIs 6 Dec (earlier view); 'probabili formazioni Roma-Sporting' queries on 8 Dec returned only old pages"
+     "source": "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html",
+     "searched": "Sports Mole predicted XIs (8 Dec 13:45); vocegiallorossa probable XIs 6 Dec"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://starting11.com/fixtures/roma-vs-sporting-cp",
+    "https://www.abola.pt/noticias/sporting-duas-mas-noticias-e-uma-boa-para-paulo-fonseca-2026120515531376130",
+    "https://www.sosfanta.com/news/roma-niente-grave-malen-gestione-bologna-derby/amp/",
+    "https://www.calciomercato.com/notizie/roma-problema-al-piede-per-malen/blt211a162d75474b3c",
+    "https://www.uefa.com/uefachampionsleague/match/2049645--roma-vs-sporting-cp/lineups/",
+    "https://www.365scores.com/it/news/serie-a/roma-wesley-lesione-adduttore-salta-sporting-e-derby/",
+    "https://www.vocegiallorossa.it/le-probabili-formazioni/probabili-formazioni-roma-sporting-cp-287743",
+    "https://www.uefa.com/uefachampionsleague/match/2049645--roma-vs-sporting-cp/matchinfo/",
+    "https://www.sportsmole.co.uk/football/roma/champions-league/preview/roma-vs-sporting-lisbon-prediction-team-news-lineups_610628.html"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915289": {
-   "overall": "AEK are 31st with 3 points and must beat Galatasaray to keep any hope of the play-offs; Galatasaray are 14th with 9 points after three straight league-phase wins and would become the first Turkish club to win four Champions League games in a row in one season. Marko Nikolic's AEK still miss Aboubakary Koita (second game of a UEFA ban, counted), with Zubkov, Ariaga and striker Varga reported doubts by one outlet each; one page expects some AEK rotation after a weekend league game. Okan Buruk's Galatasaray are without Rafael Leao and Victor Osimhen (two outlets each, both now in the numbers), and one team-news page newly lists Sallai (hamstring) and Torreira as doubts. Swiss referee Sandro Scharer is appointed and his record is in the numbers. With the big absences counted I keep only a small cut to Galatasaray's shots on target; fresh news on 8 December was thin (one team-news page).",
+   "overall": "AEK are 31st with 3 points and must beat Galatasaray to keep any hope of the play-offs; Galatasaray are 14th with 9 points after three straight league-phase wins and would become the first Turkish club to win four Champions League games in a row in one season. Marko Nikolic's AEK still miss Aboubakary Koita (second game of a UEFA ban, counted), and Zubkov and Arriaga are now listed as long-term absentees by two outlets, so they join the numbers; striker Varga remains a knee doubt, though Sports Mole's predicted XI has him starting behind Jovic. Okan Buruk's Galatasaray are without Rafael Leao and Victor Osimhen (counted), but Sallai came back as a substitute on Friday and could start, and Torreira is in the predicted XI; one outlet reports reserve keeper Gunay Guvenc injured. Swiss referee Sandro Scharer is appointed and his record is in the numbers. With Sallai fit again I trim my small cut on shots on target and otherwise stay with the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.4 goals",
-    "text": "The numbers say 2.4 goals, 1.3 AEK and 1.2 Galatasaray, already cut about 17% for Koita and about 13% for Leao and Osimhen. Sallai's and Torreira's doubts rest on one page, so I do not cut again and stay at 2.4."
+    "text": "The numbers say 2.4 goals, 1.3 AEK and 1.2 Galatasaray, already cut about 17% for Koita and about 13% for Leao and Osimhen; Zubkov and Arriaga go into the numbers with this view. Sallai is back for Galatasaray and Torreira looks set to start, so nothing new points either way and I stay at 2.4."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers say 8.7 corners, AEK 4.8, already shaded down for both sides' low recent corner counts. Without Leao, Fanatik expects Akgun, Elmali and Sallai to carry Galatasaray's wide play, and Sallai is now a doubt; AEK at home needing a win should push, but neither clearly moves the total, so I stay at 8.7."
+    "text": "The numbers say 8.7 corners, AEK 4.8, already shaded down for both sides' low recent corner counts. Without Leao, Galatasaray's width comes from Akgun, Yilmaz and Sallai, who is fit again, and AEK at home needing a win should push, but neither clearly moves the total, so I stay at 8.7."
    },
    "cards": {
     "lean": "same",
@@ -6514,41 +6507,31 @@
    },
    "shots_on_target": {
     "lean": "lower",
-    "adjust_pct": -3,
+    "adjust_pct": -2,
     "call": "Around 9 on target",
-    "text": "The numbers say 9.4 shots on target, Galatasaray 4.1 after a momentum cut of about 7%. Leao and Osimhen are Galatasaray's best finishers and Sallai is now a doubt too; the missing-player count moves goals, not accuracy, so I keep a little off: 9.4 x 0.97 = about 9.1."
+    "text": "The numbers say 9.4 shots on target, Galatasaray 4.1 after a momentum cut of about 7%. Leao and Osimhen, Galatasaray's best finishers, are out and the missing-player count moves goals, not accuracy, but Sallai is fit again, so I shrink my cut from 3% to 2%: 9.4 x 0.98 = about 9.2."
    },
-   "sources": [
-    "https://starting11.com/fixtures/aek-athens-fc-vs-galatasaray",
-    "https://www.fanatik.com.tr/en/bad-news-for-galatasaray-regarding-rafael-leao-hell-miss-the-aek-match-as-well-2646284",
-    "https://www.uefa.com/uefachampionsleague/match/2049650--aek-athens-vs-galatasaray/lineups/",
-    "https://www.ntv.com.tr/sporskor/galeri-galatasaray-sampiyonlar-liginde-bir-ilk-pesinde-kritik-eksikler-var-1754296",
-    "https://www.fanatik.com.tr/en/out-for-the-galatasaray-match-uefa-officially-announced-2645186",
-    "https://www.aekempire.gr/2026/12/to-paleuei-gia-galatasarai-o-bargka.html",
-    "https://www.ertsports.gr/era-spor/aek-ola-ta-vlemmata-sti-galatasarai-i-amfivolia-gia-ton-vargka-kai-i-apousia-tou-koita-audio/",
-    "https://www.aspor.com.tr/galatasaray/2026/12/06/aek-galatasaray-macinin-hakemi-aciklandi"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
        "name": "Aboubakary Koita",
        "reason": "suspended, 2nd game of UEFA ban",
        "source": "https://www.fanatik.com.tr/en/out-for-the-galatasaray-match-uefa-officially-announced-2645186"
-      }
-     ],
-     "doubtful": [
+      },
       {
        "name": "Zubkov",
-       "reason": "injury, reported out for the league phase (one outlet)",
-       "source": "https://www.aekempire.gr/2026/12/to-paleuei-gia-galatasarai-o-bargka.html"
+       "reason": "long-term injury (AEK Empire and Sports Mole)",
+       "source": "https://www.sportsmole.co.uk/football/aek-athens/champions-league/preview/aek-athens-vs-galatasaray-prediction-team-news-lineups_610658.html"
       },
       {
        "name": "Ariaga",
-       "reason": "injury, reported out for the league phase (one outlet)",
-       "source": "https://www.aekempire.gr/2026/12/to-paleuei-gia-galatasarai-o-bargka.html"
-      },
+       "reason": "long-term injury (AEK Empire and Sports Mole)",
+       "source": "https://www.sportsmole.co.uk/football/aek-athens/champions-league/preview/aek-athens-vs-galatasaray-prediction-team-news-lineups_610658.html"
+      }
+     ],
+     "doubtful": [
       {
        "name": "Barnabas Varga",
        "reason": "knee discomfort, racing to be fit",
@@ -6571,14 +6554,14 @@
      ],
      "doubtful": [
       {
-       "name": "Roland Sallai",
-       "reason": "hamstring (one report)",
+       "name": "Lucas Torreira",
+       "reason": "listed inactive by one page, but in Sports Mole's predicted XI",
        "source": "https://starting11.com/fixtures/aek-athens-fc-vs-galatasaray"
       },
       {
-       "name": "Lucas Torreira",
-       "reason": "listed inactive (one report)",
-       "source": "https://starting11.com/fixtures/aek-athens-fc-vs-galatasaray"
+       "name": "Gunay Guvenc",
+       "reason": "reported injured (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/aek-athens/champions-league/preview/aek-athens-vs-galatasaray-prediction-team-news-lineups_610658.html"
       }
      ]
     },
@@ -6589,24 +6572,35 @@
    },
    "inputs": {
     "home": {
-     "searched": "starting11 8 Dec (lists no AEK absences); Fanatik (Koita UEFA ban), AEK Empire and ERT Sports from earlier view (re-fetch blocked); query 'AEK Athens vs Galatasaray team news lineups Champions League' returned old matches"
+     "searched": "Sports Mole AEK-Galatasaray team news (upd. 8 Dec 10:39): Koita banned, Zubkov and Arriaga long-term out (now two outlets with AEK Empire), Varga doubt; earlier starting11, Fanatik, ERT Sports"
     },
     "away": {
-     "searched": "starting11 8 Dec (Leao out, Sallai/Torreira/Osimhen doubts), Fanatik 29 Nov (Leao), NTV 7 Dec and beIN (Osimhen) from earlier view; query 'AEK Galatasaray Okan Buruk 11 muhtemel Leao Osimhen' returned old matches"
+     "searched": "Sports Mole (upd. 8 Dec 10:39): Osimhen, Leao out; Sallai back as a sub on Friday and could start; Torreira in predicted XI; Gunay Guvenc reported injured; earlier Fanatik, NTV, starting11"
     },
     "referee": {
-     "searched": "A Spor 6 Dec (appointment), starting11 8 Dec: Sandro Scharer (SUI)"
+     "searched": "A Spor 6 Dec (appointment): Sandro Scharer (SUI); not re-checked in the final refresh"
     },
     "lineups": {
-     "status": "not found",
-     "source": "https://starting11.com/fixtures/aek-athens-fc-vs-galatasaray",
-     "searched": "starting11 formation shapes only; UEFA and bundesliga.com pages say XIs 60 min before kick-off"
+     "status": "probable",
+     "source": "https://www.sportsmole.co.uk/football/aek-athens/champions-league/preview/aek-athens-vs-galatasaray-prediction-team-news-lineups_610658.html",
+     "searched": "Sports Mole predicted XIs (8 Dec); UEFA line-ups page has no XIs yet"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://starting11.com/fixtures/aek-athens-fc-vs-galatasaray",
+    "https://www.fanatik.com.tr/en/bad-news-for-galatasaray-regarding-rafael-leao-hell-miss-the-aek-match-as-well-2646284",
+    "https://www.uefa.com/uefachampionsleague/match/2049650--aek-athens-vs-galatasaray/lineups/",
+    "https://www.ntv.com.tr/sporskor/galeri-galatasaray-sampiyonlar-liginde-bir-ilk-pesinde-kritik-eksikler-var-1754296",
+    "https://www.fanatik.com.tr/en/out-for-the-galatasaray-match-uefa-officially-announced-2645186",
+    "https://www.aekempire.gr/2026/12/to-paleuei-gia-galatasarai-o-bargka.html",
+    "https://www.ertsports.gr/era-spor/aek-ola-ta-vlemmata-sti-galatasarai-i-amfivolia-gia-ton-vargka-kai-i-apousia-tou-koita-audio/",
+    "https://www.aspor.com.tr/galatasaray/2026/12/06/aek-galatasaray-macinin-hakemi-aciklandi",
+    "https://www.sportsmole.co.uk/football/aek-athens/champions-league/preview/aek-athens-vs-galatasaray-prediction-team-news-lineups_610658.html"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915371": {
-   "overall": "Man Utd are 19th with 7 points and Leipzig 23rd with 6, so both are fighting to stay in the top 24. Mauricio Pochettino's United beat Coventry 3-1 on Saturday amid fan protests but have conceded in each of their last five; Tielemans is banned and Sesko, Baleba and Ugarte are injured (counted), and Leny Yoro is now ruled out by three previews and joins them, while Mainoo (illness), Lisandro Martinez and Maguire are doubts, Rashford could make the squad and Shaw should be available. Martin Demichelis' Leipzig miss Ouedraogo and Guiu (counted), with Lukeba, Esteve and Seiwald doubts; they rotated in a 3-1 home loss to Mainz and a stronger XI is expected here. Italy's Davide Massa referees and his record is in the numbers. With the confirmed absences counted and the doubts spread across both sides, I stay with the numbers.",
+   "overall": "Man Utd are 19th with 7 points and Leipzig 23rd with 6, so both are fighting to stay in the top 24. Mauricio Pochettino's United beat Coventry 3-1 on Saturday amid fan protests but have conceded in each of their last five; Tielemans is banned and Sesko, Baleba, Ugarte and Yoro are out (all counted), Rashford is listed out by one preview and possible by another, and Mainoo, Lisandro Martinez, Maguire and Shaw are doubts, though Sports Mole still has Mainoo, Maguire and Shaw in its predicted XI. Martin Demichelis' Leipzig miss Ouedraogo and Guiu (counted), with Esteve and Seiwald doubts; El Aynaoui, Lukeba, Gruda, Nusa and Raum, rested in the 3-1 loss to Mainz, are expected back, so a stronger XI is likely. Italy's Davide Massa referees and his record is in the numbers. With the confirmed absences counted and the doubts spread across both sides, I stay with the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -6629,23 +6623,16 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 31 shots",
-    "text": "The numbers say 31.1 shots, with Leipzig's 12.9 already up about 16% for 113 shots in six. United's thin midfield (Baleba, Ugarte, Tielemans out, Mainoo doubtful) could let Leipzig in, but most of that is in the form figures, so I stay at 31.1."
+    "text": "The numbers say 31.1 shots, with Leipzig's 12.9 already up about 16% for 113 shots in six. Leipzig get Gruda, Nusa and El Aynaoui back while United's midfield is thin (Baleba, Ugarte, Tielemans out, Mainoo doubtful), but most of that is in the form figures and nothing points to fewer shots, so I stay at 31.1."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 11 to 12 on target",
-    "text": "The numbers say 11.6 shots on target and already lift Leipzig about 13% for their recent accuracy. Nkunku, Romulo and Gruda are expected to lead Leipzig's attack and Cunha and Mbeumo United's; nothing new points either way, so I stay at 11.6."
+    "text": "The numbers say 11.6 shots on target and already lift Leipzig about 13% for their recent accuracy. Romulo, Baumgartner, Gruda and Nusa are expected to lead Leipzig's attack and Cunha, Mbeumo, Fernandes and Zirkzee United's; nothing new points either way, so I stay at 11.6."
    },
-   "sources": [
-    "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence",
-    "https://sports.yahoo.com/soccer/articles/manchester-united-vs-rb-leipzig-140300552.html",
-    "https://thehardtackle.com/round-up/2026/12/08/manchester-united-vs-rb-leipzig-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-    "https://www.uefa.com/uefachampionsleague/match/2049647--man-utd-vs-leipzig/matchinfo/",
-    "https://bulinews.com/leipzig-confirm-marc-guiu-out-until-2027-lukeba-returns-for-leverkusen-clash"
-   ],
    "team_news": {
-    "checked": "2026-12-08T09:00:00Z",
+    "checked": "2026-12-08T16:15:00Z",
     "home": {
      "out": [
       {
@@ -6677,23 +6664,28 @@
      "doubtful": [
       {
        "name": "Marcus Rashford",
-       "reason": "hip, could make the matchday squad",
-       "source": "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence"
+       "reason": "hip; one preview says he could make the squad, Sports Mole lists him out",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
       },
       {
        "name": "Kobbie Mainoo",
-       "reason": "illness, not back in training",
-       "source": "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence"
+       "reason": "illness, missed the weekend; in Sports Mole's predicted XI",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
       },
       {
        "name": "Lisandro Martinez",
-       "reason": "knock, not back in training",
-       "source": "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence"
+       "reason": "knock, missed the weekend",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
       },
       {
        "name": "Harry Maguire",
-       "reason": "missed training as a precaution",
-       "source": "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence"
+       "reason": "taken off against Coventry, missed training; in predicted XI",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
+      },
+      {
+       "name": "Luke Shaw",
+       "reason": "taken off against Coventry, injury concern; in predicted XI (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
       }
      ]
     },
@@ -6712,19 +6704,14 @@
      ],
      "doubtful": [
       {
-       "name": "Castello Lukeba",
-       "reason": "knee",
-       "source": "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence"
-      },
-      {
        "name": "Maxime Esteve",
        "reason": "lip cut with stitches, being monitored",
        "source": "https://sports.yahoo.com/soccer/articles/manchester-united-vs-rb-leipzig-140300552.html"
       },
       {
        "name": "Nicolas Seiwald",
-       "reason": "calf (one report)",
-       "source": "https://sports.yahoo.com/soccer/articles/manchester-united-vs-rb-leipzig-140300552.html"
+       "reason": "calf",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
       }
      ]
     },
@@ -6735,21 +6722,29 @@
    },
    "inputs": {
     "home": {
-     "searched": "Football365 8 Dec, Yahoo Sports 7 Dec, The Hard Tackle 8 Dec"
+     "searched": "Sports Mole Man Utd-Leipzig team news (upd. 8 Dec 10:40): Baleba, Sesko, Ugarte, Tielemans out, Rashford listed out, Mainoo and Martinez doubts, Yoro, Shaw and Maguire taken off against Coventry; earlier Football365 8 Dec, Yahoo 7 Dec, The Hard Tackle 8 Dec"
     },
     "away": {
-     "searched": "Football365 8 Dec, Yahoo Sports 7 Dec, bulinews (Guiu, earlier view)"
+     "searched": "Sports Mole (upd. 8 Dec 10:40): Guiu and Ouedraogo out, Seiwald and Esteve doubts, El Aynaoui, Lukeba, Gruda, Nusa and Raum back after rest; earlier Football365, Yahoo, bulinews"
     },
     "referee": {
      "searched": "uefa.com match info page 2049647 (Davide Massa, ITA; VAR Daniele Chiffi)"
     },
     "lineups": {
      "status": "probable",
-     "source": "https://thehardtackle.com/round-up/2026/12/08/manchester-united-vs-rb-leipzig-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-     "searched": "The Hard Tackle probable XIs 8 Dec; Football365 notes (Cunha likely, stronger Leipzig XI)"
+     "source": "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html",
+     "searched": "Sports Mole predicted XIs (8 Dec 10:40); The Hard Tackle probable XIs 8 Dec; UEFA line-ups page has squad lists only"
     }
    },
-   "written_at": "2026-12-08T10:45:00Z"
+   "sources": [
+    "https://www.football365.com/match-preview/man-utd-vs-rb-leipzig-prediction-go-for-goals-with-no-case-for-either-defence",
+    "https://sports.yahoo.com/soccer/articles/manchester-united-vs-rb-leipzig-140300552.html",
+    "https://thehardtackle.com/round-up/2026/12/08/manchester-united-vs-rb-leipzig-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+    "https://www.uefa.com/uefachampionsleague/match/2049647--man-utd-vs-leipzig/matchinfo/",
+    "https://bulinews.com/leipzig-confirm-marc-guiu-out-until-2027-lukeba-returns-for-leverkusen-clash",
+    "https://www.sportsmole.co.uk/football/man-utd/champions-league/preview/man-utd-vs-rb-leipzig-prediction-team-news-lineups_610649.html"
+   ],
+   "written_at": "2026-12-08T16:15:00Z"
   },
   "401915283": {
    "overall": "Two of the league phase's form sides meet in Seville: Como are 3rd and Real Betis 6th, both on 12 points from five games, so the winner takes a big step toward a direct round-of-16 place. Manuel Pellegrini's Betis are without Giovani Lo Celso (knee, until February), with Dani Ceballos only building back up after injury, and come in from a wild 6-5 win at Atletico on Saturday; Cesc Fabregas's Como miss Moise Kean and Luis Milla (now also on UEFA's own team-news page) and Jesus Rodriguez, while Baturina, a doubt on one page on Sunday, is in both UEFA's and statz.ai's predicted XIs, so he is no longer listed as a doubt. The numbers count all the confirmed absences. UEFA has named Francois Letexier (FRA) as referee, already in the numbers; both sides play again at the weekend but with a top-eight place at stake I do not size rotation.",
