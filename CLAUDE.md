@@ -19,6 +19,14 @@ Owner: Lucas (CUNEF student, Europe/Madrid). Read README.md too (method details,
 
 ## Pipeline (`.github/workflows/update.yml`, every 3 h at :17, also on pushes to pipeline/model/site/overrides)
 Job `update` runs `python -m pipeline.run`, commits data, packages `site/`; job `publish` deploys (deploy-pages).
+**Final-whistle watcher** (owner, 10 Dec 2026: results "minutes after the match or at 23:00 at least"): GitHub's
+3-hourly timer fired only 2-4 of 8 slots a day, up to 2.5 h late (median wait after the whistle was 3.4 h). Each data run
+ends with `tools/watch_finals.py --start`: if an unscored estimate kicks off within 16 h and no watcher is active it
+starts `watch.yml`, which waits until KO+1h50, checks ESPN's scoreboard every 5 min and dispatches update.yml when
+a match is final, again at KO+3h05; hands over to a fresh watcher after 5.5 h. `--check` = dry run (via tool.yml).
+run.py now fetches the ESPN box score at the final whistle (marked `early`, fetched again once 3 h past kick-off;
+was: not before 3 h). Backup cron 23:10 UTC. No Claude usage. Workflow files were added through the GitHub website
+(Chrome, account lucasfrancofedez08-cmd); the Mac's gh token still lacks `workflow` scope.
 11 competitions (`pipeline/sources.py`: LEAGUES, DOMESTIC, EUROPE, PREDICTED, FOTMOB_STATS, JOINT_SKIP):
 Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Segunda División,
 Champions/Europa/Conference League. **Süper Lig and MLS were removed on 15 Nov 2026 at the owner's request** (code, data,
@@ -150,7 +158,7 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
 - Scheduled runs see the repo under its old name and use mcp__github__ tools (owner lucasfrancofedez08-cmd, repo football-stats).
 
 ## Other workflows / tools
-tests.yml (pytest + headless-browser smoke test of every page), tool.yml (run any `tools/*.py` on GitHub's servers:
+watch.yml (final-whistle watcher, above), tests.yml (pytest + headless-browser smoke test of every page), tool.yml (run any `tools/*.py` on GitHub's servers:
 inputs script, args), collect-europe.yml, pages-tool.yml (Pages status/cancel/build).
 
 ## Known open items

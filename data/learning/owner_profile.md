@@ -133,6 +133,12 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   will be played today. I want this for all tasks at this hour." = the 17:07 run is `deep`: only matches kicking off
   later that day, each researched again at full depth (full budget, whole questions list) whatever its stage.
 
+- Results sooner (10 Dec 2026): "I want the 'our take' statistics for every game earlier than usual ... appear minutes
+  after the match or at 23:00 at least". Proposed a 23:07/00:07 analyst run; told it would not help (scoring needs no
+  research, the delay was GitHub's timer + a 3 h wait for box scores). Chose "Build the watcher" (free, no Claude usage):
+  watch.yml starts the data run minutes after each final whistle. "use chrome to access to github by yourself. Only ask
+  me if truly RELEVANT."
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
