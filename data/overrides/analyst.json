@@ -1,497 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401875006": {
-   "overall": "Juventus (7th, 21 points) host Udinese (17th, nine points, in the relegation fight) on Sunday evening, after a 3-0 defeat at Como and a must-win Coppa Italia tie with Sassuolo on Thursday, so Spalletti's side has three days' rest. Juve are without Randal Kolo Muani (two-match ban), Kenan Yildiz (broken foot), Locatelli, Thuram and keeper Grabara, so Woltemade and Alajbegovic are expected up front; Kelly's status is unclear and Nico Gonzalez and Milik are back in contention. Udinese miss Piotrowski, Gueye, Bertola and now striker Keinan Davis, whom two outlets list out with the club aiming for 11 Dec; Ebosse is a doubt. All the confirmed absences are or will be counted by the numbers. Abisso has been appointed as referee (ANSA).",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.4 goals",
-    "text": "The numbers say 2.4 goals and already take off Kolo Muani's ban and Udinese's missing midfielders. My earlier 4% cut was for Davis being doubtful; he is now listed out by two outlets and will be counted by the numbers, so I take it back and stay at 2.4."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.5 corners",
-    "text": "The numbers expect 10.5 corners, most of them Juve's against a Udinese side that sits in a back five. That pattern is already in the numbers, and Juve still attack through wing-backs Cambiaso and Celik, so I stay at about 10.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.2 cards",
-    "text": "The numbers say 3.2 cards and already count both sides' low recent card counts. Abisso has now been appointed and his record will be counted from the next run; Karlstrom is near a ban and may be careful, so I stay at about 3.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28.6 shots",
-    "text": "The numbers expect 28.6 shots and already count Udinese's recent rise in shots. Juve play a Coppa Italia tie on Thursday that Spalletti called must-win, so rotation is less certain than I thought, but against a deep block they should still shoot a lot; I stay at about 28.6."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 8.7 on target",
-    "text": "The numbers say 9.0 shots on target. Juve lose their two most direct attackers, Yildiz and Kolo Muani, leaving a young Woltemade-Alajbegovic pair, and Udinese are without Davis up front; the missing-player adjustment moves goals, not shots on target, so I keep my 3% cut, about 8.7."
-   },
-   "sources": [
-    "https://ansa.it/sito/notizie/sport/calcio/2026/12/02/calcio-sacchi-arbitra-lazio-atalanta-marcenaro-per-la-roma_15bac356-f312-419e-bb5f-869eff961b40.html",
-    "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g",
-    "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577",
-    "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152989428/spalletti_la_juve_alla_lavagna_il_carro_kolo_muani_e_il_caso_cambiaso_un_falso_un_bugiardo_chi_",
-    "https://www.mondoudinese.it/udinese/news-udinese/udinese-tegola-piotrowski-niente-juventus-il-polacco-rischia-di-rivedere-il-campo-solo-nel-2027/",
-    "https://www.fantamaster.it/probabili-formazioni-14-giornata-seriea-titolari-ballottaggi-ultime-dai-campi/"
-   ],
-   "team_news": {
-    "checked": "2026-12-03T19:17:38Z",
-    "home": {
-     "out": [
-      {
-       "name": "Randal Kolo Muani",
-       "reason": "suspended, 2-match ban after red card",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      },
-      {
-       "name": "Kenan Yildiz",
-       "reason": "fractured foot, operated",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      },
-      {
-       "name": "Manuel Locatelli",
-       "reason": "knee meniscus surgery, out until 2027",
-       "source": "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g"
-      },
-      {
-       "name": "Khephren Thuram",
-       "reason": "knee surgery, back 2027",
-       "source": "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g"
-      },
-      {
-       "name": "Kamil Grabara",
-       "reason": "ACL tear",
-       "source": "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Kelly",
-       "reason": "unclear, reported out for the cup game",
-       "source": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/02-152989428/spalletti_la_juve_alla_lavagna_il_carro_kolo_muani_e_il_caso_cambiaso_un_falso_un_bugiardo_chi_"
-      },
-      {
-       "name": "Nico Gonzalez",
-       "reason": "returning from calf injury",
-       "source": "https://www.dazn.com/it-IT/news/calcio/serie-a-indisponibili-squalificati-infortunati-di-tutte-le-squadre/ryouu8fhspj51gyx6liaijx2g"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Jakub Piotrowski",
-       "reason": "muscle injury, about 3 weeks",
-       "source": "https://www.mondoudinese.it/udinese/news-udinese/udinese-tegola-piotrowski-niente-juventus-il-polacco-rischia-di-rivedere-il-campo-solo-nel-2027/"
-      },
-      {
-       "name": "Idrissa Gueye",
-       "reason": "ankle surgery, out until the new year",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      },
-      {
-       "name": "Nicolò Bertola",
-       "reason": "thigh muscle tear",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      },
-      {
-       "name": "Keinan Davis",
-       "reason": "muscle problem, aiming for 11 Dec",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Ebosse",
-       "reason": "ankle problem",
-       "source": "https://www.tuttofantacalcio.it/probabili-formazioni/serie-a-probabili-formazioni-juventus-udinese-fantacalcio-35577"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Abisso",
-     "source": "https://ansa.it/sito/notizie/sport/calcio/2026/12/02/calcio-sacchi-arbitra-lazio-atalanta-marcenaro-per-la-roma_15bac356-f312-419e-bb5f-869eff961b40.html"
-    }
-   },
-   "written_at": "2026-12-03T19:17:38Z"
-  },
-  "401882782": {
-   "overall": "A relegation six-pointer: Getafe (17th) and Valencia (16th) are level on 13 points, split only by goal difference, and both attacks are among the league's weakest; Getafe have gone six official games without scoring. Both played Copa del Rey ties on Thursday, so this comes on three days' rest. Getafe miss Christantus Uche, Juanmi and Dani Carvajal (all counted by the numbers once merged); Djené is back and Bordalás is expected to field his usual XI. Valencia lose Guido Rodríguez to a fifth-yellow ban and Diego López (knee), both counted; Jesús Vázquez (adductor), Aliou Dieng (hamstring, pending tests) and Sergi Canós (returning from a knee injury) are doubts. Umar Sadiq, a doubt earlier in the week, is now in Valencia's expected XI, which is the main change since the last view. One preview names Orellana Cid as referee, but no official appointment page confirmed it, so the numbers still use a league-average referee.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "Around 1.7 goals",
-    "text": "The numbers say 1.8 goals, already low and already counting Getafe's poor recent scoring and Guido Rodríguez's ban. Getafe have not scored in six official games and a tense game between two sides level near the bottom rarely opens up; with Sadiq now expected to start for Valencia I trim the cut from 5% to 4%, to about 1.7."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers expect 9.0 corners. Getafe play direct with plenty of set pieces and Valencia have conceded many corners lately, which the numbers already count through recent form, so I stay at about 9.0."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 5,
-    "call": "Around 5.9 cards",
-    "text": "The numbers say 5.6 cards and already count Valencia's recent bookings and past meetings, but not the stakes of a game between two teams level on points near the bottom. Bordalás sides break the game up with fouls, Valencia lose Guido Rodríguez's calm in midfield and Maffeo is one yellow from a ban; I keep 5%, to about 5.9."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 22 shots",
-    "text": "The numbers expect 22.7 shots, already raised for Getafe's recent shot volume. A scrappy, foul-heavy game between two squads that played on Thursday points to slightly fewer attempts, but Sadiq's return softens that, so I go 2% lower, about 22.2."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 6.5 on target",
-    "text": "The numbers say 6.7 shots on target. Getafe's forwards have struggled to test keepers for weeks, and Valencia, without Guido Rodríguez, create little from midfield; with Sadiq back I ease the cut from 4% to 3%, about 6.5."
-   },
-   "sources": [
-    "https://www.comuniate.com/noticias/39477/getafe-valencia-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga",
-    "https://www.comuniate.com/partido/5/15/getafe-valencia",
-    "https://asesoriasfantasy.com/?p=14148",
-    "https://futboltotal.futbol/partido/getafe-vs-valencia-la-liga-2026-12-06"
-   ],
-   "team_news": {
-    "checked": "2026-12-06T16:12:45Z",
-    "home": {
-     "out": [
-      {
-       "name": "Christantus Uche",
-       "reason": "cruciate ligament injury, out for the season",
-       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
-      },
-      {
-       "name": "Juanmi Jiménez",
-       "reason": "knee injury, no return date",
-       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
-      },
-      {
-       "name": "Daniel Carvajal",
-       "reason": "left leg muscle injury",
-       "source": "https://www.comuniate.com/noticias/39477/getafe-valencia-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga"
-      }
-     ],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Guido Rodríguez",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.comuniate.com/noticias/39477/getafe-valencia-previa-alineaciones-probables-y-consejos-fantasy-jornada-15-de-laliga"
-      },
-      {
-       "name": "Diego López",
-       "reason": "cruciate ligament injury",
-       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Jesús Vázquez",
-       "reason": "adductor injury",
-       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
-      },
-      {
-       "name": "Aliou Dieng",
-       "reason": "hamstring problem, pending tests",
-       "source": "https://www.comuniate.com/partido/5/15/getafe-valencia"
-      },
-      {
-       "name": "Sergi Canós",
-       "reason": "returning from knee injury",
-       "source": "https://asesoriasfantasy.com/?p=14148"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "written_at": "2026-12-06T16:12:45Z"
-  },
-  "401882292": {
-   "overall": "Ceuta are bottom with 5 points from 16 games and eight straight league defeats, about 10 points from safety; Sergio Lobera has lost every league game since returning and his side went out of the Copa del Rey to Cádiz after extra time on Wednesday. Lobera said this week they must improve on set pieces, where they have conceded in four games, and stop finishing with ten men, which happened in two of his four games. Jordi Escobar is out long-term (counted, -21.7% on Ceuta's goals); Omar Sadik left the cup tie with a knock but Lobera expects him to be fine. Albacete (17th) have won four of five under Joseba Etxeberria, including 4-0 against Tenerife and a 2-1 cup win over Las Palmas, and have a day more rest; one late-November report listed several of their players out, never confirmed by a second source. No referee has been named and news was thin.",
-   "goals": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.4 goals, already counting Escobar's injury and Ceuta's leaky form (16 conceded in six) against Albacete's scoring run. A side eight defeats deep that keeps conceding from set pieces, four days after 120 minutes of cup football, tends to fade late; I add a mild 3%, to about 2.5."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11 corners",
-    "text": "The numbers expect 10.8 corners and already count both sides winning many lately (Ceuta 41, Albacete 42 in their last six). Ceuta at home under Lobera push forward and tired legs pull the other way, so I stay at about 10.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.2 cards",
-    "text": "The numbers say 5.2 cards and already count both teams' high recent card counts (Ceuta 20, Albacete 17 in six), including the red cards that left Ceuta with ten men twice under Lobera. No referee is named, so I stay at about 5.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers expect 30.4 shots and already count Ceuta's high recent shot volume (+16%) and Albacete's. Ceuta's cup extra time could take a little off their home pressure, while Albacete's form adds the other way, so I stay at about 30.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 on target",
-    "text": "The numbers say 9.1 shots on target, with Ceuta's poor defending (36 on target conceded in six) and Escobar's absence already counted. Lobera himself pointed to poor finishing, which is in their record, and Albacete's possible absentees are unconfirmed, so I stay at about 9.1."
-   },
-   "sources": [
-    "https://elfarodeceuta.es/?p=1485942",
-    "https://elfarodeceuta.es/?p=1485967",
-    "https://futboltotal.futbol/partido/ad-ceuta-fc-vs-albacete-segunda-division-2026-12-06",
-    "https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16/",
-    "https://www.elgoldigital.com/futbol/copa-del-rey/albacete-las-palmas-copa-del-rey-jefte-betancor-fuster/",
-    "https://www.elgoldigital.com/futbol/albacete/albacete-tenerife-previa-etxeberria-cervera-jornada-16/"
-   ],
-   "team_news": {
-    "checked": "2026-12-06T16:12:45Z",
-    "home": {
-     "out": [
-      {
-       "name": "Jordi Escobar",
-       "reason": "long-term knee injury",
-       "source": "https://elfarodeceuta.es/?p=1485942"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Omar Sadik",
-       "reason": "knock in the cup game, coach expects him fit",
-       "source": "https://elfarodeceuta.es/?p=1485942"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Víctor San Bartolomé",
-       "reason": "ankle sprain",
-       "source": "https://www.elgoldigital.com/futbol/copa-del-rey/albacete-las-palmas-copa-del-rey-jefte-betancor-fuster/"
-      },
-      {
-       "name": "Higinio",
-       "reason": "listed out on 28 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/albacete/albacete-tenerife-previa-etxeberria-cervera-jornada-16/"
-      },
-      {
-       "name": "Fran Gámez",
-       "reason": "listed out on 28 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/albacete/albacete-tenerife-previa-etxeberria-cervera-jornada-16/"
-      },
-      {
-       "name": "Javi Moreno",
-       "reason": "listed out on 28 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/albacete/albacete-tenerife-previa-etxeberria-cervera-jornada-16/"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "written_at": "2026-12-06T16:12:45Z"
-  },
-  "401882290": {
-   "overall": "Sporting (10th, 23 pts) are without a league win in four under Nicolás Larcamón, while Granada (3rd, 30 pts from 15) arrive on four wins and a draw under Pacheta. Both won Copa del Rey ties in 90 minutes on Wednesday: Sporting 3-0 at Sabadell with Juan Otero back and scoring, Granada 2-0 at Almería. A 22 Nov preview listed Antonio Casas, Pablo García, Konrad de la Fuente, César Gelabert and Manu Rodríguez as injured; no newer page confirms them, so they stay doubtful, as do Granada's Rubén Alcaraz (possible fifth-yellow ban), Pau Casadesús and Sergio López. LaLiga's match page names Eder Mallo Fernández as referee, so the numbers will now use his card record. News was thin.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.6 goals. Sporting have scored only 5 in their last six and Granada have conceded just 3, which the numbers count; Sporting's possible attacking absentees are only listed in a two-week-old report, and Otero is back, so I keep just a small 2% trim, to about 2.5."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers expect 9.1 corners and already count Granada's very low recent corner count (13 in six) and Sporting winning a fair share at home. Nothing in the news changes how either side plays, so I stay at about 9.1."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.1 cards",
-    "text": "The numbers say 5.1 cards and already count both sides' card records, and Eder Mallo Fernández's record is added now that he is appointed. Sporting have had three red cards this season, which is in their record too, so I stay at about 5.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers expect 25.3 shots and already count Sporting's recent rise in shots (82 in six). Both cup ties ended in 90 minutes and Sporting's attack looked livelier with Otero back, so I stay at 25.3."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 8.7 on target",
-    "text": "The numbers say 8.9 shots on target. Granada have kept opponents quiet lately and Sporting may still lack Casas and Gelabert, though that report is old; I go a mild 2% lower, to about 8.7."
-   },
-   "sources": [
-    "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-real-sporting-granada-cf-17",
-    "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/",
-    "https://www.vavel.com/es/futbol/2026/11/29/granada-cf/1281412-el-granada-sufre-pero-vence-a-un-ceuta-en-situacion-critica.html",
-    "https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16/"
-   ],
-   "team_news": {
-    "checked": "2026-12-06T16:12:45Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Antonio Casas",
-       "reason": "listed injured on 22 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/"
-      },
-      {
-       "name": "Pablo García",
-       "reason": "listed injured on 22 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/"
-      },
-      {
-       "name": "Konrad de la Fuente",
-       "reason": "listed injured on 22 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/"
-      },
-      {
-       "name": "César Gelabert",
-       "reason": "listed injured on 22 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/"
-      },
-      {
-       "name": "Manu Rodríguez",
-       "reason": "listed injured on 22 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/sporting-gijon/sporting-las-palmas-previa-larcamon-bajas-jornada-15/"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Rubén Alcaraz",
-       "reason": "possible ban for a 5th yellow, not confirmed",
-       "source": "https://www.vavel.com/es/futbol/2026/11/29/granada-cf/1281412-el-granada-sufre-pero-vence-a-un-ceuta-en-situacion-critica.html"
-      },
-      {
-       "name": "Pau Casadesús",
-       "reason": "listed out on 29 Nov (one report)",
-       "source": "https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16/"
-      },
-      {
-       "name": "Sergio López",
-       "reason": "muscle overload (one report)",
-       "source": "https://www.elgoldigital.com/futbol/granada-cf/granada-ceuta-hoy-previa-pacheta-lobera-jornada-16/"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Eder Mallo Fernández",
-     "source": "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-real-sporting-granada-cf-17"
-    }
-   },
-   "written_at": "2026-12-06T16:12:45Z"
-  },
-  "401885381": {
-   "overall": "Estoril are bottom with 2 points from 11 games, the only side without a league win, on six straight league defeats, and lost 4-1 at Gil Vicente in João Gião's first game as coach. They get Ricard Sánchez, Xeka and Samuel Amissah back from cup bans; Isra Salazar and Fabricio Garcia are reported out with cruciate injuries (one outlet). Vitória (14th, 10 points, winless in four in all competitions and in all five away league games) are under pressure on Tiago Margarido. Gustavo Silva's fifth-yellow ban is now reported by Record and Sports Mole, so he is listed out and the numbers will count him, as they do João Mendes (season over) and Francisco Dias (foot); keeper Lucas Furtado and Gui are doubts. No referee appointment was found.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals. My earlier 5% cut was for Gustavo Silva's ban, which the numbers now count since two outlets confirm it, so I drop it. Estoril's leaky defence (16 conceded in six) gets three regulars back while Vitória struggle to score away; these roughly balance, so I stay at about 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers expect 9.2 corners, split evenly. Ricard Sánchez back at right-back gives Estoril more width, while Vitória's makeshift left side without Mendes and Dias does not clearly change their wide play, so I stay at about 9.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards and already count both sides' recent cards and past meetings. Two struggling teams under pressure could add edge, but Estoril's returning players were banned after one chaotic cup night, not a habit, and no referee is named, so I stay at about 4.7."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 26 shots",
-    "text": "The numbers expect 25.7 shots and already raise both sides for their busy recent shooting. Estoril at home under a new coach should push and Vitória shoot a lot against weak defences, so I stay at about 25.7."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.6 on target",
-    "text": "The numbers say 8.6 shots on target and already count Estoril's poor defending (38 on target conceded in six). My earlier 4% cut was for Gustavo Silva, who the numbers now count as out, so I return to about 8.6."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html",
-    "https://record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/v-guimaraes-a-pontuar-como-na-epoca-da-ultima-descida",
-    "https://www.abola.pt/noticias/vitoria-de-guimaraes-fim-de-epoca-para-um-dos-indiscutiveis-2026112516353805108",
-    "https://www.abola.pt/noticias/vitoria-de-guimaraes-juventude-e-hora-de-brilhar-2026112615505498593",
-    "https://www.abola.pt/noticias/tiago-margarido-nao-podemos-vacilar-2026112712455951369"
-   ],
-   "team_news": {
-    "checked": "2026-12-06T16:12:45Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Isra Salazar",
-       "reason": "cruciate ligament injury (one report)",
-       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html"
-      },
-      {
-       "name": "Fabricio Garcia",
-       "reason": "cruciate ligament injury (one report)",
-       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "João Mendes",
-       "reason": "ACL injury, out for the season",
-       "source": "https://www.abola.pt/noticias/vitoria-de-guimaraes-fim-de-epoca-para-um-dos-indiscutiveis-2026112516353805108"
-      },
-      {
-       "name": "Gustavo Silva",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html"
-      },
-      {
-       "name": "Francisco Dias",
-       "reason": "foot sprain",
-       "source": "https://www.abola.pt/noticias/vitoria-de-guimaraes-juventude-e-hora-de-brilhar-2026112615505498593"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Lucas Furtado",
-       "reason": "ankle sprain, missed last two games",
-       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html"
-      },
-      {
-       "name": "Gui",
-       "reason": "injury (one report)",
-       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-guimaraes-prediction-team-news-lineups_610559.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "written_at": "2026-12-06T16:12:45Z"
-  },
   "401874995": {
    "overall": "Milan (4th, 30 points) have won four in a row and take 15 points from 18 at San Siro, with Rabiot on six league goals; Parma (19th, 8 points) have lost three straight and six of their last eight under Gilardino, though they beat Milan here in February. Milan miss Gabbia, Saelemaekers, Chukwueze and Loftus-Cheek; Modric, Pavlovic and Bartesaghi are back from injury but may not start, and the two previews disagree on Gila. Parma are without David Romero (shoulder) and Britschgi (thigh), who did not travel per Sports Mole, with Drobnic a doubt. The numbers count the confirmed absences after this update. Daniele Chiffi referees; his low card record (3.1 a game) already trims the cards. Confirmed line-ups (Pianeta Milan): Amorim starts Modric after his thigh strain, with Tomori in for the injured Gila and Bartesaghi back on the left; Pavlovic is only on the bench; Ramos leads the line with Rabiot and Pulisic behind. Parma's Gilardino starts Diego Carlos and Ordonez after their doubts, with Lontani and Elphege up front. None of this changes what the numbers assume, so the sizes stay as they were.",
    "goals": {
@@ -4177,7 +3686,7 @@
    ]
   },
   "401883120": {
-   "overall": "Second-placed Castellón (37 points from 16, the best defence in the division) host Eibar (7th, 28 points) tonight at 21:00 local in the round-13 game postponed in November after the death of Tenerife striker Jesús de Miguel, a former Castellón player. Castellón are in the automatic-promotion race and Eibar sit just outside the play-off places, so both have something to play for; both play again on Sunday 13 December (Castellón at Córdoba, Eibar home to Sporting), four days after this one. The numbers take off Castellón's Alberto for a fifth-yellow ban worked out from cards data; no club or outlet confirms it, and an undated claim that Eibar's Adu Ares has an ankle injury is still unconfirmed. José Luis Guzmán Mansilla, first on LaLiga's list of officials and named by starting11, referees, and his slightly below-average card record is in the numbers. The deep check about three hours before kick-off dug again for press conferences, rotation hints, line-ups and team news and found nothing from 8-9 December for either side, so both teams' news stays unknown and the view stays with the numbers on every stat.",
+   "overall": "Second-placed Castellón (37 points from 16, the best defence in the division) host Eibar (7th, 28 points) tonight at 21:00 local in the round-13 game postponed in November after the death of Tenerife striker Jesús de Miguel, a former Castellón player. Castellón are in the automatic-promotion race and Eibar sit just outside the play-off places, so both have something to play for; both play again on Sunday 13 December (Castellón at Córdoba, Eibar home to Sporting), four days after this one. The numbers take off Castellón's Alberto for a fifth-yellow ban worked out from cards data; no club or outlet confirms it, and an undated claim that Eibar's Adu Ares has an ankle injury is still unconfirmed. José Luis Guzmán Mansilla, first on LaLiga's list of officials and named by starting11, referees, and his slightly below-average card record is in the numbers. The deep check about three hours before kick-off dug again for press conferences, rotation hints, line-ups and team news and found nothing from 8-9 December for either side, so both teams' news stays unknown and the view stays with the numbers on every stat. Late check (0.9 h before kick-off): Eibar's own preview rules out Sergio Álvarez and striker Javi Martón as well as Bernat and Gift, and Castellón are without banned centre-back Alberto Jiménez; the numbers will count these after this update, so sizes stay as they were.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -4209,9 +3718,48 @@
     "text": "The numbers say 8.3 shots on target, already counting Castellón's strong defence (13 on target conceded in six) and Eibar's recent accuracy. With no news on who plays, nothing points either way, so I stay at 8.3."
    },
    "team_news": {
-    "checked": "2026-12-09T16:28:26Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-09T19:08:50Z",
+    "home": {
+     "out": [
+      {
+       "name": "Alberto Jiménez",
+       "reason": "suspended, 5th yellow",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/el-castellon-busca-el-liderato-ante-un-eibar-que-mira-a-la-promocion/"
+      }
+     ],
+     "doubtful": []
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Elijah Gift",
+       "reason": "unavailable (club list)",
+       "source": "https://www.sdeibar.com/noticias/previa-or-la-maraton-de-diciembre-sigue-en-castalia"
+      },
+      {
+       "name": "Juan Bernat",
+       "reason": "unavailable (club list)",
+       "source": "https://www.sdeibar.com/noticias/previa-or-la-maraton-de-diciembre-sigue-en-castalia"
+      },
+      {
+       "name": "Sergio Álvarez",
+       "reason": "calf (soleus) discomfort",
+       "source": "https://www.sdeibar.com/noticias/previa-or-la-maraton-de-diciembre-sigue-en-castalia"
+      },
+      {
+       "name": "Javi Martón",
+       "reason": "knock from the Sabadell game",
+       "source": "https://www.sdeibar.com/noticias/previa-or-la-maraton-de-diciembre-sigue-en-castalia"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Imanol García",
+       "reason": "listed absent by one report only",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/el-castellon-busca-el-liderato-ante-un-eibar-que-mira-a-la-promocion/"
+      }
+     ]
+    },
     "referee": {
      "name": "José Luis Guzmán Mansilla",
      "source": "https://www.laliga.com/en-CA/match/temporada-2026-2027-laliga-hypermotion-cd-castellon-sd-eibar-13"
@@ -4219,28 +3767,31 @@
    },
    "inputs": {
     "home": {
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): queries 'Castellón Eibar previa bajas alineaciones rueda de prensa'; 'Castellón Eibar Castalia ... Alberto sanción'; 'Castellón Eibar previa jornada 13 Hypermotion Castalia Eibar convocatoria' (results mostly old-season pages); laliga.com match page re-fetched 9 Dec 11:06 UTC (no injuries, empty line-ups); analiticafantasy failed to fetch. No Castellón team news, press-conference quote or confirmation of Alberto's ban found from 8-9 Dec. Earlier: 9 Dec ~16:00 UTC (final check, 4 h before kick-off): queries 'Castellón Eibar posibles alineaciones bajas 9 diciembre Segunda'; 'Castellón Eibar previa Castalia Alberto sanción rueda de prensa Dragan Eibar bajas'. Pages: starting11 (no injuries listed; only formation shapes, no names); analiticafantasy.com page failed to fetch. No Castellón injury report or press-conference news found; Alberto's ban comes only from cards data. Earlier: 9 Dec ~09:00 UTC (gaps re-check): query 'Castellón Eibar previa bajas Segunda División jornada diciembre 2026' returned only old/other-season pages and an El Gol Digital line-up piece from November, no preview for this game; starting11 fixture page (updated 7 Dec 13:04) lists no injuries or suspensions and blank line-up slots. Earlier on 8 Dec: three more queries, El Gol Digital (5 Nov). No Castellón injury report or press-conference news found as of 09:00 UTC 9 Dec; Alberto's ban comes only from cards data, so the side stays unknown."
+     "searched": " 9 Dec ~19:10 UTC (alert re-check, 0.9 h before kick-off): searches \"Granada Tenerife árbitro Segunda División diciembre 2026\" and \"Castellón Eibar convocatoria bajas Castalia hoy\"; fetched EFE/Infobae preview (8 Dec): Alberto Jiménez banned (5th yellow, matches our cards data), Pablo Santiago back, Kostis expected in central defence."
     },
     "away": {
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): queries 'Castellón Eibar previa bajas alineaciones rueda de prensa'; 'Castellón Eibar Castalia ... Alberto sanción'; 'Castellón Eibar previa jornada 13 Hypermotion Castalia Eibar convocatoria' (results mostly old-season pages); laliga.com match page re-fetched 9 Dec 11:06 UTC (no injuries, empty line-ups); analiticafantasy failed to fetch. No Eibar team news or coach quote found from 8-9 Dec. Earlier: 9 Dec ~16:00 UTC (final check, 4 h before kick-off): queries 'Castellón Eibar posibles alineaciones bajas 9 diciembre Segunda'; 'Castellón Eibar previa Castalia Alberto sanción rueda de prensa Dragan Eibar bajas'. Pages: starting11 (no injuries listed; only formation shapes, no names); analiticafantasy.com page failed to fetch. No dated Eibar team news found (same queries/pages). Earlier: 9 Dec ~09:00 UTC (gaps re-check): same query and starting11 page (no Eibar names or absences); 8 Dec query 'SD Eibar Castellón Castalia previa Aranbarri convocatoria' gave old-season pages only. No dated Eibar team news found as of 09:00 UTC 9 Dec, so the side stays unknown; the undated Adu Ares ankle claim is still unconfirmed."
+     "searched": " 9 Dec ~19:10 UTC (alert re-check, 0.9 h before kick-off): searches \"Granada Tenerife árbitro Segunda División diciembre 2026\" and \"Castellón Eibar convocatoria bajas Castalia hoy\"; fetched SD Eibar club preview (8 Dec): Sergio Álvarez (soleus), Martón, Bernat and Gift absent, Lumbreras called up from the reserves; EFE/Infobae (8 Dec) also lists Gift, Bernat and Imanol García out."
     },
     "referee": {
      "searched": "9 Dec 11:06 UTC: laliga.com match page lists the officials unlabelled, José Luis Guzmán Mansilla first (then Pol Arenas Mora, Jorge Figueroa Vázquez, David Gálvez Rascón, Victor Jimenez Yustos, Vicente Javier Almarche González); laliga.com lists the referee first, and starting11 (retrieved 8 Dec 22:39 UTC) names 'J. Guzman'. RFEF designations page blocked to fetch."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): laliga.com line-ups heading empty; no probable XIs or press-conference hints found. Earlier: 9 Dec ~16:00 UTC: starting11 (formation shapes only; confirmed XIs about 1 h before; Castellón kept 53% of their XI over the last six, Eibar 36%), analiticafantasy.com failed to fetch; laliga.com line-ups tab empty."
+     "status": "probable",
+     "source": "https://www.infobae.com/espana/agencias/2026/12/08/el-castellon-busca-el-liderato-ante-un-eibar-que-mira-a-la-promocion/",
+     "searched": "EFE/Infobae probable XIs (8 Dec); the club list later rules out Sergio Álvarez and Martón from that XI."
     }
    },
-   "written_at": "2026-12-09T16:28:26Z",
+   "written_at": "2026-12-09T19:08:50Z",
    "sources": [
     "https://www.laliga.com/en-CA/match/temporada-2026-2027-laliga-hypermotion-cd-castellon-sd-eibar-13",
     "https://starting11.com/es/fixtures/castellon-vs-eibar",
-    "https://www.laliga.com/en-MX/match/temporada-2026-2027-laliga-hypermotion-cd-castellon-sd-eibar-13"
+    "https://www.laliga.com/en-MX/match/temporada-2026-2027-laliga-hypermotion-cd-castellon-sd-eibar-13",
+    "https://www.infobae.com/espana/agencias/2026/12/08/el-castellon-busca-el-liderato-ante-un-eibar-que-mira-a-la-promocion/",
+    "https://www.sdeibar.com/noticias/previa-or-la-maraton-de-diciembre-sigue-en-castalia"
    ]
   },
   "401883142": {
-   "overall": "Third-placed Granada (31 points, unbeaten in five, 0-0 at Sporting on Sunday) host Tenerife (15th, 20 points, 1-1 with Eldense on Friday) tonight at 21:00 local in the round-13 game postponed after the death of Tenerife striker Jesús de Miguel, an emotional night for the visitors. Tenerife's top scorer Enric Gallego was sent off with a second yellow against Eldense on 5 December, so he serves his ban here and the numbers already cut Tenerife's goals by about 30%. Two Tenerife outlets on 5 December had José León and Jesús Álvarez injured and Salifo, Alassan, Baba and Pau Fernández out, and an RTVC headline on 8 December says coach Álvaro Cervera accepts significant absences, but no names could be read, so they stay doubts, not counted. Granada are in the promotion race and both sides play again on Sunday 13 December (Granada home to Girona, Tenerife at Valladolid). The deep check about three hours before kick-off still found no referee, no Granada team news, no press-conference quotes and no probable line-ups, so the numbers use an average referee and the view stays with the numbers.",
+   "overall": "Third-placed Granada (31 points, unbeaten in five, 0-0 at Sporting on Sunday) host Tenerife (15th, 20 points, 1-1 with Eldense on Friday) tonight at 21:00 local in the round-13 game postponed after the death of Tenerife striker Jesús de Miguel, an emotional night for the visitors. Tenerife's top scorer Enric Gallego was sent off with a second yellow against Eldense on 5 December, so he serves his ban here and the numbers already cut Tenerife's goals by about 30%. Two Tenerife outlets on 5 December had José León and Jesús Álvarez injured and Salifo, Alassan, Baba and Pau Fernández out, and an RTVC headline on 8 December says coach Álvaro Cervera accepts significant absences, but no names could be read, so they stay doubts, not counted. Granada are in the promotion race and both sides play again on Sunday 13 December (Granada home to Girona, Tenerife at Valladolid). The deep check about three hours before kick-off still found no referee, no Granada team news, no press-conference quotes and no probable line-ups, so the numbers use an average referee and the view stays with the numbers. Late check (0.9 h before kick-off): Gorka Etayo referees (two outlets), and Granada miss full-backs Casadesús, Ángelo and Pampín plus Owen (Spain U17); the numbers will count these after this update, so sizes stay as they were. EFE expects Pacheta to make several changes with Girona and a cup tie ahead, but that is a press expectation, not a confirmed XI.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -4272,8 +3823,32 @@
     "text": "The numbers say 7.6 shots on target, already up for Tenerife's recent accuracy against Granada's tight defence. Without Gallego Tenerife lose their most reliable finisher, partly reflected in the goals cut, and nothing else is confirmed, so I stay at 7.6."
    },
    "team_news": {
-    "checked": "2026-12-09T16:28:26Z",
-    "home": null,
+    "checked": "2026-12-09T19:08:50Z",
+    "home": {
+     "out": [
+      {
+       "name": "Pau Casadesús",
+       "reason": "injured (full-back)",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/"
+      },
+      {
+       "name": "Ángelo García",
+       "reason": "injured (full-back)",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/"
+      },
+      {
+       "name": "Diego Pampín",
+       "reason": "injured (full-back)",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/"
+      },
+      {
+       "name": "Owen Emeka",
+       "reason": "away with Spain U17 at the World Cup",
+       "source": "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/"
+      }
+     ],
+     "doubtful": []
+    },
     "away": {
      "out": [
       {
@@ -4315,30 +3890,36 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Gorka Etayo",
+     "source": "https://www.granadaenjuego.com/granada-cf/gorka-etayo-pitara-el-granada-tenerife"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): queries 'Granada Tenerife árbitro designado Segunda jornada aplazado ... previa bajas Granada'; 'Álvaro Cervera alerta del potencial del Granada y asume bajas sensibles en el CD Tenerife'; 'Granada Tenerife previa jornada 13 ... Granada bajas convocatoria'; 'árbitro Granada-Tenerife 9 diciembre designación RFEF ...' (results mostly old-season pages; two searches with allowed_domains rejected by the proxy). Pages: rtvc.es match page (7 Dec), Sports Mole (8 Dec, form only), futboltotal match page, rfef.es (a 2020 article, irrelevant). No Granada injury, ban or press-conference news found. Earlier: 9 Dec ~16:00 UTC (final check): queries 'Granada Tenerife árbitro designado alineaciones bajas Los Cármenes miércoles'; 'Granada Tenerife jornada 13 aplazado árbitro Cervera bajas ...'. Pages: rtvc.es match page (no referee, no line-ups). No Granada injury or ban found. Earlier: 9 Dec ~09:00 UTC (gaps re-check): queries 'Granada Tenerife previa árbitro bajas Hypermotion 9 diciembre', 'Granada CF Tenerife previa Los Cármenes bajas ... jornada 13'; read the RTVC match page (published 7 Dec 13:17 UTC: no absences, no line-ups) and Sports Mole's match page (no team news). 8 Dec: three more queries, Sports Mole (7 Dec), sport24 (8 Dec). No Granada injury or ban found as of 09:00 UTC 9 Dec, so the side stays unknown."
+     "searched": " 9 Dec ~19:10 UTC (alert re-check, 0.9 h before kick-off): searches \"Granada Tenerife árbitro Segunda División diciembre 2026\" and \"Castellón Eibar convocatoria bajas Castalia hoy\"; fetched EFE/Infobae preview (8 Dec) and Granada en Juego (8 Dec): both list Pampín, Casadesús, Ángelo and Owen as absent; Rubén Alcaraz back from his ban."
     },
     "away": {
      "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): queries 'Granada Tenerife árbitro designado Segunda jornada aplazado ... previa bajas Granada'; 'Álvaro Cervera alerta del potencial del Granada y asume bajas sensibles en el CD Tenerife'; 'Granada Tenerife previa jornada 13 ... Granada bajas convocatoria'; 'árbitro Granada-Tenerife 9 diciembre designación RFEF ...' (results mostly old-season pages; two searches with allowed_domains rejected by the proxy). Pages: rtvc.es match page (7 Dec), Sports Mole (8 Dec, form only), futboltotal match page, rfef.es (a 2020 article, irrelevant). The 8 Dec RTVC headline on Cervera's 'bajas sensibles' was searched by its title but the article URL did not come up, so no names; Gallego's ban stands, the 5 Dec doubts are not re-confirmed. Earlier: 9 Dec ~16:00 UTC (final check): same queries; only a headline seen, dated 8 Dec 2026, linked from the rtvc page: 'Álvaro Cervera alerta del potencial del Granada y asume bajas sensibles en el CD Tenerife' (article text not retrieved, no names; search did not return that article). 5 Dec list (Gallego suspended; León, Jesús Álvarez, Salifo and others doubts) not re-confirmed. Earlier: LaLiga Tenerife-Eldense page (Gallego second yellow 87'/89'), RTVC report, Diario de Avisos and El Gol Digital previews (5 Dec); 9 Dec: RTVC match page only shows an 8 Dec headline that coach Cervera 'asume bajas sensibles' for this game, players not named in what was read, so no list change."
     },
     "referee": {
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): queries 'Granada Tenerife árbitro designado Segunda jornada aplazado ... previa bajas Granada'; 'Álvaro Cervera alerta del potencial del Granada y asume bajas sensibles en el CD Tenerife'; 'Granada Tenerife previa jornada 13 ... Granada bajas convocatoria'; 'árbitro Granada-Tenerife 9 diciembre designación RFEF ...' (results mostly old-season pages; two searches with allowed_domains rejected by the proxy). Pages: rtvc.es match page (7 Dec), Sports Mole (8 Dec, form only), futboltotal match page, rfef.es (a 2020 article, irrelevant). None of rtvc, futboltotal or Sports Mole names a referee; no RFEF/LaLiga designation for this postponed game surfaced, and no laliga.com URL for this match appeared in the results, so it was not fetched. Not found 3 h before kick-off; the numbers use an average referee. Earlier: 9 Dec ~16:00 UTC (final check, 4 h before kick-off): queries 'Granada Tenerife árbitro designado alineaciones bajas Los Cármenes miércoles'; 'Granada Tenerife jornada 13 aplazado árbitro Cervera bajas ...'. Pages: rtvc.es match page (no referee, no line-ups). Not found. Earlier: 9 Dec ~09:00 UTC: query 'designaciones arbitrales jornada Segunda División Granada Tenerife Andorra Mallorca árbitro' returned only old RFEF pages (2018-19 etc.); RFEF designaciones page (rfef.es/es/noticias/arbitros/designaciones) blocked to fetch; the laliga.com page for this match was not located (the URL found is the reverse fixture, Tenerife-Granada); RTVC match page (7 Dec) names no referee. 8 Dec: three queries, sport24 and laliga.com (no officials). Not found in anything reachable as of 09:00 UTC 9 Dec (11 h before kick-off), so the numbers use an average referee."
+     "searched": " 9 Dec ~19:10 UTC (alert re-check, 0.9 h before kick-off): searches \"Granada Tenerife árbitro Segunda División diciembre 2026\" and \"Castellón Eibar convocatoria bajas Castalia hoy\"; fetched Granada en Juego (8 Dec) and EFE/Infobae (8 Dec) both name Gorka Etayo (Comité Vasco), VAR Rubén Ávalos."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "9 Dec ~16:30-17:00 UTC (deep check, about 3 h before kick-off): rtvc says line-ups are checked minutes before kick-off; no probable XIs found. Earlier: 9 Dec ~16:00 UTC: rtvc.es match page says line-ups are published 'minutos antes'; no probable XIs found. Tenerife's XI v Eldense minus Gallego is the best guide."
+     "status": "probable",
+     "source": "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/",
+     "searched": "EFE/Infobae probable XIs (8 Dec); Pacheta expected to rotate with Girona and Athletic (cup) within eight days."
     }
    },
-   "written_at": "2026-12-09T16:28:26Z",
+   "written_at": "2026-12-09T19:08:50Z",
    "sources": [
     "https://rtvc.es/granada-cf-vs-cd-tenerife-j13-de-laliga-hypermotion-9-diciembre-2026/",
     "https://www.sportsmole.co.uk/football/segunda-division/granada-vs-tenerife_game_261806.html",
     "https://www.laliga.com/es-IN/partido/temporada-2026-2027-laliga-hypermotion-cd-tenerife-cd-eldense-17",
     "https://diariodeavisos.elespanol.com/2026/12/el-cd-tenerife-ante-el-reto-de-volver-a-derrotar-al-cd-eldense/",
-    "https://www.elgoldigital.com/futbol/tenerife/tenerife-eldense-previa-jornada-17-revancha-copa/"
+    "https://www.elgoldigital.com/futbol/tenerife/tenerife-eldense-previa-jornada-17-revancha-copa/",
+    "https://www.infobae.com/espana/agencias/2026/12/08/granada-y-tenerife-recuperan-un-partido-aplazado-al-que-llegan-en-diferentes-momentos/",
+    "https://www.granadaenjuego.com/granada-cf/gorka-etayo-pitara-el-granada-tenerife"
    ]
   },
   "401883122": {
