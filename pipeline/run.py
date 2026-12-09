@@ -199,6 +199,7 @@ def team_news(fm_side, squad, overrides_entry, today):
     return out, doubtful, known
 
 
+SUMMARY_SETTLE = timedelta(hours=3)  # a box score fetched earlier is marked "early" and fetched again after this
 SHOTS_BACKFILL = 400  # cached summaries refetched per run for player shots (about 1,500 this season: ~4 runs)
 
 
@@ -327,13 +328,18 @@ def main():
         summ = jload(spath, {})
         new = 0
         for e in ev.values():
-            if not e.get("completed") or e["espn_id"] in summ:
+            if not e.get("completed"):
                 continue
             ko = datetime.fromisoformat(e["kickoff"].replace("Z", "+00:00"))
-            if now - ko < timedelta(hours=3):
-                continue  # let ESPN's numbers settle
+            have = summ.get(e["espn_id"])
+            # fetched at the final whistle (watcher, 10 Dec 2026) so the match is scored at once; fetched again
+            # once 3 h past kick-off, when ESPN's numbers have settled (corrections rescore the match)
+            if have and not (have.get("early") and now - ko >= SUMMARY_SETTLE):
+                continue
             s = sources.espn_summary(lg, e["espn_id"])
             if s:
+                if now - ko < SUMMARY_SETTLE:
+                    s["early"] = True
                 summ[e["espn_id"]] = s
                 new += 1
         # player shots (added 2 Dec 2026): summaries cached before then lack them; refetch a slice each run
