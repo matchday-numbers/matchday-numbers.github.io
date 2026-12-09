@@ -95,7 +95,7 @@ Without a view a stat's verdict line is labelled "The numbers:", with one "Our t
 It moves the numbers ("our take", above). Stages (owner, 8 Dec 2026, to stop the weekly usage limit running out:
 one run measured at +5 pts of the weekly limit; replaces the 20 Nov tiers 6:3,24:6,48:12,96:24): `light` once at 72–48 h (no
 research), `full` research once at 48–6 h (budget 3 searches + 4 fetches per match), `final` once in the last 6 h (changes
-only), `gaps` (missing hard input only) at most every 12 h; every run incl. 17:07 does the same research (owner, 9 Dec 2026; was kick-offs within 6 h only at 17:07); writers
+only), `gaps` (missing hard input only) at most every 12 h; the 17:07 run is `deep`: only today's matches (Madrid date), each researched again at full depth whatever its stage (owner, 9 Dec 2026; `analyst_briefs.py` DEEP_HOURS; replaced 17:07 = kick-offs within 6 h); writers
 (Opus) never search, only Sonnet researchers do; referee = one fetch of the official appointments page per competition.
 Usage pace: local task "matchday-usage-pace" on the owner's Mac (09:50 + 16:50) writes `data/state/usage_mode.json`
 via gh api: normal / lean (only kick-offs within 24 h) / hold (no views until the weekly reset); older than 36 h = normal. Unsized old views are redone first. Tools: `tools/analyst_rules.md` (rules),

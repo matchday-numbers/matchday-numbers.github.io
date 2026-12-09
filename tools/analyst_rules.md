@@ -23,11 +23,12 @@ properly once, two days out, and checked once more just before kick-off. Each br
 | `light` | 72-48 h, once | the view from the brief, `current_team_news` and pages already read this run. NO new searches or fetches, no researcher. Say in `overall` that full research comes two days before kick-off. | 0 / 0 |
 | `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, the questions list) | 3 / 4; Champions League and the top-5 leagues 5 / 6 (owner, 9 Dec 2026) |
 | `final` | last 6 h, once | changes only: referee if missing, probable or confirmed line-ups, late injuries. Start from `current_view`; change sizes only where the news changed. | 2 / 2 |
+| `deep` | the 17:07 run, every match kicking off later that day | full research again on top of `current_view`: team news both sides, referee, probable line-ups and the whole questions list, digging further than the earlier pass (press conferences, rotation hints, tactics, season flags); change sizes only where the news supports it | as `full` (5 / 6 CL and top-5 leagues, 3 / 4 elsewhere) |
 | `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
 
 Budgets are a ceiling, not a target: stop when the facts are found. Re-use a page across matches (one league-wide
 injury list or one referee appointments page covers every match on it). Nearest kick-offs come first; a run takes at
-most 35 matches (`MAX_PER_RUN`). Every run, 17:07 included, does the same matches and the same research (owner, 9 Dec 2026; the 8 Dec limit of the 17:07 run to kick-offs within 6 h is gone). When
+most 35 matches (`MAX_PER_RUN`). The 17:07 run is the `deep` run (owner, 9 Dec 2026: "use this hour to develop further research just on the games that will be played today. I want this for all tasks at this hour."): it does ONLY the matches kicking off later that day (Madrid date), every one of them, whatever its stage. When
 `data/state/usage_mode.json` says "lean" (weekly usage ahead of pace), briefs cover only kick-offs within 24 h;
 "hold" means no briefs until the weekly reset. When a brief carries `current_view`, start from it: keep what still
 holds and change the lean, size or call only where the news changed, and say what changed. A brief with

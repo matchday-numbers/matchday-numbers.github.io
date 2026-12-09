@@ -129,6 +129,9 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - 17:07 run (9 Dec 2026): "I want you to do the same research for this hour than for the others. change the plan" =
   the 17:07 analyst run no longer limits itself to kick-offs within 6 h (`analyst_briefs.py` SLOT_ONLY_WITHIN empty);
   it briefs and researches like 10:07 and 20:07 (same stages and budgets; usage pace lean/hold still applies).
+  Replaced minutes later the same day: "i want you to use this hour to develop further research just on the games that
+  will be played today. I want this for all tasks at this hour." = the 17:07 run is `deep`: only matches kicking off
+  later that day, each researched again at full depth (full budget, whole questions list) whatever its stage.
 
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?

@@ -30,3 +30,9 @@ def test_budget_big_comps():
     assert ab.budget("full", "champions-league") == {"searches": 5, "fetches": 6}
     assert ab.budget("full", "eredivisie") == {"searches": 3, "fetches": 4}
     assert ab.budget("final", "la-liga") == ab.BUDGET["final"]
+
+
+def test_deep_budget_matches_full():
+    assert ab.budget("deep", "la-liga") == ab.budget("full", "la-liga")
+    assert ab.budget("deep", "segunda-division") == ab.budget("full", "segunda-division")
+    assert 17 in ab.DEEP_HOURS

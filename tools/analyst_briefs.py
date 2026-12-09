@@ -18,9 +18,11 @@ Budget: full research 5 searches / 6 fetches in BIG_COMPS (Champions League + to
 Each brief also has `context` (owner, 9 Dec 2026): European qualification status, each team's next game, and the
 teams' real season averages vs the numbers with flags (tools/analyst_rules.md "Context the numbers can't see").
 Priority: (0) no view / no sizes; (1) kick-off within 24 h; (2) the rest. Nearest kick-offs first.
---only-within H: brief only matches kicking off within H hours (manual use). Every run, 17:07 included, briefs the
-same matches (owner, 9 Dec 2026: "do the same research for this hour than for the others"; the 8 Dec 17:07 limit of
-6 h is gone).
+--only-within H: brief only matches kicking off within H hours (manual use).
+  deep   17:xx Madrid run only (DEEP_HOURS; or --deep): EVERY match kicking off later TODAY (Madrid date) gets full-depth
+         research again (full budget, the whole questions list), whatever its stage and however fresh its view; no other
+         matches that run (owner, 9 Dec 2026: "use this hour to develop further research just on the games that will be
+         played today. I want this for all tasks at this hour."; replaces the 8 Dec rule "17:07 = kick-offs within 6 h").
 Usage pace (data/state/usage_mode.json, written by the owner's 09:50 pace check): "lean" = only kick-off within 24 h;
 "hold" = nothing (the weekly limit is nearly used up; resumes after the reset).
 Rules: tools/analyst_rules.md.
@@ -89,11 +91,13 @@ FULL_FROM = 48       # hours before kick-off: full research once inside this
 FINAL_FROM = 6       # hours before kick-off: final check once inside this
 GAP_RETRY_HOURS = 12  # a view with a missing hard input is searched again (that input only) at most this often
 BUDGET = {"light": {"searches": 0, "fetches": 0}, "full": {"searches": 3, "fetches": 4},
-          "final": {"searches": 2, "fetches": 2}, "gaps": {"searches": 2, "fetches": 2}}
+          "final": {"searches": 2, "fetches": 2}, "gaps": {"searches": 2, "fetches": 2},
+          "deep": {"searches": 3, "fetches": 4}}
 # Owner, 9 Dec 2026: a bigger research budget only where it matters most (replaces "same depth for all", 8 Dec)
 BIG_COMPS = {"champions-league", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1"}
-BUDGET_BIG = {"full": {"searches": 5, "fetches": 6}}
-SLOT_ONLY_WITHIN = {}  # Madrid hour -> only kick-offs within N h; empty since 9 Dec 2026 (owner: 17:07 same as others)
+BUDGET_BIG = {"full": {"searches": 5, "fetches": 6}, "deep": {"searches": 5, "fetches": 6}}
+SLOT_ONLY_WITHIN = {}  # Madrid hour -> only kick-offs within N h (17: 6 from 8 Dec 2026 until 9 Dec, replaced by DEEP_HOURS)
+DEEP_HOURS = {17}  # Madrid hour of the run -> `deep` research on today's matches only (owner, 9 Dec 2026)
 
 # --- Context the numbers can't see, worked out for free (owner, 9 Dec 2026: "apply all these changes") ---
 # European league phase: games per team, and a rough guide to the points needed (2024-25 Champions League, the
@@ -228,8 +232,11 @@ def main():
                     help="only matches kicking off within this many hours (default: no limit)")
     ap.add_argument("--redo-hours", type=float, default=None, help="also redo any view at least this old (0 = all)")
     ap.add_argument("--batch", type=int, default=20)
+    ap.add_argument("--deep", action="store_true", help="deep research on today's matches (default at the 17:xx Madrid run)")
     a = ap.parse_args()
     now = datetime.now(timezone.utc)
+    madrid = ZoneInfo("Europe/Madrid")
+    deep = a.deep or now.astimezone(madrid).hour in DEEP_HOURS
     only = a.only_within
     if only is None:
         only = SLOT_ONLY_WITHIN.get(now.astimezone(ZoneInfo("Europe/Madrid")).hour)
@@ -260,11 +267,14 @@ def main():
                 continue  # no subjective view until JUDGE_HOURS (3 days) before kick-off
             if only is not None and hours > only:
                 continue
+            if deep and ko.astimezone(madrid).date() != now.astimezone(madrid).date():
+                continue  # the 17:xx run only does today's matches
             v = views.get(u["id"])
             age = (now - ts(v["written_at"])).total_seconds() / 3600 if v and v.get("written_at") else None
             written_before = (ko - ts(v["written_at"])).total_seconds() / 3600 if age is not None else None
             sized = bool(v) and all(isinstance((v.get(s_) or {}).get("adjust_pct"), (int, float)) for s_ in STATS)
-            got = plan(hours, v, age, written_before, view_inputs.gaps(v, hours) if v else [], a.redo_hours)
+            got = ("deep", 0 if not sized else 1) if deep else \
+                plan(hours, v, age, written_before, view_inputs.gaps(v, hours) if v else [], a.redo_hours)
             if got is None:
                 continue
             mode, prio = got
@@ -343,7 +353,7 @@ def main():
     modes = defaultdict(int)
     for x in chosen:
         modes[x[3]["mode"]] += 1
-    print(f"needing a view (kick-off within {a.window_hours:.0f} h{f', only within {only:.0f} h this run' if only else ''}; "
+    print(f"needing a view (kick-off within {a.window_hours:.0f} h{f', only within {only:.0f} h this run' if only else ''}{', deep run: matches today only' if deep else ''}; "
           f"usage pace {pace}): {len(need)} (new or unsized {sum(1 for x in need if x[0] == 0)}, "
           f"within 24 h {sum(1 for x in need if x[0] == 1)}, other {sum(1 for x in need if x[0] == 2)}); "
           f"briefed {len(chosen)} in {n} batches; modes: " + (", ".join(f"{k} {c}" for k, c in sorted(modes.items())) or "none"))
