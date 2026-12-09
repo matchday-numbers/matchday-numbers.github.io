@@ -8,6 +8,7 @@ and once more 3 h after kick-off so the box score is fetched again when ESPN's n
 No Claude usage, no research: scoring only needs the numbers.
 
   python tools/watch_finals.py --start   from update.yml: start a watcher if matches are due and none is active
+  python tools/watch_finals.py --check   dry run: what it would watch, ESPN status of recent matches
   python tools/watch_finals.py --watch   the watcher itself (watch.yml); hands over to a fresh one before GitHub's
                                          6 h job limit if matches are still to come
 """
@@ -162,8 +163,22 @@ def watch():
         time.sleep(wait)
 
 
+def check():
+    """Dry run (tool.yml): what the watcher sees now, and ESPN's status for matches of the last 30 h."""
+    now = datetime.now(timezone.utc)
+    est = load_estimates()
+    print("unscored within window:", len(unscored(est, now)), "| due now:", len(due(est, now)),
+          "| next due:", next_due(est, now))
+    recent = [e for e in est if now - timedelta(hours=30) <= parse_ko(e["kickoff"]) <= now][:8]
+    states = espn_states(recent)
+    for e in recent:
+        print(e["league"], e["id"], e["kickoff"], "scored" if e["scored"] else "unscored", "ESPN:", states.get(e["id"]))
+
+
 if __name__ == "__main__":
-    if "--start" in sys.argv:
+    if "--check" in sys.argv:
+        check()
+    elif "--start" in sys.argv:
         start()
     elif "--watch" in sys.argv:
         watch()
