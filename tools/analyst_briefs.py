@@ -14,6 +14,9 @@ Each brief carries `mode` and `budget` (web searches / page fetches for that mat
                   than 6 h before kick-off.
   gaps   48-6 h   a hard input (team news, referee; tools/view_inputs.py) still missing: only that input is
                   searched again, at most every GAP_RETRY_HOURS (was: every run, 3 a day).
+Budget: full research 5 searches / 6 fetches in BIG_COMPS (Champions League + top-5 leagues), 3 / 4 elsewhere.
+Each brief also has `context` (owner, 9 Dec 2026): European qualification status, each team's next game, and the
+teams' real season averages vs the numbers with flags (tools/analyst_rules.md "Context the numbers can't see").
 Priority: (0) no view / no sizes; (1) kick-off within 24 h; (2) the rest. Nearest kick-offs first.
 --only-within H: brief only matches kicking off within H hours. With no flag the 17:00-17:59 Madrid run uses 6
 (owner, 8 Dec 2026: the 17:07 run only does matches about to kick off).
@@ -86,7 +89,96 @@ FINAL_FROM = 6       # hours before kick-off: final check once inside this
 GAP_RETRY_HOURS = 12  # a view with a missing hard input is searched again (that input only) at most this often
 BUDGET = {"light": {"searches": 0, "fetches": 0}, "full": {"searches": 3, "fetches": 4},
           "final": {"searches": 2, "fetches": 2}, "gaps": {"searches": 2, "fetches": 2}}
+# Owner, 9 Dec 2026: a bigger research budget only where it matters most (replaces "same depth for all", 8 Dec)
+BIG_COMPS = {"champions-league", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1"}
+BUDGET_BIG = {"full": {"searches": 5, "fetches": 6}}
 SLOT_ONLY_WITHIN = {17: 6}  # Madrid hour of the run -> only matches kicking off within this many hours
+
+# --- Context the numbers can't see, worked out for free (owner, 9 Dec 2026: "apply all these changes") ---
+# European league phase: games per team, and a rough guide to the points needed (2024-25 Champions League, the
+# first season of the format: 16 pts for 8th and 11 for 24th over 8 games = 2.0 and 1.375 per game).
+EURO_ROUNDS = {"champions-league": 8, "europa-league": 8, "conference-league": 6}
+GUIDE_PPG = {"top 8": 2.0, "top 24": 1.375}
+# season check: flag a side whose real season average differs from the numbers by both of these
+SEASON_MIN_GAMES = 4
+SEASON_FLAG_PCT = 25
+SEASON_FLAG_ABS = {"goals": 0.4, "corners": 1.5, "cards": 0.8, "shots": 3.0, "shots_on_target": 1.2}
+
+
+def budget(mode, comp_key):
+    return (BUDGET_BIG.get(mode) if comp_key in BIG_COMPS else None) or BUDGET[mode]
+
+
+def euro_status(row, table, rounds):
+    """Qualification picture for a European league-phase team: mathematically through / out / alive, plus how
+    many points the usual cut-offs would need from the games left. Ties count against "sure" (no tie-breaks)."""
+    left = max(rounds - row["p"], 0)
+    mx = row["pts"] + 3 * left
+    others = [r for r in table if r is not row]
+    sure_above = sum(1 for r in others if r["pts"] > mx)  # finish above even if this team wins every game left
+    can_reach = sum(1 for r in others if r["pts"] + 3 * max(rounds - r["p"], 0) >= row["pts"])
+    if sure_above >= 24:
+        status = "OUT (mathematically eliminated)"
+    elif can_reach < 8:
+        status = "THROUGH to the last 16 (top 8 sure)"
+    elif can_reach < 24:
+        status = "THROUGH to at least the play-offs (top 24 sure)" + ("; top 8 no longer possible" if sure_above >= 8 else "")
+    else:
+        status = "alive" + ("; top 8 no longer possible" if sure_above >= 8 else "")
+    out = f"{row['pts']} pts, {left} game{'s' if left != 1 else ''} left incl. this one (max {mx}): {status}"
+    if not status.startswith(("OUT", "THROUGH to the last")) and left:
+        target = "top 24" if not status.startswith("THROUGH") else "top 8"
+        if not (target == "top 8" and sure_above >= 8):
+            need = -(-GUIDE_PPG[target] * rounds // 1) - row["pts"]
+            if need > 0:
+                hint = "out of reach" if need > 3 * left else "long shot" if need > 2 * left else "realistic"
+                out += f"; the usual {target} total is about {int(need + row['pts'])} pts, so about {int(need)} from {3 * left} ({hint})"
+            else:
+                out += f"; already at the usual {target} total (about {int(need + row['pts'])} pts)"
+    if left == 1:
+        out += "; LAST league-phase game"
+    return out
+
+
+def next_game(slug, kickoff, names):
+    """The team's next fixture after this one (rotation risk), from site/data/team/<slug>.json."""
+    T = jload(os.path.join(ROOT, "site", "data", "team", f"{slug}.json"), {})
+    ko = ts(kickoff)
+    later = sorted((u for u in T.get("upcoming", []) if u.get("kickoff") and ts(u["kickoff"]) > ko), key=lambda u: u["kickoff"])
+    if not later:
+        return None
+    u = later[0]
+    home = u["home"]["slug"] == slug
+    opp = u["away" if home else "home"]["name"]
+    days = (ts(u["kickoff"]) - ko).total_seconds() / 86400
+    when = ts(u["kickoff"]).astimezone(ZoneInfo("Europe/Madrid")).strftime("%a %d %b")
+    return f"{when}: {'home to' if home else 'away at'} {opp} ({names.get(u.get('comp'), u.get('comp'))}), {days:.0f} days after this one"
+
+
+def season_check(slug, venue, expected, season):
+    """The team's real averages this season (all covered competitions) at this venue and over its last 5 games,
+    next to what the numbers expect from it here. Returns (summary line, [flags])."""
+    T = jload(os.path.join(ROOT, "site", "data", "team", f"{slug}.json"), {})
+    start = f"20{season[:2]}-07-01" if season else "0000"
+    log = [g for g in T.get("log", []) if (g.get("date") or "") >= start]
+    at = [g for g in log if g.get("venue") == venue]
+    last5 = log[-5:]
+    name = T.get("name") or slug
+    where = "at home" if venue == "H" else "away"
+    parts, flags = [], []
+    for s in STATS:
+        vals = [g[s][0] for g in at if isinstance(g.get(s), list) and g[s][0] is not None]
+        l5 = [g[s][0] for g in last5 if isinstance(g.get(s), list) and g[s][0] is not None]
+        exp = expected[s]
+        if len(vals) < SEASON_MIN_GAMES:
+            continue
+        avg = sum(vals) / len(vals)
+        line = f"{LABEL[s]} {avg:.1f} {where} ({len(vals)} games)" + (f", last 5 {sum(l5) / len(l5):.1f}" if len(l5) >= 3 else "") + f" vs numbers {exp:.1f}"
+        parts.append(line)
+        if avg > 0 and abs(exp - avg) >= SEASON_FLAG_ABS[s] and abs(exp - avg) / avg * 100 >= SEASON_FLAG_PCT:
+            flags.append(f"{name} {LABEL[s]}: the numbers expect {exp:.1f} here, {(exp / avg - 1) * 100:+.0f}% vs their real "
+                         f"season {where} ({avg:.1f} in {len(vals)} games" + (f"; last 5 games {sum(l5) / len(l5):.1f})" if len(l5) >= 3 else ")"))
+    return (f"{name}: " + "; ".join(parts)) if parts else f"{name}: fewer than {SEASON_MIN_GAMES} games {where} with stats this season", flags
 
 
 def stage(hours):
@@ -149,6 +241,7 @@ def main():
         only = min(only or 24, 24)
     meta = jload(os.path.join(ROOT, "site", "data", "meta.json"), {})
     season = meta.get("season")
+    comp_names = {l["key"]: l["name"] for l in meta.get("leagues", [])}
     views = jload(os.path.join(ROOT, "data", "overrides", "analyst.json"), {}).get("matches", {})
     usual_rates = jload(os.path.join(ROOT, "site", "data", "usual.json"), {})  # model/usual.py, written by the pipeline
     need = []
@@ -188,14 +281,28 @@ def main():
                 numbers[s] = {"expected": round(x["total"], 1), "home": round(x["home"], 1), "away": round(x["away"], 1),
                               "site_call": our_call(s, x, usual_rates.get(lg["key"]), lg["name"])}
             g = P["stats"]["goals"]
+            # context the numbers can't see (owner, 9 Dec 2026): qualification picture, next game, real season
+            context = {}
+            if lg["key"] in EURO_ROUNDS:
+                context["qualification"] = [f"{t['name']}: {euro_status(pos[t['slug']], list(pos.values()), EURO_ROUNDS[lg['key']])}"
+                                            for t in (u["home"], u["away"]) if t["slug"] in pos]
+            context["next_game"] = [f"{t['name']}: {next_game(t['slug'], u['kickoff'], comp_names) or 'not known'}" for t in (u["home"], u["away"])]
+            sc_lines, sc_flags = [], []
+            for side, t, ven in (("home", u["home"], "H"), ("away", u["away"], "A")):
+                line, fl = season_check(t["slug"], ven, {s: P["stats"][s][side] for s in STATS}, season)
+                sc_lines.append(line)
+                sc_flags += fl
+            context["season_vs_numbers"] = sc_lines
+            context["season_flags"] = sc_flags
             flags = [f"{a_['kind']}: {a_['detail']}" for a_ in P.get("adjustments", []) if a_["kind"] in ("derby", "stakes")]
             need.append((prio, u["kickoff"], lg["key"], {
-                "id": u["id"], "mode": mode, "budget": BUDGET[mode], "competition": lg["name"], "competition_key": lg["key"], "kickoff_utc": u["kickoff"],
+                "id": u["id"], "mode": mode, "budget": budget(mode, lg["key"]), "competition": lg["name"], "competition_key": lg["key"], "kickoff_utc": u["kickoff"],
                 "hours_to_kickoff": round(hours, 1), "max_adjust_pct": MAX_PCT, "home": u["home"]["name"], "away": u["away"]["name"],
                 "venue": u.get("venue"), "round": u.get("round"),
                 "table": [team_line(u["home"]), team_line(u["away"])],
                 "win_draw_loss": {"home_win": round(g["home_win"], 2), "draw": round(g["draw"], 2), "away_win": round(g["away_win"], 2)},
                 "numbers": numbers,
+                "context": context,
                 "missing": {side: [f"{x['name']} ({x.get('reason') or 'out'})" for x in (p.get("missing") or {}).get(side, [])] for side in ("home", "away")},
                 "team_news_included": bool(p.get("team_news")), "referee": p.get("referee"), "flags": flags,
                 # FotMob's team news feed closed on 1-2 Dec 2026: unless this says "FotMob", the view must carry

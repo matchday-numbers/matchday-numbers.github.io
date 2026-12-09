@@ -114,8 +114,17 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 
 - Usage (8 Dec 2026), after one analyst run measured at +5 pts of the weekly limit (3 runs a day ran out before the
   reset): asked for a plan that maximises output and minimises usage. Answers: priority "accurate numbers", window
-  "72 h", "same depth for all" competitions, "I only care about not running out before it resets". Applied: stages
+  "72 h", "same depth for all" competitions (replaced 9 Dec 2026 for CL + top-5 leagues), "I only care about not running out before it resets". Applied: stages
   light/full/final/gaps with research budgets, writers don't search, 17:07 run only within 6 h, usage pace check.
+
+- Research depth (9 Dec 2026), after asking whether the agents weigh European standings ("many of the team are almost
+  eleminated ... maybe don't play at 100 percet") and whether the research is enough (Lens 8.4 corners v Bodo/Glimt):
+  "apply all these changes" = briefs get `context` (European qualification status, next game, real season vs the
+  numbers with flags), researchers answer a questions list (motivation/priorities, rotation, tactics/coach, season
+  flags) and fetch only URLs from search results, full-research budget 5 searches / 6 fetches for the Champions
+  League and top-5 leagues (replaces "same depth for all" of 8 Dec 2026 for those comps). Also asked: does the model
+  weigh this season's real form enough when a team has clearly declined (Lens corners: 6.4 at home this season v
+  8.4 expected) -> for the weekly review to check with evidence.
 
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?

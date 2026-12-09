@@ -21,7 +21,7 @@ properly once, two days out, and checked once more just before kick-off. Each br
 | mode | when | what | budget per match |
 |---|---|---|---|
 | `light` | 72-48 h, once | the view from the brief, `current_team_news` and pages already read this run. NO new searches or fetches, no researcher. Say in `overall` that full research comes two days before kick-off. | 0 / 0 |
-| `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, context) | 3 / 4 |
+| `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, the questions list) | 3 / 4; Champions League and the top-5 leagues 5 / 6 (owner, 9 Dec 2026) |
 | `final` | last 6 h, once | changes only: referee if missing, probable or confirmed line-ups, late injuries. Start from `current_view`; change sizes only where the news changed. | 2 / 2 |
 | `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
 
@@ -50,6 +50,8 @@ overrides your instinct. Do not read the other sections as rules: "Watching" is 
 
 ## Research (web search and web fetch; never from memory)
 
+Researchers read this section, "Context the numbers can't see" and "Inputs every stat needs".
+
 Look for what the numbers can't see, published recently (the last few days; team news from the last 48 hours):
 - injuries and suspensions (including anyone missing from the brief's list), expected or confirmed lineups
 - rotation before or after a European or cup game, fixture congestion, travel
@@ -76,6 +78,52 @@ league-wide roundup), within its budget (3 searches, 4 fetches). A page that cov
 counts for both. Look at both teams. If fewer than 3 useful pages turn up within the budget (small leagues), list
 what you read and say in `overall` that news was thin; do not keep searching. Never search for something the brief
 already has (`already_counted`, `current_team_news` checked in the last 24 h) unless it is the point of the refresh.
+
+### The questions list (owner, 9 Dec 2026: research was finding injuries and stopping)
+
+A `full` match is not done until the notes answer each of these for BOTH teams (a fact with its URL, or "not found"
+with what was tried). Spend the budget on the questions first, injury lists second when a preview already has them:
+1. **Motivation and priorities.** Read the brief's `context.qualification` (European games: mathematically through /
+   out / alive, and how many points the usual cut-offs need: "long shot", "out of reach") and the league table. Look
+   for what the coach or club SAID about this game: the pre-match press conference (usually the day before; "rueda
+   de prensa", "conferenza stampa", "conférence de presse", "Pressekonferenz", "conferência de imprensa"), e.g.
+   "the league is the priority", "we still believe", youngsters given a chance.
+2. **Rotation.** The brief's `context.next_game` (opponent, competition, days later). Any hint of changes: the coach's
+   words, probable XIs that differ from the usual side, key players rested last time.
+3. **Tactics and the coach.** A new coach (when he came, what changed: back three, pressing, deeper), the usual style
+   of both sides in this kind of game (sit deep, cross a lot, set pieces).
+4. **The season check.** Every line in `context.season_flags` (the numbers expect something far from the team's real
+   season this year): look for a reason it should or should not hold here (a decline, a new coach, much stronger or
+   weaker opponents than usual, a style change). Write what you found; no sizes.
+
+**Fetch only links you were given:** a URL from a search result, a link on a page you fetched, or a URL in the brief.
+Never type or edit a URL yourself (on 9 Dec many fetches were blocked for that reason). Search first, then fetch.
+
+## Context the numbers can't see (owner, 9 Dec 2026)
+
+Each brief carries `context`, worked out for free from our own data:
+- `qualification` (European league phase only): points, games left including this one, maximum points, and the
+  status: OUT (mathematically eliminated), THROUGH, or alive with how far the usual cut-offs are ("realistic",
+  "long shot", "out of reach"; guide from the 2024-25 Champions League: 2.0 pts a game for the top 8, 1.375 for the
+  top 24). LAST marks the final league-phase game.
+- `next_game`: each team's next fixture and how many days after this one (rotation risk).
+- `season_vs_numbers` / `season_flags`: each side's real averages this season at this venue (all covered
+  competitions, last 5 games too) next to what the numbers expect here; a flag when they differ by 25%+ (and a
+  minimum amount per stat).
+
+How the writer uses it (the sizing guide still applies; never count anything twice):
+- **Motivation.** Neither "must win, so they attack" nor "nothing to play for, so they drop off" is a fact by itself:
+  the direction is not obvious (a team out of it may rest players and create less, or play openly and concede more).
+  Size it only with research behind it: a coach's words about priorities, a rested or rotated XI, a rotation pattern
+  this season. OUT or "out of reach" plus confirmed rotation is the "dead rubber with a reserve side" case (13-25).
+  Always say in `overall` where each team stands and what it means, even at size 0.
+- **A season flag.** The numbers use three years of results; a flag says this season looks different. Explain it in
+  the stat's text every time (the numbers, the real season, the opponent). Lean towards the season figure when the
+  research gives a reason the gap is real now (decline, new coach, style change, form across 9+ games), sized at
+  most about half the gap and within the sizing guide; momentum in `already_counted` has already moved part of it,
+  so take that off. When the opponent explains it (e.g. a side that concedes many corners away), stay at the numbers
+  and say so. Lessons win: for shots, a flag pointing lower is not enough alone (lessons.md); it needs a concrete
+  reason from the research.
 
 ## Inputs every stat needs (owner, 6 Dec 2026: "for every statistic ... make sure it won't happen in a future")
 
@@ -144,14 +192,16 @@ subagent ran on <id>, not 5.5".
 1. **Research = Sonnet 5.5.** Split each batch file into groups of at most 5 matches, one researcher per group (in
    parallel). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
    the briefs of its matches, does the research within each brief's `budget` (`full`: at least 3 pages from 2+
-   outlets, one a preview/team-news page for that match, both teams, cross-check; `final` and `gaps`: only what the
+   outlets, one a preview/team-news page for that match, both teams, cross-check, and every item of "The questions
+   list" answered or marked not found; `final` and `gaps`: only what the
    mode asks for), and writes FACTS ONLY to
    `/tmp/research/<batch>_<group>.md`. Per match it starts with an **inputs checklist**, one line per input the
    match needs now (table above; the brief's `input_gaps` first): found (with URL and date) or not found (with the
    exact queries and pages tried, including the competition's own page). Then per team every absence and doubt
    (name, reason, whether the club/competition or two outlets confirm it, URL and date of each page), line-ups (and
-   how all this differs from the brief's missing players and `already_counted`), rotation, manager, motivation,
-   tactics, weather, what changed since `current_view` if any, and every source as title + URL + outlet + date. No
+   how all this differs from the brief's missing players and `already_counted`), then a **questions** block
+   (motivation/priorities with any coach quote, rotation, tactics/coach, each `context.season_flags` line: found
+   with URL or "not found" with what was tried), weather, what changed since `current_view` if any, and every source as title + URL + outlet + date. No
    leans, no sizes, no views. Reply: "model: <id>", then one line: the file path and the matches done.
 2. **View = Opus 5.5.** When a batch's research files exist, give the batch to ONE writer (batches in parallel). It
    reads this whole file, the "For the subjective view" section of `data/learning/lessons.md`, the batch's briefs and

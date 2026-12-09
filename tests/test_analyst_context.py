@@ -1,0 +1,32 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+import analyst_briefs as ab  # noqa: E402
+
+
+def table(pts_list, p=5):
+    return [{"pts": x, "p": p} for x in pts_list]
+
+
+def test_euro_status_out_and_through():
+    # 36 teams, 8 rounds, 5 played: a team on 0 can reach 9; 24 teams already on 10+ -> out
+    t = table([10] * 24 + [0] * 12)
+    assert ab.euro_status(t[-1], t, 8).count("OUT") == 1
+    # one team on 15 when nobody else can reach 15 except 7 -> top 8 sure
+    t = table([15] + [7] * 7 + [3] * 28)
+    assert "top 8 sure" in ab.euro_status(t[0], t, 8)
+
+
+def test_euro_status_long_shot_and_last_game():
+    t = table([3] + [8] * 35)
+    s = ab.euro_status(t[0], t, 8)
+    assert "alive" in s and "long shot" in s and "about 8 from 9" in s
+    t = table([3] + [8] * 35, p=7)
+    assert "LAST league-phase game" in ab.euro_status(t[0], t, 8)
+
+
+def test_budget_big_comps():
+    assert ab.budget("full", "champions-league") == {"searches": 5, "fetches": 6}
+    assert ab.budget("full", "eredivisie") == {"searches": 3, "fetches": 4}
+    assert ab.budget("final", "la-liga") == ab.BUDGET["final"]
