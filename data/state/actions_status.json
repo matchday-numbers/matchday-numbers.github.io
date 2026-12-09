@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-09T16:13:27+00:00",
+ "written_at": "2026-12-09T16:30:34+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-09T16:09:16Z",
+  "latest_at": "2026-12-09T16:13:09Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48346199056,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:13:09Z",
+    "title": "Analyst views: final refresh for 7 Champions League and 3 Segunda mat\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48346199056",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 48345374556,
     "event": "push",
@@ -96,27 +109,26 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 48056787952,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-08T12:09:41Z",
-    "title": "Analyst views: 72 h window, research in stages, usage pace mode",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48056787952",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-09T16:01:31Z",
+  "latest_at": "2026-12-09T16:23:33Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48348427455,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:23:33Z",
+    "title": "Analyst task: 17:07 run = deep research on today's matches only (owne\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48348427455",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 48343719832,
     "event": "push",
@@ -152,24 +164,12 @@
     "jobs": {
      "test": "success"
     }
-   },
-   {
-    "id": 47696708381,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-06T20:17:31Z",
-    "title": "Views: required inputs for every stat (team news, referee, line-ups),\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/47696708381",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-09T16:09:42.784889+00:00",
-  "live_meta_updated_at": "2026-12-09T16:09:42.784889+00:00",
+  "repo_meta_updated_at": "2026-12-09T16:13:27.068725+00:00",
+  "live_meta_updated_at": "2026-12-09T16:13:27.068725+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
