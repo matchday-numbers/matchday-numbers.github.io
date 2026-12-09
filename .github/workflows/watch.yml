@@ -1,0 +1,27 @@
+name: watch
+# Final-whistle watcher (owner, 10 Dec 2026): starts the data run minutes after each of our matches ends, and once
+# more 3 h after kick-off (settled box scores), instead of waiting for GitHub's unreliable 3-hourly timer.
+# Started by update.yml (tools/watch_finals.py --start); hands over to a fresh run before the 6 h job limit.
+on:
+  workflow_dispatch:
+concurrency:
+  group: watch
+  cancel-in-progress: false
+permissions:
+  contents: read
+  actions: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Watch for final whistles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/watch_finals.py --watch

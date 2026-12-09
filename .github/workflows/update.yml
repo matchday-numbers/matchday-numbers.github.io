@@ -2,6 +2,7 @@ name: update
 on:
   schedule:
     - cron: "17 */3 * * *"
+    - cron: "10 23 * * *"   # backup after the evening games (00:10 Madrid in winter); the watcher is the main trigger
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,6 +12,7 @@ concurrency:
   cancel-in-progress: false
 permissions:
   contents: write
+  actions: write   # start the final-whistle watcher (watch.yml)
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -34,6 +36,12 @@ jobs:
           git commit -q -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)" || echo "no changes"
           # this run's data is the newest; keep it if a concurrent commit touched the same files
           git pull -q --rebase -X theirs origin main && git push -q
+      - name: Start the final-whistle watcher
+        # tools/watch_finals.py: when an unscored match kicks off within 16 h and no watcher is running (10 Dec 2026)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/watch_finals.py --start
       - name: Cache-bust the page's script and styles
         # browsers keep app.js/styles.css for a while; a new URL per deploy makes them load the new version
         run: |
