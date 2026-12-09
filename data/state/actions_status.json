@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-09T09:19:59+00:00",
+ "written_at": "2026-12-09T16:09:42+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-09T05:55:06Z",
+  "latest_at": "2026-12-09T09:19:39Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48269577201,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T09:19:39Z",
+    "title": "Analyst views: 35 written/refreshed (10:07 run, 9 Dec)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48269577201",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 48239658914,
     "event": "schedule",
@@ -96,27 +109,26 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 47986797956,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-08T04:28:16Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/47986797956",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-08T12:09:40Z",
+  "latest_at": "2026-12-09T16:01:31Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48343719832,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:01:31Z",
+    "title": "Analyst research: qualification status, next game and season check in\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48343719832",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 48056787913,
     "event": "push",
@@ -152,24 +164,12 @@
     "jobs": {
      "test": "success"
     }
-   },
-   {
-    "id": 46917420735,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-02T15:40:16Z",
-    "title": "Player shooting pages (owner approved, 2 Dec 2026)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/46917420735",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-09T05:55:24.251056+00:00",
-  "live_meta_updated_at": "2026-12-09T05:55:24.251056+00:00",
+  "repo_meta_updated_at": "2026-12-09T09:19:59.805914+00:00",
+  "live_meta_updated_at": "2026-12-09T09:19:59.805914+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
