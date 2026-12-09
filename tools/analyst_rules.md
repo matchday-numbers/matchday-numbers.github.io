@@ -27,7 +27,7 @@ properly once, two days out, and checked once more just before kick-off. Each br
 
 Budgets are a ceiling, not a target: stop when the facts are found. Re-use a page across matches (one league-wide
 injury list or one referee appointments page covers every match on it). Nearest kick-offs come first; a run takes at
-most 35 matches (`MAX_PER_RUN`). The 17:07 run only does matches kicking off within 6 h. When
+most 35 matches (`MAX_PER_RUN`). Every run, 17:07 included, does the same matches and the same research (owner, 9 Dec 2026; the 8 Dec limit of the 17:07 run to kick-offs within 6 h is gone). When
 `data/state/usage_mode.json` says "lean" (weekly usage ahead of pace), briefs cover only kick-offs within 24 h;
 "hold" means no briefs until the weekly reset. When a brief carries `current_view`, start from it: keep what still
 holds and change the lean, size or call only where the news changed, and say what changed. A brief with

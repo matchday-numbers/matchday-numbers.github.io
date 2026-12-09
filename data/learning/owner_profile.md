@@ -126,6 +126,10 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   weigh this season's real form enough when a team has clearly declined (Lens corners: 6.4 at home this season v
   8.4 expected) -> for the weekly review to check with evidence.
 
+- 17:07 run (9 Dec 2026): "I want you to do the same research for this hour than for the others. change the plan" =
+  the 17:07 analyst run no longer limits itself to kick-offs within 6 h (`analyst_briefs.py` SLOT_ONLY_WITHIN empty);
+  it briefs and researches like 10:07 and 20:07 (same stages and budgets; usage pace lean/hold still applies).
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to

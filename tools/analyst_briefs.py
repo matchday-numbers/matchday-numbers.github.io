@@ -18,8 +18,9 @@ Budget: full research 5 searches / 6 fetches in BIG_COMPS (Champions League + to
 Each brief also has `context` (owner, 9 Dec 2026): European qualification status, each team's next game, and the
 teams' real season averages vs the numbers with flags (tools/analyst_rules.md "Context the numbers can't see").
 Priority: (0) no view / no sizes; (1) kick-off within 24 h; (2) the rest. Nearest kick-offs first.
---only-within H: brief only matches kicking off within H hours. With no flag the 17:00-17:59 Madrid run uses 6
-(owner, 8 Dec 2026: the 17:07 run only does matches about to kick off).
+--only-within H: brief only matches kicking off within H hours (manual use). Every run, 17:07 included, briefs the
+same matches (owner, 9 Dec 2026: "do the same research for this hour than for the others"; the 8 Dec 17:07 limit of
+6 h is gone).
 Usage pace (data/state/usage_mode.json, written by the owner's 09:50 pace check): "lean" = only kick-off within 24 h;
 "hold" = nothing (the weekly limit is nearly used up; resumes after the reset).
 Rules: tools/analyst_rules.md.
@@ -92,7 +93,7 @@ BUDGET = {"light": {"searches": 0, "fetches": 0}, "full": {"searches": 3, "fetch
 # Owner, 9 Dec 2026: a bigger research budget only where it matters most (replaces "same depth for all", 8 Dec)
 BIG_COMPS = {"champions-league", "premier-league", "la-liga", "serie-a", "bundesliga", "ligue-1"}
 BUDGET_BIG = {"full": {"searches": 5, "fetches": 6}}
-SLOT_ONLY_WITHIN = {17: 6}  # Madrid hour of the run -> only matches kicking off within this many hours
+SLOT_ONLY_WITHIN = {}  # Madrid hour -> only kick-offs within N h; empty since 9 Dec 2026 (owner: 17:07 same as others)
 
 # --- Context the numbers can't see, worked out for free (owner, 9 Dec 2026: "apply all these changes") ---
 # European league phase: games per team, and a rough guide to the points needed (2024-25 Champions League, the
@@ -224,7 +225,7 @@ def main():
     ap.add_argument("--max", type=int, default=80)
     ap.add_argument("--window-hours", type=float, default=JUDGE_HOURS)
     ap.add_argument("--only-within", type=float, default=None,
-                    help="only matches kicking off within this many hours (default: 6 for the 17:xx Madrid run)")
+                    help="only matches kicking off within this many hours (default: no limit)")
     ap.add_argument("--redo-hours", type=float, default=None, help="also redo any view at least this old (0 = all)")
     ap.add_argument("--batch", type=int, default=20)
     a = ap.parse_args()
