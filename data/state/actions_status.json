@@ -1,11 +1,21 @@
 {
- "written_at": "2026-12-10T14:35:23+00:00",
+ "written_at": "2026-12-10T16:13:32+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-10T09:22:07Z",
+  "latest_at": "2026-12-10T14:35:05Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48569562491,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T14:35:05Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48569562491",
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
+   },
    {
     "id": 48513805925,
     "event": "push",
@@ -14,10 +24,7 @@
     "created_at": "2026-12-10T09:22:07Z",
     "title": "Analyst views: 34 Europa/Conference League matches of 10 Dec refreshe\u2026",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48513805925",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48431247654,
@@ -27,10 +34,7 @@
     "created_at": "2026-12-09T23:31:17Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48431247654",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48429404867,
@@ -40,10 +44,7 @@
     "created_at": "2026-12-09T23:19:54Z",
     "title": "Add files via upload",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48429404867",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48427766630,
@@ -53,10 +54,7 @@
     "created_at": "2026-12-09T23:10:08Z",
     "title": "Final-whistle watcher: score matches minutes after they end (owner, 1\u2026",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48427766630",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48426381805,
@@ -66,10 +64,7 @@
     "created_at": "2026-12-09T23:01:58Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48426381805",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48407918660,
@@ -79,10 +74,7 @@
     "created_at": "2026-12-09T21:20:08Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48407918660",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    },
    {
     "id": 48382391695,
@@ -92,84 +84,16 @@
     "created_at": "2026-12-09T19:08:58Z",
     "title": "Analyst views: prune old views; late team news + referee for Castell\u00f3\u2026",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48382391695",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 48349853746,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T16:30:17Z",
-    "title": "Analyst views: deep research on today's 12 matches (17:xx run, owner \u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48349853746",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
+    "jobs_error": "HTTP Error 403: rate limit exceeded"
    }
   ]
  },
  "tests": {
-  "latest": "success",
-  "latest_at": "2026-12-09T23:10:08Z",
-  "failed": [],
-  "runs": [
-   {
-    "id": 48427766585,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T23:10:08Z",
-    "title": "Final-whistle watcher: score matches minutes after they end (owner, 1\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48427766585",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 48348427455,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T16:23:33Z",
-    "title": "Analyst task: 17:07 run = deep research on today's matches only (owne\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48348427455",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 48343719832,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T16:01:31Z",
-    "title": "Analyst research: qualification status, next game and season check in\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48343719832",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 48056787913,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-08T12:09:40Z",
-    "title": "Analyst views: 72 h window, research in stages, usage pace mode",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48056787913",
-    "jobs": {
-     "test": "success"
-    }
-   }
-  ]
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-10T09:22:27.906073+00:00",
-  "live_meta_updated_at": "2026-12-10T09:22:27.906073+00:00",
+  "repo_meta_updated_at": "2026-12-10T14:35:23.421898+00:00",
+  "live_meta_updated_at": "2026-12-10T14:35:23.421898+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
