@@ -103,7 +103,12 @@ Without a view a stat's verdict line is labelled "The numbers:", with one "Our t
 It moves the numbers ("our take", above). Stages (owner, 8 Dec 2026, to stop the weekly usage limit running out:
 one run measured at +5 pts of the weekly limit; replaces the 20 Nov tiers 6:3,24:6,48:12,96:24): `light` once at 72–48 h (no
 research), `full` research once at 48–6 h (budget 3 searches + 4 fetches per match), `final` once in the last 6 h (changes
-only), `gaps` (missing hard input only) at most every 12 h; the 17:07 run is `deep`: only today's matches (Madrid date), each researched again at full depth whatever its stage (owner, 9 Dec 2026; `analyst_briefs.py` DEEP_HOURS; replaced 17:07 = kick-offs within 6 h); writers
+only), `gaps` (missing hard input only) at most every 12 h; the 17:07 run is `deep`: only today's matches (Madrid date), each researched again at full depth whatever its stage (owner, 9 Dec 2026; `analyst_briefs.py` DEEP_HOURS; replaced 17:07 = kick-offs within 6 h); the 20:07 run starts with
+`lineups` (owner, 10 Dec 2026): every match kicking off within 1.6 h without a confirmed XI gets the official XIs
+(Sonnet researchers, groups of 6, 1 search + 2 fetches per match), compared with what the view assumed; the main session
+resizes only the surprises (no `team_news.out` changes in that mode) and pushes 15+ min before kick-off; to balance it,
+17:07 deep gives those matches (kick-off 20:15-21:45 Madrid, `lineup_check_at_2007`) one search + one fetch less and no
+probable-XI hunt (`analyst_briefs.py` LINEUP_HOURS/LINEUP_WINDOW/LINEUP_KO; analyst_rules.md "Confirmed line-ups at 20:07"); writers
 (Opus) never search, only Sonnet researchers do; referee = one fetch of the official appointments page per competition.
 Usage pace: local task "matchday-usage-pace" on the owner's Mac (09:50 + 16:50) writes `data/state/usage_mode.json`
 via gh api: normal / lean (only kick-offs within 24 h) / hold (no views until the weekly reset); older than 36 h = normal. Unsized old views are redone first. Tools: `tools/analyst_rules.md` (rules),

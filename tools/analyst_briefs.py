@@ -23,6 +23,12 @@ Priority: (0) no view / no sizes; (1) kick-off within 24 h; (2) the rest. Neares
          research again (full budget, the whole questions list), whatever its stage and however fresh its view; no other
          matches that run (owner, 9 Dec 2026: "use this hour to develop further research just on the games that will be
          played today. I want this for all tasks at this hour."; replaces the 8 Dec rule "17:07 = kick-offs within 6 h").
+  lineups 20:xx Madrid run only (LINEUP_HOURS): every match kicking off within LINEUP_WINDOW h (official XIs are out about
+         1 h before kick-off) whose view has no confirmed XI yet: find both confirmed XIs, compare them with the probable
+         XIs and team news the view assumed, and change sizes only for the surprises (owner, 10 Dec 2026: "the 20:07 runs
+         check for line-ups ... and make changes depending on what you expected before"). Comes first in that run.
+         To balance usage, the 17:xx deep run gives matches this check will cover (kick-off LINEUP_KO Madrid) one search
+         and one fetch less and does not chase probable XIs for them.
 Usage pace (data/state/usage_mode.json, written by the owner's 09:50 pace check): "lean" = only kick-off within 24 h;
 "hold" = nothing (the weekly limit is nearly used up; resumes after the reset).
 Rules: tools/analyst_rules.md.
@@ -98,6 +104,12 @@ BIG_COMPS = {"champions-league", "premier-league", "la-liga", "serie-a", "bundes
 BUDGET_BIG = {"full": {"searches": 5, "fetches": 6}, "deep": {"searches": 5, "fetches": 6}}
 SLOT_ONLY_WITHIN = {}  # Madrid hour -> only kick-offs within N h (17: 6 from 8 Dec 2026 until 9 Dec, replaced by DEEP_HOURS)
 DEEP_HOURS = {17}  # Madrid hour of the run -> `deep` research on today's matches only (owner, 9 Dec 2026)
+# Owner, 10 Dec 2026: the 20:07 run checks the confirmed line-ups (out ~1 h before kick-off) of the evening matches
+LINEUP_HOURS = {20}   # Madrid hour of the run -> `lineups` check first
+LINEUP_WINDOW = 1.6   # hours: kick-offs this close get the check (20:09 run -> up to ~21:45)
+LINEUP_KO = (20.25, 21.75)  # Madrid kick-off hours the 20:07 check covers; the 17:07 deep run trims their budget
+BUDGET["lineups"] = {"searches": 1, "fetches": 2}
+DEEP_TRIMMED = {"searches": -1, "fetches": -1}
 
 # --- Context the numbers can't see, worked out for free (owner, 9 Dec 2026: "apply all these changes") ---
 # European league phase: games per team, and a rough guide to the points needed (2024-25 Champions League, the
@@ -110,8 +122,24 @@ SEASON_FLAG_PCT = 25
 SEASON_FLAG_ABS = {"goals": 0.4, "corners": 1.5, "cards": 0.8, "shots": 3.0, "shots_on_target": 1.2}
 
 
-def budget(mode, comp_key):
-    return (BUDGET_BIG.get(mode) if comp_key in BIG_COMPS else None) or BUDGET[mode]
+def budget(mode, comp_key, lineup_later=False):
+    b = dict((BUDGET_BIG.get(mode) if comp_key in BIG_COMPS else None) or BUDGET[mode])
+    if mode == "deep" and lineup_later:  # the 20:07 run checks this match's XIs: no probable-XI hunt at 17:07
+        b = {k: v + DEEP_TRIMMED[k] for k, v in b.items()}
+    return b
+
+
+def lineup_checked_later(ko_madrid):
+    h = ko_madrid.hour + ko_madrid.minute / 60
+    return LINEUP_KO[0] <= h <= LINEUP_KO[1]
+
+
+def lineup_due(view, hours):
+    """At the 20:xx run: a sized view of a match kicking off within LINEUP_WINDOW h with no confirmed XI yet."""
+    if not view or hours > LINEUP_WINDOW:
+        return False
+    lu = ((view.get("inputs") or {}).get("lineups") or {})
+    return lu.get("status") != "confirmed"
 
 
 def euro_status(row, table, rounds):
@@ -237,6 +265,7 @@ def main():
     now = datetime.now(timezone.utc)
     madrid = ZoneInfo("Europe/Madrid")
     deep = a.deep or now.astimezone(madrid).hour in DEEP_HOURS
+    lineup_run = now.astimezone(madrid).hour in LINEUP_HOURS
     only = a.only_within
     if only is None:
         only = SLOT_ONLY_WITHIN.get(now.astimezone(ZoneInfo("Europe/Madrid")).hour)
@@ -273,8 +302,11 @@ def main():
             age = (now - ts(v["written_at"])).total_seconds() / 3600 if v and v.get("written_at") else None
             written_before = (ko - ts(v["written_at"])).total_seconds() / 3600 if age is not None else None
             sized = bool(v) and all(isinstance((v.get(s_) or {}).get("adjust_pct"), (int, float)) for s_ in STATS)
-            got = ("deep", 0 if not sized else 1) if deep else \
-                plan(hours, v, age, written_before, view_inputs.gaps(v, hours) if v else [], a.redo_hours)
+            if lineup_run and sized and lineup_due(v, hours):
+                got = ("lineups", -1)  # first in the run: XIs are out, kick-off is near
+            else:
+                got = ("deep", 0 if not sized else 1) if deep else \
+                    plan(hours, v, age, written_before, view_inputs.gaps(v, hours) if v else [], a.redo_hours)
             if got is None:
                 continue
             mode, prio = got
@@ -307,7 +339,8 @@ def main():
             context["season_flags"] = sc_flags
             flags = [f"{a_['kind']}: {a_['detail']}" for a_ in P.get("adjustments", []) if a_["kind"] in ("derby", "stakes")]
             need.append((prio, u["kickoff"], lg["key"], {
-                "id": u["id"], "mode": mode, "budget": budget(mode, lg["key"]), "competition": lg["name"], "competition_key": lg["key"], "kickoff_utc": u["kickoff"],
+                "id": u["id"], "mode": mode, "budget": budget(mode, lg["key"], deep and lineup_checked_later(ko.astimezone(madrid))),
+                "lineup_check_at_2007": bool(deep and lineup_checked_later(ko.astimezone(madrid))), "competition": lg["name"], "competition_key": lg["key"], "kickoff_utc": u["kickoff"],
                 "hours_to_kickoff": round(hours, 1), "max_adjust_pct": MAX_PCT, "home": u["home"]["name"], "away": u["away"]["name"],
                 "venue": u.get("venue"), "round": u.get("round"),
                 "table": [team_line(u["home"]), team_line(u["away"])],
@@ -355,7 +388,7 @@ def main():
         modes[x[3]["mode"]] += 1
     print(f"needing a view (kick-off within {a.window_hours:.0f} h{f', only within {only:.0f} h this run' if only else ''}{', deep run: matches today only' if deep else ''}; "
           f"usage pace {pace}): {len(need)} (new or unsized {sum(1 for x in need if x[0] == 0)}, "
-          f"within 24 h {sum(1 for x in need if x[0] == 1)}, other {sum(1 for x in need if x[0] == 2)}); "
+          f"line-up checks {sum(1 for x in need if x[0] == -1)}, within 24 h {sum(1 for x in need if x[0] == 1)}, other {sum(1 for x in need if x[0] == 2)}); "
           f"briefed {len(chosen)} in {n} batches; modes: " + (", ".join(f"{k} {c}" for k, c in sorted(modes.items())) or "none"))
 
 if __name__ == "__main__":

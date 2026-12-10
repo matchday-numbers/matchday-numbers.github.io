@@ -36,3 +36,21 @@ def test_deep_budget_matches_full():
     assert ab.budget("deep", "la-liga") == ab.budget("full", "la-liga")
     assert ab.budget("deep", "segunda-division") == ab.budget("full", "segunda-division")
     assert 17 in ab.DEEP_HOURS
+
+
+def test_lineup_check_due_and_deep_trim():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    v = {"inputs": {"lineups": {"status": "probable"}}}
+    assert ab.lineup_due(v, 0.9)
+    assert not ab.lineup_due(v, 3.0)  # XIs not out yet
+    assert not ab.lineup_due({"inputs": {"lineups": {"status": "confirmed"}}}, 0.9)  # done once
+    assert 20 in ab.LINEUP_HOURS
+    m = ZoneInfo("Europe/Madrid")
+    assert ab.lineup_checked_later(datetime(2026, 12, 10, 21, 0, tzinfo=m))
+    assert ab.lineup_checked_later(datetime(2026, 12, 10, 20, 45, tzinfo=m))
+    assert not ab.lineup_checked_later(datetime(2026, 12, 10, 18, 45, tzinfo=m))
+    full = ab.budget("deep", "la-liga")
+    trimmed = ab.budget("deep", "la-liga", lineup_later=True)
+    assert trimmed == {"searches": full["searches"] - 1, "fetches": full["fetches"] - 1}
+    assert ab.budget("full", "la-liga", lineup_later=True) == ab.budget("full", "la-liga")

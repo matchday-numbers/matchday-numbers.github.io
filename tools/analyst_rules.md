@@ -23,7 +23,8 @@ properly once, two days out, and checked once more just before kick-off. Each br
 | `light` | 72-48 h, once | the view from the brief, `current_team_news` and pages already read this run. NO new searches or fetches, no researcher. Say in `overall` that full research comes two days before kick-off. | 0 / 0 |
 | `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, the questions list) | 3 / 4; Champions League and the top-5 leagues 5 / 6 (owner, 9 Dec 2026) |
 | `final` | last 6 h, once | changes only: referee if missing, probable or confirmed line-ups, late injuries. Start from `current_view`; change sizes only where the news changed. | 2 / 2 |
-| `deep` | the 17:07 run, every match kicking off later that day | full research again on top of `current_view`: team news both sides, referee, probable line-ups and the whole questions list, digging further than the earlier pass (press conferences, rotation hints, tactics, season flags); change sizes only where the news supports it | as `full` (5 / 6 CL and top-5 leagues, 3 / 4 elsewhere) |
+| `deep` | the 17:07 run, every match kicking off later that day | full research again on top of `current_view`: team news both sides, referee, probable line-ups (not for matches with `lineup_check_at_2007`) and the whole questions list, digging further than the earlier pass (press conferences, rotation hints, tactics, season flags); change sizes only where the news supports it | as `full` (5 / 6 CL and top-5 leagues, 3 / 4 elsewhere) |
+| `lineups` | the 20:07 run, every match kicking off within 1.6 h whose view has no confirmed XI | the official XIs (out about 1 h before kick-off) compared with what the view assumed; see "Confirmed line-ups at 20:07" below | 1 / 2 (one page with both XIs covers the match; one line-ups roundup can cover several) |
 | `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
 
 Budgets are a ceiling, not a target: stop when the facts are found. Re-use a page across matches (one league-wide
@@ -125,6 +126,35 @@ How the writer uses it (the sizing guide still applies; never count anything twi
   so take that off. When the opponent explains it (e.g. a side that concedes many corners away), stay at the numbers
   and say so. Lessons win: for shots, a flag pointing lower is not enough alone (lessons.md); it needs a concrete
   reason from the research.
+
+## Confirmed line-ups at 20:07 (owner, 10 Dec 2026)
+
+Owner: "I want the 20:07 runs to check for line-ups, which are fully available, and make changes depending on what you
+expected before ... find a way to make a balance between the 17:07 and those hours." So:
+- **20:07 = `lineups` mode, first in the run.** Every match kicking off within 1.6 h (the 20:30-21:45 kick-offs) whose
+  view has no confirmed XI. The main session splits them into groups of at most 6 and starts one Sonnet researcher per
+  group at once (in parallel; this overrides "do matches within 3 h yourself", there are too many for one session in
+  the time). Researchers find both official XIs (the competition's or clubs' match page, BBC/Sky/national outlets'
+  "confirmed line-ups", live blogs; ESPN is blocked to fetch) and note, per team: the XI, the bench, who from the view's
+  probable XI or `team_news` doubts is missing or benched, the formation if given, and the URL + time. No views.
+- **The main session writes the views itself** (Opus, no separate writer: kick-off is near) from `current_view`, and
+  changes ONLY what the XIs change:
+  - XI as expected: keep every size; add one sentence per affected stat text and in `overall` ("Confirmed XIs as
+    expected: ..."), set `inputs.lineups` {"status": "confirmed", "source", "searched"}.
+  - A surprise the numbers can't see is sized like any other news (sizing guide, no double counting): a key scorer or
+    creator benched or not in the squad who is NOT in `missing` (3-10 on that side's goals/shots/shots on target,
+    by his share), heavy rotation (5+ changes from the usual XI: 7-12), a doubtful player who starts (undo any size the
+    view gave for his absence), a back three / extra defender where a back four was expected (3-6), a keeper change
+    (cards/goals only with a reason). The shots lesson still holds: a benched striker is a concrete fact; "looks
+    cautious" is not.
+  - Do NOT add players to `team_news.out` in this mode: the data run started by the push may not finish before kick-off,
+    so sizes must not depend on it. Size the absence in the view instead and say so in the text.
+- **Deadline:** merge, commit and push everything at least 15 minutes before kick-off; a match not ready by then is left
+  as it was (estimates freeze at kick-off). XIs not out yet when searched: leave the view, write "not out yet at HH:MM".
+- **Balance with 17:07:** the 17:07 `deep` run still researches every match of the day, but a match the 20:07 check will
+  cover (brief `lineup_check_at_2007`: true) gets one search and one fetch less, and the deep research does not chase
+  probable XIs for it (one line from a preview it reads anyway is enough; line-ups stay SOFT). That roughly pays for the
+  20:07 check. After 20:07 the other normal work of that run (new views, gaps) follows as usual.
 
 ## Inputs every stat needs (owner, 6 Dec 2026: "for every statistic ... make sure it won't happen in a future")
 

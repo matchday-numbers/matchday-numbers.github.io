@@ -139,6 +139,13 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   watch.yml starts the data run minutes after each final whistle. "use chrome to access to github by yourself. Only ask
   me if truly RELEVANT."
 
+- Confirmed line-ups at 20:07 (10 Dec 2026): asked why the 20:07 run refreshed only 1 of Thursday's 21:00 matches (the
+  17:07 deep run had counted as their final check). "i want the 20:07 runs to check for line-ups, which are fully
+  available, and make changes depending on what you expected before or etc. find a way to make a balance between the
+  17:07 and thos hours". Built: `lineups` mode first at 20:07 (kick-offs within 1.6 h); 17:07 deep trims those
+  matches' budget by 1 search + 1 fetch and skips the probable-XI hunt. Also: "don't run again" mid-run on 10 Dec
+  (stopped), "run normally tomorrow at 10:07".
+
 ## Open questions they have not answered yet
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
