@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-09T23:31:36+00:00",
+ "written_at": "2026-12-10T09:22:27+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-09T23:19:54Z",
+  "latest_at": "2026-12-09T23:31:17Z",
   "failed": [],
   "runs": [
+   {
+    "id": 48431247654,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T23:31:17Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48431247654",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 48429404867,
     "event": "push",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 48345374556,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T16:09:16Z",
-    "title": "Analyst views: final refresh for Betis-Como, Slovan-Shakhtar, Rayo-At\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48345374556",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-09T23:20:10.831073+00:00",
-  "live_meta_updated_at": "2026-12-09T23:20:10.831073+00:00",
+  "repo_meta_updated_at": "2026-12-09T23:31:36.063286+00:00",
+  "live_meta_updated_at": "2026-12-09T23:31:36.063286+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
