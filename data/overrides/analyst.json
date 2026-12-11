@@ -1,252 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401915290": {
-   "overall": "Two sides near the bottom of the 36-team league phase meet in Stavanger: Viking are 27th with 4 points and Feyenoord 32nd with 3, so both need a win to keep a hope of the top 24. Feyenoord's defence stays badly hit, with Beelen, Nieuwkoop, Bos, St. Juste and Wessels out, and the final check now has midfielder Gjivai Zechiel out as well (knee; two team-news pages), with Moder still a doubt. Viking lose defender Henrik Falchener to a red-card ban, and Bjorshol and D'Agostino (both knee) are now listed out by two pages, with Roseth a doubt, so their back line is patched up too; Tripic and Botheim, their main threats, are fit. All the confirmed absences go into the numbers with this update, and Italian referee Andrea Colombo (4.3 cards a game) is already in them. Neither preview points to rotation or a change of approach, so I stay with the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 goals",
-    "text": "The numbers say 4.0 goals (2.3 Viking, 1.7 Feyenoord), a high total built on Viking's 23 goals in their last six and Feyenoord conceding 14. Zechiel's absence for Feyenoord and the missing Viking defenders (Falchener, Bjorshol, D'Agostino) are counted by the numbers from this update, roughly cancelling out, and Tripic and Botheim are fit, so I stay at 4.0."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 to 11 corners",
-    "text": "The numbers say 10.5 corners, 6.0 of them Feyenoord's. Both sides' corner form is close to normal (small momentum moves already in), and with no tactical preview or probable line-up nothing points to more or less wide play, so I keep 10.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 cards",
-    "text": "The numbers say 3.3 cards, with Andrea Colombo's record (4.3 a game, a bit above average) already adding about 5% and Feyenoord's unusually clean recent run (4 cards in six) already taking some off. Two sides needing a win can get edgy late on, but nothing concrete points either way, so I stay at 3.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers say 28.2 shots, 12.8 for Viking and 15.5 for Feyenoord. A patched-up Feyenoord defence lets opponents shoot, but that is already in Viking's +4% momentum, and the possible Feyenoord rotation is one page's guess with no names, not a confirmed weaker attack, so I keep 28.2."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 on target",
-    "text": "The numbers say 10.1 shots on target, about 5 each. Feyenoord's finishing has been poor (24 on target in six against 34 expected) and Viking's sharp, both already in through momentum; with Zechiel and Moder only doubts I stay at 10.1."
-   },
-   "team_news": {
-    "checked": "2026-12-08T16:25:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Henrik Falchener",
-       "reason": "suspended, sent off in last Champions League match",
-       "source": "https://www.uefa.com/uefachampionsleague/match/2049651--viking-vs-feyenoord/lineups/"
-      },
-      {
-       "name": "Sondre Bjorshol",
-       "reason": "knee injury",
-       "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html"
-      },
-      {
-       "name": "Nick D'Agostino",
-       "reason": "knee injury",
-       "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Martin Ove Roseth",
-       "reason": "knee injury (one report lists him out)",
-       "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Beelen",
-       "reason": "broken leg",
-       "source": "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html"
-      },
-      {
-       "name": "Nieuwkoop",
-       "reason": "knee injury",
-       "source": "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html"
-      },
-      {
-       "name": "Bos",
-       "reason": "knee injury",
-       "source": "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html"
-      },
-      {
-       "name": "St. Juste",
-       "reason": "leg injury",
-       "source": "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html"
-      },
-      {
-       "name": "Wessels",
-       "reason": "knee surgery, back end of December",
-       "source": "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html"
-      },
-      {
-       "name": "Gjivai Zechiel",
-       "reason": "knee injury",
-       "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Jakub Moder",
-       "reason": "knee, short of fitness; one report lists him out",
-       "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Andrea Colombo",
-     "source": "https://www.uefa.com/uefachampionsleague/match/2049651--viking-vs-feyenoord/matchinfo/"
-    }
-   },
-   "sources": [
-    "https://starting11.com/fixtures/viking-vs-feyenoord",
-    "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html",
-    "https://www.uefa.com/uefachampionsleague/match/2049651--viking-vs-feyenoord/lineups/",
-    "https://www.sportsmole.co.uk/football/willem-ii/preview/willem-ii-vs-feyenoord-prediction-team-news-lineups_610412.html",
-    "https://www.uefa.com/uefachampionsleague/match/2049651--viking-vs-feyenoord/matchinfo/"
-   ],
-   "inputs": {
-    "home": {
-     "searched": "Sports Mole preview updated 8 Dec 10:38 UTC; starting11 team news"
-    },
-    "away": {
-     "searched": "Sports Mole preview updated 8 Dec 10:38 UTC; starting11 team news"
-    },
-    "referee": {
-     "searched": "uefa.com match info page 2049651: Andrea Colombo (ITA)"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/viking-fk/champions-league/preview/viking-fk-vs-feyenoord-prediction-team-news-lineups_610641.html",
-     "searched": "Sports Mole possible XIs, 8 Dec"
-    }
-   },
-   "written_at": "2026-12-08T16:25:00Z"
-  },
-  "401915372": {
-   "overall": "Villarreal are 24th with 6 points, right on the play-off line, and host Sabah, 33rd with 3 points, so the home side need the win and Sabah need one to stay alive. Inigo Perez is without Foyth, Akhomach, Diatta and Nathan Saliba (all counted), and a second page now lists Renato Veiga out too, though the earlier preview called him close to fitness, so he stays a doubt; no page reports a ban for Sergi Cardona. Sabah, coached by Valdas Dambrauskas, miss Aden McCarthy through a red-card ban (counted) and list no injuries. Villarreal played a league game on Saturday and have kept only 44% of their XI over the last six games, so changes are likely; I keep a slight trim on goals and shots on target for that. Irfan Peljto (BIH) is UEFA's appointed referee, with Tiago Martins on VAR. On the final check (8 December, afternoon) the Spanish team-news page still lists Renato Veiga out with his knee problem, but no second outlet confirms it, so he stays a doubt; nothing new for Sabah.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 4.2 goals",
-    "text": "The numbers say 4.3 goals, 3.4 of them Villarreal's, already counting McCarthy's ban for Sabah (-11% for Sabah, +6% for Villarreal) and Akhomach's absence. Villarreal played on Saturday and rotate a lot (44% of the XI kept over six games), which the numbers cannot see, so I keep a small trim: 4.3 x 0.98 = about 4.2."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 10.4 corners, 7.3 for Villarreal as the side expected to have the ball, with Sabah's recent corner form already in (+7% momentum). Even a changed Villarreal side will attack a deep Sabah block, so I stay at 10.4."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 cards",
-    "text": "The numbers say 4.3 cards, with Irfan Peljto's record (3.7 per game in 20, below the 4.0 average) already taking off about 4% and Villarreal's 20 cards in six games already in. Sabah need a result and lost McCarthy to a red card last time, but nothing points clearly to a rougher game, so I stay at 4.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 32 shots",
-    "text": "The numbers say 32.3 shots, 22.2 for Villarreal against a Sabah side that has allowed 107 in its last five, and Sabah's own busy shooting is already lifted 12%. Rotation is likely to change who shoots rather than how often against a side this open, and no weakened attack is confirmed, so I stay at 32.3."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -2,
-    "call": "Around 11 on target",
-    "text": "The numbers say 11.5 shots on target, 8.7 of them Villarreal's. A likely changed front line after the weekend makes me shade the accuracy slightly: 11.5 x 0.98 = about 11.3."
-   },
-   "team_news": {
-    "checked": "2026-12-08T16:25:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Juan Foyth",
-       "reason": "muscle injury, long-term",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      },
-      {
-       "name": "Ilias Akhomach",
-       "reason": "muscle injury, long-term",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      },
-      {
-       "name": "Alassane Diatta",
-       "reason": "muscle injury",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      },
-      {
-       "name": "Nathan Saliba",
-       "reason": "ankle injury, back after the new year",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Renato Veiga",
-       "reason": "knee; one page lists him out, an earlier preview said near full fitness",
-       "source": "https://starting11.com/fixtures/villarreal-vs-sabah-fa"
-      },
-      {
-       "name": "Sergi Cardona",
-       "reason": "possible ban worked out from cards; no report confirms it",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Aden McCarthy",
-       "reason": "suspended, red card",
-       "source": "https://starting11.com/fixtures/villarreal-vs-sabah-fa"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Ivan Lepinjica",
-       "reason": "possible yellow-card ban worked out from cards; not confirmed",
-       "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Irfan Peljto",
-     "source": "https://www.uefa.com/uefachampionsleague/match/2049649--villarreal-vs-sabah/matchinfo/"
-    }
-   },
-   "sources": [
-    "https://starting11.com/es/fixtures/villarreal-vs-sabah-fa",
-    "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
-    "https://starting11.com/fixtures/villarreal-vs-sabah-fa",
-    "https://www.uefa.com/uefachampionsleague/match/2049649--villarreal-vs-sabah/matchinfo/"
-   ],
-   "inputs": {
-    "home": {
-     "searched": "final check 8 Dec: starting11 (Spanish page; Veiga, Diatta, Foyth, Akhomach, Saliba out, no other names), search 'Villarreal Sabah alineación bajas Veiga' found no new club or press report"
-    },
-    "away": {
-     "searched": "starting11 8 Dec: McCarthy suspended, no injuries listed"
-    },
-    "referee": {
-     "searched": "uefa.com match info page 2049649 (8 Dec copy): Irfan Peljto (BIH), VAR Tiago Martins"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/villarreal/preview/villarreal-vs-sabah-prediction-team-news-lineups_610661.html",
-     "searched": "Sports Mole predicted XIs 7 Dec (earlier view); starting11 formation shapes and rotation figures 8 Dec"
-    }
-   },
-   "written_at": "2026-12-08T16:25:00Z"
-  },
   "401915284": {
    "overall": "Bayern are only 15th with 8 points, two outside the top 8, and need a home win; Slavia Prague are 35th with 1 point and nearly out, though they lead the Czech league by a distance. Vincent Kompany is without Kane, Neuer, Musiala, Laimer, Saibari, Davies and Gnabry, all counted (Kompany hinted Davies and Gnabry are close, but not for a date); Upamecano is expected to play per Max Eberl, while Urbig (head bruising) is day by day with Ulreich ready in goal. Jindrich Trpisovsky's Slavia are without Chaloupek, Sturm, Moses, Ouanda, Provod and Tomas Chory (disciplinary), all counted; Diakite is a doubt. Bayern have scored only 7 in their last six, which the numbers already see, and Georgia's Goga Kikacheishvili referees. The final check found no new absences, so I stay with the numbers on every stat.",
    "goals": {
@@ -6748,7 +6502,7 @@
    "written_at": "2026-12-11T16:17:00Z"
   },
   "401874775": {
-   "overall": "Udinese are 19th with 9 points from 14 games and one win in their last five, so they badly need points, while promoted Frosinone sit 6th on 24 points with one of the league's most productive attacks (15 goals, 54 corners and 131 shots in their last 6, all counted by the numbers). The numbers lean to Frosinone (46% win) and expect an open game of 3.3 goals. The deep check this afternoon found nothing new since the morning view, so every lean and size stays: FantaMaster still has Udinese striker Keinan Davis out for a long spell and both Tuttosport's and FantaMaster's probable line-ups play Zaniolo as the most advanced player, but Tuttosport lists nobody unavailable and no second outlet confirms it, so he stays doubtful and uncounted by the numbers (an older Davis absence report found online is from last season and was not used). Tuttosport and FantaMaster list no Frosinone absences; neither side plays midweek (Frosinone host Lazio in 7 days, Udinese go to Genoa in 9), no pre-match press conference turned up, and no referee had been named on any page checked, so the cards number uses an average referee. Who is coaching Udinese could not be verified from the pages read.",
+   "overall": "Udinese are 19th with 9 points from 14 games and one win in their last five, so they badly need points, while promoted Frosinone sit 6th on 24 points with one of the league's most productive attacks (15 goals, 54 corners and 131 shots in their last 6, all counted by the numbers). The numbers lean to Frosinone (46% win) and expect an open game of 3.3 goals. The deep check this afternoon found nothing new since the morning view, so every lean and size stays: FantaMaster still has Udinese striker Keinan Davis out for a long spell and both Tuttosport's and FantaMaster's probable line-ups play Zaniolo as the most advanced player, but Tuttosport lists nobody unavailable and no second outlet confirms it, so he stays doubtful and uncounted by the numbers (an older Davis absence report found online is from last season and was not used). Tuttosport and FantaMaster list no Frosinone absences; neither side plays midweek (Frosinone host Lazio in 7 days, Udinese go to Genoa in 9), no pre-match press conference turned up, and no referee had been named on any page checked, so the cards number uses an average referee. Who is coaching Udinese could not be verified from the pages read. Confirmed XIs were not out yet at 19:14 UTC, so every lean and size stays as before.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -5,
@@ -6779,10 +6533,22 @@
     "call": "Around 11 on target",
     "text": "The numbers say 11.0 shots on target and already add almost 10% for Frosinone's 48 on target in 6. Udinese without Davis (one report) may test the keeper less, but with Zaniolo expected to start and the injury unconfirmed elsewhere I keep that effect in the goals only and stay at 11.0 here."
    },
-   "sources": [
-    "https://www.tuttosport.com/probabili-formazioni/calcio/serie-a?match=2638170",
-    "https://www.fantamaster.it/probabili-formazioni-udinese-frosinone-15-giornata-seriea-2026-2027/"
-   ],
+   "inputs": {
+    "home": {
+     "searched": "Tuttosport probable line-ups (11 Dec: no Udinese unavailable or suspended) and FantaMaster (9 Dec: Davis out long term, one outlet); no club injury list found"
+    },
+    "away": {
+     "searched": "Tuttosport probable line-ups (11 Dec: no Frosinone unavailable or suspended) and FantaMaster (none listed)"
+    },
+    "referee": {
+     "searched": "Searches 'designazioni arbitrali 15a giornata Serie A Udinese-Frosinone' and 'arbitri 15a giornata Serie A 2026-27 designazioni' (only old seasons and the round 14 list of 2 Dec 2026); fetched Sky Sport Italia round 15 designations page (2022 content), Tuttosport and FantaMaster probable line-ups (referee not named); no AIA round 15 list found as of 11 Dec afternoon"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.tuttosport.com/probabili-formazioni/calcio/serie-a?match=2638170",
+     "searched": "Tuttosport (11 Dec) and FantaMaster (9 Dec) probabili formazioni; confirmed XIs checked at 20:07; 20:07 line-up check: confirmed XIs not out yet at 19:14 UTC (fantacalcio-online match page said \"formazioni ufficiali non ancora uscite\" (probable XIs only))"
+    }
+   },
    "team_news": {
     "checked": "2026-12-11T16:16:58Z",
     "home": {
@@ -6801,26 +6567,15 @@
     },
     "referee": null
    },
-   "inputs": {
-    "home": {
-     "searched": "Tuttosport probable line-ups (11 Dec: no Udinese unavailable or suspended) and FantaMaster (9 Dec: Davis out long term, one outlet); no club injury list found"
-    },
-    "away": {
-     "searched": "Tuttosport probable line-ups (11 Dec: no Frosinone unavailable or suspended) and FantaMaster (none listed)"
-    },
-    "referee": {
-     "searched": "Searches 'designazioni arbitrali 15a giornata Serie A Udinese-Frosinone' and 'arbitri 15a giornata Serie A 2026-27 designazioni' (only old seasons and the round 14 list of 2 Dec 2026); fetched Sky Sport Italia round 15 designations page (2022 content), Tuttosport and FantaMaster probable line-ups (referee not named); no AIA round 15 list found as of 11 Dec afternoon"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.tuttosport.com/probabili-formazioni/calcio/serie-a?match=2638170",
-     "searched": "Tuttosport (11 Dec) and FantaMaster (9 Dec) probabili formazioni; confirmed XIs checked at 20:07"
-    }
-   },
-   "written_at": "2026-12-11T16:16:58Z"
+   "written_at": "2026-12-11T19:14:51Z",
+   "sources": [
+    "https://www.tuttosport.com/probabili-formazioni/calcio/serie-a?match=2638170",
+    "https://www.fantamaster.it/probabili-formazioni-udinese-frosinone-15-giornata-seriea-2026-2027/",
+    "https://www.fantacalcio-online.com/it/serie-a/2026-2027/voti/15-giornata/udinese-frosinone"
+   ]
   },
   "401876375": {
-   "overall": "Auxerre are 15th with 12 points, one point above the relegation play-off spot, without a win in five (LLDLD) and without a goal in their last two home games; Will Still publicly criticised his players' intensity after that run (Maxifoot, 3 Dec). Toulouse are 12th with 17 points and failed to score in a 0-2 home defeat to PSG last time. Both sides then start a 22-day winter break (next games 2 Jan), so there is no rotation pressure, and Sports Mole's probable XIs are first-choice sides: Auxerre in a back three with wing-backs, Toulouse now listed in a 4-4-2 shape rather than the 4-2-3-1 we had before. Auxerre's long-term absentees Okoh and Dioussé (cruciate) are out and counted in the numbers; Lamine Sy is now listed as doubtful by Sports Mole and out by Starting11, so with only one outlet saying out we now list him as doubtful, which means the numbers stop counting him. Faivre, Danois and Loader remain doubts for Auxerre, Messali and Nicolaisen for Toulouse; Niko Sigur's ban from our card count is still unconfirmed and Sports Mole has him starting. The referee is still not officially known (the Ligue 1 list for this round was not found), so cards use an average referee. This deep check changed no lean or size.",
+   "overall": "Auxerre are 15th with 12 points, one point above the relegation play-off spot, without a win in five (LLDLD) and without a goal in their last two home games; Will Still publicly criticised his players' intensity after that run (Maxifoot, 3 Dec). Toulouse are 12th with 17 points and failed to score in a 0-2 home defeat to PSG last time. Both sides then start a 22-day winter break (next games 2 Jan), so there is no rotation pressure, and Sports Mole's probable XIs are first-choice sides: Auxerre in a back three with wing-backs, Toulouse now listed in a 4-4-2 shape rather than the 4-2-3-1 we had before. Auxerre's long-term absentees Okoh and Dioussé (cruciate) are out and counted in the numbers; Lamine Sy is now listed as doubtful by Sports Mole and out by Starting11, so with only one outlet saying out we now list him as doubtful, which means the numbers stop counting him. Faivre, Danois and Loader remain doubts for Auxerre, Messali and Nicolaisen for Toulouse; Niko Sigur's ban from our card count is still unconfirmed and Sports Mole has him starting. The referee is still not officially known (the Ligue 1 list for this round was not found), so cards use an average referee. This deep check changed no lean or size. Confirmed XIs were not out yet at 19:14 UTC, so every lean and size stays as before.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -4,
@@ -6851,11 +6606,22 @@
     "call": "Around 7.7 on target",
     "text": "The numbers say 7.7 shots on target and already take about 4-5% off each side for recent form and past meetings (Auxerre 2.6 on target a game in their last 5 at home; Toulouse 4.6 away, close to their 4.0 here). The Faivre doubt sits in my goals lean; with no confirmed change to either attack I stay at 7.7."
    },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
-    "https://ligue1.com/fr/articles/l1_article_6158-",
-    "https://starting11.com/fixtures/auxerre-vs-toulouse-20261211"
-   ],
+   "inputs": {
+    "home": {
+     "searched": "Sports Mole preview (upd 10 Dec 16:58) re-read 11 Dec ~16:30 UTC; Starting11 (11 Dec, via earlier check; blocked to fetch this run); no club or coach statement or pre-match press conference found (one search)"
+    },
+    "away": {
+     "searched": "Sports Mole preview (upd 10 Dec 16:58) re-read 11 Dec ~16:30 UTC; no club or LFP source on Sigur's ban found either way"
+    },
+    "referee": {
+     "searched": "searched 'Auxerre Toulouse arbitre désignations arbitrales Ligue 1 journée 15' and 'les arbitres de la 14e journée de Ligue 1 McDonald's 2026-27 Auxerre Toulouse' at ~16:30 UTC 11 Dec; only ligue1.com's 13th-matchday list (l1_article_6158, 1 Dec) surfaced, the list for this round was not found; Sports Mole says referee not named; Starting11's Willy Delajod (one aggregator) not used until official"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
+     "searched": "Sports Mole predicted XIs (upd 10 Dec); Maxifoot compos probables result was a Feb 2025 page, ignored; confirmed XIs left to the 20:07 check; 20:07 line-up check: confirmed XIs not out yet at 19:14 UTC (maxifoot match page had empty line-up sections)"
+    }
+   },
    "team_news": {
     "checked": "2026-12-11T16:30:00Z",
     "home": {
@@ -6956,26 +6722,16 @@
     },
     "referee": null
    },
-   "inputs": {
-    "home": {
-     "searched": "Sports Mole preview (upd 10 Dec 16:58) re-read 11 Dec ~16:30 UTC; Starting11 (11 Dec, via earlier check; blocked to fetch this run); no club or coach statement or pre-match press conference found (one search)"
-    },
-    "away": {
-     "searched": "Sports Mole preview (upd 10 Dec 16:58) re-read 11 Dec ~16:30 UTC; no club or LFP source on Sigur's ban found either way"
-    },
-    "referee": {
-     "searched": "searched 'Auxerre Toulouse arbitre désignations arbitrales Ligue 1 journée 15' and 'les arbitres de la 14e journée de Ligue 1 McDonald's 2026-27 Auxerre Toulouse' at ~16:30 UTC 11 Dec; only ligue1.com's 13th-matchday list (l1_article_6158, 1 Dec) surfaced, the list for this round was not found; Sports Mole says referee not named; Starting11's Willy Delajod (one aggregator) not used until official"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
-     "searched": "Sports Mole predicted XIs (upd 10 Dec); Maxifoot compos probables result was a Feb 2025 page, ignored; confirmed XIs left to the 20:07 check"
-    }
-   },
-   "written_at": "2026-12-11T16:45:00Z"
+   "written_at": "2026-12-11T19:14:51Z",
+   "sources": [
+    "https://www.sportsmole.co.uk/football/aj-auxerre/preview/auxerre-vs-toulouse-prediction-team-news-lineups_610796.html",
+    "https://ligue1.com/fr/articles/l1_article_6158-",
+    "https://starting11.com/fixtures/auxerre-vs-toulouse-20261211",
+    "https://m.maxifoot.fr/match/auxerre-toulouse-20261211.htm"
+   ]
   },
   "401885375": {
-   "overall": "A mid-table match in Viseu: Académico (8th, 20 points) won six in a row before three league games without a win, and coach Bruno Pinheiro says the team is not anxious; Arouca (5th, 21 points, a point above them) have also gone three without a win, and Vítor Severino, in charge since Vasco Seabra left for Rio Ave, wants a quick reaction and plans 'some adjustments' for a game he expects to be tactical (RTP, Diadejogo, 10 Dec). Neither side plays again for eight to eleven days and there is no cup game in between, so no rotation is expected. Research for this afternoon's deep pass was thin: one more search turned up only old pages, so no absences were found for either side and team news stays unknown rather than empty; line-ups get checked again shortly before kick-off. Carlos Macedo is the appointed referee (Flashscore PT round-14 list) and his low card record (4.0 a game) is now in the numbers, which cut cards from 5.1 to 4.9 since the morning. Nothing changed in my view from this morning: I still trim Arouca's goals and shots on target a little, because the numbers expect them to attack much more than they have away this season.",
+   "overall": "A mid-table match in Viseu: Académico (8th, 20 points) won six in a row before three league games without a win, and coach Bruno Pinheiro says the team is not anxious; Arouca (5th, 21 points, a point above them) have also gone three without a win, and Vítor Severino, in charge since Vasco Seabra left for Rio Ave, wants a quick reaction and plans 'some adjustments' for a game he expects to be tactical (RTP, Diadejogo, 10 Dec). Neither side plays again for eight to eleven days and there is no cup game in between, so no rotation is expected. Research for this afternoon's deep pass was thin: one more search turned up only old pages, so no absences were found for either side and team news stays unknown rather than empty; line-ups get checked again shortly before kick-off. Carlos Macedo is the appointed referee (Flashscore PT round-14 list) and his low card record (4.0 a game) is now in the numbers, which cut cards from 5.1 to 4.9 since the morning. Nothing changed in my view from this morning: I still trim Arouca's goals and shots on target a little, because the numbers expect them to attack much more than they have away this season. Confirmed XIs were not out yet at 19:14 UTC, so every lean and size stays as before.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -4,
@@ -7006,18 +6762,6 @@
     "call": "About 8.4 on target",
     "text": "The numbers say 8.8 shots on target with 4.7 for Arouca, against 2.9 a game away this season and 3.6 in their last 5 under Severino; momentum takes only 1.5% off. As with goals, the shortfall has held under the new coach, so I keep this morning's trim of about half the recent gap on Arouca's side, roughly 4% of the total, to about 8.4; Viseu's 4.1 is in line with their home form."
    },
-   "sources": [
-    "https://www.flashscore.pt/noticias/liga-portugal-os-arbitros-nomeados-para-a-14-jornada/f3ktwvTs/"
-   ],
-   "team_news": {
-    "checked": "2026-12-11T16:15:00Z",
-    "home": null,
-    "away": null,
-    "referee": {
-     "name": "Carlos Macedo",
-     "source": "https://www.flashscore.pt/noticias/liga-portugal-os-arbitros-nomeados-para-a-14-jornada/f3ktwvTs/"
-    }
-   },
    "inputs": {
     "home": {
      "searched": "16:15 UTC 11 Dec: search 'Académico de Viseu Arouca convocados lesionados castigados Fontelo' returned only old pages; fetched A Bola liveblog (Viseu v Rio Ave, 1 Nov) and Bola na Rede (2021 report), both irrelevant. Earlier (07:45 UTC): 'onze provavel', press-conference and 'antevisao' searches; Diadejogo, RTP, Maisbeiras, Starting11 had no absences; O Jogo and Sapo blocked. No absence list found."
@@ -7030,10 +6774,22 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "16:15 UTC: no probable or confirmed XIs in the search; earlier 'onze provavel' search, Starting11 shows 4-3-3 for both, no names"
+     "searched": "16:15 UTC: no probable or confirmed XIs in the search; earlier 'onze provavel' search, Starting11 shows 4-3-3 for both, no names; 20:07 line-up check: confirmed XIs not out yet at 19:14 UTC (match pages showed predicted XIs only)"
     }
    },
-   "written_at": "2026-12-11T16:17:00Z"
+   "team_news": {
+    "checked": "2026-12-11T16:15:00Z",
+    "home": null,
+    "away": null,
+    "referee": {
+     "name": "Carlos Macedo",
+     "source": "https://www.flashscore.pt/noticias/liga-portugal-os-arbitros-nomeados-para-a-14-jornada/f3ktwvTs/"
+    }
+   },
+   "written_at": "2026-12-11T19:14:51Z",
+   "sources": [
+    "https://www.flashscore.pt/noticias/liga-portugal-os-arbitros-nomeados-para-a-14-jornada/f3ktwvTs/"
+   ]
   },
   "401883094": {
    "overall": "Almería, 2nd with 38 points from 17 games (30 scored, 15 conceded) and in the promotion race after four straight wins and a defeat, host Albacete, 17th on 17 points (18 scored, 25 conceded) but with three wins in their last five. The numbers make Almería clear favourites (57% win, 3.1 goals expected) and already count Almería's quieter attack lately (8 goals and 56 shots in 6, well under their usual), Albacete's livelier run and four past meetings. Research was thin again in this afternoon's deeper check: no preview, press conference or team news for either side, no probable line-ups, and no official referee appointment (LaLiga's match page lists six officials' names but does not say who referees), so the view rests on form and the table. Neither side plays again for 8-9 days (Almería host Valladolid, Albacete host Mallorca), so no rotation is expected. Nothing changed since this morning's view: every stat stays at the numbers.",
@@ -7095,7 +6851,7 @@
    "written_at": "2026-12-11T16:25:00Z"
   },
   "401882773": {
-   "overall": "Elche are 19th with 11 points, two from safety, with one point from their last 15 and no home win in seven; Martín Anselmi has been dismissed and former sporting director Pepe Contreras takes charge on an interim basis, promising changes (TeleElx, El Sevillista, read this morning). Sevilla are 6th with 25 points and unbeaten in four under Luis García Plaza, including a 6-1 over Málaga, and want to hold their European place; Agoumé, Fofana and Guridi are back in the squad. Elche miss Buonanotte (Copa del Rey red-card ban), Rubén Sánchez, Yago Santiago and Boayar, with keeper Dituro still doubtful with flu; Sevilla miss Carmona, Marcão and Alfon González, all counted by the numbers, and the evening re-check found only one change: Comuniate now lists Miguel Sierra out until January (one outlet, kept as doubtful) and Nico Guillén not in the squad, neither a regular scorer. Jon Ander González Esteban referees (LaLiga match page) and his record is in the cards number; neither side plays again for eight or nine days, so rotation is not an issue. The deep pass found no press-conference quotes (key pages could not be read), so every lean and size stays as this morning; confirmed XIs are checked about an hour before kick-off.",
+   "overall": "Elche are 19th with 11 points, two from safety, with one point from their last 15 and no home win in seven; Martín Anselmi has been dismissed and former sporting director Pepe Contreras takes charge on an interim basis, promising changes (TeleElx, El Sevillista, read this morning). Sevilla are 6th with 25 points and unbeaten in four under Luis García Plaza, including a 6-1 over Málaga, and want to hold their European place; Agoumé, Fofana and Guridi are back in the squad. Elche miss Buonanotte (Copa del Rey red-card ban), Rubén Sánchez, Yago Santiago and Boayar, with keeper Dituro still doubtful with flu; Sevilla miss Carmona, Marcão and Alfon González, all counted by the numbers, and the evening re-check found only one change: Comuniate now lists Miguel Sierra out until January (one outlet, kept as doubtful) and Nico Guillén not in the squad, neither a regular scorer. Jon Ander González Esteban referees (LaLiga match page) and his record is in the cards number; neither side plays again for eight or nine days, so rotation is not an issue. The deep pass found no press-conference quotes (key pages could not be read), so every lean and size stays as this morning; confirmed XIs are checked about an hour before kick-off. Confirmed XIs were not out yet at 19:14 UTC, so every lean and size stays as before.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7126,14 +6882,22 @@
     "call": "Around 8.6 on target",
     "text": "The numbers say 8.6 shots on target and already add about 6% for Sevilla's 36 on target in 6, while Elche have managed only 3.0 a game in their last 5 at home. As with goals, Elche's weak home attack and Sevilla's sharper away form pull in opposite directions and nothing new came up this evening, so I stay at 8.6."
    },
-   "sources": [
-    "https://www.comuniate.com/partido/26/3/16/elche-sevilla",
-    "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16",
-    "https://teleelx.es/2026/12/11/elche-sevilla-un-nuevo-comienzo-para-despedir-con-una-alegria-el-2026-en-el-martinez-valero",
-    "https://www.lacolinadenervion.com/garcia-plaza-recupera-efectivos-para-la-visita-a-elche/",
-    "https://www.elsevillista.es/2026/12/los-onces-probables-del-elche-cf.html",
-    "https://starting11.com/fixtures/elche-vs-sevilla-20261211"
-   ],
+   "inputs": {
+    "home": {
+     "searched": "Comuniate match page re-checked 11 Dec evening (injuries to 9 Dec); TeleElx 11 Dec preview and El Sevillista 10 Dec from the morning pass (re-fetch blocked this evening)"
+    },
+    "away": {
+     "searched": "Comuniate match page re-checked 11 Dec evening; La Colina de Nervión García Plaza press conference (10 Dec) from the morning pass, re-fetch blocked; Comuniate García Plaza article seen by title only"
+    },
+    "referee": {
+     "searched": "LaLiga match page lists Jon Ander González Esteban; Comuniate names González Esteban; RFEF designaciones not found in searches"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.elsevillista.es/2026/12/los-onces-probables-del-elche-cf.html",
+     "searched": "El Sevillista probable XIs (10 Dec, morning pass); Comuniate XIs did not come through the fetch; confirmed XIs about 60 min before kick-off; 20:07 line-up check: confirmed XIs not out yet at 19:14 UTC (Comuniate match page still showed probable XIs only)"
+    }
+   },
    "team_news": {
     "checked": "2026-12-11T17:00:00Z",
     "home": {
@@ -7218,23 +6982,15 @@
      "source": "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16"
     }
    },
-   "inputs": {
-    "home": {
-     "searched": "Comuniate match page re-checked 11 Dec evening (injuries to 9 Dec); TeleElx 11 Dec preview and El Sevillista 10 Dec from the morning pass (re-fetch blocked this evening)"
-    },
-    "away": {
-     "searched": "Comuniate match page re-checked 11 Dec evening; La Colina de Nervión García Plaza press conference (10 Dec) from the morning pass, re-fetch blocked; Comuniate García Plaza article seen by title only"
-    },
-    "referee": {
-     "searched": "LaLiga match page lists Jon Ander González Esteban; Comuniate names González Esteban; RFEF designaciones not found in searches"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.elsevillista.es/2026/12/los-onces-probables-del-elche-cf.html",
-     "searched": "El Sevillista probable XIs (10 Dec, morning pass); Comuniate XIs did not come through the fetch; confirmed XIs about 60 min before kick-off"
-    }
-   },
-   "written_at": "2026-12-11T17:00:00Z"
+   "written_at": "2026-12-11T19:14:51Z",
+   "sources": [
+    "https://www.comuniate.com/partido/26/3/16/elche-sevilla",
+    "https://www.laliga.com/en-ID/match/temporada-2026-2027-laliga-ea-sports-elche-cf-sevilla-fc-16",
+    "https://teleelx.es/2026/12/11/elche-sevilla-un-nuevo-comienzo-para-despedir-con-una-alegria-el-2026-en-el-martinez-valero",
+    "https://www.lacolinadenervion.com/garcia-plaza-recupera-efectivos-para-la-visita-a-elche/",
+    "https://www.elsevillista.es/2026/12/los-onces-probables-del-elche-cf.html",
+    "https://starting11.com/fixtures/elche-vs-sevilla-20261211"
+   ]
   }
  }
 }
