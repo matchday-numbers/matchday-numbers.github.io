@@ -1,19 +1,19 @@
-# Upkeep run — 2026-12-08 08:38–08:55 Madrid (Tuesday, weekly review day)
+# Upkeep run — 2026-12-11 08:38–08:50 Madrid (Friday)
 
-Previous report: 4 Dec 08:38 (4 days old, not stale).
+Previous report: 8 Dec 08:39 (3 days old, not stale).
 GitHub job logs / workflow dispatch: unavailable (no mcp__github__ tools this run); status from data/state/actions_status.json.
 
 ## Checked
-- actions_status.json: written 04:28 UTC (fresh); last update runs all success (update + publish); tests latest success (6 Dec); live_site ok (live meta = committed).
-- last_run.json (finished 04:29 UTC): only error = expected "fotmob refused us (HTTP 401)"; calls.fotmob 0 (still closed). model 13,523 matches, 546 teams, referees_linked 7,882. usual: all 11 comps, 225–646 games. 321 estimates made/updated, 400 scored, team_news_linked 327.
-- Every competition: events 108–264, cross-check single 0, conflicts 3–15 (mostly yellow-card counts, as before), predictions 17–60. meta.json updated 04:28 UTC. usual.json and calls.json in the latest data commit.
-- Take lines: all 321 upcoming estimates have a take_line ≥80% on every stat (numbers and take); all have shadow and calls.
-- Views: coverage 58 of 64 matches within 96 h; 9 due a match-day refresh; no match within 3 h missing inputs. Villarreal–Sabah take matches the view (goals −2, SoT −2); sizes rest on a likely changed front line, not on anything in the adjustments (no double counting).
-- Team news: 31 of 58 estimates with a view have team_news (source "news"); the other 27 (mostly UEL/UECL Thursday + 2 Segunda) have one or both sides "unknown" in the view — the 7 Dec 17:07 analyst run hit its 200-search cap at ~19:15 UTC. Not a code fault (news_from_view needs both sides); gaps make those views due again, so later runs should fill them.
-- Card bans: Castellón (Alberto, 5 yellows) v Eibar on 9 Dec is Castellón's next Segunda fixture — rule OK.
+- actions_status.json (written 10 Dec 23:05 UTC, 8.5 h old at check time): last 8 update runs success (update + publish), tests latest success, no failures; live_site ok (live meta.json = committed 22:10 UTC). No data run since 23:06 UTC: no 02:17/05:17 cron run fired — GitHub's scheduled timer skipping overnight slots, same pattern as before (9 Dec: 23:33 → 05:56). Not a code fault; the watcher/backup cron and dispatches cover match times.
+- last_run.json (finished 10 Dec 23:06 UTC): only error is the expected "fotmob refused us (HTTP 401)"; calls.fotmob 0 (FotMob still closed). Model 13,507 matches, 546 teams, referees_linked 7,939. 316 estimates made/updated, 459 frozen. team_news_linked 327.
+- Every competition: events 108–264, single 0 (La Liga 2), conflicts 3–15 (same range as Tuesday). Predictions 18–60 per league, Conference 18; Champions/Europa 0 (next matchdays are past the 31-day window — expected).
+- usual.json: all 11 competitions, 243–649 games each. calls.json: fresh, includes 10 Dec 20:00 UTC matches with hits/n (scored by the final-whistle watcher the same evening).
+- Take lines / shadow / calls: all 316 upcoming estimates have shadow and calls; every stat in prediction.stats and prediction.take has a take_line with a side ≥0.80.
+- Subjective view: coverage 6 of 70 matches within 72 h. Expected: usage pace is "lean" (weekly 67%, projected 107%, set 10 Dec 17:04) so only kick-offs within 24 h get views. The 6 views are tonight's matches (Auxerre-Toulouse, HSV-Schalke, Udinese-Frosinone, Elche-Sevilla, Almería-Albacete, Viseu-Arouca), light-stage views from 9 Dec with no research yet, so team news + referee are missing for all 6; today's 10:07 and 17:07 analyst runs should fill them (view_inputs --alert 3 will push if not). takes exist for them (no sizes yet, so no double-counting check possible).
+- Card bans: Sigur (Toulouse, Ligue 1, 11 Dec), Marvel (Leganés, Segunda, 12 Dec), Deiola (Cagliari, Serie A, 12 Dec) — each is the team's next fixture in that competition. Rule OK.
 
 ## Fixed
-Nothing needed fixing.
+Nothing needed.
 
 ## Weekly review
-Model 2 vs 3: model 3 better (cards, first verdict). Held: subjective view on shots leans lower and is wrong (55/144 right) → one line added to lessons.md "For the subjective view". Cards change stays on trial to 15 Dec. No model setting changed.
+Not due (last review 8 Dec).
