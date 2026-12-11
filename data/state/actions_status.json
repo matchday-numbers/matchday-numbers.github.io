@@ -1,15 +1,175 @@
 {
- "written_at": "2026-12-11T16:18:07+00:00",
+ "written_at": "2026-12-11T19:15:28+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-11T16:17:42Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 48823295706,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-11T16:17:42Z",
+    "title": "Analyst views: 17:07 deep refresh of 6 matches kicking off tonight",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48823295706",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48778166090,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-11T11:59:37Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48778166090",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48752435033,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-11T09:15:53Z",
+    "title": "Analyst views: 6 match-day views refreshed (full research, 11 Dec 10:07)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48752435033",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48738181919,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-11T07:39:55Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48738181919",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48668874334,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T23:05:01Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48668874334",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48659436363,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T22:10:09Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48659436363",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48658516963,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T22:05:07Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48658516963",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 48657577671,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T22:00:05Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48657577671",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   }
+  ]
  },
  "tests": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-10T20:00:29Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 48634825130,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T20:00:29Z",
+    "title": "Analyst view: confirmed line-up check at the 20:07 run, balanced by a\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48634825130",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48427766585,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T23:10:08Z",
+    "title": "Final-whistle watcher: score matches minutes after they end (owner, 1\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48427766585",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48348427455,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:23:33Z",
+    "title": "Analyst task: 17:07 run = deep research on today's matches only (owne\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48348427455",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48343719832,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:01:31Z",
+    "title": "Analyst research: qualification status, next game and season check in\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48343719832",
+    "jobs": {
+     "test": "success"
+    }
+   }
+  ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-11T11:59:56.841203+00:00",
-  "live_meta_updated_at": "2026-12-11T11:59:56.841203+00:00",
+  "repo_meta_updated_at": "2026-12-11T16:18:07.386975+00:00",
+  "live_meta_updated_at": "2026-12-11T16:18:07.386975+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
