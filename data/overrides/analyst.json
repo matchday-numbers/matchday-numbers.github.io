@@ -6709,12 +6709,12 @@
    "written_at": "2026-12-11T19:19:00Z"
   },
   "401882771": {
-   "overall": "Levante are 18th with 12 points and have taken 2 points from their last 18 (LDDLL), scoring 0.6 a game at home over their last five; one preview calls this a 'win or win' game and says coach Luis Castro is under criticism. Alavés are 9th on 20 points, about eight clear of trouble, after a 1-1 with Espanyol, and both teams next play on 20 December, so no rotation is expected. A second outlet now confirms Levante without Toljan (hamstring), Oriol Rey (thigh) and Manu Sánchez (torn ACL), and Alavés without Garcés and Mikel Rodríguez (both torn ACLs); they now go into the numbers as out, so I do not size them. Alavés striker Lucas Boyé (adductor) is still only probably out, with Mariano Díaz expected up front, and Mandi and Sotelo are doubts for Levante. The referee had still not been published in anything we could reach on the morning of 12 December, so cards use an average referee; my only move stays a small trim on goals for Boyé.",
+   "overall": "Levante are 18th with 12 points and have taken 2 points from their last 18 (LDDLL), scoring 0.6 a game at home over their last five; one preview calls this a 'win or win' game and says coach Luis Castro is under criticism. Alavés are 9th on 20 points, about eight clear of trouble, after a 1-1 with Espanyol, and both teams next play on 20 December, so no rotation is expected. A second outlet now confirms Levante without Toljan (hamstring), Oriol Rey (thigh) and Manu Sánchez (torn ACL), and Alavés without Garcés and Mikel Rodríguez (both torn ACLs); they now go into the numbers as out, so I do not size them. Alavés striker Lucas Boyé (adductor) is a real doubt, with reports split on whether he plays, and Mandi and Sotelo are doubts for Levante. Mateo Busquets Ferrer referees (FútbolFantasy); his card record goes into the numbers. My only move is a small trim on goals for the Boyé doubt, cut from -5% to -3% now that one outlet lists him available.",
    "goals": {
     "lean": "lower",
-    "adjust_pct": -5,
+    "adjust_pct": -3,
     "call": "Around 2.6 goals",
-    "text": "The numbers say 2.7 goals (Levante 1.4, Alavés 1.3), already taking a little off Levante for scoring 4 in their last 6; Levante's home season is 2.1 a game but their last five only 0.6, a run of form with no coach change behind it, so I leave their side alone. Alavés' 1.3 is above their away season (0.9) though close to their last five (1.6), and Boyé, their main striker, is still reported probably out with Mariano Díaz in, which the numbers don't know since he is only doubtful. The confirmed absences (Toljan, Rey, Manu Sánchez; Garcés, Mikel Rodríguez) now reach the numbers, so I keep only the -5% for Boyé: about 2.6 goals."
+    "text": "The numbers say 2.7 goals (Levante 1.4, Alavés 1.3), already taking a little off Levante for scoring 4 in their last 6; Levante's home season is 2.1 a game but their last five only 0.6, a run of form with no coach change behind it, so I leave their side alone. Alavés' 1.3 is above their away season (0.9) though close to their last five (1.6), and Boyé, their main striker, is a real doubt: one preview has him probably out with Mariano Díaz in, while FútbolFantasy on 12 December lists him available; the numbers don't count him since he is only doubtful. The confirmed absences (Toljan, Rey, Manu Sánchez; Garcés, Mikel Rodríguez) now reach the numbers, so with the reports split on Boyé I trim the earlier -5% to -3%: about 2.6 goals."
    },
    "corners": {
     "lean": "same",
@@ -6726,7 +6726,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 to 5 cards",
-    "text": "The numbers say 4.5 cards (Levante 2.0, Alavés 2.5), already trimmed because Levante's opponents have been booked rarely lately (7 in 6 games). It is a tense game for a Levante side in the bottom three, and Mandi, Dela, Requena and Alavés' Rebbach are one yellow from a ban, but neither points clearly to more cards. The referee was still not published on the morning of 12 December, so the numbers use an average referee; I stay at 4.5."
+    "text": "The numbers say 4.5 cards (Levante 2.0, Alavés 2.5), already trimmed because Levante's opponents have been booked rarely lately (7 in 6 games). It is a tense game for a Levante side in the bottom three, and Mandi, Dela, Requena and Alavés' Rebbach are one yellow from a ban, but neither points clearly to more cards. Mateo Busquets Ferrer is the referee (FútbolFantasy); his record reaches the numbers on the next data run, so I add nothing for him and stay at the numbers."
    },
    "shots": {
     "lean": "same",
@@ -6743,10 +6743,11 @@
    "sources": [
     "https://www.comuniate.com/noticias/39614/levante-alaves-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
     "https://asesoriasfantasy.com/previa-fantasy-jornada-16-levante-vs-alaves/",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
+    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
+    "https://www.futbolfantasy.com/partidos/22604-levante-alaves"
    ],
    "team_news": {
-    "checked": "2026-12-12T09:15:00Z",
+    "checked": "2026-12-12T09:23:12Z",
     "home": {
      "out": [
       {
@@ -6794,7 +6795,7 @@
      "doubtful": [
       {
        "name": "Lucas Boyé",
-       "reason": "adductor injury from the Espanyol game, probably out",
+       "reason": "adductor injury; one preview says probably out, FútbolFantasy (12 Dec) lists him available",
        "source": "https://www.comuniate.com/noticias/39614/levante-alaves-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
       },
       {
@@ -6804,7 +6805,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Mateo Busquets Ferrer",
+     "source": "https://www.futbolfantasy.com/partidos/22604-levante-alaves"
+    }
    },
    "inputs": {
     "home": {
@@ -6814,7 +6818,7 @@
      "searched": "Same two previews: Garcés and Mikel Rodríguez out (ACLs), Boyé probably out, Novoa doubtful."
     },
     "referee": {
-     "searched": "Not found as of ~09:15 UTC 12 Dec: searches 'designaciones arbitrales jornada 16 LaLiga', 'árbitros jornada 16 Primera División 2026 designación Málaga-Barcelona colegiado VAR' and 'arbitrará el Levante-Alavés' returned only old RFEF pages (jornada 15, older seasons); laliga.com Málaga-Barcelona match page (stored copy 11 Dec 09:41, no referee/VAR), Comuniate and Asesorías Fantasy previews ('not named'). Also 'Luis Castro rueda de prensa Levante Alavés' (old pages)."
+     "searched": "FútbolFantasy match page for Levante-Alavés (jornada 16, 12 Dec 2026) names Mateo Busquets Ferrer; found by the main session at ~09:30 UTC 12 Dec after the earlier searches came up empty."
     },
     "lineups": {
      "status": "probable",
@@ -6822,7 +6826,7 @@
      "searched": "Asesorías Fantasy probable XIs (8 Dec) and Comuniate preview (9 Dec): Iván Romero to start for Levante, Mariano Díaz for Boyé"
     }
    },
-   "written_at": "2026-12-12T09:30:00Z"
+   "written_at": "2026-12-12T09:23:12Z"
   },
   "401882767": {
    "overall": "Villarreal are 8th on 21 points (LWLWW) and Rayo Vallecano 13th on 18 (LLWWL), a mid-table game with no stakes found and a week before both teams' next league games (Villarreal at Osasuna on 19 December, Rayo home to Málaga on 20 December), so no rotation pressure. Rayo lose Unai López to a fifth-yellow ban, already in the numbers (-8% on Rayo's goals), and a second outlet now confirms keeper Batalla (tibia fracture) and centre-back Luiz Felipe (ACL) are out; Sadick, Isi Palazón and Óscar Valentín were listed as XI doubts by one outlet only. Villarreal are without Saliba (ankle, early March) and Diatta (hamstring, early April), now confirmed by two outlets, while the two outlets disagree on Buchanan and Renato Veiga (ruled out by one, doubts by the other), so they stay doubtful. The losses on both sides are small and point opposite ways, and the referee was still not published on the morning of 12 December, so I stay at the numbers on every stat.",
@@ -7224,12 +7228,12 @@
    "written_at": "2026-12-12T09:30:00Z"
   },
   "401883089": {
-   "overall": "Leganés (16th, 19 points from 17 games) host bottom side Ceuta (22nd, 6 points, one draw in their last five), so the home side need the points to stay clear of trouble and Ceuta are already in a deep hole. A last check on Saturday morning found nothing new: no team news, line-ups or coach quotes for this round for either side (only articles from last season turned up), and the jornada 18 referee list could not be found, so the cards number uses an average referee. Marvel's absence for Leganés comes only from our card data (sent off last match) and is already in the numbers. The one thing I move is goals: both teams have scored far less this season than the numbers expect here (Leganés 1.1 a game at home, Ceuta 0.6 away, 8 games each), so I trim goals a little and leave everything else at the numbers; neither side plays midweek (Leganés go to Sporting Gijón in 8 days, Ceuta host Eibar in 7).",
+   "overall": "Leganés (16th, 19 points from 17 games) host bottom side Ceuta (22nd, 6 points, one draw in their last five), so the home side need the points to stay clear of trouble and Ceuta are already in a deep hole. Leganés coach Luis Carrión confirmed on Friday that Rubén Peña (quadriceps) is out and Marvel is suspended, with Morata a match-day decision after some discomfort; he called the game 'one more chance' for three points and warned that 70% would not be enough. Ceuta travel without Jordi Escobar (injured), Arick, Mawuli and Abraham Bueno, per their squad list. These go into the numbers as out (Morata only as a doubt); the jornada 18 referee could not be found, so cards use an average referee. The one thing I move is goals: both teams have scored far less this season than the numbers expect here (Leganés 1.1 a game at home, Ceuta 0.6 away, 8 games each), so I trim goals a little and leave everything else at the numbers; neither side plays midweek (Leganés go to Sporting Gijón in 8 days, Ceuta host Eibar in 7).",
    "goals": {
     "lean": "lower",
     "adjust_pct": -5,
     "call": "Around 2.7 goals",
-    "text": "The numbers say 2.8 goals (Leganés 1.8, Ceuta 1.0), which already includes Leganés' good recent scoring (10 in 6) and Marvel's ban at the back for Leganés. This season Leganés have scored only 1.1 a game at home and Ceuta 0.6 away, both in 8 games, well below what the numbers expect; I found no news explaining the gap, so I only lean mildly lower, 5%, to about 2.7. The final check on match day found no team news to change that."
+    "text": "The numbers say 2.8 goals (Leganés 1.8, Ceuta 1.0), which already includes Leganés' good recent scoring (10 in 6) and Marvel's ban at the back for Leganés. This season Leganés have scored only 1.1 a game at home and Ceuta 0.6 away, both in 8 games, well below what the numbers expect; I found no news explaining the gap, so I only lean mildly lower, 5%, to about 2.7. Match-day news: Leganés lose Rubén Peña (quadriceps) and Morata is a doubt, Ceuta miss Jordi Escobar and three others; the confirmed absences reach the numbers on the next data run, so I do not size them and keep the -5% for the season gap only."
    },
    "corners": {
     "lean": "same",
@@ -7253,33 +7257,79 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 to 10 shots on target",
-    "text": "The numbers say 9.5 shots on target and already add Leganés' sharp recent form (29 on target in their last 6). Their last 5 home games produced only 3.8 a game, but without team news to explain it I keep the numbers' 9.5."
+    "text": "The numbers say 9.5 shots on target and already add Leganés' sharp recent form (29 on target in their last 6). Their last 5 home games produced only 3.8 a game, but the only new news is a defender (Rubén Peña) out and Morata a doubt, which does not explain it, so I keep the numbers' 9.5."
    },
    "sources": [
-    "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-hypermotion-cd-leganes-ad-ceuta-fc-18"
+    "https://www.laliga.com/es-NL/partido/temporada-2026-2027-laliga-hypermotion-cd-leganes-ad-ceuta-fc-18",
+    "https://www.cdleganes.com/rp-luis-carrion-previa-leganes-ceuta-j18",
+    "https://www.ceutatv.com/ad-ceuta-fc/convocatoria-ad-ceuta-fc-son-futbolistas-elegidos-medirse-cd-leganes/20261211135244263507.html"
    ],
    "team_news": {
-    "checked": "2026-12-12T09:19:58Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-12T09:23:12Z",
+    "home": {
+     "out": [
+      {
+       "name": "Rubén Peña",
+       "reason": "quadriceps injury",
+       "source": "https://www.cdleganes.com/rp-luis-carrion-previa-leganes-ceuta-j18"
+      },
+      {
+       "name": "Marvel",
+       "reason": "suspended",
+       "source": "https://www.cdleganes.com/rp-luis-carrion-previa-leganes-ceuta-j18"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Álvaro Morata",
+       "reason": "minor discomfort, decision on match day (coach)",
+       "source": "https://www.cdleganes.com/rp-luis-carrion-previa-leganes-ceuta-j18"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Jordi Escobar",
+       "reason": "injured, not in squad",
+       "source": "https://www.ceutatv.com/ad-ceuta-fc/convocatoria-ad-ceuta-fc-son-futbolistas-elegidos-medirse-cd-leganes/20261211135244263507.html"
+      },
+      {
+       "name": "Arick",
+       "reason": "not in squad (still out)",
+       "source": "https://www.ceutatv.com/ad-ceuta-fc/convocatoria-ad-ceuta-fc-son-futbolistas-elegidos-medirse-cd-leganes/20261211135244263507.html"
+      },
+      {
+       "name": "Mawuli",
+       "reason": "not in squad (still out)",
+       "source": "https://www.ceutatv.com/ad-ceuta-fc/convocatoria-ad-ceuta-fc-son-futbolistas-elegidos-medirse-cd-leganes/20261211135244263507.html"
+      },
+      {
+       "name": "Abraham Bueno",
+       "reason": "not in squad (still out)",
+       "source": "https://www.ceutatv.com/ad-ceuta-fc/convocatoria-ad-ceuta-fc-son-futbolistas-elegidos-medirse-cd-leganes/20261211135244263507.html"
+      }
+     ],
+     "doubtful": []
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Re-checked 12 Dec morning: searched 'Leganés Ceuta previa Butarque bajas alineación jornada 18 Segunda' and 'Leganés Ceuta Igor Oca rueda de prensa Marvel sancionado Butarque sábado Ceuta colista'; fetched the laliga.com match page (no injuries, no preview) and two El Faro de Ceuta pages that turned out to be from 20 Mar 2026 (last season). No Leganés news for this round; Marvel's ban only from our card data."
+     "searched": "Leganés official site: Luis Carrión's pre-match press conference (11 Dec): Rubén Peña out (quadriceps), Marvel suspended, Morata a doubt (discomfort)."
     },
     "away": {
-     "searched": "Same two queries and pages covered Ceuta; only 2025-26 articles (El Faro de Ceuta, 20 Mar 2026). No Ceuta team news for this round found."
+     "searched": "Ceuta TV (11 Dec): AD Ceuta's squad list for Leganés; Jordi Escobar injured, Arick, Mawuli and Abraham Bueno still out, two unnamed players left out by choice."
     },
     "referee": {
-     "searched": "Re-checked 12 Dec morning: searched 'designaciones arbitrales jornada 18 Segunda Division', 'arbitro Leganes Ceuta Segunda Division 12 diciembre 2026 designado colegiado' and 'arbitros jornada 18 LaLiga Hypermotion designaciones CTA diciembre 2026': only rfef.es pages from old seasons (2018-19 jornada 18, sanctions PDFs), no 2026-27 round 18 list, so no RFEF page could be fetched. LaLiga's match page (retrieved 11 Dec 13:01 UTC) lists no officials. Referee not found on the morning of 12 Dec."
+     "searched": "Re-checked 12 Dec morning: searched 'designaciones arbitrales jornada 18 Segunda Division', 'arbitro Leganes Ceuta Segunda Division 12 diciembre 2026 designado colegiado' and 'arbitros jornada 18 LaLiga Hypermotion designaciones CTA diciembre 2026': only rfef.es pages from old seasons (2018-19 jornada 18, sanctions PDFs), no 2026-27 round 18 list, so no RFEF page could be fetched. LaLiga's match page (retrieved 11 Dec 13:01 UTC) lists no officials. Referee not found on the morning of 12 Dec. Main session re-checked ~09:30 UTC: 'Leganés Ceuta árbitro convocatoria bajas Butarque diciembre 2026' (Ceuta TV referee page found is from March 2026, last season); the Leganés press-conference page and Ceuta squad list name no referee."
     },
     "lineups": {
      "status": "not found",
      "searched": "LaLiga match page 'Alineaciones' tab empty; no probable XI in the two searches above."
     }
    },
-   "written_at": "2026-12-12T09:19:58Z"
+   "written_at": "2026-12-12T09:23:12Z"
   },
   "401883093": {
    "overall": "Cádiz are 21st with 14 points and lost three of their last five, while Sabadell sit 14th on 21 points after four draws in five, so the hosts badly need a win to climb out of the bottom four. News was thin, and a second check on Saturday morning found nothing more: no team news, line-ups or coach quotes were found for either side. Cádiz miss Damián Rodríguez (fifth yellow) and Sabadell miss Urri (sent off) according to our card data, both already in the numbers though no page confirmed them. LaLiga's match page lists six officials without roles (Eder Mallo Fernández first), which is not an official appointment, so the number uses an average referee. With nothing new the numbers can't see, I stay at the numbers on every stat.",
