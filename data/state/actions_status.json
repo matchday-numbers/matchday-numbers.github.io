@@ -1,13 +1,26 @@
 {
- "written_at": "2026-12-13T19:18:28+00:00",
+ "written_at": "2026-12-13T19:23:32+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "latest": "cancelled",
-  "latest_at": "2026-12-13T19:15:29Z",
+  "latest": "success",
+  "latest_at": "2026-12-13T19:16:08Z",
   "failed": [
    49152026192
   ],
   "runs": [
+   {
+    "id": 49152096453,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T19:16:08Z",
+    "title": "Analyst views: referees for Lyon-Marseille and Porto-Estrela",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/49152096453",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 49152026192,
     "event": "push",
@@ -95,19 +108,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 49146124918,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-13T18:20:04Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/49146124918",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -167,8 +167,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-13T19:13:27.458153+00:00",
-  "live_meta_updated_at": "2026-12-13T19:13:27.458153+00:00",
+  "repo_meta_updated_at": "2026-12-13T19:18:28.348805+00:00",
+  "live_meta_updated_at": "2026-12-13T19:18:28.348805+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
