@@ -8549,7 +8549,7 @@
    "written_at": "2026-12-13T16:16:46Z"
   },
   "401884702": {
-   "overall": "Seventh-placed Werder Bremen (19 points) host third-placed Bayer Leverkusen (25 points, four straight wins) in a game the numbers make an away lean (47% Leverkusen, 28% Bremen) with 3.4 goals expected. Bremen coach Daniel Thioune is without left-back Olivier Deman (tendon irritation, out for the rest of 2026 by his own words), while one report also has Moussa Ndiaye out until the new year and Mitchell Weiser injured again, with Marco Grüll expected on the right and Felix Agu a doubt; Justin Njinmah is fit but not ready to start. No reliable Leverkusen team news turned up this afternoon (one unverified page only), and the referee had not been found on the league or DFB pages we could reach. Neither side has a midweek game (Bremen go to Bayern on Friday, Leverkusen host Frankfurt on Saturday) and no rotation hints were found, so this view stays at the numbers on every stat; the season flags (Bremen scoring 2.8 a game at home) are explained but not sized because nothing in the research says why they should hold against this Leverkusen defence.",
+   "overall": "Seventh-placed Werder Bremen (19 points) host third-placed Bayer Leverkusen (25 points, four straight wins) in a game the numbers make an away lean (47% Leverkusen, 28% Bremen) with 3.4 goals expected. Bremen coach Daniel Thioune is without left-back Olivier Deman (tendon irritation, out for the rest of 2026 by his own words), while one report also has Moussa Ndiaye out until the new year and Mitchell Weiser injured again, with Marco Grüll expected on the right and Felix Agu a doubt; Justin Njinmah is fit but not ready to start. No reliable Leverkusen team news turned up this afternoon (one unverified page only), and the referee had not been found on the league or DFB pages we could reach. Neither side has a midweek game (Bremen go to Bayern on Friday, Leverkusen host Frankfurt on Saturday) and no rotation hints were found, so this view stays at the numbers on every stat; the season flags (Bremen scoring 2.8 a game at home) are explained but not sized because nothing in the research says why they should hold against this Leverkusen defence. Sören Storks referees (t-online match centre, found in a last check before kick-off); the numbers count his record once the data run picks him up.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -8583,7 +8583,8 @@
    "sources": [
     "https://www.90min.de/vor-topspiel-gegen-leverkusen-2026-fur-werder-stammkraft-gelaufen",
     "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen/lineup",
-    "https://starting11.com/bayer-leverkusen?fixture=1636226"
+    "https://starting11.com/bayer-leverkusen?fixture=1636226",
+    "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59398/bremen-leverkusen-bundesliga-im-liveticker.html"
    ],
    "team_news": {
     "checked": "2026-12-13T16:14:39Z",
@@ -8614,7 +8615,10 @@
      ]
     },
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "Sören Storks",
+     "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59398/bremen-leverkusen-bundesliga-im-liveticker.html"
+    }
    },
    "inputs": {
     "home": {
@@ -8624,7 +8628,7 @@
      "searched": "bundesliga.com lineup + news pages, bayer04.de matchday news (only an old page), starting11 (one unverified line), bulinews (2025 page), 2 German/English searches, 13 Dec ~14:00 UTC: no reliable Leverkusen team news found"
     },
     "referee": {
-     "searched": "bundesliga.com match lineup/news pages (referee not named; link to 'Die Schiedsrichter-Ansetzungen am 13. Spieltag' not reachable), dfb.de search (older matchdays only), 90min.de, starting11, 13 Dec ~14:00 UTC"
+     "searched": "t-online Bundesliga match centre names Sören Storks (checked 16:25 UTC)"
     },
     "lineups": {
      "status": "probable",
