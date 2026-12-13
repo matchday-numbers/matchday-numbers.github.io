@@ -7359,46 +7359,47 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "Searched 'Real Valladolid Tenerife alineaciones oficiales' and 'alineación ... hoy once confirmado' at 20:15 Madrid; rtvc.es live page had no XIs; rcdm.es 'XI confirmado' box is from 11 Dec and contradicts its own text, so not used. Not out yet / not found at 20:13."
+     "searched": "Searched 'Real Valladolid Tenerife alineaciones oficiales' and 'alineación ... hoy once confirmado' at 20:15 Madrid; rtvc.es live page had no XIs; rcdm.es 'XI confirmado' box is from 11 Dec and contradicts its own text, so not used. Not out yet / not found at 20:13. Retried at 20:25 Madrid ('alineaciones confirmadas Real Valladolid CD Tenerife jornada 18'): still no official XIs found."
     }
    },
-   "written_at": "2026-12-13T19:13:00Z"
+   "written_at": "2026-12-13T19:30:00Z"
   },
   "401885369": {
-   "overall": "Leaders Porto (37 points from 13, last five WWWWD) host 11th-placed Estrela (14 points, LLLDW). Porto played Liverpool in Europe in midweek; Santiago Giménez and Vasco Sousa took knocks there and trained with limits, so they are doubts, while Chris Smalling is back in full training. For Estrela, Beni Souza returns from a ban, Abraham Marcus and Max Scholze are doubts and one outlet has Jeremy Arevalo out long-term with a herniated disc (not counted: single outlet). The referee was named only in one outlet's preview, not on the federation's list, so cards use an average referee. Porto's next game is eight days away, so no rotation is expected. Referee confirmed: João Gonçalves (A Bola, round-14 appointments).",
+   "overall": "Leaders Porto (37 points from 13, last five WWWWD) host 11th-placed Estrela (14 points, LLLDW). Porto played Liverpool in Europe in midweek; Santiago Giménez and Vasco Sousa took knocks there and trained with limits, so they are doubts, while Chris Smalling is back in full training. For Estrela, Beni Souza returns from a ban, Abraham Marcus and Max Scholze are doubts and one outlet has Jeremy Arevalo out long-term with a herniated disc (not counted: single outlet). The referee was named only in one outlet's preview, not on the federation's list, so cards use an average referee. Porto's next game is eight days away, so no rotation is expected. Referee confirmed: João Gonçalves (A Bola, round-14 appointments). Confirmed XIs (bolanarede, 19:18 Lisbon): Porto Diogo Costa; Alberto Costa, Kiwior, Bednarek, Martim Fernandes; Varela, Gabri Veiga, Froholdt; Pepê, André Silva, Pietuszewski. Estrela Léo Linck; Mincarelli, Schappo, Lekovic, Luan Patrick; Jansson, Zvonarek, Joan Jordán; Alisson Souza, Antonetti, Stoica. Doubtful Giménez and Vasco Sousa do not start, Samu is left out of the XI for André Silva; no change the numbers would miss, so sizes are unchanged.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Porto 2.4, Estrela 0.6). Estrela have scored 1.7 a game away, far above 0.6, but only 1.0 in their last five and they face the league leaders, so the opponent explains much of the gap; Giménez's doubt barely matters as Samu is expected to lead the line. I stay at 3.0."
+    "text": "The numbers say 3.0 goals (Porto 2.4, Estrela 0.6). Estrela have scored 1.7 a game away, far above 0.6, but only 1.0 in their last five and they face the league leaders, so the opponent explains much of the gap; Giménez's doubt barely matters as Samu is expected to lead the line. I stay at 3.0. Confirmed XIs: André Silva leads the line instead of Samu, with Giménez not starting; André Silva has 4 league goals in 8 starts against Samu's 1 in 12, so this is no weakening and the size stays 0."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 10.1 corners, with Porto's 6.7 already raised for recent corners and above their season at home (5.7). Nothing in the preview changes the picture, so I stay at 10.1."
+    "text": "The numbers say 10.1 corners, with Porto's 6.7 already raised for recent corners and above their season at home (5.7). Nothing in the preview changes the picture, so I stay at 10.1. Confirmed XIs show a near-usual Porto side (Gabri Veiga, Froholdt, Pepê start) and Estrela without Abraham Marcus, so no change."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 5.0 cards. Porto's season at home (1.1) is far below their 2.1 here, but their last five gave 3.4, so the recent run backs the numbers; Estrela captain Luan Patrick is one yellow from a ban. With no confirmed referee I stay at 5.0. Referee João Gonçalves is confirmed by A Bola's round-14 appointments; his record is counted by the numbers, so no extra size."
+    "text": "The numbers say 5.0 cards. Porto's season at home (1.1) is far below their 2.1 here, but their last five gave 3.4, so the recent run backs the numbers; Estrela captain Luan Patrick is one yellow from a ban. With no confirmed referee I stay at 5.0. Referee João Gonçalves is confirmed by A Bola's round-14 appointments; his record is counted by the numbers, so no extra size. Confirmed XIs show a near-usual Porto side (Gabri Veiga, Froholdt, Pepê start) and Estrela without Abraham Marcus, so no change."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.1 shots, with Porto's 17.6 already up for their recent shooting. Estrela have shot more away this season (12.0) than the 8.4 expected, but against the leaders that gap is explained by the opponent and no news points either way, so I stay at 26.1."
+    "text": "The numbers say 26.1 shots, with Porto's 17.6 already up for their recent shooting. Estrela have shot more away this season (12.0) than the 8.4 expected, but against the leaders that gap is explained by the opponent and no news points either way, so I stay at 26.1. Confirmed XIs show a near-usual Porto side (Gabri Veiga, Froholdt, Pepê start) and Estrela without Abraham Marcus, so no change."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.5 shots on target",
-    "text": "The numbers say 8.5 shots on target, between Porto's season at home (6.7) and their last five (4.2). With Porto close to full strength and Estrela's attack unchanged, I stay at 8.5."
+    "text": "The numbers say 8.5 shots on target, between Porto's season at home (6.7) and their last five (4.2). With Porto close to full strength and Estrela's attack unchanged, I stay at 8.5. Confirmed XIs show a near-usual Porto side (Gabri Veiga, Froholdt, Pepê start) and Estrela without Abraham Marcus, so no change."
    },
    "sources": [
     "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-fc-porto-estrela-da-amadora-onde-ver-antevisao-onzes-provaveis-e-odds/zTykteM7/",
-    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
+    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101",
+    "https://bolanarede.pt/nacional/primeira-liga/fc-porto-x-estrela-da-amadora-eis-os-onzes-iniciais-do-encontro-da-14-a-jornada-da-primeira-liga/"
    ],
    "team_news": {
     "checked": "2026-12-13T16:15:00Z",
@@ -7453,12 +7454,12 @@
      "searched": "A Bola round-14 referee appointments (9 Dec), 13 Dec"
     },
     "lineups": {
-     "status": "probable",
-     "source": "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-fc-porto-estrela-da-amadora-onde-ver-antevisao-onzes-provaveis-e-odds/zTykteM7/",
-     "searched": "Flashscore PT onzes prováveis"
+     "status": "confirmed",
+     "source": "https://bolanarede.pt/nacional/primeira-liga/fc-porto-x-estrela-da-amadora-eis-os-onzes-iniciais-do-encontro-da-14-a-jornada-da-primeira-liga/",
+     "searched": "'onzes oficiais FC Porto Estrela' at 20:25 Madrid, 13 Dec"
     }
    },
-   "written_at": "2026-12-13T19:20:00Z"
+   "written_at": "2026-12-13T19:30:00Z"
   },
   "401879208": {
    "overall": "Coventry (15th, 15 pts from 14) host Aston Villa (12th, 19 pts), who have drawn four of their last five; the numbers make Villa favourites (43% to 31%). This was a quick check minutes before kick-off: one page (starting11, updated 13 Dec) reports Coventry without Amenda, Eccles, Woolfenden, Wright and Awoniyi and Villa without Onana and Ruggeri, but no second outlet confirmed them in time, so they are shown as doubtful and not counted. The referee is reported as Jarred Gillett by that same page, without an official appointment quoted, so the numbers use an average referee. With nothing confirmed the numbers can't see, every stat stays at the numbers.",
