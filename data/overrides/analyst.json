@@ -6943,7 +6943,7 @@
    "written_at": "2026-12-13T16:14:39Z"
   },
   "401876368": {
-   "overall": "A top-three Ligue 1 meeting: Marseille are 2nd on 24 points, Lyon 4th on 23 after 13 games, so neither side can treat it lightly, and the numbers already add their derby boost to the cards. Marseille drew 1-1 at Celta Vigo in the Europa League on Thursday with some changes and have three days' rest; Genesio said he must protect players while playing every three days, and Pierre-Emile Hojbjerg, who missed Thursday's squad, is a doubt. One outlet lists five Lyon players as injured (Pavel Sulc, Mohamed Ouedraogo, Tyler Morton, Clinton Mata, Mads Bidstrup) but the club has not confirmed it, so they are shown as doubts and not counted by the numbers; that is the only reason I take a little off Lyon's goals. No referee appointment was found, so the cards number uses an average referee plus the derby effect. Both sides have a long winter break after this game (next games 2-3 January), so there is nothing to save legs for. Confirmed XIs (20:03): Lyon Greif; Athekame, Bacher, Niakhate, Tagliafico; Tessmann, Merah, Tolisso; Abner, Nakamura, Nuamah. Marseille De Lange; Weah, Egan-Riley, Aguerd, Garcia; Hojbjerg, Nnadi; Abdelli, Harit, Paixao; Gouiri. Doubtful Hojbjerg starts; the XIs match what the view expected, so sizes are unchanged. Referee still not found.",
+   "overall": "A top-three Ligue 1 meeting: Marseille are 2nd on 24 points, Lyon 4th on 23 after 13 games, so neither side can treat it lightly, and the numbers already add their derby boost to the cards. Marseille drew 1-1 at Celta Vigo in the Europa League on Thursday with some changes and have three days' rest; Genesio said he must protect players while playing every three days, and Pierre-Emile Hojbjerg, who missed Thursday's squad, is a doubt. One outlet lists five Lyon players as injured (Pavel Sulc, Mohamed Ouedraogo, Tyler Morton, Clinton Mata, Mads Bidstrup) but the club has not confirmed it, so they are shown as doubts and not counted by the numbers; that is the only reason I take a little off Lyon's goals. No referee appointment was found, so the cards number uses an average referee plus the derby effect. Both sides have a long winter break after this game (next games 2-3 January), so there is nothing to save legs for. Confirmed XIs (20:03): Lyon Greif; Athekame, Bacher, Niakhate, Tagliafico; Tessmann, Merah, Tolisso; Abner, Nakamura, Nuamah. Marseille De Lange; Weah, Egan-Riley, Aguerd, Garcia; Hojbjerg, Nnadi; Abdelli, Harit, Paixao; Gouiri. Doubtful Hojbjerg starts; the XIs match what the view expected, so sizes are unchanged. Referee: Clément Turpin (appointment reported by foot01 and footballclubdemarseille); his card record enters the numbers with this update, so the cards size stays 0.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
@@ -6960,7 +6960,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.7 cards",
-    "text": "The numbers say 5.7 cards, including a +39% derby boost; that is why Marseille's 3.1 sits far above their real season away (1.7 in 9 games, 1.6 in the last 5). It is a rivalry game between teams one point apart, which supports the boost, but no referee appointment was found, so the number uses an average referee. With nothing new beyond what is counted I stay at 5.7. Confirmed XIs as expected for this stat: Lyon 4-3-3 (Tolisso, Tessmann, Merah in midfield), Marseille 4-2-3-1 with Hojbjerg fit to start and Gouiri up front; no surprise the numbers can't see, so the size stays."
+    "text": "The numbers say 5.7 cards, including a +39% derby boost; that is why Marseille's 3.1 sits far above their real season away (1.7 in 9 games, 1.6 in the last 5). It is a rivalry game between teams one point apart, which supports the boost, but no referee appointment was found, so the number uses an average referee. With nothing new beyond what is counted I stay at 5.7. Confirmed XIs as expected for this stat: Lyon 4-3-3 (Tolisso, Tessmann, Merah in midfield), Marseille 4-2-3-1 with Hojbjerg fit to start and Gouiri up front; no surprise the numbers can't see, so the size stays. Referee Clément Turpin is now named; his record is counted by the numbers, not by this view."
    },
    "shots": {
     "lean": "same",
@@ -6977,7 +6977,9 @@
    "sources": [
     "https://sportsmole.co.uk/football/lyon/preview/lyon-vs-marseille-prediction-team-news-lineups_611006.html",
     "https://m.maxifoot.fr/om/genesio-justifie-sa-gestion-foot-469390.htm",
-    "https://www.footmercato.net/a2958129810357694284-ol-om-les-compositions-officielles"
+    "https://www.footmercato.net/a2958129810357694284-ol-om-les-compositions-officielles",
+    "https://www.foot01.com/ligue1/ol-om-clement-turpin-na-meme-pas-encore-siffle-que-les-accusations-fusent-deja",
+    "https://www.footballclubdemarseille.fr/om-actualites/ol-om-feuille-de-match-13-decembre-2026.html"
    ],
    "team_news": {
     "checked": "2026-12-13T16:15:00Z",
@@ -7036,7 +7038,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Clément Turpin",
+     "source": "https://www.foot01.com/ligue1/ol-om-clement-turpin-na-meme-pas-encore-siffle-que-les-accusations-fusent-deja"
+    }
    },
    "inputs": {
     "home": {
@@ -7046,7 +7051,7 @@
      "searched": "Sports Mole preview + Maxifoot Genesio press conference report (11 Dec)"
     },
     "referee": {
-     "searched": "searched 'arbitre désigné OL OM' and 'désignations arbitres 14e journée Ligue 1' on 13 Dec; results only older seasons/other matches, ligue1.com appointment list for this round not returned"
+     "searched": "foot01 (8 Dec, quoting the FFF appointment) and footballclubdemarseille match sheet (designations for round 14), 13 Dec"
     },
     "lineups": {
      "status": "confirmed",
@@ -7054,7 +7059,7 @@
      "searched": "line-ups check at 20:1x Madrid, 13 Dec: https://www.footmercato.net/a2958129810357694284-ol-om-les-compositions-officielles"
     }
    },
-   "written_at": "2026-12-13T19:13:00Z"
+   "written_at": "2026-12-13T19:20:00Z"
   },
   "401875028": {
    "overall": "Napoli are 9th with 19 points, their worst start in over a decade and 14 behind Milan, after losing 1-0 at Lecce; Allegri is reported to be under pressure and called this game important and difficult. Milan are 4th on 33 points, three behind the leaders, with five straight wins. Both sides have long injury lists: two outlets agree Napoli are without David Neres, Alessandro Buongiorno, Antonio Vergara and Alex Meret, and Milan without Adrien Rabiot, Mattia Gabbia, Ruben Loftus-Cheek, Alexis Saelemaekers, Samuel Chukwueze and Pietro Terracciano; the numbers will count all of these. Outlets disagree on Luka Modric, Mario Gila, Stanislav Lobotka, Alisson Santos and Kevin De Bruyne, so they are doubts. Napoli had five days since their Champions League win over Brugge and Milan had no midweek game; the referee was named only by one non-official site, so it is not used. Confirmed XIs (20:03): Napoli Milinkovic-Savic; Di Lorenzo, Rrahmani, Beukema, Olivera; McTominay, Gilmour, De Bruyne; Lang, Hojlund, Giovane. Milan Maignan; Pavlovic, De Winter, Gila; Moreira, Modric, Musah, Tomori; Pulisic, Hutchinson; Goncalo Ramos. Rabiot, Loftus-Cheek, Saelemaekers and Chukwueze are on Milan's bench and Neres, Buongiorno and Meret on Napoli's, so they do not start, as the numbers assumed; doubts De Bruyne and Modric start. Referee named in the line-ups report: Matteo Marcenaro. Sizes unchanged.",
@@ -7360,7 +7365,7 @@
    "written_at": "2026-12-13T19:13:00Z"
   },
   "401885369": {
-   "overall": "Leaders Porto (37 points from 13, last five WWWWD) host 11th-placed Estrela (14 points, LLLDW). Porto played Liverpool in Europe in midweek; Santiago Giménez and Vasco Sousa took knocks there and trained with limits, so they are doubts, while Chris Smalling is back in full training. For Estrela, Beni Souza returns from a ban, Abraham Marcus and Max Scholze are doubts and one outlet has Jeremy Arevalo out long-term with a herniated disc (not counted: single outlet). The referee was named only in one outlet's preview, not on the federation's list, so cards use an average referee. Porto's next game is eight days away, so no rotation is expected.",
+   "overall": "Leaders Porto (37 points from 13, last five WWWWD) host 11th-placed Estrela (14 points, LLLDW). Porto played Liverpool in Europe in midweek; Santiago Giménez and Vasco Sousa took knocks there and trained with limits, so they are doubts, while Chris Smalling is back in full training. For Estrela, Beni Souza returns from a ban, Abraham Marcus and Max Scholze are doubts and one outlet has Jeremy Arevalo out long-term with a herniated disc (not counted: single outlet). The referee was named only in one outlet's preview, not on the federation's list, so cards use an average referee. Porto's next game is eight days away, so no rotation is expected. Referee confirmed: João Gonçalves (A Bola, round-14 appointments).",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7377,7 +7382,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 5.0 cards. Porto's season at home (1.1) is far below their 2.1 here, but their last five gave 3.4, so the recent run backs the numbers; Estrela captain Luan Patrick is one yellow from a ban. With no confirmed referee I stay at 5.0."
+    "text": "The numbers say 5.0 cards. Porto's season at home (1.1) is far below their 2.1 here, but their last five gave 3.4, so the recent run backs the numbers; Estrela captain Luan Patrick is one yellow from a ban. With no confirmed referee I stay at 5.0. Referee João Gonçalves is confirmed by A Bola's round-14 appointments; his record is counted by the numbers, so no extra size."
    },
    "shots": {
     "lean": "same",
@@ -7392,7 +7397,8 @@
     "text": "The numbers say 8.5 shots on target, between Porto's season at home (6.7) and their last five (4.2). With Porto close to full strength and Estrela's attack unchanged, I stay at 8.5."
    },
    "sources": [
-    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-fc-porto-estrela-da-amadora-onde-ver-antevisao-onzes-provaveis-e-odds/zTykteM7/"
+    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-fc-porto-estrela-da-amadora-onde-ver-antevisao-onzes-provaveis-e-odds/zTykteM7/",
+    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
    ],
    "team_news": {
     "checked": "2026-12-13T16:15:00Z",
@@ -7431,7 +7437,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "João Gonçalves",
+     "source": "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
+    }
    },
    "inputs": {
     "home": {
@@ -7441,7 +7450,7 @@
      "searched": "Flashscore PT preview for round 14 (retrieved 13 Dec); single outlet"
     },
     "referee": {
-     "searched": "only the Flashscore PT preview names João Gonçalves, no appointment quoted; FPF Conselho de Arbitragem nomeações page not reached on 13 Dec, so not used"
+     "searched": "A Bola round-14 referee appointments (9 Dec), 13 Dec"
     },
     "lineups": {
      "status": "probable",
@@ -7449,7 +7458,7 @@
      "searched": "Flashscore PT onzes prováveis"
     }
    },
-   "written_at": "2026-12-13T16:15:00Z"
+   "written_at": "2026-12-13T19:20:00Z"
   },
   "401879208": {
    "overall": "Coventry (15th, 15 pts from 14) host Aston Villa (12th, 19 pts), who have drawn four of their last five; the numbers make Villa favourites (43% to 31%). This was a quick check minutes before kick-off: one page (starting11, updated 13 Dec) reports Coventry without Amenda, Eccles, Woolfenden, Wright and Awoniyi and Villa without Onana and Ruggeri, but no second outlet confirmed them in time, so they are shown as doubtful and not counted. The referee is reported as Jarred Gillett by that same page, without an official appointment quoted, so the numbers use an average referee. With nothing confirmed the numbers can't see, every stat stays at the numbers.",
