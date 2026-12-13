@@ -7630,6 +7630,611 @@
     }
    },
    "written_at": "2026-12-13T16:17:59Z"
+  },
+  "401875032": {
+   "overall": "Atalanta (10th, 19 pts) host Genoa (11th, 17 pts) on Monday, two mid-table sides with nothing in the table forcing either hand; both play again at home on Sunday 20 Dec (Atalanta v Napoli, Genoa v Udinese), so no clear rotation pressure. Atalanta come in unbeaten in four league games and fresh from a 6-1 Conference League win over Riga, where they rotated; the previews expect the usual 4-2-3-1 with Krstovic (9 goals in 14) up front and Kessie a doubt with lower-back pain, though one outlet says he is back in group training. Genoa, under De Rossi in a 3-5-1-1, drew 2-2 with Torino; one outlet still has defender Ostigard out and Otoa (ankle) is on standby, neither confirmed enough to count. Pairetto referees (AIA appointment); his card record goes into the numbers after this view is merged. With no confirmed absences on either side and no coach quotes found, the view stays at the numbers on every stat.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals (Atalanta 1.9, Genoa 1.0), already lifted a little for both attacks' recent scoring (Atalanta 18 goals in their last 6) and the head-to-head. Neither side has a confirmed absence: Kessie is only a doubt and Ostigard, a Genoa defender reported out by one outlet, does not seem to be in their usual back three, so his absence is likely already in Genoa's recent results. Nothing new points either way, so I stay at 2.8."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 corners",
+    "text": "The numbers say 9.5 corners, 5.4 for Atalanta and 4.1 for Genoa, after small momentum changes (Atalanta have won fewer corners lately, Genoa a few more). Atalanta average 5.8 at home this season and Genoa 3.8 away, close to what the numbers expect, and Genoa's expected five-man defence is their usual setup, not a change. I stay at 9.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.3 cards",
+    "text": "The numbers say 3.3 cards, 1.8 for Atalanta. That is double Atalanta's home average this season (0.9 in 9 games), but over their last 5 games they averaged 2.0, so the recent picture matches the numbers and the research found no reason to expect a quiet game for them. Referee Pairetto is appointed and his record will be counted in the numbers once this view is merged, so I do not size him again; I stay at 3.3."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 30 shots",
+    "text": "The numbers say 30.2 shots (Atalanta 17.9, Genoa 12.3), already raised by momentum, mostly for Genoa (78 shots in their last 6, and Atalanta have allowed 104). Atalanta's real home average is 17.4, right on the numbers, and neither attack has a confirmed absence. With no concrete fact pointing to fewer or more shots, I stay at about 30."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 on target",
+    "text": "The numbers say 9.8 shots on target, 6.2 for Atalanta and 3.7 for Genoa, with Atalanta's sharp recent finishing (46 on target in their last 6) already counted. Krstovic is expected to lead the line as usual and Genoa's probable XI is their regular one. Nothing the numbers miss, so I stay at about 9.8."
+   },
+   "sources": [
+    "https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368",
+    "https://www.sosfanta.com/news/atalanta-genoa-probabili-formazioni-rowe-vitinha-zalewski-elmas-kessie-el-shaarawy-krstovic/",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
+    "https://www.fantacalcio.it/serie-a/calendario/15/2026-27/atalanta-genoa/18095"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T19:14:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Kessie",
+       "reason": "lower-back pain; one outlet says back in group training",
+       "source": "https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Ostigard",
+       "reason": "injured, reported out by one outlet only",
+       "source": "https://www.sosfanta.com/news/atalanta-genoa-probabili-formazioni-rowe-vitinha-zalewski-elmas-kessie-el-shaarawy-krstovic/"
+      },
+      {
+       "name": "Otoa",
+       "reason": "ankle problem, on standby",
+       "source": "https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368"
+      }
+     ]
+    },
+    "referee": {
+     "name": "Pairetto",
+     "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
+    }
+   },
+   "inputs": {
+    "home": {
+     "searched": "3 Italian search queries; pazzidifanta and sosfanta probable line-ups (11 Dec), fantacalcio match page; no club injury bulletin found, previews list no Atalanta absences"
+    },
+    "away": {
+     "searched": "same pages (pazzidifanta, sosfanta 11 Dec, fantacalcio match page); no club bulletin found"
+    },
+    "referee": {
+     "searched": "AIA designations for round 15 as reprinted by fantacalcio.it, 10 Dec 2026"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.sosfanta.com/news/atalanta-genoa-probabili-formazioni-rowe-vitinha-zalewski-elmas-kessie-el-shaarawy-krstovic/",
+     "searched": "pazzidifanta + sosfanta probabili formazioni Atalanta-Genoa, 11 Dec"
+    }
+   },
+   "written_at": "2026-12-13T19:14:00Z"
+  },
+  "401874783": {
+   "overall": "Juventus (7th, 24 pts) host Monza (14th, 13 pts) on Monday night; both won their last match. Spalletti's Juve go to Roma five days later, but Woltemade, rested in the Europa League, is expected to start, and the previews show the usual 3-4-2-1; Kolo Muani is suspended for one more match (two outlets), which goes into the numbers after this view is merged. Juric's Monza have lost Birindelli to a long-term injury (also counted after the merge), Lucchesi is probably out and striker Varela is a doubt with a niggle, with Cutrone leading the attack if he misses out; Juric, back against Juve after his Torino years, called them very strong and said Monza must raise their level. Marchetti referees (AIA appointment), and his record will be counted too. No rotation, coach change or tactical shift was found beyond what the numbers already see, so the view stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.2 goals",
+    "text": "The numbers say 3.2 goals (Juventus 2.3, Monza 0.9), already nudged up for Juve's scoring run (19 goals in their last 6). Kolo Muani's ban and Birindelli's injury go into the numbers after the merge, so I do not size them; Varela is only a doubt and Woltemade returns rested. Nothing beyond that, so I stay at 3.2."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 corners",
+    "text": "The numbers say 9.5 corners, 5.9 for Juventus and 3.6 for Monza. Juve average 6.6 at home this season and Monza 4.0 away, close to the numbers, and both previews have the teams in their usual 3-4-2-1 shapes. Nothing new for corners, so I stay at 9.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.4 cards",
+    "text": "The numbers say 3.4 cards, 1.4 for Juventus and 2.0 for Monza, already trimmed for Juve's quiet recent games (5 cards in their last 6; 0.8 a game at home this season). Referee Marchetti is appointed and his record will be counted once this view is merged. I found nothing else on discipline, so I stay at 3.4."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.5 shots",
+    "text": "The numbers say 27.6 shots (Juventus 17.1, Monza 10.5), with Monza's busier recent attacking (79 shots in their last 6) already counted. Juve's front line is the usual one apart from the suspended Kolo Muani, who is counted after the merge, and Monza's possible switch from Varela to Cutrone is a doubt, not a confirmed change. I stay at about 27.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 on target",
+    "text": "The numbers say 10.1 shots on target, 7.0 for Juventus and only 3.1 for Monza, well below Monza's 5.0 a game away this season (4.6 in the last 5). The opponent explains much of that gap: Juve have allowed just 21 on target in their last 6, and momentum already lifts Monza a little; the research found no reason for Monza to hit the target more here. I stay at about 10.1."
+   },
+   "sources": [
+    "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/",
+    "https://www.fantamaster.it/probabili-formazioni-juventus-monza-15-giornata-seriea-2026-2027/",
+    "https://www.fantamaster.it/infortunio-varela-annuncio-juric-juventus-monza-15-giornata-fantacalcio/",
+    "https://www.fantacalcio.it/news/calcio-italia/11_12_2026/monza-juric-varela-out-vedremo-domani-come-sta-501899",
+    "https://www.tuttomercatoweb.com/serie-a/monza-juric-ritrova-juventus-dopo-toro-sentimento-rimane-2302708",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T19:14:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Kolo Muani",
+       "reason": "suspended, one more match",
+       "source": "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/"
+      }
+     ],
+     "doubtful": []
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Birindelli",
+       "reason": "long-term injury (fracture)",
+       "source": "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Lucchesi",
+       "reason": "inflammation, probably out (one outlet)",
+       "source": "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/"
+      },
+      {
+       "name": "Varela",
+       "reason": "niggle, decision after training",
+       "source": "https://www.fantacalcio.it/news/calcio-italia/11_12_2026/monza-juric-varela-out-vedremo-domani-come-sta-501899"
+      }
+     ]
+    },
+    "referee": {
+     "name": "Marchetti",
+     "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
+    }
+   },
+   "inputs": {
+    "home": {
+     "searched": "sosfanta and fantamaster probable line-ups (10-11 Dec); no club bulletin or Spalletti press-conference text found"
+    },
+    "away": {
+     "searched": "Juric press conference reports on fantacalcio, fantamaster and TuttoMercatoWeb (10-11 Dec), sosfanta probable line-ups"
+    },
+    "referee": {
+     "searched": "AIA designations for round 15 as reprinted by fantacalcio.it, 10 Dec 2026"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.fantamaster.it/probabili-formazioni-juventus-monza-15-giornata-seriea-2026-2027/",
+     "searched": "sosfanta + fantamaster probabili formazioni Juventus-Monza, 10-11 Dec"
+    }
+   },
+   "written_at": "2026-12-13T19:14:00Z"
+  },
+  "401879205": {
+   "overall": "Hull (11th, 21 pts) and Tottenham (12th, 20 pts) are level in mid-table, and both go to a title contender on Saturday (Hull at Manchester City, Spurs at Liverpool), with no coach hint of rotation found. Hull are without Iroegbunam, Matazo, Stroud, Morita, Targett and Vaz (two previews agree), with McBurnie reported suspended by one outlet and Gelhardt a doubt; both previews expect a 5-4-1. De Zerbi's Spurs are missing Simons and Odobert (both ACL), Savio and Mudryk; Tel and Maddison are listed as available by the manager, though one preview still has Tel injured. The confirmed absences go into the numbers after this view is merged. No referee has been officially appointed in what the research found: one preview names Tony Harrington, but that is not an official appointment, so the referee is left blank and cards use an average referee for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.4 goals",
+    "text": "The numbers say 2.4 goals (Hull 1.4, Tottenham 1.0), close to both sides' real season at this venue. The long injury lists on both sides (Hull's midfield, Spurs' wide attackers Simons, Odobert, Savio and Mudryk) will be counted in the numbers once this view is merged, so I do not size them again. One preview expects a tight game, but that is a guess, not news, so I stay at 2.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 corners",
+    "text": "The numbers say 9.9 corners, 4.0 for Hull and 5.9 for Tottenham, with Spurs' strong recent corner count (44 in their last 6) already counted. Hull's expected five-man defence could invite Spurs crosses, but Spurs have lost several wide players and average 5.3 corners away this season, so the two roughly cancel. I stay at about 9.9."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.6 cards",
+    "text": "The numbers say 3.6 cards (Hull 2.0, Spurs 1.6), close to Hull's home average (2.0) and a little under Spurs' away average (2.2). No referee is officially appointed in what was found: one preview lists Tony Harrington, but that is not an official appointment, so the numbers use an average referee for now. With no confirmed referee to judge, I stay at 3.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25 shots",
+    "text": "The numbers say 24.8 shots, with Tottenham on 14.7, well above their real away season (10.7 in 6 games, 12.0 in the last 5). Hull explain part of that: they have allowed 96 shots in their last 6, and momentum already adds a little for Spurs; the research found no reason Spurs' away shooting should stay that low here. Spurs' attacking absences are counted after the merge, so I stay at about 24.8."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 on target",
+    "text": "The numbers say 9.0 shots on target, 5.4 for Tottenham against 3.2 a game away this season. Their last 5 away games averaged 5.2, so the recent picture already matches the numbers, and Hull have allowed 37 on target in their last 6. With Spurs' missing attackers counted after the merge and nothing else new, I stay at about 9.0."
+   },
+   "sources": [
+    "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/",
+    "https://starting11.com/es/fixtures/hull-city-vs-tottenham",
+    "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T19:14:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Iroegbunam",
+       "reason": "hamstring injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Matazo",
+       "reason": "knee injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Stroud",
+       "reason": "calf injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Morita",
+       "reason": "muscle injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Targett",
+       "reason": "ankle injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Vaz",
+       "reason": "unavailable (listed out by two previews)",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "McBurnie",
+       "reason": "reported suspended by one outlet only",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Gelhardt",
+       "reason": "muscle problem",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Hughes",
+       "reason": "groin, listed by one preview only",
+       "source": "https://starting11.com/es/fixtures/hull-city-vs-tottenham"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Simons",
+       "reason": "ACL injury",
+       "source": "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/"
+      },
+      {
+       "name": "Odobert",
+       "reason": "ACL injury",
+       "source": "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/"
+      },
+      {
+       "name": "Savio",
+       "reason": "muscle injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Mudryk",
+       "reason": "ankle injury",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Tel",
+       "reason": "Achilles; manager says available, one preview lists him injured",
+       "source": "https://www.soccernews.com/de-zerbi-reveals-injury-return-dates-for-spurs-attacking-trio/409835/"
+      },
+      {
+       "name": "Maddison",
+       "reason": "still flagged, available per manager",
+       "source": "https://starting11.com/es/fixtures/hull-city-vs-tottenham"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Squawka match preview (13 Dec) and starting11 fixture page; no club bulletin found"
+    },
+    "away": {
+     "searched": "Squawka preview (13 Dec), starting11, SoccerNews De Zerbi injury update (10 Dec)"
+    },
+    "referee": {
+     "searched": "premierleague.com match officials pages and 2 search queries (only 2025-26 results came back); no official 2026-27 appointment found as of 13 Dec. starting11 lists Tony Harrington, but that is a single unofficial page, not an appointment, so the referee stays null"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/",
+     "searched": "Squawka and starting11 predicted line-ups; the two disagree on several names, low reliability"
+    }
+   },
+   "written_at": "2026-12-13T19:14:00Z"
+  },
+  "401882772": {
+   "overall": "Two bottom-half sides meet on Monday night: Espanyol are 14th with 17 points and unbeaten in five (WDWDD), Celta 16th with 13 points and one point from their last five (LDLLL). Espanyol lose right-back Omar El Hilali to a red-card ban, which the numbers already count; Cala and Moscardo are reported as long-term injuries by one outlet only. Celta are without full-back Álvaro Núñez after appendicitis surgery on 7 December (two outlets), and one preview says Iago Aspas has a small hamstring tear and is out for about four weeks; Cáceres was hurt in the warm-up before the Marseille game and Borja Iglesias is short of fitness. Neither coach has spoken about this game in anything we found, the referee had not been named by Sunday afternoon, and Espanyol go to Valencia five days later while Celta host Atlético six days later. News was thin and mostly from one outlet, so the only size here is a small cut to goals for Celta's weakened attack.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -6,
+    "call": "Around 2.1 goals",
+    "text": "The numbers say 2.2 goals (Espanyol 1.2, Celta 1.1). They already count El Hilali's ban (about +6% on Celta's goals) and both sides' poor recent scoring, but not Iago Aspas, whom one preview has out with a small hamstring tear, nor Celta's real away record this season, 0.6 goals a game in 10 trips against the 1.1 expected here. With their most experienced finisher probably missing and Borja Iglesias not fully fit, I trim the total by 6% to about 2.1; Álvaro Núñez's absence in defence will be added by the numbers after this view, so I do not size it."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Under 11.5 corners",
+    "text": "The numbers say 8.6 corners, with Espanyol at 4.5, well above their 2.9 a game at home this season, but in line with their last five games (5.0) since they moved to a 3-5-2 with wing-backs. Celta have conceded few corners lately and the numbers already take a little off for that (momentum -3.2% for Espanyol). I found no reason the early-season home figure should come back here, so I stay at about 8.6."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 2.5 cards",
+    "text": "The numbers say 4.8 cards. Espanyol have been booked a lot recently (18 in six games) and El Hilali was sent off last time; the numbers already add that through momentum. The referee had not been appointed when we checked on Sunday afternoon, so his record is not in yet; with nothing else pointing either way I stay at 4.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 23 shots",
+    "text": "The numbers say 22.9 shots (Espanyol 11.6, Celta 11.3). They already cut Espanyol for their low recent output (-8.5%) and raise Celta for theirs (+9.8%). Aspas probably being out could cost Celta a few attempts, but it rests on one report and Celta's shot volume has held up without goals, so I stay at about 22.9."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8 on target",
+    "text": "The numbers say 7.8 shots on target. Celta have hit the target more lately (30 in six) and Espanyol less (19), which momentum already counts. Aspas's likely absence is reflected in my goals cut rather than here, as Celta's accuracy has come from several players; I stay at 7.8."
+   },
+   "sources": [
+    "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+    "https://www.comuniate.com/noticias/39567/aspas-pendiente-de-pruebas-y-alvaro-nunez-operado-doble-contratiempo-en-el-celta",
+    "https://www.comuniate.com/noticias/39505/giraldez-recupera-a-aspas-rueda-y-pablo-duran-descarta-a-hugo-gonzalez-y-miguel-roman-y-avisa-sobre-borja-iglesias-y-swedberg",
+    "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-rc-celta-16"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T15:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Omar El Hilali",
+       "reason": "suspended, straight red card last match",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Cala",
+       "reason": "long-term injury (one outlet)",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Moscardo",
+       "reason": "long-term injury (one outlet)",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Kike García",
+       "reason": "still recovering from injury (one outlet)",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Álvaro Núñez",
+       "reason": "appendicitis surgery on 7 Dec",
+       "source": "https://www.comuniate.com/noticias/39567/aspas-pendiente-de-pruebas-y-alvaro-nunez-operado-doble-contratiempo-en-el-celta"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Iago Aspas",
+       "reason": "small hamstring tear, about 4 weeks per one outlet",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Cáceres",
+       "reason": "injured in warm-up before Marseille game",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Borja Iglesias",
+       "reason": "soleus problem, short of fitness",
+       "source": "https://www.comuniate.com/noticias/39505/giraldez-recupera-a-aspas-rueda-y-pablo-duran-descarta-a-hugo-gonzalez-y-miguel-roman-y-avisa-sobre-borja-iglesias-y-swedberg"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "comuniate Espanyol-Celta preview (10 Dec), rcdespanyol.com (stale, Feb 2026, not used); searched 13 Dec"
+    },
+    "away": {
+     "searched": "comuniate preview (10 Dec) and Celta injury report (7 Dec), flashscore.es headline (7 Dec), comuniate Giráldez press conference (4 Dec); searched 13 Dec"
+    },
+    "referee": {
+     "searched": "laliga.com round-16 match page (fetched 12 Dec 19:46 UTC: kick-off only, no referee); RFEF designaciones search (only old seasons); comuniate preview 10 Dec (no referee); 2 searches 'árbitro/designaciones jornada 16'. RFEF round-16 list not found as of 13 Dec ~15:00 UTC"
+    },
+    "lineups": {
+     "status": "probable",
+     "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+     "searched": "comuniate probable line-ups (10 Dec): Espanyol 3-5-2, XI hard to predict; Celta likely back three Yoel Lago, Marcos Alonso, Javi Rodríguez, Javi Rueda on the wing"
+    }
+   },
+   "written_at": "2026-12-13T19:15:24+00:00"
+  },
+  "401882289": {
+   "overall": "A relegation-zone scrap in Segunda: Eldense are 15th with 21 points (LWLWD), Andorra 18th with 17 points after two straight wins that followed three defeats. The only team news we found is one page (FotMob's match page): Eldense without Fidel, Mariano Carmona, Jesús Clemente and Guille Macho through injury, Andorra without Jesús Owono (suspended until late January), Alex Calvo and Théo Le Normand. As that is a single source, none of them is counted in the numbers yet and they are listed as doubtful. No referee had been appointed by Sunday, no probable line-ups or coach comments turned up, and both teams have six or seven days until their next game, so rotation is not a factor. News was thin, so the view stays at the numbers on every stat.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals (Eldense 1.6, Andorra 1.3), close to both sides' real season (Eldense 1.8 at home, Andorra 1.1 away). Eldense have four players reported injured and Andorra three, but only one page says so and we could not tell how central each one is, so I do not size them; the numbers count only recent form and head-to-head here. I stay at about 2.8."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Under 12.5 corners",
+    "text": "The numbers say 9.0 corners. Eldense have won far fewer corners lately (21 in six games) than at the start of the season, and Andorra have conceded few; momentum already takes 6.8% off Eldense's side. Nothing in the news changes the picture, so I stay at 9.0."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 2.5 cards",
+    "text": "The numbers say 5.5 cards. Andorra's 3.8 cards a game away this season is well above the 2.7 expected here, but their last five games averaged 2.2, and Eldense's bookings have risen (22 in six, which momentum adds). With no referee appointed yet and no reason found for Andorra's early-season away figure to return, I stay at 5.5; a low-table game with a lot at stake for both is already in their recent records."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 24 shots",
+    "text": "The numbers say 24.0 shots. Andorra have shot much more in their last five away games (17.4) than over the season (10.4), while Eldense's output has dipped and momentum already trims them by 6.4%. The reported injuries are single-sourced and give no concrete reason for fewer shots, so I stay at 24."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 6.5 on target",
+    "text": "The numbers say 9.2 shots on target (Eldense 5.0, Andorra 4.2), in line with Eldense's home season (6.6 at home, 4.6 lately) and Andorra's recent rise to 6.2 a game. No confirmed absence or line-up news points either way, so I stay at 9.2."
+   },
+   "sources": [
+    "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T15:00:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Fidel",
+       "reason": "injured (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      },
+      {
+       "name": "Mariano Carmona",
+       "reason": "injured (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      },
+      {
+       "name": "Jesús Clemente",
+       "reason": "injured until late Dec (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      },
+      {
+       "name": "Guille Macho",
+       "reason": "injured until late Dec (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Jesús Owono",
+       "reason": "suspended until 31 Jan 2027 (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      },
+      {
+       "name": "Alex Calvo",
+       "reason": "injured (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      },
+      {
+       "name": "Théo Le Normand",
+       "reason": "injured (one outlet)",
+       "source": "https://www.fotmob.com/es/matches/eldense-vs-fc-andorra/1lynjojn"
+      }
+     ]
+    },
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "FotMob match page (retrieved 12 Dec 20:36 UTC, only source), laliga.com match page, futboltotal.futbol page (12 Dec), alicanteplaza.es (Oct 2025, stale); single source, so absences listed as doubtful"
+    },
+    "away": {
+     "searched": "FotMob match page (retrieved 12 Dec 20:36 UTC, only source), laliga.com match page, futboltotal.futbol page (12 Dec); single source, so absences listed as doubtful"
+    },
+    "referee": {
+     "searched": "laliga.com match page (fetched 12 Dec 04:43 UTC: no referee), futboltotal.futbol (updated 12 Dec: no referee), FotMob match page (12 Dec 20:36: no referee), 2 searches for RFEF Segunda round-18 designaciones (only old PDFs). Not published as of 13 Dec ~15:00 UTC"
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "FotMob match page shows only last XIs (Eldense 4-4-2, Andorra 4-2-3-1); no probable line-ups for this match found"
+    }
+   },
+   "written_at": "2026-12-13T19:15:24+00:00"
+  },
+  "401885368": {
+   "overall": "Benfica, 2nd with 34 points and five straight league wins, host 6th-placed Braga (21 points, unbeaten in nine by one preview) on Monday night, three points behind leaders Porto. One preview notes Benfica did not beat Braga in the league in either of the last two seasons. Benfica are without Tomás Araújo (fifth-yellow ban) and Braga without Gabri Martínez (sent off last time); both bans come from our own card data and are already in the numbers, which cut about 12% off Braga's goals for Martínez. No injury list, press conference or probable line-up for this game turned up. David Silva referees (A Bola), with Tiago Martins on VAR; both teams have a week until their next league game and no European match in between. The numbers sit far below both teams' real season attacking figures, but they face each other's strong defences, so the view stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3 goals",
+    "text": "The numbers say 3.0 goals (Benfica 2.1, Braga 1.0). Benfica score 3.0 a game at home this season, but Braga have conceded only 4 in their last six, so the tougher opponent explains most of the gap; Gabri Martínez's ban is already taken off Braga's side (-11.9%) and Araújo's absence adds a little to Braga (+6.2%). I found nothing new on either attack, so I stay at about 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 6.5 corners",
+    "text": "The numbers say 9.5 corners (Benfica 5.5, Braga 4.0), well below both teams' season figures (Benfica 8.7 at home, Braga 6.3 away). But each side concedes very few corners (Braga 13 in six games, Benfica 14), which is what holds the numbers down here. With no tactical news to say otherwise, I stay at 9.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Under 6.5 cards",
+    "text": "The numbers say 4.6 cards. Braga's 2.6 expected is far above their 1.8 a game away this season, but the numbers already cut both teams for their light recent bookings (momentum -5.5% and -7.1%). David Silva is appointed and his record will be in the numbers after this view; a top-of-table game at the Luz can get tense, but I have no fact beyond that, so I stay at 4.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 19.5 shots",
+    "text": "The numbers say 25.4 shots, with Benfica at 15.5 against 22.8 a game at home this season and Braga at 9.8 against 14.3 away. Both defences allow very little (Braga 54 shots conceded in six, Benfica 47), which explains the gap, and momentum already nudges both up a little. I stay at about 25."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Over 6.5 on target",
+    "text": "The numbers say 9.3 shots on target (Benfica 5.6, Braga 3.7). Benfica's 8.1 at home this season is higher, but Braga allow only about three on target a game lately; momentum already adds about 4% to each side. No line-up or tactical news points either way, so I stay at 9.3."
+   },
+   "sources": [
+    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101",
+    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-benfica-e-sc-braga-concentram-atencoes-da-jornada-na-luz/zJpBV85U/"
+   ],
+   "team_news": {
+    "checked": "2026-12-13T15:00:00Z",
+    "home": null,
+    "away": null,
+    "referee": {
+     "name": "David Silva",
+     "source": "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
+    }
+   },
+   "inputs": {
+    "home": {
+     "searched": "flashscore.pt preview (year unclear, not used for news), record.pt Mourinho press conference (27 Dec 2025, stale); no current Benfica injury list found as of 13 Dec ~15:00 UTC. Only the card ban of Tomás Araújo from our data"
+    },
+    "away": {
+     "searched": "flashscore.pt preview (year unclear), record.pt (Dec 2025, stale); no current Braga injury list found as of 13 Dec ~15:00 UTC. Only the red-card ban of Gabri Martínez from our data"
+    },
+    "referee": {
+     "searched": "A Bola 14th-round appointments (9 Dec): David Silva"
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "no probable line-ups for Benfica-Braga found in the research pass on 13 Dec"
+    }
+   },
+   "written_at": "2026-12-13T19:15:24+00:00"
   }
  }
 }
