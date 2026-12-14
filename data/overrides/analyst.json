@@ -5792,7 +5792,7 @@
    "written_at": "2026-12-14T16:20:00Z"
   },
   "401874783": {
-   "overall": "Juventus (7th, 24 pts) host Monza (14th, 13 pts, four points above the relegation zone) on Monday night; Monza beat Como 2-0 last time and have 6 points from their last 7 league games. Spalletti's Juve go to Roma five days later, but Woltemade, rested in the Europa League, is expected to start up front in the usual 3-4-2-1; Kolo Muani is suspended (three outlets) and already in the numbers, while one preview (Sports Mole, 14 Dec) also lists Khephren Thuram, Locatelli, Cabal and Grabara as sidelined, which no second outlet confirmed, and says Yildiz is training but not ready to start. Juric's Monza have lost Birindelli long-term (counted) and, by Juric's own words, Lucchesi (knee inflammation), who now goes into the numbers after this view is merged; striker Varela is still a doubt, with Cutrone ready to replace him. Marchetti referees (AIA appointment). Today's deeper check found more names but nothing confirmed that the numbers will not count, so every stat stays at the numbers. Confirmed Juventus XI as expected (3-4-3: Vicario; Kalulu, Bremer, Lucumí; Celik, McKennie, Koopmeiners, Cambiaso; Conceição, Woltemade, Alajbegovic), with Thuram, Locatelli and Yildiz not starting; Monza's XI was not out yet at 19:20 UTC, so the sizes stay.",
+   "overall": "Juventus (7th, 24 pts) host Monza (14th, 13 pts, four points above the relegation zone) on Monday night; Monza beat Como 2-0 last time and have 6 points from their last 7 league games. Spalletti's Juve go to Roma five days later, but Woltemade, rested in the Europa League, is expected to start up front in the usual 3-4-2-1; Kolo Muani is suspended (three outlets) and already in the numbers, while one preview (Sports Mole, 14 Dec) also lists Khephren Thuram, Locatelli, Cabal and Grabara as sidelined, which no second outlet confirmed, and says Yildiz is training but not ready to start. Juric's Monza have lost Birindelli long-term (counted) and, by Juric's own words, Lucchesi (knee inflammation), who now goes into the numbers after this view is merged; striker Varela is still a doubt, with Cutrone ready to replace him. Marchetti referees (AIA appointment). Today's deeper check found more names but nothing confirmed that the numbers will not count, so every stat stays at the numbers. Confirmed Juventus XI as expected (3-4-3: Vicario; Kalulu, Bremer, Lucumí; Celik, McKennie, Koopmeiners, Cambiaso; Conceição, Woltemade, Alajbegovic), with Thuram, Locatelli and Yildiz not starting; Monza start as expected too (Thiam; Kouadio, Ziolkowski, Carboni; Touré, Pessina, Colombo, Mangas; Mota, Robinson; Varela), with doubt Varela up front rather than Cutrone, so the sizes stay.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -5815,13 +5815,13 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27.5 shots",
-    "text": "The numbers say 27.6 shots (Juventus 17.0, Monza 10.5), with Monza's busier recent attacking (79 shots in their last 6) already counted. Juve's front line is the usual one with Woltemade rested in midweek, and the possible swap of Varela for Cutrone is a doubt, not a confirmed weaker attack, so there is no concrete reason for fewer shots. I stay at about 27.6. Confirmed Juve XI as expected, with the usual attacking trio, so no change."
+    "text": "The numbers say 27.6 shots (Juventus 17.0, Monza 10.5), with Monza's busier recent attacking (79 shots in their last 6) already counted. Juve's front line is the usual one with Woltemade rested in midweek, and the possible swap of Varela for Cutrone is a doubt, not a confirmed weaker attack, so there is no concrete reason for fewer shots. I stay at about 27.6. Confirmed Juve XI as expected, with the usual attacking trio, so no change. Monza's doubt Varela starts, so their attack is not weakened either."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 on target",
-    "text": "The numbers say 10.1 shots on target, 6.9 for Juventus and 3.1 for Monza, well below Monza's 5.0 a game away this season (4.6 in the last 5). The opponent explains much of that: Juve have allowed only 21 on target in their last 6, and momentum already lifts Monza a little; the research found no reason either way for Monza here. I stay at about 10.1. Confirmed Juve XI as expected; Monza's XI was not out yet at 19:20 UTC."
+    "text": "The numbers say 10.1 shots on target, 6.9 for Juventus and 3.1 for Monza, well below Monza's 5.0 a game away this season (4.6 in the last 5). The opponent explains much of that: Juve have allowed only 21 on target in their last 6, and momentum already lifts Monza a little; the research found no reason either way for Monza here. I stay at about 10.1. Confirmed Juve XI as expected; Monza's XI is as expected, with Varela fit to start up front."
    },
    "inputs": {
     "home": {
@@ -5835,12 +5835,13 @@
     },
     "lineups": {
      "status": "confirmed",
-     "source": "https://www.gianlucadimarzio.com/news-calcio/juventus-monza-formazioni-ufficiali-serie-a-500716",
-     "searched": "Juventus XI confirmed (Gianluca Di Marzio, 14 Dec); Monza XI not out yet on that page at 19:20 UTC"
+     "source": "https://www.sosfanta.com/news/juve-monza-formazioni-ufficiali-varela-alajbegovic-conceicao-lucumi-thiam-nico-gonzalez-yildiz-fantacalcio/",
+     "searched": "both XIs confirmed: Gianluca Di Marzio (Juventus) and SOS Fanta (both teams), 14 Dec"
     }
    },
    "sources": [
     "https://www.gianlucadimarzio.com/news-calcio/juventus-monza-formazioni-ufficiali-serie-a-500716",
+    "https://www.sosfanta.com/news/juve-monza-formazioni-ufficiali-varela-alajbegovic-conceicao-lucumi-thiam-nico-gonzalez-yildiz-fantacalcio/",
     "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/",
     "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html",
     "https://www.pazzidifanta.com/news/juventus-monza-juric-conferenza-stampa-varela-serie-a-2026-27-461357",
@@ -6057,12 +6058,12 @@
    }
   },
   "401882772": {
-   "overall": "Two bottom-half sides meet on Monday night: Espanyol are 14th with 17 points and unbeaten in five (WDWDD), Celta 16th with 13 points and one point from their last five (LDLLL), after a Europa League trip to Marseille on Thursday. Espanyol lose El Hilali (red-card ban, counted) and, now confirmed by two outlets, Moscardo, Calatrava and striker Kike García, with Hinojo, Urko González de Zárate and Roberto Fernández doubtful. Celta are without Álvaro Núñez, and two outlets now have Iago Aspas (small hamstring tear, about four weeks) and Cáceres (thigh) out, so all three go into the numbers after this view is merged; Borja Iglesias has a soleus problem and Swedberg and Jutgla were on minute limits earlier this month. No press conference for this game turned up, César Soto Grado referees (RFEF appointment), and Espanyol go to Valencia five days later while Celta host Atlético six days later. Because Aspas is now counted by the numbers, I cut my goals trim from -6% to -3%, keeping only Celta's short-of-fitness forward line. Confirmed Celta XI (ElDesmarque): Radu; Javi Rodríguez, Yoel Lago, Marcos Alonso; Javi Rueda, Febas, Burcio, Javi Galán; Palo Durán, Hugo Álvarez, Jutglá, with Borja Iglesias and Román on the bench. That fits the short-of-fitness forward line my small goals trim already covers, so it stays at -3%; Espanyol's XI was not out yet at 19:20 UTC.",
+   "overall": "Two bottom-half sides meet on Monday night: Espanyol are 14th with 17 points and unbeaten in five (WDWDD), Celta 16th with 13 points and one point from their last five (LDLLL), after a Europa League trip to Marseille on Thursday. Espanyol lose El Hilali (red-card ban, counted) and, now confirmed by two outlets, Moscardo, Calatrava and striker Kike García, with Hinojo, Urko González de Zárate and Roberto Fernández doubtful. Celta are without Álvaro Núñez, and two outlets now have Iago Aspas (small hamstring tear, about four weeks) and Cáceres (thigh) out, so all three go into the numbers after this view is merged; Borja Iglesias has a soleus problem and Swedberg and Jutgla were on minute limits earlier this month. No press conference for this game turned up, César Soto Grado referees (RFEF appointment), and Espanyol go to Valencia five days later while Celta host Atlético six days later. Because Aspas is now counted by the numbers, I cut my goals trim from -6% to -3%, keeping only Celta's short-of-fitness forward line. Confirmed Celta XI (ElDesmarque): Radu; Javi Rodríguez, Yoel Lago, Marcos Alonso; Javi Rueda, Febas, Burcio, Javi Galán; Palo Durán, Hugo Álvarez, Jutglá, with Borja Iglesias and Román on the bench. That fits the short-of-fitness forward line my small goals trim already covers, so it stays at -3%; Espanyol's XI (Fortuño; Quilindschy, Riedel, Drkušić, Hinojo, Edu Expósito, Javi Hernández, A. Santiago, Bryan, Marcos, Roberto Fernández) includes doubts Hinojo and Roberto Fernández, whose absence the view never sized, so nothing changes.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 2.1 goals",
-    "text": "The numbers say 2.2 goals (Espanyol 1.2, Celta 1.1), against Celta's 0.6 a game away this season (1.0 in the last 5). Aspas, Núñez and Cáceres are now confirmed out and will be counted by the numbers after this view, so I no longer size Aspas; that halves my earlier cut. What the numbers still cannot see is that Celta's other forwards are not fully fit (Borja Iglesias doubtful with a soleus problem, Swedberg and Jutgla limited earlier this month), so I keep a small -3% trim, to about 2.1. Confirmed Celta XI starts Jutglá with Palo Durán and Hugo Álvarez and leaves Borja Iglesias on the bench, which is what the -3% already covers."
+    "text": "The numbers say 2.2 goals (Espanyol 1.2, Celta 1.1), against Celta's 0.6 a game away this season (1.0 in the last 5). Aspas, Núñez and Cáceres are now confirmed out and will be counted by the numbers after this view, so I no longer size Aspas; that halves my earlier cut. What the numbers still cannot see is that Celta's other forwards are not fully fit (Borja Iglesias doubtful with a soleus problem, Swedberg and Jutgla limited earlier this month), so I keep a small -3% trim, to about 2.1. Confirmed Celta XI starts Jutglá with Palo Durán and Hugo Álvarez and leaves Borja Iglesias on the bench, which is what the -3% already covers. Espanyol's doubtful striker Roberto Fernández starts, which the numbers already assumed."
    },
    "corners": {
     "lean": "same",
@@ -6100,12 +6101,13 @@
     },
     "lineups": {
      "status": "confirmed",
-     "source": "https://www.eldesmarque.com/futbol/liga-1a-division/20261214/alineaciones-confirmadas-espanyol-celta-vigo-laliga-jornada-16_18_020964501.html",
-     "searched": "Celta XI confirmed (ElDesmarque, 14 Dec); Espanyol XI pending on that page at 19:20 UTC"
+     "source": "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-espanyol-celta-vigo-laliga-easports/20261214194812164599.html",
+     "searched": "both XIs confirmed: Sport Aragón and ElDesmarque, 14 Dec"
     }
    },
    "sources": [
     "https://www.eldesmarque.com/futbol/liga-1a-division/20261214/alineaciones-confirmadas-espanyol-celta-vigo-laliga-jornada-16_18_020964501.html",
+    "https://www.sportaragon.com/futbol-aragon/alineaciones-confirmadas-espanyol-celta-vigo-laliga-easports/20261214194812164599.html",
     "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
     "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
     "https://www.comuniate.com/partido/26/4/16/espanyol-celta",
