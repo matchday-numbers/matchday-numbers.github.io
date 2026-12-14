@@ -5840,9 +5840,78 @@
     }
    },
    "sources": [
-    "https://www.gianlucadimarzio.com/news-calcio/juventus-monza-formazioni-ufficiali-serie-a-500716"
+    "https://www.gianlucadimarzio.com/news-calcio/juventus-monza-formazioni-ufficiali-serie-a-500716",
+    "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/",
+    "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html",
+    "https://www.pazzidifanta.com/news/juventus-monza-juric-conferenza-stampa-varela-serie-a-2026-27-461357",
+    "https://www.fantacalcio.it/news/calcio-italia/11_12_2026/monza-juric-varela-out-vedremo-domani-come-sta-501899",
+    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
    ],
-   "written_at": "2026-12-14T19:22:00Z"
+   "written_at": "2026-12-14T19:22:00Z",
+   "team_news": {
+    "checked": "2026-12-14T16:21:40Z",
+    "home": {
+     "out": [
+      {
+       "name": "Kolo Muani",
+       "reason": "suspended, red card v Como",
+       "source": "https://www.sosfanta.com/news/probabili-formazioni-juve-monza-varela-conceicao-boga-cutrone-alajbegovic-lucumi/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Khephren Thuram",
+       "reason": "listed sidelined by one outlet only",
+       "source": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html"
+      },
+      {
+       "name": "Manuel Locatelli",
+       "reason": "listed sidelined by one outlet only",
+       "source": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html"
+      },
+      {
+       "name": "Juan Cabal",
+       "reason": "listed sidelined by one outlet only",
+       "source": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html"
+      },
+      {
+       "name": "Kamil Grabara",
+       "reason": "listed sidelined by one outlet only",
+       "source": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html"
+      },
+      {
+       "name": "Kenan Yildiz",
+       "reason": "back in training, not ready to start (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/juventus/preview/juventus-vs-monza-prediction-team-news-lineups_611070.html"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Birindelli",
+       "reason": "long-term injury (fracture)",
+       "source": "https://www.pazzidifanta.com/news/juventus-monza-juric-conferenza-stampa-varela-serie-a-2026-27-461357"
+      },
+      {
+       "name": "Lucchesi",
+       "reason": "knee inflammation, Juric expects him to miss out",
+       "source": "https://www.fantacalcio.it/news/calcio-italia/11_12_2026/monza-juric-varela-out-vedremo-domani-come-sta-501899"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Varela",
+       "reason": "niggle, decision after training (Juric)",
+       "source": "https://www.fantacalcio.it/news/calcio-italia/11_12_2026/monza-juric-varela-out-vedremo-domani-come-sta-501899"
+      }
+     ]
+    },
+    "referee": {
+     "name": "Marchetti",
+     "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
+    }
+   }
   },
   "401879205": {
    "overall": "Hull (11th, 21 pts, unbeaten at home per one preview) and Tottenham (12th, 20 pts) are level in mid-table, and both go to a title contender on Saturday (Hull at Manchester City, Spurs at Liverpool); no coach hint of rotation was found. Hull are without Iroegbunam, Matazo, Stroud, Morita and Targett (two previews), with Vaz also listed out; top scorer McBurnie is a real doubt because the previews disagree on whether his ban is served, and Gelhardt was expected back in full training by Jakirovic. De Zerbi's Spurs are missing Simons, Odobert, Savio and Mudryk, nearly all their wide forwards; Tel is available per one preview and injured per another, and one report says an unnamed player missed training. These confirmed absences are counted in the numbers, and no referee has been officially appointed in what we found (one Brazilian preview names Tony Harrington), so cards use an average referee and every stat stays at the numbers. Confirmed Tottenham XI (Inside Futbol, 18:48 GMT): Kinsky; Porro, Tosin, Van de Ven, Robertson; Gray, Bentancur; Williams-Barnett, Maddison, Kudus; Solanke, with Tel on the bench and Tonali not in the matchday squad by that report. The attack is the expected one and Tonali is a midfielder, so the sizes stay; Hull's XI was not found at 19:20 UTC.",
@@ -5893,9 +5962,99 @@
     }
    },
    "sources": [
-    "https://insidefutbol.com/2026/12/14/mathys-tel-on-bench-tottenham-hotspur-team-vs-hull-city-confirmed/735372/"
+    "https://insidefutbol.com/2026/12/14/mathys-tel-on-bench-tottenham-hotspur-team-vs-hull-city-confirmed/735372/",
+    "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html",
+    "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/",
+    "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287",
+    "https://starting11.com/es/fixtures/hull-city-vs-tottenham"
    ],
-   "written_at": "2026-12-14T19:22:00Z"
+   "written_at": "2026-12-14T19:22:00Z",
+   "team_news": {
+    "checked": "2026-12-14T16:21:40Z",
+    "home": {
+     "out": [
+      {
+       "name": "Iroegbunam",
+       "reason": "hamstring injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Matazo",
+       "reason": "knee injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Stroud",
+       "reason": "calf injury, out over Christmas",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Morita",
+       "reason": "groin injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Targett",
+       "reason": "ankle injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Vaz",
+       "reason": "injured (listed out by Squawka; two previews on 13 Dec)",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "McBurnie",
+       "reason": "previews disagree: ban served (Sports Mole) or suspended (Squawka)",
+       "source": "https://www.squawka.com/us/news/premier-league/match-preview-hull-city-vs-tottenham-14-12-26-premier-league/"
+      },
+      {
+       "name": "Gelhardt",
+       "reason": "thigh, expected back in full training (Jakirovic)",
+       "source": "https://www.yorkshirepost.co.uk/sport/football/sergej-jakirovic-on-the-chances-of-joe-gelhardt-returning-for-hull-city-to-face-spurs-9499287"
+      },
+      {
+       "name": "Hughes",
+       "reason": "groin, listed by one preview only",
+       "source": "https://starting11.com/es/fixtures/hull-city-vs-tottenham"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Simons",
+       "reason": "knee injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Odobert",
+       "reason": "knee injury, back in training end of January",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Savio",
+       "reason": "muscle injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      },
+      {
+       "name": "Mudryk",
+       "reason": "ankle injury",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Tel",
+       "reason": "available per Sports Mole, injured per Squawka",
+       "source": "https://www.sportsmole.co.uk/football/spurs/preview/hull-city-vs-spurs-prediction-team-news-lineups_611074.html"
+      }
+     ]
+    },
+    "referee": null
+   }
   },
   "401882772": {
    "overall": "Two bottom-half sides meet on Monday night: Espanyol are 14th with 17 points and unbeaten in five (WDWDD), Celta 16th with 13 points and one point from their last five (LDLLL), after a Europa League trip to Marseille on Thursday. Espanyol lose El Hilali (red-card ban, counted) and, now confirmed by two outlets, Moscardo, Calatrava and striker Kike García, with Hinojo, Urko González de Zárate and Roberto Fernández doubtful. Celta are without Álvaro Núñez, and two outlets now have Iago Aspas (small hamstring tear, about four weeks) and Cáceres (thigh) out, so all three go into the numbers after this view is merged; Borja Iglesias has a soleus problem and Swedberg and Jutgla were on minute limits earlier this month. No press conference for this game turned up, César Soto Grado referees (RFEF appointment), and Espanyol go to Valencia five days later while Celta host Atlético six days later. Because Aspas is now counted by the numbers, I cut my goals trim from -6% to -3%, keeping only Celta's short-of-fitness forward line. Confirmed Celta XI (ElDesmarque): Radu; Javi Rodríguez, Yoel Lago, Marcos Alonso; Javi Rueda, Febas, Burcio, Javi Galán; Palo Durán, Hugo Álvarez, Jutglá, with Borja Iglesias and Román on the bench. That fits the short-of-fitness forward line my small goals trim already covers, so it stays at -3%; Espanyol's XI was not out yet at 19:20 UTC.",
@@ -5946,9 +6105,92 @@
     }
    },
    "sources": [
-    "https://www.eldesmarque.com/futbol/liga-1a-division/20261214/alineaciones-confirmadas-espanyol-celta-vigo-laliga-jornada-16_18_020964501.html"
+    "https://www.eldesmarque.com/futbol/liga-1a-division/20261214/alineaciones-confirmadas-espanyol-celta-vigo-laliga-jornada-16_18_020964501.html",
+    "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+    "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html",
+    "https://www.comuniate.com/partido/26/4/16/espanyol-celta",
+    "https://iusport.com/art/141371/soto-grado-arbitro-del-espanyol-celta-de-este-lunes-en-la-jornada-16-de-laliga"
    ],
-   "written_at": "2026-12-14T19:22:00Z"
+   "written_at": "2026-12-14T19:22:00Z",
+   "team_news": {
+    "checked": "2026-12-14T16:21:40Z",
+    "home": {
+     "out": [
+      {
+       "name": "Omar El Hilali",
+       "reason": "suspended, straight red card last match",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Moscardo",
+       "reason": "ACL injury, out for the season",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      },
+      {
+       "name": "Calatrava",
+       "reason": "ACL injury, back in May",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      },
+      {
+       "name": "Kike García",
+       "reason": "hamstring injury",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Hinojo",
+       "reason": "physical discomfort",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      },
+      {
+       "name": "Urko González de Zárate",
+       "reason": "physical discomfort",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      },
+      {
+       "name": "Roberto Fernández",
+       "reason": "knee, one outlet",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Álvaro Núñez",
+       "reason": "appendicitis surgery, about four weeks",
+       "source": "https://www.comuniate.com/partido/26/4/16/espanyol-celta"
+      },
+      {
+       "name": "Iago Aspas",
+       "reason": "low-grade hamstring tear, about four weeks",
+       "source": "https://www.comuniate.com/partido/26/4/16/espanyol-celta"
+      },
+      {
+       "name": "Cáceres",
+       "reason": "grade I thigh tear, back early January",
+       "source": "https://www.comuniate.com/partido/26/4/16/espanyol-celta"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Borja Iglesias",
+       "reason": "soleus problem, short of fitness",
+       "source": "https://www.comuniate.com/noticias/39639/espanyol-celta-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+      },
+      {
+       "name": "Miguel Román",
+       "reason": "reports conflict: long-term knee injury or training normally",
+       "source": "https://www.sportsmole.co.uk/football/espanyol/preview/espanyol-vs-celta-vigo-prediction-team-news-lineups_611082.html"
+      }
+     ]
+    },
+    "referee": {
+     "name": "César Soto Grado",
+     "source": "https://iusport.com/art/141371/soto-grado-arbitro-del-espanyol-celta-de-este-lunes-en-la-jornada-16-de-laliga"
+    }
+   }
   },
   "401882289": {
    "overall": "A relegation-zone scrap in Segunda: Eldense are 15th with 21 points (LWLWD), Andorra 18th with 17 points after two straight wins that followed three defeats, so both need points. The only team news found is still one page (FotMob's match page): Eldense without Fidel, Mariano Carmona, Jesús Clemente and Guille Macho through injury, Andorra without Jesús Owono (suspended until late January), Alex Calvo and Théo Le Normand; with a single source they stay doubtful and are not counted. Today's extra check found no referee appointment, no probable line-ups and no coach comments, and both teams have six or seven days until their next game, so rotation is not a factor. News is thin, so the view stays at the numbers on every stat.",
