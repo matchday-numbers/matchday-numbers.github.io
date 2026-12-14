@@ -6298,12 +6298,12 @@
    "written_at": "2026-12-14T16:21:40Z"
   },
   "401885368": {
-   "overall": "Benfica, 2nd and three points behind leaders Porto after a long winning run in the league, host Braga (6th or 7th depending on the source, four points off the top four) on Monday night; Braga are unbeaten in their last four league meetings with Benfica, the last three drawn, per one preview. Benfica won 6-1 against OFI Crete in the Europa League on Thursday, Braga lost 1-0 at Brann in the Conference League, and both have a week until their next league game. Benfica are without Tomás Araújo (fifth yellow) and now also striker Jhon Durán, suspended for one match (two outlets), who goes into the numbers after this view is merged; Lenglet and Bah had late fitness tests whose result we did not find, and one outlet has Barreiro out with an ACL injury. Braga miss Gabri Martínez (red card, counted) and, per one outlet, Niakate long-term, while Travassos is back from a ban. David Silva referees (A Bola); the numbers sit well below both teams' season attacking figures, but they face each other's strong defences, so the view stays at the numbers.",
+   "overall": "Benfica, 2nd and three points behind leaders Porto after a long winning run in the league, host Braga (6th or 7th depending on the source, four points off the top four) on Monday night; Braga are unbeaten in their last four league meetings with Benfica, the last three drawn, per one preview. Benfica won 6-1 against OFI Crete in the Europa League on Thursday, Braga lost 1-0 at Brann in the Conference League, and both have a week until their next league game. Benfica are without Tomás Araújo (fifth yellow) and now also striker Jhon Durán, suspended for one match (two outlets), who goes into the numbers after this view is merged; Lenglet and Bah had late fitness tests whose result we did not find, and one outlet has Barreiro out with an ACL injury. Braga miss Gabri Martínez (red card, counted) and, per one outlet, Niakate long-term, while Travassos is back from a ban. David Silva referees (A Bola); the numbers sit well below both teams' season attacking figures, but they face each other's strong defences, so the view stays at the numbers. Confirmed Benfica XI as expected (Trubin; Bah, Circati, Lenglet, Dahl; Palhinha, Aursnes, Echeverri; Schjelderup, Prestianni, Pavlidis): both fitness doubts, Bah and Lenglet, start, and the view never sized their absence; Braga's XI was not out yet on that page at about 19:30 UTC, so the sizes stay.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Benfica 2.0, Braga 1.0). Benfica score 3.0 a game at home this season, but Braga have conceded only 4 in their last six, which explains most of the gap; Gabri Martínez's ban already takes about 12% off Braga. Durán's ban will be counted after the merge and Pavlidis is expected to lead the line anyway, so I stay at about 3.0."
+    "text": "The numbers say 3.0 goals (Benfica 2.0, Braga 1.0). Benfica score 3.0 a game at home this season, but Braga have conceded only 4 in their last six, which explains most of the gap; Gabri Martínez's ban already takes about 12% off Braga. Durán's ban will be counted after the merge and Pavlidis is expected to lead the line anyway, so I stay at about 3.0. Confirmed Benfica XI: Pavlidis leads the line as expected, so no change."
    },
    "corners": {
     "lean": "same",
@@ -6321,19 +6321,14 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 19.5 shots",
-    "text": "The numbers say 25.4 shots, with Benfica at 15.5 against 22.8 a game at home this season and Braga at 9.8 against 14.3 away. Both defences allow very little (Braga 54 shots conceded in six, Benfica 47), which explains the gap, and momentum already nudges both up a little; Durán's ban is counted after the merge. No concrete reason to move, so I stay at about 25."
+    "text": "The numbers say 25.4 shots, with Benfica at 15.5 against 22.8 a game at home this season and Braga at 9.8 against 14.3 away. Both defences allow very little (Braga 54 shots conceded in six, Benfica 47), which explains the gap, and momentum already nudges both up a little; Durán's ban is counted after the merge. No concrete reason to move, so I stay at about 25. Benfica's confirmed XI is the expected one, so there is no reason for fewer shots."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 6.5 on target",
-    "text": "The numbers say 9.3 shots on target (Benfica 5.6, Braga 3.7). Benfica's 8.1 at home this season is higher, but Braga allow only about three on target a game lately, and momentum already adds about 4% to each side. The predicted XIs show both teams' usual attackers apart from the banned players, so I stay at 9.3."
+    "text": "The numbers say 9.3 shots on target (Benfica 5.6, Braga 3.7). Benfica's 8.1 at home this season is higher, but Braga allow only about three on target a game lately, and momentum already adds about 4% to each side. The predicted XIs show both teams' usual attackers apart from the banned players, so I stay at 9.3. Confirmed Benfica XI as expected."
    },
-   "sources": [
-    "https://www.abola.pt/noticias/benfica-lenglet-e-bah-ate-a-ultima-e-varios-de-prevencao-2026121218225599899",
-    "https://sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
-    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
-   ],
    "team_news": {
     "checked": "2026-12-14T16:21:40Z",
     "home": {
@@ -6399,12 +6394,18 @@
      "searched": "A Bola round-14 appointments (9 Dec): David Silva"
     },
     "lineups": {
-     "status": "probable",
-     "source": "https://sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
-     "searched": "Sports Mole predicted XIs (12 Dec): Benfica with Pavlidis up front, Braga with Navarro"
+     "status": "confirmed",
+     "source": "https://bolanarede.pt/especial-bola-na-rede/atualidade/eis-os-onzes-oficiais-do-benfica-x-braga-que-fecha-a-14-a-jornada-da-primeira-liga/",
+     "searched": "Benfica XI confirmed (Bola na Rede, 19:09 Lisbon); Braga XI still being updated on that page at about 19:30 UTC"
     }
    },
-   "written_at": "2026-12-14T16:21:40Z"
+   "sources": [
+    "https://bolanarede.pt/especial-bola-na-rede/atualidade/eis-os-onzes-oficiais-do-benfica-x-braga-que-fecha-a-14-a-jornada-da-primeira-liga/",
+    "https://www.abola.pt/noticias/benfica-lenglet-e-bah-ate-a-ultima-e-varios-de-prevencao-2026121218225599899",
+    "https://sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
+    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
+   ],
+   "written_at": "2026-12-14T19:31:00Z"
   }
  }
 }
