@@ -1,913 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401884705": {
-   "overall": "Gladbach are bottom with 5 points from 12 games, one of their worst starts ever and six points from 15th, while Frankfurt are 7th, unbeaten in 7 in all competitions and three points off the top five. Adi Hütter expects 'a fight', saying Gladbach play better than their position. Gladbach miss Leopold, Ullrich and Hashioka; Frankfurt miss Højlund and centre-back Koch (surgery), with Maluze likely in for Koch and Doan back in the squad. Those absences and referee Martin Petersen's record go into the numbers, and no midweek game burdens either side; I add a little to cards for a home side fighting relegation.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.4 goals",
-    "text": "The numbers say 3.4 goals (Gladbach 1.6, Frankfurt 1.8). Gladbach have scored only 1.0 a game at home over their last 5, while Frankfurt lose their defensive leader Koch, which the numbers barely see because they weigh absences by goals and assists; the two roughly cancel, so I stay at 3.4."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers expect 10.2 corners and already add 10.8% for Frankfurt's recent corners (43 in the last 6, 8.4 away over the last 5). No style news beyond that, so I stay at 10.2."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 4,
-    "call": "Around 4.3 cards",
-    "text": "The numbers expect 4.1 cards, with Gladbach at 2.1 against 3.2 a game at home this season; momentum adds 5.7%. A bottom side six points from safety at home, and Hütter calling it a fight, point to a scrappy game; with Martin Petersen's record still to come into the numbers I add a mild 4%, to about 4.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers expect 30.4 shots and already lift Frankfurt 14.9% and Gladbach 6.8% for recent volume. No confirmed rotation or stated low block, so I stay at the numbers."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.5 on target",
-    "text": "The numbers expect 10.5 shots on target (5.1 and 5.4), close to both sides' real seasons. Højlund's absence goes into the numbers through his goal share and nothing else changes the attacks, so I stay at 10.5."
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358",
-    "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707",
-    "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-v1,sge-vor-gladbach-126.html",
-    "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
-    "https://ig-schiedsrichter.de/bundesliga-ansetzungen-13-spieltag/"
-   ],
-   "team_news": {
-    "checked": "2026-12-11T19:19:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Leopold",
-       "reason": "cruciate ligament tear",
-       "source": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358"
-      },
-      {
-       "name": "Ullrich",
-       "reason": "collarbone fracture",
-       "source": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358"
-      },
-      {
-       "name": "Hashioka",
-       "reason": "muscle injury",
-       "source": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Leszczyński",
-       "reason": "listed out by one league page only",
-       "source": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Højlund",
-       "reason": "knee injury",
-       "source": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-v1,sge-vor-gladbach-126.html"
-      },
-      {
-       "name": "Koch",
-       "reason": "surgery after thigh swelling",
-       "source": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-v1,sge-vor-gladbach-126.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Ngankam",
-       "reason": "adductor problem",
-       "source": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Martin Petersen",
-     "source": "https://ig-schiedsrichter.de/bundesliga-ansetzungen-13-spieltag/"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "bundesliga.com probable teams (two pages, 11 Dec); Gladbach press conference searched, not found"
-    },
-    "away": {
-     "searched": "bundesliga.com probable teams (11 Dec) + hessenschau Frankfurt preview (10 Dec)"
-    },
-    "referee": {
-     "searched": "IG Schiedsrichter 'Bundesliga-Ansetzungen 13. Spieltag' (9 Dec 2026), which reprints the DFB appointments for the round; the DFB's own page did not show up in search"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-13-spieltag-ausfalle-verletzungen-sperren-40358",
-     "searched": "bundesliga.com voraussichtliche Aufstellungen + hessenschau"
-    }
-   },
-   "written_at": "2026-12-11T19:19:00Z"
-  },
-  "401882770": {
-   "overall": "Bottom meets top: Málaga are 20th with 5 points and five straight defeats, Barcelona 1st with 45 points and five straight wins, and both have a week before their next league game. One preview (Comuniate, updated 11 December) reports that Málaga have dismissed Juanfran Funes and that interim coach Francisco Bravo is expected to line up in a 5-4-1; we found no second source for this, so it is reported, not confirmed. Barcelona are without Pedri, Frenkie de Jong and Lamine Yamal, now in the numbers, plus Espart and Bardghji (confirmed by two outlets); Christensen is reported not travelling, and the same preview expects Flick to rotate with Gavi, Bernal and Cancelo among the likely starters, though no Flick quote for this game was found. Málaga miss Lobete, Rafita, Dotor and Aarón Ochoa (two outlets), with Murillo a doubt. The referee was still not published on the morning of 12 December; I trim goals a little for the deeper Málaga set-up and a rotated Barça, and cards for how rarely Barça get booked away. Update 12 Dec afternoon: LaLiga's match page now lists Miguel Sesma Espinosa as referee; his card record goes into the numbers with this update, so the cards trim stays only for Barça's low booking rate away.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 4.0 goals",
-    "text": "The numbers now say 4.2 goals (Málaga 0.9, Barça 3.3), after taking 16.5% off Barça for Yamal and 2.9% for Pedri, against a Málaga side that has lost five in a row. On top of that, one preview reports a new interim coach expected to play a 5-4-1, a deeper block, and a rotated Barça with second-choice players starting; both come from a single outlet, so I move only a little. Minus 4%: about 4.0 goals."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11 corners",
-    "text": "The numbers say 10.9 corners (Málaga 4.8, Barça 6.1). Barça's 6.1 is above their away season (4.3 in 10 games, 5.2 in the last five), but the opponent explains much of it: Málaga have conceded 34 corners in their last six, and a five-man defence would keep Barça camped in their half. A rotated Barça pulls the other way, so I stay at 10.9."
-   },
-   "cards": {
-    "lean": "lower",
-    "adjust_pct": -7,
-    "call": "About 3.8 cards, under 4.5",
-    "text": "The numbers say 4.1 cards (Málaga 2.1, Barça 2.0), but Barcelona have been booked only 1.0 times a game in 10 away games this season (1.2 in the last five), half what the numbers expect; momentum takes off just 2.4%. Ten games is a long enough run to believe, and against a bottom side they should have the ball most of the time. I keep -7%, about half the gap minus momentum: about 3.8 cards. The referee is not known, so the numbers use an average one. Referee Miguel Sesma Espinosa (LaLiga match page, 12 Dec) is now on file; the numbers count his record, so I do not size him."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.6 shots (Málaga 9.1, Barça 21.6), with Barça already up 8.7% for their recent shooting. Málaga's 9.1 is a third below their home season (13.4), and the opponent explains that (Barça allowed 45 shots in their last six); a reported 5-4-1 under the interim coach fits that low figure rather than pushing it lower. The Barça rotation is a preview's expectation, not a confirmed XI, so following our shots rule I stay at 30.6."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 12 shots on target",
-    "text": "The numbers say 11.9 on target (Málaga 3.8, Barça 8.1), with Barça already up 7.9% for their sharp recent form (54 on target in 6). That matches Barça's away season (8.6) and Málaga's last five at home (3.8). The absences reach the numbers through goals and the rotation is unconfirmed, so I stay at 11.9."
-   },
-   "written_at": "2026-12-12T16:20:00Z",
-   "team_news": {
-    "checked": "2026-12-12T16:20:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Julen Lobete",
-       "reason": "knee ligaments, back late May",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Rafita",
-       "reason": "hamstring tendon, back mid-February",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Dotor",
-       "reason": "hamstring injury, back early January",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Aarón Ochoa",
-       "reason": "knee meniscus",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Diego Murillo",
-       "reason": "discomfort since the Sevilla game (one outlet)",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Joaquín Muñoz",
-       "reason": "doubt for the starting XI",
-       "source": "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
-      },
-      {
-       "name": "Pablo Martínez",
-       "reason": "doubt for the starting XI",
-       "source": "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
-      },
-      {
-       "name": "Einar Galilea",
-       "reason": "doubt for the starting XI",
-       "source": "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Pedri",
-       "reason": "adductor injury",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Frenkie de Jong",
-       "reason": "calf injury",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Lamine Yamal",
-       "reason": "hamstring injury, out until January",
-       "source": "https://www.comuniate.com/noticias/39498/flick-confirma-la-baja-de-lamine-yamal-hasta-enero-retrasa-el-regreso-de-bernal-y-avisa-de-rotaciones-ante-el-celta"
-      },
-      {
-       "name": "Espart",
-       "reason": "ankle injury, back early January",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Roony Bardghji",
-       "reason": "cruciate ligament, back mid-June",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Andreas Christensen",
-       "reason": "muscle problem; one outlet says he does not travel",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Hamza Abdelkarim",
-       "reason": "thigh injury, early January per one outlet",
-       "source": "https://asesoriasfantasy.com/previa-fantasy-jornada-16-malaga-vs-barcelona/"
-      },
-      {
-       "name": "Raphinha",
-       "reason": "possible rest, doubt for the XI",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Dani Olmo",
-       "reason": "possible rest, doubt for the XI",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Fermín López",
-       "reason": "doubt for the XI; one yellow from a ban",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Anthony Gordon",
-       "reason": "possible rest, doubt for the XI",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      },
-      {
-       "name": "Alejandro Balde",
-       "reason": "doubt for the XI",
-       "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Miguel Sesma Espinosa",
-     "source": "https://www.laliga.com/en-DE/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Comuniate Málaga-Barcelona preview (10 Dec, updated 11 Dec 19:02) against Asesorías Fantasy preview (7 Dec); interim coach Francisco Bravo reported by Comuniate only (one search, no second source)."
-    },
-    "away": {
-     "searched": "Comuniate preview (10-11 Dec: Pedri, De Jong, Yamal, Christensen, Espart, Bardghji do not travel) against Asesorías Fantasy (7 Dec) and Flick's 4 Dec press conference report; a Flick press conference for this game was not found (older ones only)."
-    },
-    "referee": {
-     "searched": "12 Dec ~16:15 UTC: LaLiga's own match page lists the officials, Miguel Sesma Espinosa first (referee), then assistants, fourth official and VAR."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
-     "searched": "Comuniate preview (11 Dec): Málaga 5-4-1, Barça second unit (Gavi, Bernal, Cancelo) expected"
-    }
-   },
-   "sources": [
-    "https://www.laliga.com/en-DE/match/temporada-2026-2027-laliga-ea-sports-malaga-cf-fc-barcelona-16",
-    "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
-    "https://www.comuniate.com/noticias/39579/alineaciones-probables-de-la-jornada-16-de-laliga",
-    "https://www.comuniate.com/noticias/39498/flick-confirma-la-baja-de-lamine-yamal-hasta-enero-retrasa-el-regreso-de-bernal-y-avisa-de-rotaciones-ante-el-celta",
-    "https://asesoriasfantasy.com/previa-fantasy-jornada-16-malaga-vs-barcelona/"
-   ]
-  },
-  "401876370": {
-   "overall": "A Paris derby between the top two sides on form: PSG are 1st with 32 points and five straight league wins (2-0 at Toulouse last week), Paris FC 3rd with 24 after a 0-0 with Le Mans, so it matters at the top of Ligue 1; both sides next play on 3 January, 22 days later, so there is no rotation reason. PSG are without Senny Mayulu, sent off last match, which the numbers already count (-10.4% on PSG's goals); one outlet (Flashscore France, 12 Dec) also lists Fabián Ruiz and the long-term knee injuries of Désiré Doué and Khvicha Kvaratskhelia, and its probable XI has Dembélé, Torres and Godts in attack, while Paris FC miss only the young defender Nhoa Sangui. Those reports come from one outlet only, so they are shown as doubtful and not counted; if Doué and Kvaratskhelia have been out for weeks, PSG's recent form, which the numbers use, already reflects it. The numbers already add 39% to cards for the derby; the same outlet names François Letexier as referee, but no official LFP list or second outlet confirmed it by this morning, so the numbers still use an average referee. Nothing found points away from the numbers, so every stat stays where they are.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (PSG 1.7, Paris FC 0.9), with Mayulu's suspension already taken off PSG (-10.4%). PSG's 1.7 is well below their home season (2.6 a game in 8), but Paris FC have conceded only 4 in their last six, which explains much of the gap; the reported absences of Doué, Kvaratskhelia and Ruiz (one outlet) are probably long-running and already in PSG's recent form, so I stay at 2.7."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 to 10 corners",
-    "text": "The numbers say 9.4 corners (PSG 6.0, Paris FC 3.4), close to PSG's home season (5.5, 6.2 over the last five), with a small cut because Paris FC have conceded few corners lately (15 in 6). Paris FC win more away (5.6 over their last five) than the numbers give them, but against PSG's possession that is unlikely to carry over and the research found nothing on tactics, so I stay at 9.4."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 cards",
-    "text": "The numbers say 4.2 cards (PSG 1.6, Paris FC 2.7), already including a 39% derby boost. PSG get booked only 0.6 times a game at home this season, far below their 1.6 here, but most of that gap is the derby boost the numbers chose, and nothing found suggests a calm build-up. François Letexier is named by one outlet only, not yet by the LFP, so the numbers still use an average referee; I stay at 4.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers say 24.9 shots (PSG 15.7, Paris FC 9.2), already cutting PSG 8% because Paris FC have allowed very few shots lately (53 in 6). Both sides' numbers sit below their real seasons (PSG 21.9 at home, Paris FC 16.6 over their last five), but each opponent explains it, and the probable XIs (Vitinha, Neves, Zaire-Emery for PSG; Paris FC's usual side) give no sign of rotation, so I stay at 24.9."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 shots on target",
-    "text": "The numbers say 9.1 on target (PSG 5.4, Paris FC 3.7). PSG's 5.4 is far below their home season (9.9) but equal to their last five, and it already carries a 10.5% cut because Paris FC have allowed only 11 on target in six; Paris FC have been sharp lately (40 in 6), already worth +5.2%. No news points either way, so I stay at 9.1."
-   },
-   "sources": [
-    "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/",
-    "https://www.sportsmole.co.uk/football/ligue-1/psg-vs-paris-fc_game_264360.html",
-    "https://www.flashscore.com.mx/partido/futbol/paris-fc-0OEHEprs/psg-CjhkPw0k/"
-   ],
-   "team_news": {
-    "checked": "2026-12-12T09:30:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Senny Mayulu",
-       "reason": "suspended, sent off last match",
-       "source": "https://www.flashscore.com.mx/partido/futbol/paris-fc-0OEHEprs/psg-CjhkPw0k/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Fabián Ruiz",
-       "reason": "listed absent, reason not given (one outlet)",
-       "source": "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/"
-      },
-      {
-       "name": "Désiré Doué",
-       "reason": "cruciate ligament injury, long-term (one outlet)",
-       "source": "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/"
-      },
-      {
-       "name": "Khvicha Kvaratskhelia",
-       "reason": "cruciate ligament injury, long-term (one outlet)",
-       "source": "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Nhoa Sangui",
-       "reason": "long-term injury, no game this season (one outlet)",
-       "source": "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "Flashscore France preview 12 Dec (Ruiz, Doué, Kvaratskhelia absent; one outlet, so doubtful), Flashscore Mexico match page 11 Dec (Mayulu banned), Sports Mole 12 Dec (form only); searches 'PSG Paris FC compos probables absents conférence de presse Luis Enrique samedi' returned old-season pages; culturepsg absentee page could not be read."
-    },
-    "away": {
-     "searched": "Flashscore France preview 12 Dec: only Nhoa Sangui out, rest of squad available (one outlet); Sports Mole 12 Dec form only."
-    },
-    "referee": {
-     "searched": "LFP round-14 appointments page not found at ~09:40 UTC 12 Dec: searches 'Ligue 1 désignations arbitres ...', 'les arbitres de la 14e journée de Ligue 1 2026-27', 'arbitres 14e journée ... Letexier'; the ligue1.com 'Les arbitres de la 13e journée' page (1 Dec) is the previous round. Only Flashscore France's preview (12 Dec) names François Letexier, with no second outlet or official list, so not entered; ligue1.com TV page for the match (7 Dec) has no referee."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.flashscore.fr/actualites/football-ligue-1-psg-paris-fc-ou-regarder-le-match-de-ligue-1-heure-et-compos/jiUyiwRG/",
-     "searched": "Flashscore France 'compos' preview 12 Dec: PSG Safonov; Hakimi, Marquinhos/Zabarnyi, Pacho, Hernández; Zaire-Emery, Vitinha, Neves; Dembélé, Torres, Godts. Paris FC Trapp; Camara, Coppola, Chergui, Traoré; Lopez, Lees-Melou; Kebbal, Pagis, Koleosho; Sinayoko."
-    }
-   },
-   "written_at": "2026-12-12T09:30:00Z"
-  },
-  "401882288": {
-   "overall": "Real Oviedo (13th, 22 points) host Real Sociedad II (19th, 16 points), who are just above the drop zone and won their last game after four without a win; Oviedo have one win in five. News was thin, and a second check on Saturday morning found nothing more: no team news, line-ups, coach quotes or referee for jornada 18 could be found, and our card data shows no bans on either side. Oviedo have scored only 1.2 a game at home this season (1.0 in the last 5) against the 1.8 the numbers expect, but with only 8 home games and no news explaining it I stay at the numbers on every stat. Neither side plays midweek; Oviedo go to Tenerife in 8 days. Update 12 Dec afternoon: LaLiga's match page lists Salvador Lax Franco as referee; his card record goes into the numbers with this update. A last search for team news again found nothing for this round.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Oviedo 1.8, Sociedad II 1.0). That expects much more from Oviedo than their real season at home (1.2 in 8 games, 1.0 in the last 5), but Sociedad II's defence has been loose and I found no reason, such as a new coach or a missing striker, to back the lower figure; momentum already trims Oviedo slightly, so I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 10.3 corners, 5.8 from Oviedo, who average 6.4 at home this season though only 4.8 in the last 5. Without tactical news I stay at 10.3."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 8.5 cards",
-    "text": "The numbers say 5.5 cards. Oviedo have picked up more cards lately (21 in their last 6, 3.8 a game in the last 5 at home), which momentum partly counts; LaLiga's match page lists six officials without roles, which is not an official appointment, so the number uses an average referee, and I stay at 5.5. Salvador Lax Franco referees (LaLiga match page, 12 Dec); the numbers count his record, so no size from me."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.0 shots. Oviedo have taken only 10.4 a game in their last 5 at home against 16.3 expected, but their season average (16.8) matches the numbers and there is no line-up or tactical news behind the dip, so per our lessons I stay at 30.0."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 shots on target",
-    "text": "The numbers say 9.3 shots on target, close to both sides' season averages (Oviedo 5.0 at home, Sociedad II 4.4 away); nothing found points either way, so I stay at 9.3."
-   },
-   "written_at": "2026-12-12T16:30:00Z",
-   "team_news": {
-    "checked": "2026-12-12T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": {
-     "name": "Salvador Lax Franco",
-     "source": "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-hypermotion-real-oviedo-r-sociedad-b-18"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Re-checked 12 Dec morning: searched 'Real Oviedo Real Sociedad B previa Carlos Tartiere Segunda bajas convocatoria rueda de prensa' (only 2022 FotMob pages and 2025-26 top-flight Oviedo pages); fetched the laliga.com match page (nothing on injuries). No Oviedo news for this round; card data shows no bans. 12 Dec ~16:15 UTC: searched 'Real Oviedo Real Sociedad B convocatoria árbitro' (only 2021-22 pages) and read the laliga.com match page (no injuries). Last try 12 Dec ~16:25 UTC: 'Real Oviedo previa Real Sociedad B rueda de prensa bajas jornada 18' gave only 2021-22 and top-flight 2025-26 pages."
-    },
-    "away": {
-     "searched": "Same search and page covered Real Sociedad II; nothing for this round, card data shows no bans. 12 Dec ~16:15 UTC: searched 'Real Oviedo Real Sociedad B convocatoria árbitro' (only 2021-22 pages) and read the laliga.com match page (no injuries). Last try 12 Dec ~16:25 UTC: 'Real Oviedo previa Real Sociedad B rueda de prensa bajas jornada 18' gave only 2021-22 and top-flight 2025-26 pages."
-    },
-    "referee": {
-     "searched": "12 Dec ~16:15 UTC: LaLiga's own match page for jornada 18 lists the officials, Salvador Lax Franco first (referee), then assistants, fourth official and VAR."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "No probable XIs in the search above; LaLiga page has no line-ups."
-    }
-   },
-   "sources": [
-    "https://www.laliga.com/es-PE/partido/temporada-2026-2027-laliga-hypermotion-real-oviedo-r-sociedad-b-18"
-   ]
-  },
-  "401885371": {
-   "overall": "A relegation six-pointer: Marítimo are 17th with 8 points from 12 games and five straight defeats, Rio Ave 16th with 9 points from 13 and no win in five. Both have scored very little this season (Marítimo 0.8 a game at home, Rio Ave 0.5 away), far below the 3.1 goals the numbers expect, so I keep a mild trim on goals. A re-check this morning still found no injury lists, line-ups or coach quotes for either side; Igor Julião (fifth yellow, Marítimo) and Georgios Liavas (sent off, Rio Ave) are out according to our card data and already counted. José Bessa referees (A Bola, quoting the federation list) and his record is counted. Rio Ave host Benfica in 9 days and Marítimo go to Estrela in 8, but there is no sign of rotation in a game this important for both. Update 12 Dec afternoon: Rio Ave coach Vasco Seabra said (DNoticias, 10 Dec) that Marítimo have just changed coach and it is unclear how they will line up; one report names João Pereira, and with no second source or sign of the new set-up I do not size the change. Rio Ave also report Zé Carlos and Vrousai injured (one outlet, shown as doubts, not counted).",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -5,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 3.1 goals, including a bump on each side for the missing defenders Julião and Liavas. Marítimo have scored 0.8 a game at home and Rio Ave 0.5 away this season (6 games each, about the same in the last 5), and both sit in the bottom three; nothing found says the gap will close here, but the samples are short, so I keep a mild 5% trim, to about 2.9. Marítimo's coaching change (one report) could bring a reaction, but the direction is not clear, so the mild trim for two low-scoring sides stays."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 12.5 corners",
-    "text": "The numbers say 9.0 corners. Marítimo have won 5.2 a game in their last 5 at home and Rio Ave fewer than expected away (2.8 in the last 5); momentum already counts both, and nothing on style or line-ups turned up, so I stay at 9.0."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 6.5 cards",
-    "text": "The numbers say 4.4 cards. The stakes of a bottom-three meeting could make it scrappy, and Marítimo have taken 3.2 cards a game in their last 5 at home, but that recent form is already in the numbers, as is José Bessa (4.5 a game in 2 games on our record); I stay at 4.4."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers say 24.8 shots, 10.2 from Rio Ave, who have taken only 7.2 a game away this season (8.6 in the last 5). Momentum already trims them by about 6%, and with no confirmed line-up or stated defensive plan our lessons say not to cut shots further; I stay at 24.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 shots on target",
-    "text": "The numbers say 9.3 shots on target and expect 4.8 from Rio Ave against their 3.2 a game away this season (3.6 in the last 5), a gap the season check flags. Marítimo have allowed a lot on target lately (37 in their last 6), which explains much of it, and no team news moves it, so I stay at 9.3."
-   },
-   "sources": [
-    "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101",
-    "https://www.dnoticias.pt/2026/12/10/515872-treinador-do-rio-ave-quer-transformar-pressao-em-motivacao-no-jogo-com-o-maritimo/"
-   ],
-   "team_news": {
-    "checked": "2026-12-12T16:30:00Z",
-    "home": null,
-    "away": {
-     "out": [
-      {
-       "name": "Georgios Liavas",
-       "reason": "suspended, sent off v Casa Pia",
-       "source": "https://www.dnoticias.pt/2026/12/10/515872-treinador-do-rio-ave-quer-transformar-pressao-em-motivacao-no-jogo-com-o-maritimo/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Zé Carlos",
-       "reason": "injured (one outlet)",
-       "source": "https://www.dnoticias.pt/2026/12/10/515872-treinador-do-rio-ave-quer-transformar-pressao-em-motivacao-no-jogo-com-o-maritimo/"
-      },
-      {
-       "name": "Vrousai",
-       "reason": "injured (one outlet)",
-       "source": "https://www.dnoticias.pt/2026/12/10/515872-treinador-do-rio-ave-quer-transformar-pressao-em-motivacao-no-jogo-com-o-maritimo/"
-      }
-     ]
-    },
-    "referee": {
-     "name": "José Bessa",
-     "source": "https://www.abola.pt/noticias/ja-se-conhecem-os-arbitros-do-benfica-sc-braga-e-da-restante-14a-jornada-2026120917122104101"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "12 Dec ~09:25 UTC: searched 'Marítimo Rio Ave 14.ª jornada Liga ausências lesionados onze provável' and 'Marítimo Rio Ave sábado Liga Betclic preview onze provável treinador conferência de imprensa'. Only a 2021 Footballcritic preview and the Flashscore.pt undated league-wide 'Ausências Liga Portugal: Benfica sem Carreras para visitar AVS...' page (it describes a different round, so not used) (no Marítimo section). 11 Dec searches also found only 2022-2025 pages. Julião's ban only from our card data. 12 Dec ~16:25 UTC: searched 'Marítimo Rio Ave antevisão treinador conferência de imprensa dezembro 2026'; DNoticias (10 Dec) names no Marítimo absences and says Marítimo have just changed coach (sidebar: João Pereira leading training); no Marítimo injury list found, Julião's ban only from our card data."
-    },
-    "away": {
-     "searched": "12 Dec ~16:25 UTC: DNoticias (10 Dec) report of Vasco Seabra's press conference: Liavas suspended, Zé Carlos and Vrousai injured (single outlet, so doubtful)."
-    },
-    "referee": {
-     "searched": "A Bola 14th-round referee list, 9 Dec 2026 (re-fetch on 12 Dec blocked)."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "No probable XIs found in the 11 and 12 Dec searches."
-    }
-   },
-   "written_at": "2026-12-12T16:30:00Z"
-  },
-  "401878742": {
-   "overall": "Manchester City are 2nd with 27 points but have won only one of their last five (LDDWD); Chelsea are 7th with 22 and come in on two straight league wins after three defeats. City's club preview says Chelsea have recently moved to a more direct, at times long-ball approach that has brought results. Squawka reports no City fitness concerns, while one other preview lists Anderson out and Kovacic, Cherki and Nunes as doubts; two previews have Chelsea without Reece James, Anselmino, Hato and Lacroix (now in the numbers), with Joao Pedro and Bynoe-Gittens doubts, and no newer press-conference news was found this morning. City host Hull and Chelsea host Aston Villa a week or more later, so rotation is not expected. Sam Barrott referees: City Xtra reports the Premier League confirmed him on 10 December, with Paul Tierney on VAR, and his card record now goes into the numbers.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 3.2 goals",
-    "text": "The numbers say 3.3 goals, 2.2 for City and 1.1 for Chelsea, and already take a little off Chelsea for Hato and Lacroix. Joao Pedro is a doubt the numbers can't see and City have scored 1.6 a game in their last 5 at home against 2.3 over the season; Chelsea's thinned defence works the other way, so I only trim slightly to about 3.2."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.9 corners, 5.5 for City and 4.4 for Chelsea. City win 6.9 a game at home this season but 5.0 lately, and a more direct Chelsea may give City more of the ball; the two cancel out, so I stay at about 9.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards and expect 1.9 for City, far above their home season (0.7 a game in 10) but close to their last 5 (1.6), and momentum already adds about 5%. Chelsea's opponents have been booked often lately (21 cards in their last 6), which supports the numbers rather than City's season figure. Samuel Barrott is named only by Squawka and starting11, not an official list, so the numbers use an average referee; I stay at 4.5. Sam Barrott is now confirmed as referee (Premier League appointment reported by City Xtra, 10 Dec); the numbers count his record, so I do not size him."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers say 24.8 shots and give Chelsea 10.6, below their away season (13.3) and last 5 (16.0), already raised about 6% for their recent form. A longer-ball Chelsea could mean fewer but quicker attacks, but that is style talk, not a concrete fact, so per our shots lesson I stay at about 25."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 shots on target",
-    "text": "The numbers say 10.0 shots on target, 5.9 for City and 4.1 for Chelsea, already raised about 6% for Chelsea's recent accuracy. Joao Pedro's doubt is a small factor and is covered by the goals lean, so I stay at 10."
-   },
-   "written_at": "2026-12-12T16:30:00Z",
-   "team_news": {
-    "checked": "2026-12-12T16:30:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Anderson",
-       "reason": "hip (out per one preview; another reports no concerns)",
-       "source": "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212"
-      },
-      {
-       "name": "Kovacic",
-       "reason": "said not to be in the matchday squad (one preview)",
-       "source": "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212"
-      },
-      {
-       "name": "Cherki",
-       "reason": "illness (one preview)",
-       "source": "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212"
-      },
-      {
-       "name": "Nunes",
-       "reason": "injury (one preview)",
-       "source": "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Reece James",
-       "reason": "knee injury",
-       "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-      },
-      {
-       "name": "Aaron Anselmino",
-       "reason": "thigh injury",
-       "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-      },
-      {
-       "name": "Jorrel Hato",
-       "reason": "back injury",
-       "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-      },
-      {
-       "name": "Maxence Lacroix",
-       "reason": "thigh/muscle injury",
-       "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Joao Pedro",
-       "reason": "thigh (doubt per one preview, out per another)",
-       "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/"
-      },
-      {
-       "name": "Bynoe-Gittens",
-       "reason": "ankle (one preview)",
-       "source": "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Sam Barrott",
-     "source": "https://cityxtra.co.uk/match-coverage/match-officials-sam-barrott-to-referee-manchester-city-vs-chelsea-premier-league"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "mancity.com preview 9 Dec (no team news), Squawka and starting11 11 Dec (they conflict); 12 Dec search 'Guardiola Maresca press conference Manchester City Chelsea team news injuries Friday' returned only 2024/25-2025/26 pages"
-    },
-    "away": {
-     "searched": "Squawka and starting11 11 Dec; same 12 Dec press-conference search found no Chelsea recap for this game"
-    },
-    "referee": {
-     "searched": "12 Dec ~16:25 UTC: City Xtra (10 Dec) says the Premier League confirmed Sam Barrott (assistants Nunn and Wood, VAR Paul Tierney, fourth official Tom Kirk); wire.report (10 Dec) reports the same."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/",
-     "searched": "Squawka and starting11 predicted XIs (they disagree); not re-researched on 12 Dec"
-    }
-   },
-   "sources": [
-    "https://www.premierleague.com/en/news/4688760/new-match-officials-confirmed-for-202627-premier-league",
-    "https://starting11.com/fixtures/manchester-city-vs-chelsea-20261212",
-    "https://www.squawka.com/us/news/match-preview-manchester-city-vs-chelsea-12-12-26-premier-league/",
-    "https://cityxtra.co.uk/match-coverage/match-officials-sam-barrott-to-referee-manchester-city-vs-chelsea-premier-league"
-   ]
-  },
-  "401874982": {
-   "overall": "A relegation-zone meeting: Lecce are 15th with 13 points but have lost five of six home games without a clean sheet, and Sassuolo are 18th with 9 points, winless in ten and without an away win this season. Lecce miss Kialonda Gaspar (fifth yellow) and Sassuolo Kieron Bowie (sent off), both already counted; a second outlet now confirms Lecce's Ilic, Pierotti and Berisha and Sassuolo's Kone, Leysen, Adzic, Turati and Boloca as injured, so the numbers will take those off after this update. Probable XIs: both 4-3-3, Sassuolo with Berardi, S. Esposito and Laurienté up front; Tiago Gabriel and Kaba are Lecce doubts. Neither side has a midweek game (Lecce host Inter on 18 Dec, Sassuolo host Parma on 19 Dec), and Mariani was appointed referee on 10 Dec, with his record now in the numbers; nothing beyond that moves me, so I stay at the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.4 goals",
-    "text": "The numbers say 2.4 goals; they already take off Gaspar (Lecce's defence, +6% to Sassuolo) and Bowie (-8% on Sassuolo's goals), add for Sassuolo's leaky recent defence (17 conceded in six), and will add the newly confirmed injuries after this update. Both teams score about 1.0 a game at this venue this season, close to the numbers, and Lecce's porous home record (no clean sheets) offsets Sassuolo's poor finishing, so I stay at 2.4."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.8 corners, with Lecce's 6.2 a game at home and Sassuolo's 4.0 away both close to what is expected. Two 4-3-3 sides with wingers (N'Dri and Maleh for Lecce, Berardi and Laurienté for Sassuolo) give no reason to move, so I stay at 9.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 5.5 cards",
-    "text": "The numbers say 3.6 cards, with Sassuolo's calmer recent record already in them (-6%). New since the last view: Mariani has been appointed, and the numbers now use his card record rather than an average referee, so I add nothing for him; a relegation six-pointer can get scrappy and Berardi is one booking from a ban, but neither is a fact strong enough to size, so I stay at the numbers."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers say 28.5 shots, Lecce's share lifted 16% by how many shots Sassuolo have been conceding (121 in six games). Lecce actually take 14.5 a game at home this season, below the 17.1 expected, and they are without Pierotti and Berisha, but no concrete fact such as rotation or a stated defensive plan points to fewer shots, so I stay at the numbers."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 shots on target",
-    "text": "The numbers say 9.1 shots on target, already up for Lecce (+14% from Sassuolo's recent defending) and down for Sassuolo (-8% from their poor recent finishing). Sassuolo's expected front three (Berardi, S. Esposito replacing Bowie, Laurienté) is their usual attack, so I see no reason to move from 9.1."
-   },
-   "sources": [
-    "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/",
-    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851",
-    "https://www.fantamaster.it/probabili-formazioni-lecce-sassuolo-seriea-2026-2027-notizie-fantacalcio/",
-    "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-   ],
-   "team_news": {
-    "checked": "2026-12-12T09:20:34Z",
-    "home": {
-     "out": [
-      {
-       "name": "Kialonda Gaspar",
-       "reason": "suspended, 5th yellow",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Ilic",
-       "reason": "tendon rupture",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Pierotti",
-       "reason": "ankle fracture",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Berisha",
-       "reason": "muscle problem (thigh)",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Tiago Gabriel",
-       "reason": "only partial training, missed the last two games",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Kaba",
-       "reason": "back from injury, still to be assessed",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Fatah",
-       "reason": "muscle problem, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      },
-      {
-       "name": "Gandelman",
-       "reason": "back, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Kieron Bowie",
-       "reason": "suspended, sent off last match",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Kone",
-       "reason": "tibia and fibula fracture",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Leysen",
-       "reason": "cruciate ligament injury",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Adzic",
-       "reason": "knee surgery",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Turati",
-       "reason": "head injury",
-       "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/"
-      },
-      {
-       "name": "Boloca",
-       "reason": "muscle bruise",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Pieragnolo",
-       "reason": "knee, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      },
-      {
-       "name": "Cande",
-       "reason": "knee, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      },
-      {
-       "name": "Paz",
-       "reason": "knee, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/lecce-vs-sassuolo-20261212"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Mariani",
-     "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Calcio d'Angolo preview (10 Dec) + Fantamaster (9 Dec) + starting11 (11 Dec); Di Francesco press-conference search returned only old-season items"
-    },
-    "away": {
-     "searched": "Calcio d'Angolo preview (10 Dec) + Fantamaster (9 Dec) + starting11 (11 Dec)"
-    },
-    "referee": {
-     "searched": "Fantacalcio.it reprint of AIA designazioni, round 15 (10 Dec 2026)"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://calciodangolo.com/lecce-sassuolo-anteprima-probabili-formazioni-consigli-fantacalcio/",
-     "searched": "Calcio d'Angolo probabili formazioni Lecce-Sassuolo (10 Dec) and Fantamaster (9 Dec)"
-    }
-   },
-   "written_at": "2026-12-12T09:20:34Z"
-  },
-  "401875513": {
-   "overall": "Heerenveen are 4th with 30 points and have won their last five, while Go Ahead Eagles are 8th with 20 points and two wins in five (LWLLW); Heerenveen's hot form is already in the numbers. Both play again on 19-20 Dec (Go Ahead host Ajax), so no rotation is expected. One aggregator lists Brouwers out and Willemsen doubtful for Heerenveen, and Saathof (ACL) and Margaret out with James and Meulensteen doubtful for Go Ahead; none is confirmed by a second outlet, so the numbers count no absences. News was thin: no preview, press conference or probable line-ups were found, and the referee (Serdar Gözübüyük per one aggregator) is not officially confirmed (a re-check on 12 Dec found no KNVB list for this weekend), so I stay at the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.3 goals",
-    "text": "The numbers say 3.3 goals and already add a little for Heerenveen's form (16 goals in their last six, +3%). Heerenveen score 1.9 at home and Go Ahead 1.2 away this season, close to the 2.0 and 1.3 expected, and the reported Go Ahead absences (Margaret, Saathof) rest on one aggregator, so I stay at 3.3."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.7 corners",
-    "text": "The numbers say 10.7 corners. Heerenveen win 5.2 at home and Go Ahead 4.8 away this season (6.0 in their last five), close to the 5.9 and 4.8 expected, so nothing points either way and I stay at the numbers."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 4.5 cards",
-    "text": "The numbers say 2.6 cards, 1.5 of them for Go Ahead, although they have collected only 0.5 a game away this season; their last five (1.2) are much closer to the numbers, so the season figure looks pulled down by earlier games. The referee is still not officially appointed after a re-check on 12 Dec (one aggregator names Gözübüyük), so the numbers use an average referee and I stay at 2.6."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 33 shots",
-    "text": "The numbers say 32.9 shots, with 19.5 for Heerenveen against the 15.1 they take at home this season (15.6 in the last five), and Go Ahead's share already lifted 10% by Heerenveen's recent defending. No concrete fact (rotation, a weakened attack, a stated plan) explains the gap, and our past views on shots leaned lower too often, so I stay at the numbers."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 shots on target",
-    "text": "The numbers say 10.3 shots on target. Heerenveen put 5.8 on target at home and Go Ahead 5.2 away this season, close to the 5.8 and 4.5 expected, so I stay at 10.3."
-   },
-   "written_at": "2026-12-12T16:30:00Z",
-   "team_news": {
-    "checked": "2026-12-12T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Brouwers",
-       "reason": "listed inactive by one aggregator, no reason",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      },
-      {
-       "name": "Willemsen",
-       "reason": "listed doubtful by one aggregator",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Saathof",
-       "reason": "ACL, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      },
-      {
-       "name": "Margaret",
-       "reason": "injury, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      },
-      {
-       "name": "James",
-       "reason": "listed doubtful by one aggregator",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      },
-      {
-       "name": "Meulensteen",
-       "reason": "injury, one unconfirmed report",
-       "source": "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "starting11 availability (11 Dec, single aggregator); queries 'Heerenveen Go Ahead Eagles voorbeschouwing opstelling blessures' and 'Heerenveen Go Ahead Eagles preview team news lineups December 2026'; Sports Mole match page had no team news; 12 Dec re-check found nothing new"
-    },
-    "away": {
-     "searched": "starting11 availability (11 Dec, single aggregator); same queries; fcupdate fixture page (form and head-to-head only); 12 Dec re-check found nothing new"
-    },
-    "referee": {
-     "searched": "Re-checked 12 Dec ~08:00 UTC: KNVB appointments file fetched (aanstellingen4-8december2026) covers 4-8 Dec only; queries 'KNVB scheidsrechters Eredivisie speelronde 16', 'knvb aanstellingen 11 14 december 2026' and 'scheidsrechters Eredivisie weekend 12 13 december 2026 aanstellingen' found no KNVB list for 12-13 Dec; fcupdate match pages list no referee. Not published or indexed yet. Earlier (11 Dec) only starting11 named Serdar Gozubuyuk, an aggregator, not counted. Re-checked 12 Dec ~16:15 UTC: search 'KNVB aanstellingen scheidsrechters 11 12 13 december 2026' found only older KNVB files; knvb.nl/node/72643 (latest appointments news) names PSV-Telstar and other games, not this one. Last try ~16:25 UTC: 'vi.nl deze scheidsrechters fluiten speelronde Heerenveen Go Ahead Eagles december' gave only older KNVB pages."
-    },
-    "lineups": {
-     "status": "not found",
-     "source": "",
-     "searched": "starting11 (empty formation slots, notes Heerenveen named the same XI two matches running); Sports Mole preview link not given as a URL, so not fetched"
-    }
-   },
-   "sources": [
-    "https://www.knvb.nl/node/72643",
-    "https://starting11.com/fixtures/heerenveen-vs-go-ahead-eagles"
-   ]
-  },
   "401874821": {
    "overall": "Como (5th, 29 points, WLWWL) host Bologna (8th, 22 points, unbeaten in five, WWDDW), two sides in the hunt for the European places; Como played a Champions League game at Betis on Wednesday (0-0) and go to AC Milan in seven days, Bologna go to Fiorentina on 20 December. Como are without Kean, Jesus Rodriguez and Milla, all counted by the numbers; Douvikas came off the bench at Betis because, Fabregas said, he did not feel fit for 90 minutes, but it was fatigue only and Fantamaster still has him starting, with Fabregas calling Diao an equally dangerous alternative up front. Bologna miss Enem and Holm (counted), and Pazzidifanta reports Vitik (Achilles tendinopathy) and Happonen training apart on Thursday, so both are doubtful, not counted. Guida referees (AIA appointment, 10 Dec) and his card record is in the numbers; no press conference from either coach for this match was found, so with no confirmed news the numbers miss, I stay at the numbers on every stat.",
    "goals": {
@@ -5185,6 +4278,122 @@
     }
    },
    "written_at": "2026-12-15T09:12:07Z"
+  },
+  "401875016": {
+   "overall": "A surprise top-half meeting: Lazio lead Serie A with 39 points from 15 games (DWWDW), and Frosinone sit 6th on 27 (LLWDW), scoring freely at home this season. It is the last game before the winter break for both: neither plays again until 2 January, so there is no rotation pressure from the schedule. Frosinone lose Ilario Monterisi to a fifth-yellow ban, which the numbers already count. This is a light view written about 70 hours out from our numbers alone; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.6 goals",
+    "text": "The numbers say 3.6 goals (Frosinone 1.7, Lazio 2.0). Already counted: Monterisi's ban (-1.7% for Frosinone's goals, +6.2% for Lazio's), recent form and two past meetings. Frosinone have scored 2.9 a game at home this season (2.2 in the last five), well above the 1.7 here, but Lazio are top of the league and have conceded only 6 in their last six, so the opponent explains part of the gap. Light view before research, so I stay at 3.6."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.9 corners",
+    "text": "The numbers say 10.9 corners (Frosinone 6.2, Lazio 4.7). Already counted: recent form +8.3% for Frosinone (50 corners in their last six) and +2.8% for Lazio. Both sides' real figures this season (6.5 at home, 5.4 away) sit close to or a little above these. Light view before research, so I stay at 10.9."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.0 cards",
+    "text": "The numbers say 5.0 cards (Frosinone 2.6, Lazio 2.4). Already counted: recent form +5.0% for Frosinone, -1.8% for Lazio, and two past meetings. Both sides have been booked far less this season (Frosinone 1.4 a game at home, though 3.0 in their last five; Lazio 1.3 away), so the numbers look high, but without the referee or any research I don't size it yet; no referee is in the brief, so the numbers use an average one until he is appointed. Light view before research, so I stay at 5.0."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 34 shots",
+    "text": "The numbers say 33.7 shots (Frosinone 18.8, Lazio 14.9). Already counted: recent form +12.6% for Frosinone (124 shots in their last six) and +3.0% for Lazio. Real season figures (19.2 at home, 14.4 away) are close to these, and under our lessons shots stay at the numbers without a concrete fact. Light view before research, so I stay at 33.7."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11.6 shots on target",
+    "text": "The numbers say 11.6 shots on target (Frosinone 6.5, Lazio 5.1). Already counted: recent form +13.7% for Frosinone and +3.3% for Lazio. Frosinone's real home figure (7.8) is above 6.5, but momentum already adds most of that gap. Light view before research, so I stay at 11.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875016"
+   ],
+   "team_news": {
+    "checked": "2026-12-15T19:15:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Frosinone team news is due in the full research at 48 h. Card bans in the brief: Ilario Monterisi (5th yellow)."
+    },
+    "away": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Lazio team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Serie A (AIA) appointments usually come about 2 days before; to be checked at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable XIs to be researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-15T19:15:00Z"
+  },
+  "401875503": {
+   "overall": "A bottom-of-the-table meeting: Telstar are 16th with 11 points from 16 games (DLLDL) and Willem II last on 8 (DLDWD), so both are fighting relegation and points matter a lot. It is the last game before the winter break: Telstar next play on 10 January and Willem II on 9 January, so no rotation pressure. The brief lists no missing players for either side. This is a light view written about 72 hours out from our numbers alone; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.1 goals",
+    "text": "The numbers say 3.1 goals (Telstar 2.0, Willem II 1.1). Already counted: recent form -1.7% for Telstar. Telstar have scored 1.8 a game at home this season but only 1.0 in their last five, and Willem II 1.0 away, both near or below these figures. Light view before research, so I stay at 3.1."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 corners",
+    "text": "The numbers say 10.5 corners (Telstar 6.3, Willem II 4.2). Already counted: recent form +1.4% for Telstar and -4.8% for Willem II, who won only 6 corners in their last six. Willem II have averaged just 1.9 corners away this season (1.0 in the last five) against 4.2 here, a large gap, but Telstar concede many (44 in their last six), so part of it may be the opponent; I want the research before sizing it. Light view before research, so I stay at 10.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.9 cards",
+    "text": "The numbers say 2.9 cards (Telstar 0.9, Willem II 2.0). Already counted: recent form -5.5% for Telstar and +0.8% for Willem II. Both sides' real figures (1.2 at home, 1.6 away) are close to these; no referee is in the brief, so the numbers use an average one until he is appointed. Light view before research, so I stay at 2.9."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers say 28.9 shots (Telstar 18.4, Willem II 10.5). Already counted: recent form -5.0% for Willem II. Telstar have taken only 10.6 shots a game at home in their last five (15.6 over the season) against 18.4 here, but under our lessons shots stay at the numbers without a concrete fact. Light view before research, so I stay at 28.9."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 shots on target",
+    "text": "The numbers say 9.6 shots on target (Telstar 5.6, Willem II 4.0). Already counted: recent form -1.9% for Telstar and -3.2% for Willem II. Willem II have managed 2.4 on target a game away this season (3.2 in the last five) against 4.0 here, and Telstar 4.5 at home against 5.6, so the numbers may run high; that is a lead for the full research, not yet a size. Light view before research, so I stay at 9.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875503"
+   ],
+   "team_news": {
+    "checked": "2026-12-15T19:15:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Telstar team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Willem II team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB appointments usually come a few days before; to be checked at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 70 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable XIs to be researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-15T19:15:00Z"
   }
  }
 }
