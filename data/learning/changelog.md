@@ -3,11 +3,18 @@
 One entry per change: date; finding (kind/key, n, z); change (file, old -> new); backtest before/after;
 status (on trial / kept / reverted); check (target finding at the next 2 reviews).
 
-- 2026-12-08 — **on trial**. Finding: [views] shots, lean right 55 of 144 (38%), z = −2.83, HELD (SIGNAL 1 Dec).
+- 2026-12-08 — **on trial** (check 1 of 2 on 15 Dec: improving. Since 9 Dec the views leaned on shots only 2 times in
+  125 scored matches, both right; [views] shots overall 57 of 146 (39%), still SIGNAL on the old views; [take] shots
+  down from SIGNAL −0.21 to WATCH −0.17, n = 109, z = −1.99. Decide 22 Dec). Finding: [views] shots, lean right 55 of 144 (38%), z = −2.83, HELD (SIGNAL 1 Dec).
   Change: a line in lessons.md "For the subjective view" (route for view lessons; no model setting touched):
   don't lean lower on shots without a concrete new fact (lower leans were wrong 75 of 121). Check: the views-on-shots
   finding and [take] shots at the next 2 reviews (15 and 22 Dec 2026).
-- 2026-12-01 — **on trial** (check 1 of 2 on 8 Dec: live, model 3 — which has this change — beats model 2 on cards,
+- 2026-12-01 — **kept** (check 2 of 2 on 15 Dec: live, model 3 beats model 2 on cards, miss 0.023 smaller per match,
+  z = 2.07, n = 210; cards 80% takes 83.8% vs 81.4%. On matches estimated after the change (221 scored, from 2 Dec)
+  the [adjust] cards finding fell from −0.08 to −0.03 per match, z = −1.77 (no longer a SIGNAL); momentum on cards
+  −0.04 (z = −1.79), referee on cards −0.05 (z = −1.63); cards 80% takes came true 84% of 209 (given 84%). The
+  whole-season finding is still SIGNAL (−0.06, n = 453, z = −3.31) because of the pre-change matches.)
+  Earlier: (check 1 of 2 on 8 Dec: live, model 3 — which has this change — beats model 2 on cards,
   miss 0.058 smaller per match, z = 3.46, n = 82; cards 80% takes 82.9% vs 78.0%. The review's [adjust] cards finding
   is unchanged at −0.08 (n = 325, z = −3.49), but most of those matches were estimated before 1 Dec. Decide on
   15 Dec with the post-change matches). Finding: [adjust] cards, adjustments hurt by 0.08 per match vs the base alone (n = 244,
