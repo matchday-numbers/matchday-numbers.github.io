@@ -1,83 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401875032": {
-   "overall": "Atalanta (10th, 19 pts) host Genoa (11th, 17 pts) in a mid-table game with nothing in the table forcing either side; both play at home again on Sunday 20 Dec (Atalanta v Napoli, Genoa v Udinese), so six days of rest and no rotation pressure. Under Sarri, whom De Rossi described as changing Atalanta's identity, the expected side is a 4-2-3-1 with Krstovic up front, Scamacca on the bench and Rowe back on the left; Kessie is fit again after the back pain that kept him out of the Conference League and is back in group training, though Pasalic may start ahead of him. For Genoa, De Rossi said at his pre-match press conference that Ostigard is still only doing gym work to regain fitness, so he is out, while Otoa and Baldanzi are available again; Ostigard has been missing for weeks, so Genoa's recent results already reflect his absence. Pairetto referees (AIA appointment) and his card record is in the numbers. With no fresh absence the numbers can't see and no coach talking of changes, the view stays at the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Atalanta 1.9, Genoa 1.0), already lifted for Atalanta's recent scoring (18 goals in their last 6) and the head-to-head. Krstovic (9 goals in 14) is expected to start and Kessie is fit; Genoa's only absence, defender Ostigard, has been out for weeks, so their recent results already include it. Nothing new points either way, so I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners, 5.4 for Atalanta and 4.1 for Genoa, after small momentum moves. Atalanta average 5.8 at home this season and Genoa 3.8 away, close to the numbers; Sarri said this month his full-backs push forward but allow easy crosses, which fits the usual pattern rather than a change. I stay at 9.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.3 cards",
-    "text": "The numbers say 3.3 cards, 1.8 for Atalanta, about double their home average this season (0.9 in 9 games); but over their last 5 games they averaged 2.0, so the recent picture matches the numbers and the research found no reason (style change, softer opponent) to expect a quiet game. Referee Pairetto's record is already in the numbers, so I stay at 3.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.2 shots (Atalanta 17.9, Genoa 12.3), already raised by momentum, mostly for Genoa (78 shots in their last 6, while Atalanta have allowed 104). Atalanta's home average of 17.4 is right on the numbers, both attacks are at full strength and neither coach hinted at a cautious plan, so I stay at about 30."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 on target",
-    "text": "The numbers say 9.8 shots on target, 6.2 for Atalanta and 3.7 for Genoa, with Atalanta's sharp recent finishing (46 on target in their last 6) already counted. Atalanta's season average at home is 7.0, a little above the numbers, but that gap is mostly covered by the momentum already counted. Nothing the numbers miss, so I stay at about 9.8."
-   },
-   "sources": [
-    "https://www.fantacalcio.it/news/calcio-italia/12_12_2026/atalanta-genoa-conferenza-stampa-prepartita-de-rossi-501939",
-    "https://www.fantamaster.it/atalanta-genoa-krstovic-scamacca-rowe-aggiornamenti-kessie-15-giornata-seriea/",
-    "https://www.sosfanta.com/squadra/atalanta/sarri-non-abbandonero-mai-ederson-sportiello-rowe-zalewski-elmas-e-rispondo-a-gila-sulle-sigarette/",
-    "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
-   ],
-   "team_news": {
-    "checked": "2026-12-14T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Ostigard",
-       "reason": "injury, still only doing gym work (coach)",
-       "source": "https://www.fantacalcio.it/news/calcio-italia/12_12_2026/atalanta-genoa-conferenza-stampa-prepartita-de-rossi-501939"
-      }
-     ],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Pairetto",
-     "source": "https://www.fantacalcio.it/news/calcio-italia/10_12_2026/serie-a-le-designazioni-arbitrali-della-15-giornata-501851"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "fantamaster Atalanta-Genoa update (11 Dec: Kessie back in group training, no other injuries); Sarri press conference search (only the Lazio one found, 5 Dec)"
-    },
-    "away": {
-     "searched": "De Rossi pre-match press conference via fantacalcio.it/TMW, 12 Dec (Ostigard out, Otoa and Baldanzi available)"
-    },
-    "referee": {
-     "searched": "AIA designations round 15 reprinted by fantacalcio.it, 10 Dec 2026"
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.fantamaster.it/atalanta-genoa-krstovic-scamacca-rowe-aggiornamenti-kessie-15-giornata-seriea/",
-     "searched": "fantamaster and sosfanta probabili formazioni Atalanta-Genoa, 11-14 Dec"
-    }
-   },
-   "written_at": "2026-12-14T16:20:00Z"
-  },
   "401874783": {
    "overall": "Juventus (7th, 24 pts) host Monza (14th, 13 pts, four points above the relegation zone) on Monday night; Monza beat Como 2-0 last time and have 6 points from their last 7 league games. Spalletti's Juve go to Roma five days later, but Woltemade, rested in the Europa League, is expected to start up front in the usual 3-4-2-1; Kolo Muani is suspended (three outlets) and already in the numbers, while one preview (Sports Mole, 14 Dec) also lists Khephren Thuram, Locatelli, Cabal and Grabara as sidelined, which no second outlet confirmed, and says Yildiz is training but not ready to start. Juric's Monza have lost Birindelli long-term (counted) and, by Juric's own words, Lucchesi (knee inflammation), who now goes into the numbers after this view is merged; striker Varela is still a doubt, with Cutrone ready to replace him. Marchetti referees (AIA appointment). Today's deeper check found more names but nothing confirmed that the numbers will not count, so every stat stays at the numbers. Confirmed Juventus XI as expected (3-4-3: Vicario; Kalulu, Bremer, Lucumí; Celik, McKennie, Koopmeiners, Cambiaso; Conceição, Woltemade, Alajbegovic), with Thuram, Locatelli and Yildiz not starting; Monza start as expected too (Thiam; Kouadio, Ziolkowski, Carboni; Touré, Pessina, Colombo, Mangas; Mota, Robinson; Varela), with doubt Varela up front rather than Cutrone, so the sizes stay.",
    "goals": {
@@ -826,7 +749,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Ajax Paes; Kehrer, Blind, Janse, Rosa; Klaassen, Amrabat, Brandt; Edvardsen, Arokodare, Ouazane. Getafe Soria; Garcia, Boselli, Romero, Davinchi; Satriano, Francho, Martin, Azon; Unal, Mayoral. Also statz.ai (15 Dec). Earlier (16 Dec): statz.ai probable XIs (copy 15 Dec 10:36 UTC); no Dutch or Spanish predicted line-ups found."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Ajax Paes; Kehrer, Blind, Janse, Rosa; Klaassen, Amrabat, Brandt; Edvardsen, Arokodare, Ouazane. Getafe Soria; Garcia, Boselli, Romero, Davinchi; Satriano, Francho, Martin, Azon; Unal, Mayoral. Also statz.ai (15 Dec). Earlier (16 Dec): statz.ai probable XIs (copy 15 Dec 10:36 UTC); no Dutch or Spanish predicted line-ups found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -920,7 +843,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (14 Dec): Monaco Hradecky; Vanderson, Sane, Teze, Nazinho; Zakaria, Camara, Idumbo; Fati, Abline; Balogun. Lincoln Hankins; Eersteling, Cardozo, Torrilla, Rutjens, Nano; Mandi, Garcia, Mula; Flalhi, Gomez."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (14 Dec): Monaco Hradecky; Vanderson, Sane, Teze, Nazinho; Zakaria, Camara, Idumbo; Fati, Abline; Balogun. Lincoln Hankins; Eersteling, Cardozo, Torrilla, Rutjens, Nano; Mandi, Garcia, Mula; Flalhi, Gomez. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1015,7 +938,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Atalanta Sportiello; Zappacosta, Scalvini, Kolasinac, Bernasconi; Ederson, Gaetano; Elmas, De Ketelaere; Rowe, Scamacca. Mjällby Lundin; Iqbal, Pettersson, Noren; Agnarsson, Gustavsson, Gustafson, Granath; Youssef, Kjaer, Bergstrom."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Atalanta Sportiello; Zappacosta, Scalvini, Kolasinac, Bernasconi; Ederson, Gaetano; Elmas, De Ketelaere; Rowe, Scamacca. Mjällby Lundin; Iqbal, Pettersson, Noren; Agnarsson, Gustavsson, Gustafson, Granath; Youssef, Kjaer, Bergstrom. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1075,7 +998,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: starting11 shows formation diagrams only, no names. 17 Dec: no preview with probable XIs (no Sports Mole page for this game). Earlier (16 Dec): Same search; no probable XI page found for either side."
+     "searched": "17 Dec deep: starting11 shows formation diagrams only, no names. 17 Dec: no preview with probable XIs (no Sports Mole page for this game). Earlier (16 Dec): Same search; no probable XI page found for either side. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1162,7 +1085,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Braga Fontes; Gomez, Barcia, Arrey-Mbi, Bajrami; Tiknaz, Moutinho; P Victor, Horta, G Martinez; Navarro. Egnatia Dajsinani; Jaime, Bitri, Ajetovikj, Yago; Kryeziu, Aleksi, Medeirus; Gruda, Adjessa, Albanese."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Braga Fontes; Gomez, Barcia, Arrey-Mbi, Bajrami; Tiknaz, Moutinho; P Victor, Horta, G Martinez; Navarro. Egnatia Dajsinani; Jaime, Bitri, Ajetovikj, Yago; Kryeziu, Aleksi, Medeirus; Gruda, Adjessa, Albanese. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1224,7 +1147,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: starting11 shows empty formations. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups."
+     "searched": "17 Dec deep: starting11 shows empty formations. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1285,7 +1208,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups."
+     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1355,7 +1278,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: starting11 shows 4-3-3 shapes for both, no names. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups."
+     "searched": "17 Dec deep: starting11 shows 4-3-3 shapes for both, no names. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1415,7 +1338,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups."
+     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1475,7 +1398,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups."
+     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1535,7 +1458,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: starting11 XI diagrams empty. 17 Dec: no probable XI found (UEFA page lists squads only). Earlier (16 Dec): Search and pages above: no probable XI page found."
+     "searched": "17 Dec deep: starting11 XI diagrams empty. 17 Dec: no probable XI found (UEFA page lists squads only). Earlier (16 Dec): Search and pages above: no probable XI page found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1595,7 +1518,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): Searches and pages above: no probable XI found."
+     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): Searches and pages above: no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1658,7 +1581,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: starting11 diagrams empty. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has blank formations; no probable XI found."
+     "searched": "17 Dec deep: starting11 diagrams empty. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has blank formations; no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1753,7 +1676,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has position slots but no names; no probable XI found."
+     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has position slots but no names; no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1812,7 +1735,7 @@
     },
     "lineups": {
      "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: bundesliga.com preview has no line-ups; no probable XI found. Earlier (16 Dec): starting11 (generic rotation note, no names); no probable XI found."
+     "searched": "17 Dec deep: not found. 17 Dec: bundesliga.com preview has no line-ups; no probable XI found. Earlier (16 Dec): starting11 (generic rotation note, no names); no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -1922,7 +1845,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Pafos Majecki; Goldar, Luiz, Mmaee, Sema; Brito, Pepe; Correia, Silva, Biel; Lele. Its Hearts XI has names that do not match Edinburgh News' squad reports, so it is used with caution. Earlier (16 Dec): Searches above and both Edinburgh News pages: no predicted XI for either side."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Pafos Majecki; Goldar, Luiz, Mmaee, Sema; Brito, Pepe; Correia, Silva, Biel; Lele. Its Hearts XI has names that do not match Edinburgh News' squad reports, so it is used with caution. Earlier (16 Dec): Searches above and both Edinburgh News pages: no predicted XI for either side. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -2077,7 +2000,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). Sports Mole (15 Dec) and The False 9 (16 Dec) predicted XIs; they differ at right back, wide and striker."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). Sports Mole (15 Dec) and The False 9 (16 Dec) predicted XIs; they differ at right back, wide and striker. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -2168,7 +2091,7 @@
     "lineups": {
      "status": "probable",
      "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Red Star Matheus; Gashtarov, Gudelj, Nakayama; Kostov, Krunic, Ivanic, Handel; Bukari, Arnautovic, Lucic. Trabzonspor Onana; Pina, Savic, Ozkacar, Cabral; Tufan, Mendy, Muci; Simsir, Onuachu, Saviolo."
+     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Red Star Matheus; Gashtarov, Gudelj, Nakayama; Kostov, Krunic, Ivanic, Handel; Bukari, Arnautovic, Lucic. Trabzonspor Onana; Pina, Savic, Ozkacar, Cabral; Tufan, Mendy, Muci; Simsir, Onuachu, Saviolo. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
     }
    },
    "written_at": "2026-12-17T16:20:00Z"
@@ -4262,6 +4185,992 @@
     }
    },
    "written_at": "2026-12-17T09:15:00Z"
+  },
+  "401875506": {
+   "overall": "NEC Nijmegen are 9th with 20 points from 16 games and have won two of their last three (WLLWW); ADO Den Haag are 17th of 18 with 10 points from 15 games (LWLLD) and deep in relegation trouble. The numbers make NEC clear favourites at home (61% win, 21% draw, 17% ADO). Nobody is in the brief's missing list on either side, and this is the last round before the winter break: both teams next play on 10 January, 21 days later, so there is no rotation pressure. No referee is named in the brief yet. The numbers expect more goals than either side's real season shows here (NEC 1.5 at home, ADO 0.6 away), which the full research should look into. This is a light view written about 64 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.5 goals",
+    "text": "The numbers expect 3.5 goals (NEC 2.3, ADO 1.2), with only tiny form moves already in. That is above the real season: NEC score 1.5 a game at home (2.0 in the last five) and ADO 0.6 away, though 1.2 in their last five, both flagged in the brief. A gap like that only earns a size with a reason behind it (a new coach, a style change, injuries), and there is no research yet, so I stay at 3.5 and leave it for the full research at 48 h."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers expect 9.6 corners, 6.5 for NEC and 3.1 for ADO, with about 1.5% taken off each side for recent form. NEC's home season (6.0) is close, though only 4.4 in their last five; ADO's away figure (3.1) matches exactly. Nothing points either way, so I stay at 9.6."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.2 cards",
+    "text": "The numbers expect 4.2 cards (NEC 1.8, ADO 2.4), and already add about 6% to NEC for a busier recent run (15 cards in their last six) and 2.5% to ADO. NEC's home season is low (1.1 a game) but 2.5 in the last five. No referee is named yet, so his record is not in; I stay at 4.2 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 30 shots",
+    "text": "The numbers expect 29.9 shots, 20.0 for NEC and 9.9 for ADO, with small form moves already in. NEC's real home average is lower (17.5, 15.4 in the last five), while ADO have taken 13.2 a game in their last five away. A gap alone is not a reason to lean lower on shots without a concrete fact, so I keep the numbers' 29.9."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 on target",
+    "text": "The numbers expect 10.5 shots on target (NEC 6.8, ADO 3.7). ADO's figure is flagged as well above their away season (2.4), but their last five away games averaged 4.6, so the recent run sits closer to the numbers; NEC's home figure is 5.7. With no news yet, I stay at 10.5."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875506"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); NEC Nijmegen team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); ADO Den Haag team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB referee appointments (reported by VI) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401875509": {
+   "overall": "Feyenoord are 6th with 26 points from 16 games and in a bad run, four defeats and a draw in their last five (LLDLL); FC Twente are 4th with 30 points from 15 games (WDWWL). The numbers make it close (Feyenoord 42%, draw 26%, Twente 33%), and Feyenoord have conceded 15 goals in their last six, which the form adjustments already see. Nobody is in the brief's missing list, and this is the last round before the winter break (Feyenoord next play PSV on 10 January, Twente on 8 January), so there is no rotation pressure. No referee is named yet; whether Feyenoord's slump has a cause the numbers cannot see (injuries, the coach's position) is a question for the full research. This is a light view written about 66 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.4 goals",
+    "text": "The numbers expect 3.4 goals (Feyenoord 1.8, Twente 1.6), already a lively game with small form moves in. Twente's real away average is higher (2.4 a game, flagged) but only 1.2 in their last five, so the recent run backs the numbers' lower figure. With no research yet I stay at 3.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.9 corners",
+    "text": "The numbers expect 9.9 corners, 5.9 for Feyenoord and 4.1 for Twente, with about 3% taken off Twente for form. Both sides have won more at these venues this season (Feyenoord 7.0 at home, Twente 5.5 away), but not by enough to flag, and there is no news yet. I stay at 9.9."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 cards",
+    "text": "The numbers expect 3.0 cards (Feyenoord 1.4, Twente 1.6), already up about 6% for Feyenoord and 2% for Twente on recent form, and 3% on Twente from past meetings. Feyenoord's home season is very quiet (0.8 a game) but 1.8 in the last five. No referee is named yet, so I stay at 3.0 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29.0 shots, 14.9 for Feyenoord and 14.1 for Twente, with about 10% already added to Twente for their recent volume (110 in their last six). Both teams' real season figures here are higher (Feyenoord 19.0 at home, Twente 18.0 away), but without a concrete fact I do not move shots either way. I keep the numbers' 29.0."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.1 on target",
+    "text": "The numbers expect 10.1 shots on target (Feyenoord 5.0, Twente 5.1), already 5% down for Feyenoord and 8% up for Twente on recent form. Their seasons here run a little higher (6.1 and 6.5). With no news yet, I stay at 10.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875509"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Feyenoord Rotterdam team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); FC Twente team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB referee appointments (reported by VI) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401875504": {
+   "overall": "SC Cambuur are 12th with 19 points from 16 games (LWDLL) and host FC Groningen, 8th with 20 points (LLDDW). The numbers see an open game (Cambuur 40%, draw 21%, Groningen 39%) and expect 4.4 goals. Cambuur are without Ismaël Baouf, sent off last match; the numbers already count it both ways (about -4% on Cambuur's goals, +6% on Groningen's). This is the last round before the winter break (both next play on 10 January), so no rotation pressure, and no referee is named yet. This is a light view written about 66 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.4 goals",
+    "text": "The numbers expect 4.4 goals, 2.2 for each side, already including Baouf's ban (about -4% on Cambuur, +6% on Groningen) and form moves that add 4% to Cambuur. Both sides' real seasons back high scoring here (Cambuur 2.0 at home, Groningen 2.4 away). Nothing new points either way, so I stay at 4.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.5 corners",
+    "text": "The numbers expect 8.5 corners, 4.5 for Cambuur and 4.0 for Groningen, and already take 10% off Groningen for a thin recent run (19 in their last six). Their real seasons here are lower still (Cambuur 3.6 at home, Groningen 2.7 away), but the gap is not flagged and there is no research yet. I stay at 8.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.4 cards",
+    "text": "The numbers expect 3.4 cards (Cambuur 1.5, Groningen 1.9), with about 4% added to Cambuur and 3% taken off Groningen for form. Cambuur's home season is quiet (1.1) but 2.2 in the last five. No referee is named yet, so I stay at 3.4."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29.1 shots, 14.2 for Cambuur and 14.9 for Groningen, with about 9% already added to Groningen for 114 shots in their last six. Groningen's figure is flagged as above their away season (11.6) but their last five away averaged 18.8, above the numbers. No concrete fact points either way, so I keep 29.1."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11.7 on target",
+    "text": "The numbers expect 11.7 shots on target (Cambuur 5.3, Groningen 6.3), already up 5% and 10% for form. Both sides' seasons here are close (4.4 and 6.4). With no news yet, I stay at 11.7."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875504"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); SC Cambuur team news is due in the full research at 48 h. Card bans in the brief: Ismaël Baouf (sent off last match)."
+    },
+    "away": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); FC Groningen team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB referee appointments (reported by VI) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401875507": {
+   "overall": "Go Ahead Eagles are 11th with 20 points from 16 games (WLLWL); Ajax are 2nd with 35 points and unbeaten in five (DWDWW). The numbers make Ajax favourites away (54%, draw 24%, Eagles 22%). Nobody is in the brief's missing list, and this is the last round before the winter break (Eagles next play on 10 January, Ajax on 9 January), so there is no rotation pressure. No referee is named yet. Go Ahead Eagles scored 2.4 a game at home earlier in the season but only 0.8 in their last five, and the numbers sit between, a point for the full research to check. This is a light view written about 69 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.3 goals",
+    "text": "The numbers expect 3.3 goals (Eagles 1.2, Ajax 2.0), with 4% already taken off the Eagles for scoring 4 in their last six. Both teams' season figures here are higher (Eagles 2.4 at home, Ajax 2.8 away, both flagged), but the Eagles' last five at home produced 0.8 a game and Ajax's last five away 2.2, so recent form backs the numbers. With no research yet, I stay at 3.3."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 corners",
+    "text": "The numbers expect 10.5 corners, 5.9 for the Eagles and 4.5 for Ajax, with small form and head-to-head moves in. The Eagles win more at home this season (7.6, 6.4 in the last five) and Ajax 5.1 away, slightly above, but not by enough to flag. I stay at 10.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 cards",
+    "text": "The numbers expect 3.0 cards (Eagles 1.2, Ajax 1.8), with small form and head-to-head moves of 2% or less each. The real seasons here are close (1.4 and 2.1). No referee is named yet, so I stay at 3.0 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 30 shots",
+    "text": "The numbers expect 29.6 shots, 13.6 for the Eagles and 16.0 for Ajax, with form moves under 1%. The Eagles took 17.4 a game at home this season but 14.0 in the last five; Ajax 18.6 in their last five away. No concrete fact points either way, so I keep 29.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.6 on target",
+    "text": "The numbers expect 10.6 shots on target (Eagles 5.1, Ajax 5.5). The Eagles' figure is flagged as below their home season (7.0) but their last five (6.0) are closer, and Ajax have hit 7.0 a game in their last five away. With no news yet, I stay at 10.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875507"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Go Ahead Eagles team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Ajax Amsterdam team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB referee appointments (reported by VI) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401874836": {
+   "overall": "Fiorentina are 16th with only 12 points from 15 games (DLLWL), close to the relegation places; Bologna are 8th with 22 points (WDDWL). The numbers see a very even game (Fiorentina 36%, draw 31%, Bologna 34%). Bologna are without Tommaso Pobega, banned after five yellows, which the numbers already count (about -10% on Bologna's goals). Both teams next play 13-14 days later (Fiorentina v Lazio on 2 January, Bologna v Juventus on 3 January), so no rotation pressure. No referee is named yet, and Fiorentina's real home attacking numbers run well above what the numbers expect, a point for the full research. This is a light view written about 64 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers expect 2.5 goals (Fiorentina 1.3, Bologna 1.2), already taking about 10% off Bologna for Pobega's ban (12% of their goal involvement). Both sides' real seasons at these venues are close (1.4 each). Nothing new points either way, so I stay at 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.2 corners",
+    "text": "The numbers expect 9.2 corners, 4.8 for Fiorentina and 4.4 for Bologna, with about 7% already added to Bologna for 40 corners in their last six. Fiorentina's home season is flagged higher (6.7 a game, 5.4 in the last five). That gap needs a reason before I size it, and there is no research yet, so I stay at 9.2."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.7 cards",
+    "text": "The numbers expect 4.7 cards (Fiorentina 2.2, Bologna 2.5), with about 3% added to Bologna for form and 3% from past meetings. Bologna's figure is flagged as well above their away season (1.7, 2.0 in the last five), and Fiorentina's home season is 1.9. No referee is named yet and his record can move this a lot, so I stay at 4.7 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28 shots",
+    "text": "The numbers expect 27.7 shots, 15.4 for Fiorentina and 12.3 for Bologna, already 19% up for Fiorentina (109 shots in their last six) and 5% for Bologna. Fiorentina's home season is still higher (20.7, flagged) and Bologna's last five away 17.8. Momentum has already moved part of that gap, and the shots lesson says no lean without a concrete fact, so I keep 27.7."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.7 on target",
+    "text": "The numbers expect 8.7 shots on target (Fiorentina 4.5, Bologna 4.2), already up 8% and 3% for form. Fiorentina's home figure is flagged higher (6.0, 6.2 in the last five), Bologna's 4.9 away. With no research yet, I stay at 8.7 and leave the gap to the full research."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401874836"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Fiorentina team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Bologna team news is due in the full research at 48 h. Card bans in the brief: Tommaso Pobega (yellow-card ban, 5 yellows)."
+    },
+    "referee": {
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); AIA designazioni (reported by Gazzetta and TuttoMercatoWeb) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 64 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401874785": {
+   "overall": "Torino are 13th with 16 points from 15 games and without a win in five (DLLDD); Cagliari are 12th with 17 points (WLLLD) and have scored only 3 in their last six. The numbers make Torino slight favourites (40%, draw 31%, Cagliari 30%). Torino are without Pietro Comuzzo, sent off last match, which the numbers already count (about -4.5% on Torino's goals, +6% on Cagliari's). Both teams next play on 2 January, 13 days later, so no rotation pressure. No referee is named yet; Torino's home corners, cards and shots have run far below what the numbers expect, a point for the full research. This is a light view written about 67 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers expect 2.5 goals (Torino 1.3, Cagliari 1.1), already including Comuzzo's ban both ways. Torino's home season matches (1.3), while Cagliari have scored 0.4 a game in their last five away, which momentum has partly taken in. Nothing new points either way, so I stay at 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.4 corners",
+    "text": "The numbers expect 9.4 corners, 5.2 for Torino and 4.2 for Cagliari, already 4% up for Torino on form (Cagliari conceded 39 in their last six). Torino's home season is flagged much lower (3.1 a game, 4.0 in the last five) and Cagliari win 3.5 away. That is a big gap, but it needs a reason (style, opponents) before I size it, and there is no research yet, so I stay at 9.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 cards",
+    "text": "The numbers expect 2.8 cards (Torino 1.4, Cagliari 1.5), already about 6% down on both sides for quiet recent runs. Torino's home season is flagged very low (0.5 a game) but 1.7 in the last five, close to the numbers. No referee is named yet, so I stay at 2.8 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26 shots",
+    "text": "The numbers expect 26.3 shots, 14.5 for Torino and 11.8 for Cagliari, with about 6% added to Torino for form. Torino's figure is flagged above their home season (11.0, 12.0 in the last five). The shots lesson says a gap alone is not enough to lean lower without a concrete fact, so I keep 26.3 and leave it to the full research."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.4 on target",
+    "text": "The numbers expect 8.4 shots on target (Torino 4.8, Cagliari 3.6), with small form moves in. Torino hit 4.1 a game at home this season and Cagliari 3.0 in their last five away, a little below the numbers but not flagged. With no news yet, I stay at 8.4."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401874785"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Torino team news is due in the full research at 48 h. Card bans in the brief: Pietro Comuzzo (sent off last match)."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Cagliari team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); AIA designazioni (reported by Gazzetta and TuttoMercatoWeb) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401875118": {
+   "overall": "Venezia are 19th with 11 points from 15 games but have lost only one of their last five (WLDWD); Monza are 14th with 16 points and have won three of their last five (LWLWW). The numbers see a coin toss (Venezia 34%, draw 30%, Monza 35%) in a game that matters at the bottom. Nobody is in the brief's missing list, and both teams next play on 2 January, 13 days later, so no rotation pressure. No referee is named yet. Venezia's home scoring (0.9 a game) runs below what the numbers expect, a point for the full research. This is a light view written about 67 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.6 goals",
+    "text": "The numbers expect 2.6 goals (Venezia 1.3, Monza 1.3), with 2.5% taken off Venezia for scoring 4 in their last six. Venezia's figure is flagged above their home season (0.9, 0.8 in the last five), while Monza's matches their away season (1.2). A gap needs a reason before it earns a size and there is no research yet, so I stay at 2.6."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.7 corners",
+    "text": "The numbers expect 8.7 corners, 4.5 for Venezia and 4.2 for Monza, with about 3% taken off Venezia for form. Their real seasons here are a little lower (3.9 and 3.8) but not flagged. I stay at 8.7."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.9 cards",
+    "text": "The numbers expect 3.9 cards (Venezia 1.9, Monza 2.0), already up about 7% on each side from past meetings and 2% down on Monza for form. Venezia's home season is higher (2.5 a game), Monza's away lower (1.5). No referee is named yet, so I stay at 3.9 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27 shots",
+    "text": "The numbers expect 27.3 shots, 15.3 for Venezia and 12.0 for Monza, with about 5% added to Venezia for 90 shots in their last six. Both sides' seasons here are close (15.8 and 11.1, Monza 13.2 in their last five). No concrete fact points either way, so I keep 27.3."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 on target",
+    "text": "The numbers expect 9.1 shots on target (Venezia 4.8, Monza 4.3), with small form and head-to-head moves in. Venezia hit 5.1 at home this season but only 3.8 in the last five; Monza 4.6 away. With no news yet, I stay at 9.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401875118"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Venezia team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Monza team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); AIA designazioni (reported by Gazzetta and TuttoMercatoWeb) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401882759": {
+   "overall": "Rayo Vallecano are 14th with 18 points from 17 games (LWWLL); Málaga are bottom with 5 points from 16 games and have lost their last five. The numbers make Rayo clear favourites (65% win, 22% draw, 13% Málaga). Rayo are without Pedro Díaz, sent off last match, and Málaga without defender Carlos Puga, banned after five yellows; the numbers already add about 6% to Rayo's goals for Puga's absence. Both teams next play 13-14 days later (Rayo v Atlético on 2 January), so no rotation pressure, and no referee is named yet. Rayo's attack has been far weaker this season than the numbers expect (1.2 goals a game at home, 0.6 in the last five), the main point for the full research. This is a light view written about 66 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.1 goals",
+    "text": "The numbers expect 3.1 goals (Rayo 2.2, Málaga 0.9), already adding about 6% to Rayo for Puga's ban. That is well above Rayo's real home season (1.2 a game, 0.6 in the last five, flagged), though Málaga have conceded 21 in their last six. A gap this big needs a reason (injuries, a style change) before it earns a size, and there is no research yet, so I stay at 3.1 and leave it for the full research at 48 h."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11.8 corners",
+    "text": "The numbers expect 11.8 corners, 7.1 for Rayo and 4.6 for Málaga, with 2% added to Málaga for form. Rayo's home season is lower (5.8, 5.6 in the last five), not flagged, and Málaga's away figure (3.9) is close. Nothing points either way, so I stay at 11.8."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.4 cards",
+    "text": "The numbers expect 4.4 cards (2.2 each), already about 5% down for Rayo and 4% down for Málaga on quiet recent runs. The real seasons are close (Rayo 2.4 at home, Málaga 2.0 away, 2.7 in the last five). No referee is named yet, so I stay at 4.4 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 32 shots",
+    "text": "The numbers expect 32.3 shots, 21.7 for Rayo and 10.6 for Málaga, already 7.5% up for Rayo and 4% for Málaga on form. Rayo's figure is flagged as well above their home season (16.3, 17.2 in the last five). The shots lesson says a gap alone is not enough to lean lower without a concrete fact, so I keep 32.3 and leave the gap to the full research."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.5 on target",
+    "text": "The numbers expect 10.5 shots on target (Rayo 7.3, Málaga 3.2). Rayo's figure is flagged above their home season (5.8, 4.8 in the last five); Málaga's matches their recent away run (3.2). With no research yet, I stay at 10.5."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401882759"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Rayo Vallecano team news is due in the full research at 48 h. Card bans in the brief: Pedro Díaz (sent off last match)."
+    },
+    "away": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Málaga team news is due in the full research at 48 h. Card bans in the brief: Carlos Puga (yellow-card ban, 5 yellows)."
+    },
+    "referee": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); RFEF/LaLiga designaciones arbitrales (reported by AS, Marca, Mundo Deportivo) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401882764": {
+   "overall": "Celta Vigo are 16th with 14 points from 16 games and without a win in five (DLLLD); Atlético Madrid are 3rd with 35 points but have taken two points from their last three (WWLLD). The numbers make Atlético favourites (42%, draw 29%, Celta 28%). Celta are without Aleix Febas, sent off last match; the brief shows no goal effect from his absence. Both teams next play 13-14 days later (Atlético at Rayo on 2 January), so no rotation pressure, and no referee is named yet. None of the stats is flagged: both teams' real seasons at these venues are close to what the numbers expect. This is a light view written about 68 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.6 goals",
+    "text": "The numbers expect 2.6 goals (Celta 1.2, Atlético 1.5), with small form moves up and about 5% taken off Celta from past meetings. Celta's home season matches (1.2) and Atlético score 1.8 away (2.4 in the last five), a little above, not flagged. Nothing new points either way, so I stay at 2.6."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.5 corners",
+    "text": "The numbers expect 8.5 corners, 4.1 for Celta and 4.4 for Atlético, with small form moves in. Celta win 4.0 at home this season; Atlético 5.5 away but 4.6 in the last five. I stay at 8.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.1 cards",
+    "text": "The numbers expect 4.1 cards (Celta 1.8, Atlético 2.3), with about 3% added to Celta for form and 4% from past meetings. Celta's home season is 1.4 a game (2.2 in the last five) and Atlético's away 1.8. No referee is named yet, so I stay at 4.1 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 23 shots",
+    "text": "The numbers expect 23.2 shots, 10.8 for Celta and 12.3 for Atlético, with 3.5% taken off Celta and 2% added to Atlético for form. Both sides' seasons here are a little higher (12.4 and 14.2) but not flagged. No concrete fact points either way, so I keep 23.2."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.4 on target",
+    "text": "The numbers expect 8.4 shots on target (4.2 each), with small form and head-to-head moves in. Celta hit 4.3 at home and Atlético 5.3 away this season (4.6 in the last five). With no news yet, I stay at 8.4."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401882764"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Celta Vigo team news is due in the full research at 48 h. Card bans in the brief: Aleix Febas (sent off last match)."
+    },
+    "away": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Atlético Madrid team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); RFEF/LaLiga designaciones arbitrales (reported by AS, Marca, Mundo Deportivo) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401882287": {
+   "overall": "Albacete are 18th of 22 with 18 points from 18 games but unbeaten in three (WLWDD); Mallorca are 5th with 31 points (DDWLW), in the promotion play-off places. The numbers see a tight, low-scoring game (Albacete 37%, draw 37%, Mallorca 26%; 1.7 goals). Mallorca are without Fuentes, sent off last match (27% of their goal involvement, about -21% on their goals in the numbers), and defender Miguel Calatayud, banned after five yellows (about +6% on Albacete's goals); both are already counted. Both teams next play on 3 January, 14 days later, so no rotation pressure, and no referee is named yet. This is a light view written about 66 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 1.7 goals",
+    "text": "The numbers expect 1.7 goals (Albacete 1.0, Mallorca 0.8), already taking about 21% off Mallorca for Fuentes' ban and adding 6% to Albacete for Calatayud's. Albacete's figure is flagged below their home season (1.5, 1.6 in the last five), while Mallorca score only 0.4 a game away. A gap needs a reason before it earns a size and there is no research yet, so I stay at 1.7."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.4 corners",
+    "text": "The numbers expect 10.4 corners, 5.5 for Albacete and 4.9 for Mallorca, with small form moves up. Albacete win 6.6 at home this season and Mallorca 5.1 away, both close. Nothing points either way, so I stay at 10.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.0 cards",
+    "text": "The numbers expect 5.0 cards (Albacete 2.0, Mallorca 3.0), with about 4% added to Mallorca for form; Mallorca average 3.3 cards away this season. No referee is named yet, and in Segunda his record matters a lot, so I stay at 5.0 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25 shots",
+    "text": "The numbers expect 25.5 shots, 14.2 for Albacete and 11.2 for Mallorca, already 7.6% up for Albacete and 8% down for Mallorca on form. Both match their real seasons here (14.2 and 11.4). No concrete fact points either way, so I keep 25.5."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 7.4 on target",
+    "text": "The numbers expect 7.4 shots on target (Albacete 4.2, Mallorca 3.2), already 7.5% down for Mallorca on form. Mallorca hit only 2.6 a game away (1.6 in the last five) and Albacete 4.8 at home. With no research yet, I stay at 7.4."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401882287"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Albacete team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Mallorca team news is due in the full research at 48 h. Card bans in the brief: Miguel Calatayud (yellow-card ban, 5 yellows); Fuentes (sent off last match)."
+    },
+    "referee": {
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); RFEF/LaLiga designaciones arbitrales for Segunda (reported by AS, Marca, club sites) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 66 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401883080": {
+   "overall": "Tenerife are 13th with 23 points from 18 games (DLDWL); Real Oviedo are 11th with 25 points but have won only one of their last five (LLDLW). The numbers make Tenerife slight favourites (42%, draw 33%, Oviedo 26%). Oviedo are without Carlos Domínguez, sent off last match (17% of their goal involvement); the numbers already take about 13% off Oviedo's goals and add 6% to Tenerife's. Both teams next play on 3 January, 14 days later, so no rotation pressure, and no referee is named yet. This is a light view written about 68 hours out from the brief alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.2 goals",
+    "text": "The numbers expect 2.2 goals (Tenerife 1.3, Oviedo 0.9), already including Domínguez's ban both ways. Tenerife's home season is 1.1 (0.8 in the last five) and Oviedo's away 1.3. Nothing new points either way, so I stay at 2.2."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.8 corners",
+    "text": "The numbers expect 9.8 corners, 5.6 for Tenerife and 4.2 for Oviedo, already about 9% up for Tenerife on form (36 in their last six). Tenerife's figure is flagged above their home season (4.1), but their last five at home averaged 6.2, above the numbers, so recent form backs it. I stay at 9.8."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.4 cards",
+    "text": "The numbers expect 5.4 cards (Tenerife 2.4, Oviedo 3.0), with about 4% already added to Oviedo for 23 cards in their last six; Oviedo average 3.7 away this season. No referee is named yet, so I stay at 5.4 until he is appointed."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 24 shots",
+    "text": "The numbers expect 23.6 shots, 12.9 for Tenerife and 10.7 for Oviedo, with about 6% added to Tenerife for form. Their seasons here are close (10.9 and 12.0). No concrete fact points either way, so I keep 23.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 7.8 on target",
+    "text": "The numbers expect 7.8 shots on target (Tenerife 4.4, Oviedo 3.4), already 9% up for Tenerife on form. Oviedo's figure is flagged below their away season (4.7, 4.6 in the last five), though Domínguez's ban takes part of their attack away. With no research yet, I stay at 7.8."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401883080"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Tenerife team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Real Oviedo team news is due in the full research at 48 h. Card bans in the brief: Carlos Domínguez (sent off last match)."
+    },
+    "referee": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); RFEF/LaLiga designaciones arbitrales for Segunda (reported by AS, Marca, club sites) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:11:00Z"
+  },
+  "401878739": {
+   "overall": "Brighton are 3rd with 27 points from 15 games but have won only one of their last five (LLDDW), while Ipswich are 18th with 12 points and have lost four of their last five (LDLLL). The numbers make Brighton clear favourites (69% win, 20% draw, 11% Ipswich) and expect a lopsided game: about 20 Brighton shots to 9. Neither side has anyone in the brief's missing list, no referee is named yet, and both next play on 26 December (Brighton at Fulham, Ipswich at home to Brentford), six days later, so there is no rotation pressure. This is a light view written about 67 hours out from the numbers alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.1 goals",
+    "text": "The numbers expect 3.1 goals (Brighton 2.3, Ipswich 0.8), with Ipswich's poor recent scoring (4 in their last six) already trimming their side a little. Ipswich have actually scored 1.2 a game away this season, more than the 0.8 here, but only 0.6 in their last five, so the low figure fits their current form; Brighton have scored just 0.8 a game in their last five at home against a season average of 2.7. Without team news there is no new fact to move on, so I stay at 3.1."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.4 corners",
+    "text": "The numbers expect 9.4 corners (Brighton 5.5, Ipswich 3.9). Brighton average 6.3 at home this season but only 4.0 in their last five, and Ipswich's 4.0 away matches their number; the recent dip for both is already in through momentum. Nothing points either way yet, so I stay at 9.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.5 cards",
+    "text": "The numbers expect 4.5 cards (Brighton 2.1, Ipswich 2.4), close to both sides' real season (2.3 and 2.4), with a small bump for Brighton's recent card count already in. No referee is named yet, so the numbers use an average one; his record comes in once he is appointed. I stay at 4.5."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29 shots, 20.3 for Brighton and 8.6 for Ipswich; Brighton's busy recent shooting (120 in the last six) already adds about 13% to their side, and Ipswich's quieter spell takes about 6% off theirs. Our past leans on shots went wrong too often, so I keep shots at the numbers unless a concrete fact points lower, and at ~67 h there is none yet. I stay at 29."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 shots on target",
+    "text": "The numbers expect 9.0 shots on target (Brighton 6.3, Ipswich 2.7). Ipswich have hit the target only 15 times in their last six, and the numbers already take about 10% off their side for it, while Brighton's side gets about 5% more. No team news yet, so I stay at 9.0."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401878739"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Brighton & Hove Albion team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Ipswich Town team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Premier League match officials (premierleague.com, reported by BBC and Sky) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
+  },
+  "401879198": {
+   "overall": "Nottingham Forest (14th, 15 points, LWDDD) host Everton (13th, 18 points, LDLDL): two lower mid-table sides three points apart, neither in good form. The numbers see a close game (37% Forest, 32% draw, 31% Everton) with few goals. Forest's defender Murillo is banned (fifth yellow card) and the numbers already count it: a little off Forest's goals and about 6% more for Everton's. No referee is named yet; Forest next go to Manchester United on 27 December and Everton host Sunderland on the 26th, so there is no midweek rotation. This is a light view written about 67 hours out from the numbers alone; the full research (team news, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.3 goals",
+    "text": "The numbers expect 2.3 goals (Forest 1.2, Everton 1.1). Murillo's ban is already in: Everton's side goes up about 6% without a regular centre-back, Forest's down 2%. Both sides score little this season at this venue (Forest 0.9 at home, Everton 0.8 away), close to what the numbers give, so I stay at 2.3."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.7 corners",
+    "text": "The numbers expect 9.7 corners (Forest 5.2, Everton 4.5). Forest have won only 4.0 a game at home this season and 2.8 in their last five, and the numbers already take about 4% off their side for that; Everton win 5.2 away, more than the 4.5 here. The two gaps roughly cancel, and with no team news I stay at 9.7."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.6 cards",
+    "text": "The numbers expect 3.6 cards (Forest 1.4, Everton 2.2). Forest have been shown 1.7 a game at home this season, a bit above their number here, Everton 2.1 away. No referee is named yet, so the numbers use an average one until he is appointed. I stay at 3.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.5 shots",
+    "text": "The numbers expect 28.5 shots (Forest 16.9, Everton 11.6), with recent form already adding about 8% to Forest and 6% to Everton. Forest's real home average is lower (13.9), but our past leans on shots went wrong too often, so I keep shots at the numbers unless a concrete fact points lower, and at ~67 h there is none yet. I stay at 28.5."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8 shots on target",
+    "text": "The numbers expect 7.9 shots on target (Forest 4.5, Everton 3.5). Forest's figure is well above their real season at home (3.3 a game, 3.8 in the last five); that gap needs a reason before I follow it, and the full research at 48 h will look for one (lineup, style). Until then I stay at 7.9."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401879198"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Nottingham Forest team news is due in the full research at 48 h. Card bans in the brief: Murillo (fifth yellow), already counted."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Everton team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Premier League match officials (premierleague.com, reported by BBC and Sky) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
+  },
+  "401878738": {
+   "overall": "A relegation six-pointer: Sunderland are 17th with 13 points (DLLWD) and Crystal Palace bottom with 11 (LLLDW). The numbers lean slightly to Sunderland (41% win, 31% draw, 29% Palace). Neither side has anyone in the brief's missing list and no referee is named yet. Sunderland go to Everton on 26 December and Palace host Arsenal on the 27th, so there is no rotation pressure. Two season flags stand out: the numbers give Sunderland far more goals and Palace far more corners than they have managed this season. This is a light view written about 67 hours out from the numbers alone; the full research (team news, the referee, probable line-ups) comes two days before kick-off and will look at both flags.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers expect 2.5 goals (Sunderland 1.4, Palace 1.1). Sunderland have scored only 0.6 a game at home this season (0.8 in the last five), far below 1.4, but Palace have conceded plenty lately (110 shots faced in their last six), which partly explains the number. Whether the gap is real now needs research, so I stay at 2.5 for now."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.3 corners",
+    "text": "The numbers expect 9.3 corners (Sunderland 5.4, Palace 3.9). Palace have won only 2.2 corners a game away this season (1.6 in the last five), and the numbers already take about 4% off their side; but they also concede many (49 in their last six), which pushes Sunderland's side up. The two pull against each other, so I stay at 9.3."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.9 cards",
+    "text": "The numbers expect 3.9 cards (Sunderland 1.7, Palace 2.2), close to both sides' season (2.0 and 2.1). A relegation game can get tense, but the numbers have no stakes flag here and that alone is not a fact. No referee is named yet, so they use an average one. I stay at 3.9."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 24.5 shots",
+    "text": "The numbers expect 24.5 shots (Sunderland 14.2, Palace 10.3). Sunderland have managed only 8.6 a game in their last five at home, and recent form is already in (Sunderland +5.5% because Palace concede so many, Palace -4%). Our past leans on shots went wrong too often, so I keep shots at the numbers unless a concrete fact points lower, and at ~67 h there is none yet. I stay at 24.5."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8 shots on target",
+    "text": "The numbers expect 8.1 shots on target (Sunderland 4.4, Palace 3.6). Sunderland's home figure this season is 3.9 (2.6 in the last five), a little below the number, Palace's 3.3 away is close. No team news yet, so I stay at 8.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401878738"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Sunderland team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Crystal Palace team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Premier League match officials (premierleague.com, reported by BBC and Sky) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
+  },
+  "401879204": {
+   "overall": "Leaders Arsenal (34 points from 15 games) host Manchester United, 19th with 11 points and four defeats in five (LLLWL). Arsenal's own run is four draws and a win (DDDDW). The numbers make Arsenal strong favourites (65% win, 22% draw, 13% United) and expect about 3 goals. Neither side has anyone in the brief's missing list and no referee is named yet; both play again on 27 December (Arsenal at Crystal Palace, United at home to Nottingham Forest), seven days later. This is a light view written about 69 hours out from the numbers alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3 goals",
+    "text": "The numbers expect 3.0 goals (Arsenal 2.1, United 0.9), in line with Arsenal's 2.2 a game at home and United's 0.8 away this season. Arsenal have drawn four of their last five, but their goal count over six games is about what the numbers expected. With no team news I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.7 corners",
+    "text": "The numbers expect 9.7 corners (Arsenal 5.9, United 3.8). United win 5.5 a game away this season, well above 3.8, but Arsenal concede few (24 in their last six) and United's recent drop is already in (about -3%), so the opponent explains much of the gap. I stay at 9.7."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.7 cards",
+    "text": "The numbers expect 3.7 cards (Arsenal 1.6, United 2.1), close to both sides' season averages (1.6 and 1.8). No referee is named yet, so the numbers use an average one until he is appointed. I stay at 3.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29.3 shots (Arsenal 16.9, United 12.4), with recent form already adding about 12% to Arsenal and 10% to United, who have shot 19.2 times a game in their last five away. Our past leans on shots went wrong too often, so I keep shots at the numbers unless a concrete fact points lower, and at ~67 h there is none yet. I stay at 29.3."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 shots on target",
+    "text": "The numbers expect 9.1 shots on target (Arsenal 5.6, United 3.6). United have hit the target 6.8 times a game in their last five away, well above their season (4.2), and the numbers add about 5% for it. No team news yet, so I stay at 9.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401879204"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Arsenal team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Manchester United team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Premier League match officials (premierleague.com, reported by BBC and Sky) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 69 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
+  },
+  "401884697": {
+   "overall": "SC Freiburg are 3rd with 27 points from 13 games and in good form (WWDDW); VfB Stuttgart are 10th with 17 points (WDDLW). The numbers give Freiburg the edge at home (41% win, 26% draw, 33% Stuttgart) and expect an open game with about 3.3 goals. It is both sides' last game before the winter break: they next play on 9 January, 20 days later, so there is no reason to rest anyone. Nobody is in the brief's missing list and no referee is named yet. This is a light view written about 67 hours out from the numbers alone; the full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.3 goals",
+    "text": "The numbers expect 3.3 goals (Freiburg 1.8, Stuttgart 1.6). Freiburg have scored 2.4 a game at home this season (2.2 in the last five), more than the 1.8 here, while Stuttgart score only 1.3 away (6 in their last six, already trimmed about 3.5%). The two gaps point opposite ways and no research is in yet, so I stay at 3.3."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers expect 9.2 corners (Freiburg 4.7, Stuttgart 4.5). Stuttgart win 5.7 a game away (7.4 in the last five) and the numbers already add about 3% for it, while Freiburg have won only 2.6 a game in their last five at home (about -2% in). Nothing new yet, so I stay at 9.2."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4 cards",
+    "text": "The numbers expect 4.0 cards (2.0 each), matching both sides' season (Freiburg 2.0 at home, Stuttgart 1.9 away). No referee is named yet, so the numbers use an average one until he is appointed. I stay at 4.0."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers expect 29 shots (Freiburg 15.7, Stuttgart 13.3). Stuttgart have taken 16.2 a game away this season (18.4 in the last five), more than their number, and recent form already adds about 3% to them and 7% to Freiburg. Nothing points lower, so I stay at 29."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 shots on target",
+    "text": "The numbers expect 9.6 shots on target (Freiburg 5.4, Stuttgart 4.2). Stuttgart's aim has been off lately (24 on target in their last six), and the numbers already take about 7% off their side for it. No team news yet, so I stay at 9.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401884697"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); SC Freiburg team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); VfB Stuttgart team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); DFB Schiedsrichteransetzungen (reported by Kicker) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 67 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
+  },
+  "401885361": {
+   "overall": "Two mid-table sides a point apart: C.D. Nacional are 11th with 16 points (LWWLW) and Moreirense 12th with 15 (WLLLD). The numbers see a close game (39% Nacional, 31% draw, 30% Moreirense) with about 2.5 goals and a fairly high card count, as usual in the Primeira Liga. Nacional next go to FC Porto on 28 December, eight days later; Moreirense have 14 days until they host Académico de Viseu, so rotation should not matter. Nobody is in the brief's missing list and no referee is named yet. This is a light view written about 68 hours out from the numbers alone; the full research (team news, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers expect 2.5 goals (Nacional 1.3, Moreirense 1.1). Nacional have scored only 1.0 a game at home (0.8 in the last five), a bit below their number, while Moreirense's 1.1 away matches theirs. No team news yet, so I stay at 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers expect 9.0 corners (Nacional 4.8, Moreirense 4.2). Moreirense's 4.2 is far above their season away (2.3), but they have won exactly 4.2 a game in their last five away, so their recent form backs the number. Nacional's recent dip is already in (about -2%). I stay at 9.0."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5 cards",
+    "text": "The numbers expect 5.0 cards (Nacional 2.3, Moreirense 2.7). Nacional have picked up 3.2 a game in their last five at home and Moreirense 2.8 away, a little above the numbers, but their six-game card counts are close to expected. No referee is named yet, so the numbers use an average one. I stay at 5.0."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25 shots",
+    "text": "The numbers expect 24.7 shots (Nacional 13.4, Moreirense 11.3). Nacional's shooting has dropped (9.4 a game in the last five at home) and the numbers already take about 6% off their side; Moreirense's rise is in too (+4.6%). Our past leans on shots went wrong too often, so I keep shots at the numbers unless a concrete fact points lower, and at ~67 h there is none yet. I stay at 24.7."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8 shots on target",
+    "text": "The numbers expect 8.0 shots on target (Nacional 4.4, Moreirense 3.6). Both sides sit a little below that on this season's real figures (3.9 and 3.0), and Nacional's recent drop is already in (about -4%). No team news yet, so I stay at 8.0."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401885361"
+   ],
+   "team_news": {
+    "checked": "2026-12-17T19:12:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); C.D. Nacional team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Moreirense team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "referee": {
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Conselho de Arbitragem FPF nomeações (reported by Record, A Bola, O Jogo) are checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode about 68 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-17T19:12:00Z"
   }
  }
 }
