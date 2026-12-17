@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-17T16:17:27+00:00",
+ "written_at": "2026-12-17T17:57:41+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-17T10:04:03Z",
+  "latest_at": "2026-12-17T16:17:09Z",
   "failed": [],
   "runs": [
+   {
+    "id": 50098810281,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-17T16:17:09Z",
+    "title": "Analyst views: 17:07 deep run, 18 Conference League matches",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50098810281",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 50027225383,
     "event": "schedule",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 49762780223,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-16T09:20:44Z",
-    "title": "Analyst views: 20 matches (18 Conference League full, 2 light)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/49762780223",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-17T10:04:40.860588+00:00",
-  "live_meta_updated_at": "2026-12-17T10:04:40.860588+00:00",
+  "repo_meta_updated_at": "2026-12-17T16:17:27.660865+00:00",
+  "live_meta_updated_at": "2026-12-17T16:17:27.660865+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
