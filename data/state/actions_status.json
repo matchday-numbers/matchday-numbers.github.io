@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-19T21:28:32+00:00",
+ "written_at": "2026-12-19T21:40:29+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-19T21:05:02Z",
+  "latest_at": "2026-12-19T21:28:07Z",
   "failed": [],
   "runs": [
+   {
+    "id": 50541919826,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T21:28:07Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50541919826",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 50539580879,
     "event": "workflow_dispatch",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 50529226699,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-19T19:21:52Z",
-    "title": "Analyst view: Utrecht-Heerenveen late team news",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50529226699",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-19T21:05:27.622491+00:00",
-  "live_meta_updated_at": "2026-12-19T21:05:27.622491+00:00",
+  "repo_meta_updated_at": "2026-12-19T21:28:32.676868+00:00",
+  "live_meta_updated_at": "2026-12-19T21:28:32.676868+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
