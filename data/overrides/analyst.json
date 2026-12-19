@@ -3133,7 +3133,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401883084": {
-   "overall": "A top-six meeting: Burgos are 6th with 30 points (LWLWL) and Girona 4th with 31 (WWLWD), and the numbers see it as close to even. Neither side has a ban in our card data, and Saturday's check again found no injury or team news for either side and no probable line-ups. The referee is not confirmed: the LaLiga match page lists the officials without roles, so the cards number uses an average official. An undated, auto-generated page seen on Friday mentioned Girona rotating after a cup game, but nothing confirms it and both teams next play on 2 January, 14 days later, so it is not sized; the view stays with the numbers.",
+   "overall": "A top-six meeting: Burgos are 6th with 30 points (LWLWL) and Girona 4th with 31 (WWLWD), and the numbers see it as close to even. Neither side has a ban in our card data, and Saturday's check again found no injury or team news for either side and no probable line-ups. The referee is not confirmed: the LaLiga match page lists the officials without roles, so the cards number uses an average official. An undated, auto-generated page seen on Friday mentioned Girona rotating after a cup game, but nothing confirms it and both teams next play on 2 January, 14 days later, so it is not sized; the view stays with the numbers. Deep check at 16:20 UTC: searches and LaLiga's match page again gave no team news, line-ups or referee with a role (six officials listed without roles), so the view still rests on the table and form and stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -3168,30 +3168,30 @@
     "https://www.laliga.com/en-CO/match/temporada-2026-2027-laliga-hypermotion-burgos-cf-girona-fc-19"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": null,
     "away": null,
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "19 Dec ~09:00 UTC: search 'laliga.com partido ... burgos cf girona fc 19'; fetched laliga.com match page (retrieved 19 Dec 07:31 UTC: no absences or line-ups). 18 Dec: 'Burgos Girona previa El Plantío bajas Segunda División', 'Girona Burgos Míchel rueda de prensa previa El Plantío Segunda' (old results only); starting11 fixture page. No Burgos team news found."
+     "searched": "19 Dec ~09:00 UTC: search 'laliga.com partido ... burgos cf girona fc 19'; fetched laliga.com match page (retrieved 19 Dec 07:31 UTC: no absences or line-ups). 18 Dec: 'Burgos Girona previa El Plantío bajas Segunda División', 'Girona Burgos Míchel rueda de prensa previa El Plantío Segunda' (old results only); starting11 fixture page. No Burgos team news found.; 19 Dec 16:20 UTC deep: 'Burgos Girona previa bajas alineación árbitro 19 diciembre', 'Burgos Girona ... rueda de prensa previa' (old results); laliga.com page no absences"
     },
     "away": {
-     "searched": "19 Dec ~09:00 UTC: same search and page as home; no Girona team news. 18 Dec: same queries; starting11's undated rotation remark not confirmed by any club or news source."
+     "searched": "19 Dec ~09:00 UTC: same search and page as home; no Girona team news. 18 Dec: same queries; starting11's undated rotation remark not confirmed by any club or news source.; 19 Dec 16:20 UTC deep: same searches, nothing on Girona"
     },
     "referee": {
-     "searched": "19 Dec ~07:30-09:30 UTC (researcher): searched 'designaciones jornada 19' for RFEF/LaLiga; no round-19 designations page appeared (only old seasons' RFEF pages, not fetched). Fetched the laliga.com match page (19 Dec 07:31 UTC): six officials listed WITHOUT roles; a search 'Ais Reig Burgos Girona árbitro Segunda' found only referee profile pages, no appointment article. Not entered. Earlier, 18 Dec ~08:00 UTC: 'designaciones arbitrales Segunda División jornada 19 ...' and 'árbitros jornada 19 LaLiga Hypermotion 2026-27 designados' gave only an old RFEF page (2018) and the J19 sanctions PDF. No official appointment found, so no referee entered."
+     "searched": "19 Dec ~07:30-09:30 UTC (researcher): searched 'designaciones jornada 19' for RFEF/LaLiga; no round-19 designations page appeared (only old seasons' RFEF pages, not fetched). Fetched the laliga.com match page (19 Dec 07:31 UTC): six officials listed WITHOUT roles; a search 'Ais Reig Burgos Girona árbitro Segunda' found only referee profile pages, no appointment article. Not entered. Earlier, 18 Dec ~08:00 UTC: 'designaciones arbitrales Segunda División jornada 19 ...' and 'árbitros jornada 19 LaLiga Hypermotion 2026-27 designados' gave only an old RFEF page (2018) and the J19 sanctions PDF. No official appointment found, so no referee entered.; 19 Dec 16:20 UTC deep: laliga.com page lists Ais Reig, Álvarez Rodríguez, Muñiz Ruiz, Rivera Olmedo, Cantón Vitoria, Esteve Valenzuela without roles; RFEF search gave only 2019-20 pages"
     },
     "lineups": {
      "status": "not found",
      "searched": "19 Dec: laliga.com match page has no line-ups. 18 Dec: starting11 shows formation diagrams with no names."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401882285": {
-   "overall": "Real Sociedad II are 20th with 16 points (DLLWL), in the relegation places, while Córdoba are 8th on 29 (DWWWL) and scoring freely away (2.8 a game in their last five). Our card data has Córdoba's Álex Martín banned (fifth yellow); the numbers list it but it moves almost nothing, and no club or press page confirmed it. Saturday's check found no preview with team news or probable line-ups, and the referee is not confirmed: the LaLiga match page lists officials without roles, so the cards number uses an average official. Both sides next play 14-15 days later, after the winter break. The numbers expect an open game (3.3 goals), above Real Sociedad II's real home scoring, but nothing turned up to move them.",
+   "overall": "Real Sociedad II are 20th with 16 points (DLLWL), in the relegation places, while Córdoba are 8th on 29 (DWWWL) and scoring freely away (2.8 a game in their last five). Our card data has Córdoba's Álex Martín banned (fifth yellow); the numbers list it but it moves almost nothing, and no club or press page confirmed it. Saturday's check found no preview with team news or probable line-ups, and the referee is not confirmed: the LaLiga match page lists officials without roles, so the cards number uses an average official. Both sides next play 14-15 days later, after the winter break. The numbers expect an open game (3.3 goals), above Real Sociedad II's real home scoring, but nothing turned up to move them. Deep check at 16:20 UTC: searches and LaLiga's match page again gave no team news, line-ups or referee, so the view still rests on the table and form and stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -3223,30 +3223,30 @@
     "text": "The numbers say 9.8 shots on target. Córdoba have hit the target 7.0 a game in their last five away and momentum already adds about 8% for it; Real Sociedad II's 3.7 at home this season is a bit under the 4.8 expected. Nothing new points either way, so I stay at 9.8."
    },
    "sources": [
-    "https://www.laliga.com/en-US/match/temporada-2026-2027-laliga-hypermotion-r-sociedad-b-cordoba-cf-19"
+    "https://www.laliga.com/es-MA/partido/temporada-2026-2027-laliga-hypermotion-r-sociedad-b-cordoba-cf-19"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": null,
     "away": null,
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "19 Dec ~09:00 UTC: search 'laliga.com partido ... r sociedad b cordoba cf 19'; fetched laliga.com match page (no absences or line-ups). 18 Dec: 'Real Sociedad B Córdoba previa Zubieta bajas Segunda División', 'Córdoba CF Real Sociedad B Zubieta Iván Ania rueda de prensa Álex Martín sanción' (only last season's fixtures). No Real Sociedad II team news found."
+     "searched": "19 Dec ~09:00 UTC: search 'laliga.com partido ... r sociedad b cordoba cf 19'; fetched laliga.com match page (no absences or line-ups). 18 Dec: 'Real Sociedad B Córdoba previa Zubieta bajas Segunda División', 'Córdoba CF Real Sociedad B Zubieta Iván Ania rueda de prensa Álex Martín sanción' (only last season's fixtures). No Real Sociedad II team news found.; 19 Dec 16:20 UTC deep: 'Real Sociedad B Córdoba previa bajas árbitro Zubieta' (old results); laliga.com page (18 Dec) no injuries"
     },
     "away": {
-     "searched": "19 Dec ~09:00 UTC: same search and page as home; Álex Martín's 5th-yellow ban (our card data) still not confirmed by any page; no other Córdoba news. 18 Dec: same queries as home."
+     "searched": "19 Dec ~09:00 UTC: same search and page as home; Álex Martín's 5th-yellow ban (our card data) still not confirmed by any page; no other Córdoba news. 18 Dec: same queries as home.; 19 Dec 16:20 UTC deep: same, nothing new on Córdoba"
     },
     "referee": {
-     "searched": "19 Dec ~07:30-09:30 UTC (researcher): searched 'designaciones jornada 19' for RFEF/LaLiga; no round-19 designations page appeared (only old seasons' RFEF pages, not fetched). Fetched the laliga.com match page (19 Dec): six officials listed WITHOUT roles, so no appointed referee can be named. Earlier, 18 Dec ~08:00 UTC: 'designaciones arbitrales Segunda División jornada 19 ...' and 'árbitros jornada 19 LaLiga Hypermotion 2026-27 designados' gave only an old RFEF page (2018) and the J19 sanctions PDF. No official appointment found, so no referee entered."
+     "searched": "19 Dec ~07:30-09:30 UTC (researcher): searched 'designaciones jornada 19' for RFEF/LaLiga; no round-19 designations page appeared (only old seasons' RFEF pages, not fetched). Fetched the laliga.com match page (19 Dec): six officials listed WITHOUT roles, so no appointed referee can be named. Earlier, 18 Dec ~08:00 UTC: 'designaciones arbitrales Segunda División jornada 19 ...' and 'árbitros jornada 19 LaLiga Hypermotion 2026-27 designados' gave only an old RFEF page (2018) and the J19 sanctions PDF. No official appointment found, so no referee entered.; 19 Dec 16:20 UTC deep: laliga.com page shows no officials; RFEF search stale"
     },
     "lineups": {
      "status": "not found",
      "searched": "19 Dec: laliga.com match page has no line-ups; no probable XI found. 18 Dec: laliga.com Lineups tab empty."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401874973": {
    "overall": "A relegation-zone meeting: Sassuolo are 17th with 12 points from 15 games (LLDLW) and Parma 18th with 11 (LLLLW), so neither can afford to lose; it is the last league game before the winter break (both play again on 3 January), so there is no rotation pressure. New today: a fantasy-football outlet quotes Parma coach Gilardino saying Diego Carlos and Fabbian will not play (one outlet, reason not given, so they are listed as doubtful and the numbers do not count them); neither was in Parma's probable XI anyway. Sassuolo report no absences: Bowie is back from his red-card ban and goalkeeper Muric is back in training and expected to start, with Berardi, Esposito and Laurientè up front in D'Aversa's 4-3-3 against Gilardino's 3-5-2. The referee is Rosario Abisso (AIA appointment), whose record of about 4.2 cards a game is now in the numbers. Both attacks have been poor and the numbers expect more shots and corners than either real season, but nothing found explains or rules out that gap, so I stay at the numbers on every stat.",
@@ -3337,7 +3337,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401875044": {
-   "overall": "A top-five meeting: AC Milan are 3rd with 34 points from 15 games (WWWWD) and Como 5th on 32 (LWWLW), both in the race for the Champions League places; no coach's words about the game were readable. It is the last league game before the winter break (Milan play again on 2 January, Como on 3 January), so there is no rotation pressure. New team news, all from one fantasy-football outlet: Rabiot is reported absent for Milan (no reason given) with Loftus-Cheek fit for the bench, and Fabregas is quoted that Addai is out while Milla is back; with no second source these are listed as doubtful and the numbers count no absences. Amorim's probable 3-4-2-1 has Modric, Pulisic, Cisse and Goncalo Ramos; Rabiot was not in the earlier probable XI, so his absence changes little. The referee is Livio Marinelli (about 3.6 cards a game), now in the numbers; both sides are booked far less this season than expected, so I take cards down, and Como shoot more away than the numbers give them, so I nudge shots up.",
+   "overall": "A top-five meeting: AC Milan are 3rd with 34 points from 15 games (WWWWD) and Como 5th on 32 (LWWLW), both in the race for the Champions League places; no coach's words about the game were readable. It is the last league game before the winter break (Milan play again on 2 January, Como on 3 January), so there is no rotation pressure. New team news, all from one fantasy-football outlet: Rabiot is reported absent for Milan (no reason given) with Loftus-Cheek fit for the bench, and Fabregas is quoted that Addai is out while Milla is back; with no second source these are listed as doubtful and the numbers count no absences. Amorim's probable 3-4-2-1 has Modric, Pulisic, Cisse and Goncalo Ramos; Rabiot was not in the earlier probable XI, so his absence changes little. The referee is Livio Marinelli (about 3.6 cards a game), now in the numbers; both sides are booked far less this season than expected, so I take cards down, and Como shoot more away than the numbers give them, so I nudge shots up. Deep check at 16:20 UTC: searches for Milan and Como press conferences and probable line-ups returned only last season's pages, so nothing has changed since this morning and every size stays as it was.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -3370,11 +3370,10 @@
    },
    "sources": [
     "https://www.pazzidifanta.com/news/milan-probabile-formazione-como-16a-giornata-seriea-2026-2027-461523",
-    "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a",
-    "https://www.fantamaster.it/probabili-formazioni-milan-como-seriea-2026-2027-notizie-fantacalcio/"
+    "https://www.legaseriea.it/serie-a/news/le-designazioni-arbitrali-della-16a"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": {
      "out": [],
      "doubtful": [
@@ -3407,10 +3406,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "19 Dec: pazzidifanta Milan probable line-up vs Como (18 Dec 22:37): Rabiot absent, Loftus-Cheek back on the bench; single outlet. Searches 'Milan Como probabili formazioni infortunati squalificati conferenza stampa Allegri' returned older seasons; a goal.com page (Mar 2025) was discarded."
+     "searched": "19 Dec: pazzidifanta Milan probable line-up vs Como (18 Dec 22:37): Rabiot absent, Loftus-Cheek back on the bench; single outlet. Searches 'Milan Como probabili formazioni infortunati squalificati conferenza stampa Allegri' returned older seasons; a goal.com page (Mar 2025) was discarded.; 19 Dec 16:20 UTC deep check: 'Milan Como probabili formazioni Rabiot conferenza stampa' returned only Jan/Feb 2026 pages, nothing new"
     },
     "away": {
-     "searched": "19 Dec: pazzidifanta (18 Dec) Como headlines only: Milla recovered, Addai out (Fabregas), Liberali unclear; separate Como article could not be opened. Search 'Fabregas Como Milan conferenza stampa Milla Addai Liberali' returned older seasons. No second outlet."
+     "searched": "19 Dec: pazzidifanta (18 Dec) Como headlines only: Milla recovered, Addai out (Fabregas), Liberali unclear; separate Como article could not be opened. Search 'Fabregas Como Milan conferenza stampa Milla Addai Liberali' returned older seasons. No second outlet.; 19 Dec 16:20 UTC: same search, nothing new on Como"
     },
     "referee": {
      "searched": "Lega Serie A 'Le designazioni arbitrali della 16a' (16 Dec 2026): Marinelli (VAR Marini). Not re-fetched."
@@ -3421,7 +3420,7 @@
      "searched": "pazzidifanta 18 Dec: Milan 3-4-2-1 Maignan; Gila, De Winter, Pavlovic; Moreira, Musah, Modric, Bartesaghi; Pulisic, Cisse; Goncalo Ramos. Como not found this pass; Fantamaster 16 Dec had a 4-2-3-1 Butez; Chalobah, Kempf, Ramon, Valle; Da Cunha, Perrone; Diao, Nico Paz, Baturina; Douvikas."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401884698": {
    "overall": "Third-placed Leverkusen (28 points, five straight wins) host sixth-placed Frankfurt (20 points, DWDWD) in the last round before the winter break; a win would put pressure on leaders Dortmund before they play at Leipzig tonight. Neither side plays again until 9-10 January, so no rotation is expected, and the league's probable XIs show Leverkusen's usual 4-2-3-1 with Schick up front against Frankfurt's 4-4-2 with Burkardt and Ebnoutalib. New since yesterday: the Bundesliga's own injury list and Sports Mole both have Robert Andrich out for Leverkusen (muscle injury) and Robin Koch out for Frankfurt (thigh surgery); both go into the numbers on the next data run, so I do not size them, and keeper Atubolu is fit after his stomach bug and starts. Daniel Siebert referees and his record (4.0 cards a game) is already in the numbers. No coach quotes or press-conference news were found this morning; my only lean stays a small one on corners, where Leverkusen's real home season sits well above the numbers.",
@@ -4104,6 +4103,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401875508": {
+   "overall": "Fortuna Sittard are 7th with 24 points from 16 games but have won one of their last five (DWLDL); Sparta Rotterdam are 16th with 13 points from 15 and one win in five (WLLDL), close to the relegation places, so the points matter more to them. It is the last game before the winter break (Fortuna next play on 8 January, Sparta on 9 January), so there is no rotation pressure. Fortuna are without Shiloh 't Zand, banned after five yellow cards, which the numbers already count; their coach Danny Buijs announced in November that he will leave when his contract ends next summer. Martens is the referee (KNVB appointment), and the numbers will use his card record. News was thin: no December team-news or preview page turned up for either side, so this view rests on form and context and stays at the numbers. A second search this morning again found no current team news for either side, so both stay unknown. Deep check at 16:20 UTC: Dutch searches for injuries and line-ups returned only old matches, so team news is still unknown and the view stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -4134,12 +4134,11 @@
     "call": "Around 9.7 shots on target",
     "text": "The numbers say 9.7 shots on target (Fortuna 4.6, Sparta 5.2), already counting form (-5.3% for Fortuna, who managed only 15 on target in their last six; +3.7% for Sparta). Fortuna's 2.4 a game at home in their last five is well below the numbers, but recent form is already partly taken off and no news gives a further reason, so I stay at 9.7."
    },
-   "overall": "Fortuna Sittard are 7th with 24 points from 16 games but have won one of their last five (DWLDL); Sparta Rotterdam are 16th with 13 points from 15 and one win in five (WLLDL), close to the relegation places, so the points matter more to them. It is the last game before the winter break (Fortuna next play on 8 January, Sparta on 9 January), so there is no rotation pressure. Fortuna are without Shiloh 't Zand, banned after five yellow cards, which the numbers already count; their coach Danny Buijs announced in November that he will leave when his contract ends next summer. Martens is the referee (KNVB appointment), and the numbers will use his card record. News was thin: no December team-news or preview page turned up for either side, so this view rests on form and context and stays at the numbers. A second search this morning again found no current team news for either side, so both stay unknown.",
    "sources": [
     "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": null,
     "away": null,
     "referee": {
@@ -4149,10 +4148,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "Searched again 19 Dec: 'Fortuna Sittard Sparta Rotterdam blessures voorbeschouwing zaterdag 19 december': results were betting sites (not used), old NOS articles and old Sports Mole previews (the fetched one was from Jan 2024), plus a FotMob page; no December 2026 team news for either side. 18 Dec: 'Fortuna Sittard Sparta Rotterdam voorbeschouwing persconferentie blessures schorsing', 'Fortuna Sittard Buijs trainer voorbeschouwing winterstop december 2026', 'Sparta persconferentie blessures terugkeer winterstop'; nos.nl, VI and fcupdate results older. 't Zand's ban comes from our card data."
+     "searched": " no December 2026 team news for either side. 18 Dec: 'Fortuna Sittard Sparta Rotterdam voorbeschouwing persconferentie blessures schorsing', 'Fortuna Sittard Buijs trainer voorbeschouwing winterstop december 2026', 'Sparta persconferentie blessures terugkeer winterstop'; nos.nl, VI and fcupdate results older. 't Zand's ban comes from our card data.; 19 Dec 16:20 UTC deep: 'Fortuna Sittard Sparta Rotterdam voorbeschouwing blessures opstelling', '... Lukkien Hensgens blessure' (old results only)"
     },
     "away": {
-     "searched": "Searched again 19 Dec: 'Fortuna Sittard Sparta Rotterdam blessures voorbeschouwing zaterdag 19 december': results were betting sites (not used), old NOS articles and old Sports Mole previews (the fetched one was from Jan 2024), plus a FotMob page; no December 2026 team news for either side. 18 Dec: 'Fortuna Sittard Sparta Rotterdam voorbeschouwing persconferentie blessures schorsing', 'Fortuna Sittard Buijs trainer voorbeschouwing winterstop december 2026', 'Sparta persconferentie blessures terugkeer winterstop'; nos.nl, VI and fcupdate results older. 't Zand's ban comes from our card data."
+     "searched": " no December 2026 team news for either side. 18 Dec: 'Fortuna Sittard Sparta Rotterdam voorbeschouwing persconferentie blessures schorsing', 'Fortuna Sittard Buijs trainer voorbeschouwing winterstop december 2026', 'Sparta persconferentie blessures terugkeer winterstop'; nos.nl, VI and fcupdate results older. 't Zand's ban comes from our card data.; 19 Dec 16:20 UTC deep: same searches, nothing on Sparta"
     },
     "referee": {
      "searched": "KNVB appointments for round 17 (published 14 Dec 2026), read via Voetbal International and voetbalnieuws.nl on 18 Dec; not re-fetched on 19 Dec (the vi.nl page could not be fetched this morning)."
@@ -4162,7 +4161,7 @@
      "searched": "No probable XI page for this match on 18 or 19 Dec."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401885366": {
    "overall": "Alverca (9th, 18 points from 14 games, LDWWL) host Gil Vicente (7th, 21 points, DWWLL) in a mid-table game three points apart, with neither side near the top or the bottom; the numbers see it as very even (36% Alverca, 31% draw, 33% Gil Vicente). Gil Vicente's right-back Ricardo Esgaio is banned after his fifth yellow (two outlets, already counted) and 21-year-old José Silva should replace him; a Sports Mole preview also lists Tchaptchet and Elimbi as injured and Lausen as a doubt, and says coach Luis Pinto is back on the touchline after his ban. For Alverca the same preview lists Meupiyou and Abdulai as out and expects Diogo Spencer to be fit; with only one outlet, those absences are shown as doubtful and not counted, and none is a main scorer. Both sides then get nine to eleven days off, so rotation is unlikely, and no coach's words about this game were found. The referee is Luís Filipe (Conselho de Arbitragem appointment, via A Bola), whose short record is already in the numbers. Deep check: Sports Mole's preview (19 Dec) lists Meupiyou and Abdulai as out for Alverca and Spencer as fit after a knock at Guimarães; with one outlet they stay doubtful. Gil Vicente have not scored in two games (0-1 v Estrela, 0-4 v Sporting) and coach Luís Pinto is back on the touchline after a ban; Esgaio's ban is already counted. Sizes unchanged.",
