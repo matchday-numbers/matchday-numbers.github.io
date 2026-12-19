@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-19T21:05:27+00:00",
+ "written_at": "2026-12-19T21:28:32+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-19T20:50:02Z",
+  "latest_at": "2026-12-19T21:05:02Z",
   "failed": [],
   "runs": [
+   {
+    "id": 50539580879,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-19T21:05:02Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50539580879",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 50538102510,
     "event": "workflow_dispatch",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 50529186724,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-19T19:21:29Z",
-    "title": "Analyst views: 17 refreshed (20:07 run: full, gaps, light)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50529186724",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-19T20:50:26.801585+00:00",
-  "live_meta_updated_at": "2026-12-19T20:50:26.801585+00:00",
+  "repo_meta_updated_at": "2026-12-19T21:05:27.622491+00:00",
+  "live_meta_updated_at": "2026-12-19T21:05:27.622491+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
