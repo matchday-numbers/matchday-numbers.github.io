@@ -5094,42 +5094,43 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401875507": {
-   "overall": "Go Ahead Eagles are 11th with 20 points from 16 games (WLLWL) and lost 3-0 at home to Heerenveen on 12 December; Ajax are 2nd with 35 points and unbeaten in five (DWDWW), chasing the top. The numbers make Ajax favourites away (53%, draw 24%, Eagles 22%). Nobody is in the missing list, and this is the last round before the winter break (Eagles next play on 10 January, Ajax on 9 January), so no rotation pressure. Martin van den Kerkhof is the referee (KNVB appointment). News was thin: no current team news for either side was found, so the view stays at the numbers.",
+   "overall": "Go Ahead Eagles are 10th with 20 points from 16 games (WLLWL) and lost 3-0 at home to Heerenveen on 12 December; Ajax are 2nd with 35 points and unbeaten in five (DWDWW), chasing the top. The numbers make Ajax favourites away (53%, draw 24%, Eagles 22%). This is the last round before the winter break (Eagles next play at Groningen on 10 January, Ajax at Willem II on 9 January), so there is no rotation pressure, and nobody is in the missing list. Martin van den Kerkhof is the referee (KNVB appointment, 14 Dec), and his low card record is now in the numbers. News was thin again: a second search on 19 Dec found no current team news, line-ups or coach quotes for either side, so the view rests on form and context and stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.3 goals",
-    "text": "The numbers expect 3.3 goals (Eagles 1.3, Ajax 2.0), with about 3% already taken off the Eagles for scoring 4 in their last six. Both are flagged below their seasons (Eagles 2.4 at home, Ajax 2.8 away), but the Eagles' last five at home produced 0.8 a game and Ajax's last five away 1.6, so the recent runs back the numbers; no reason found to lean on the season figures, so I stay at 3.3."
+    "text": "The numbers expect 3.3 goals (Eagles 1.3, Ajax 2.0), with about 3% already taken off the Eagles for scoring only 4 in their last six. Both sides are flagged below their seasons (Eagles 2.4 a game at home, Ajax 2.8 away), but the Eagles' last five at home produced 0.8 a game and Ajax's last five away 1.6, so recent form backs the numbers. The research found no injury, line-up or tactical news that explains the gap either way, so I stay at 3.3."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.5 corners",
-    "text": "The numbers expect 10.4 corners, 6.0 for the Eagles and 4.5 for Ajax, with small form and meeting moves in. The Eagles win more at home this season (7.6, 6.4 in the last five) and Ajax 5.1 away, slightly above, but not by enough to flag and no tactical news, so I stay at 10.4."
+    "text": "The numbers expect 10.4 corners, 6.0 for the Eagles and 4.5 for Ajax, with small form and meeting moves already in. The Eagles win 7.6 at home this season (6.4 in the last five) and Ajax 5.1 away (4.0 in the last five), close to the numbers, and no tactical news turned up, so I stay at 10.4."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 3 cards",
-    "text": "The numbers expect 2.9 cards (Eagles 1.2, Ajax 1.7), with small form and head-to-head moves of about 2% each. The real seasons here are close (1.4 and 2.1). Martin van den Kerkhof is appointed and his record goes into the numbers at the next run, so I stay at 2.9."
+    "call": "Around 2.4 cards",
+    "text": "The numbers now expect 2.4 cards (Eagles 1.0, Ajax 1.4), down from 2.9 because Martin van den Kerkhof's record is counted: 2.3 cards a game in 34 games against an average of 3.2 (about -19%). The real seasons here are a little higher (Eagles 1.4 at home, Ajax 2.1 away), but the referee is the main driver and the numbers already have him, and there is no derby or table edge to it, so I stay at 2.4."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 31 shots",
-    "text": "The numbers expect 31.2 shots, 15.1 for the Eagles and 16.0 for Ajax, already up about 10% for the Eagles on form (80 shots in six, against an Ajax side that allowed 95). The Eagles took 17.4 a game at home this season but 14.0 in the last five; Ajax 17.0 in their last five away. No concrete fact points either way, so I keep 31.2."
+    "text": "The numbers expect 31.2 shots, 15.2 for the Eagles and 16.0 for Ajax, already up about 10% for the Eagles on form (80 shots in six, against an Ajax side that allowed 95). The Eagles took 17.4 a game at home this season but 14.0 in the last five; Ajax 17.0 in their last five away. No concrete fact (line-up, absence, game plan) points either way, so I keep 31.2."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.8 on target",
-    "text": "The numbers expect 10.8 shots on target (Eagles 5.3, Ajax 5.5), with small form moves in. The Eagles average 7.0 at home this season (6.0 in the last five) and Ajax 6.7 away, a little higher, but no news points either way, so I stay at 10.8."
+    "text": "The numbers expect 10.8 shots on target (Eagles 5.3, Ajax 5.5), with small form moves in. The Eagles average 7.0 at home this season (6.0 in the last five) and Ajax 6.7 away (6.4 lately), a little higher than here, but with no team news for either side nothing points clearly either way, so I stay at 10.8."
    },
    "sources": [
+    "https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/go-ahead-ajax-19-12",
     "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
    ],
    "team_news": {
-    "checked": "2026-12-18T19:20:00Z",
+    "checked": "2026-12-19T19:10:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -5139,20 +5140,20 @@
    },
    "inputs": {
     "home": {
-     "searched": "18 Dec 2026: no club-specific search found 2026 team news; results were Dec 2025 pages. An ajaxshowtime.com result about Ajax's referees (date unknown) was not opened. No Go Ahead Eagles or Ajax injury page for this match was found."
+     "searched": "19 Dec 2026 ~20:10 Madrid: searches \"Go Ahead Eagles Ajax voorbeschouwing blessures verwachte opstelling\" and \"Go Ahead Eagles Ajax 20 december Adelaarshorst Heerenveen nederlaag Ajax uit\" returned only 2023-2025 pages (voetbalprimeur, vi.nl, nhnieuws, sportsmole); fetched the fcupdate.nl match page for round 17 (2026-27), which lists no injuries, suspensions or line-ups. 18 Dec search also found only Dec 2025 pages. No 2026 Go Ahead Eagles team news found."
     },
     "away": {
-     "searched": "18 Dec 2026: no club-specific search found 2026 team news; results were Dec 2025 pages. An ajaxshowtime.com result about Ajax's referees (date unknown) was not opened. No Go Ahead Eagles or Ajax injury page for this match was found."
+     "searched": "19 Dec 2026 ~20:10 Madrid: same two searches and the fcupdate.nl round 17 match page; no 2026 Ajax injury or suspension news for this match found (results were 2023-2025 pages). 18 Dec search also found only Dec 2025 pages."
     },
     "referee": {
-     "searched": "KNVB appointments for round 17 (published 14 Dec 2026), read via Voetbal International and voetbalnieuws.nl; the knvb.nl page itself could not be fetched."
+     "searched": "KNVB appointments for round 17 (published 14 Dec 2026), read on 18 Dec via Voetbal International and voetbalnieuws.nl; a re-fetch of the VI page on 19 Dec was blocked, so not re-verified."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Not found; no probable XI page for this match turned up."
+     "searched": "19 Dec 2026: searches for verwachte opstelling Go Ahead Eagles - Ajax and the fcupdate.nl match page; no probable XI for this match found."
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401874836": {
    "overall": "Fiorentina are 16th with 12 points from 15 games and close to the drop zone, though they won at Napoli in the Coppa Italia in midweek; Bologna are 8th with 22 points. Palladino, back at the club he used to coach, calls Bologna's situation an emergency: besides Pobega (banned, already in the numbers) he is without Ferguson (thigh tear, 6-8 weeks), Orsolini (chest injury from the cup game), Dovbyk (thigh strain), Enem and Holm, with Bernardeschi, Alhassane and Miranda only just back or doubtful and a youth player called up. Fiorentina miss Pongracic, Valdepenas and Parisi, with Njie a doubt. Both next play on 2-3 January, so nobody is resting players; Chiffi referees. After the merge the numbers take the goal share of every absent player off; this view adds only what they cannot see: fewer Bologna shots with three attackers missing, and fewer Bologna cards without Pobega.",
@@ -5682,12 +5683,11 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401882764": {
-   "overall": "Celta Vigo are 16th with 14 points and without a win in five (DLLLD); Atlético Madrid are 3rd with 35 points but have taken two points from their last three (WWLLD), and the numbers make them favourites (42%, draw 29%). Celta are without Aleix Febas (sent off, already counted), top scorer Iago Aspas (hamstring), Álvaro Núñez and Sebastián Cáceres, with Borja Iglesias doubtful. Atlético miss Álex Baena, Lookman and Hjulmand, while Sørloth and Julián Álvarez are doubts, Álvarez with a foot knock and given only about a 42% chance to play by one fantasy site. The players listed as out are counted in the next update; Álvarez's doubt is not, and it is the one thing I size. Both teams next play 13-14 days later, no coach's words for this game were found, and no referee had been named by 18 Dec afternoon.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -5,
-    "call": "Under 4.5 goals, about 2.5",
-    "text": "The numbers expect 2.6 goals (Celta 1.2, Atlético 1.5), with small form moves up and past meetings taking a little off. Aspas, Baena and Lookman are out and counted in the next update, but first-choice forward Julián Álvarez is a real doubt (about 42% to play on one fantasy site, Kang-in Lee the likely replacement) and Sørloth may be out too, which the numbers cannot see; with Giuliano, Jonathan David and Kang-in Lee the likely front line, Atlético's attack is thinner than usual. I take 5% off, to about 2.5."
+    "call": "Under 4.5 goals, about 2.2",
+    "text": "The numbers now expect 2.3 goals (Celta 1.1, Atlético 1.2): Aspas, Baena and Lookman are counted (Baena about -15% on Atlético), and that is most of why Atlético's 1.2 sits well below their 1.8 a game away this season (2.4 in the last five). First-choice forward Julián Álvarez is still a real doubt with a foot knock and Sørloth may miss too, which the numbers cannot see; with Giuliano, Jonathan David and Kang-in Lee the likely front line, Atlético's attack is thinner than usual. I keep 5% off, to about 2.2."
    },
    "corners": {
     "lean": "same",
@@ -5699,7 +5699,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 6.5 cards, about 4.1",
-    "text": "The numbers expect 4.1 cards (Celta 1.8, Atlético 2.3), with about 3% added to Celta for form and 4% from past meetings. Celta are booked 1.4 a game at home (2.2 in the last five) and Atlético 1.8 away; Marcos Alonso and Javi Rueda are one yellow from a ban. The referee was not named yet, so the numbers use an average one and I stay at 4.1."
+    "text": "The numbers expect 4.1 cards (Celta 1.8, Atlético 2.3), with about 3% added to Celta for form and 4% from past meetings. Celta are booked 1.4 a game at home (2.2 in the last five) and Atlético 1.8 away; Marcos Alonso and Javi Rueda are one yellow from a ban. The referee was still not named by Saturday evening, so the numbers use an average one and I stay at 4.1."
    },
    "shots": {
     "lean": "same",
@@ -5711,7 +5711,7 @@
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Under 11.5 on target, about 8.1",
-    "text": "The numbers expect 8.4 shots on target (4.2 each), with small form and head-to-head moves in. Celta hit 4.3 at home and Atlético 5.3 away this season (4.6 in the last five). Without a fit Álvarez and possibly Sørloth, Atlético's shots should be a little less dangerous, so I take a mild 3% off, to about 8.1; Aspas's absence for Celta is counted in the next update."
+    "text": "The numbers expect 8.4 shots on target (4.2 each), with small form and head-to-head moves and the counted absences in. Celta hit 4.3 at home and Atlético 5.3 away this season (4.6 in the last five). Without a fit Álvarez and possibly Sørloth, Atlético's shots should be a little less dangerous, so I keep a mild 3% off, to about 8.1."
    },
    "sources": [
     "https://www.comuniate.com/partido/26/2/17/celta-atletico",
@@ -5792,7 +5792,7 @@
      "searched": "Comuniate match page (18 Dec), Asesorias Fantasy preview (16 Dec); no Simeone press conference for this game found"
     },
     "referee": {
-     "searched": "Not announced yet as of 18 Dec ~14:00 UTC: rfef.es Designaciones list (newest Primera División entry is round 16), quienpita.com designaciones (updated 16 Dec, to round 16), laliga.com match page, comuniate and Asesorias Fantasy previews; searches for La Liga round 17 designaciones returned only older seasons or Primera Federación."
+     "searched": "Not announced yet as of 19 Dec ~19:00 UTC (20:00 Madrid): searched 'árbitros designados jornada 17 LaLiga Celta Atlético Alavés Elche Getafe Levante Deportivo Real Madrid' and 'árbitro Celta Atlético de Madrid Balaídos 20 diciembre 2026 designación' (only old RFEF PDFs and pages from earlier seasons); fetched atleticodemadrid.com referee page (July 2020) and vigoe.es (Jan 2025), neither has this weekend's list; no official jornada 17 designation list or outlet reprint found. Earlier check 18 Dec ~14:00 UTC: rfef.es Designaciones and quienpita.com both only to round 16."
     },
     "lineups": {
      "status": "probable",
@@ -5800,7 +5800,8 @@
      "searched": "Asesorias Fantasy probable XIs (Celta 15 Dec, Atlético 16 Dec, Álvarez doubtful)"
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-19T19:30:00Z",
+   "overall": "Celta Vigo are 16th with 14 points and without a win in five (DLLLD); Atlético Madrid are 3rd with 35 points but have taken two points from their last three (WWLLD), and the numbers make it close (Atlético 37%, draw 32%, Celta 30%) with about 2.3 goals. Celta are without Aleix Febas (sent off), top scorer Iago Aspas (hamstring), Álvaro Núñez and Sebastián Cáceres, with Borja Iglesias doubtful; Atlético miss Álex Baena, Lookman and Hjulmand, and the numbers now count these absences (Baena alone takes about 15% off Atlético's goals). Sørloth and Julián Álvarez are doubts (Álvarez with a foot knock), which the numbers cannot see, and that is the one thing I size. Both teams next play 13-14 days later, no coach's words for this game were found, and the referee was still not named by Saturday evening (19 Dec), so cards use an average referee."
   },
   "401882287": {
    "overall": "Albacete are 18th with 18 points and want to leave the relegation zone before the break; Etxeberría promises a brave, pressing side from minute one and the players earn an extra day off with a win. Mallorca are 5th on 31 with the best defence around (11 conceded in 18) but score only 0.4 a game away, and Luis García wants to end the year with a win after a narrow one over Burgos. Mallorca are without Adri Fuentes (red card) and Miguel Calatayud (fifth yellow), both already in the numbers, plus Morlanes and Antoniu Roca (long-term injuries) and Soumahoro (still banned); centre-backs John Donald (muscle) and Raíllo (bone edema) are doubts, which could leave only Valjent and the barely used David López in the middle. Albacete get their usual XI back after resting players in the Copa defeat at Castellón, with Víctor Valverde and Fran Gámez still out and Javi Moreno back. Both next play on 3 January, so no rotation; Saturday morning's check found no new team news and still no referee published for round 19.",
@@ -5924,12 +5925,12 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401883080": {
-   "overall": "Tenerife are 13th with 23 points and eight draws; Real Oviedo are 11th, two points ahead, and won the last two meetings. Oviedo travel badly depleted: coach Raúl confirmed injuries to Chris Ramos, Dani Calvo, Aisar Ahmed and Estanis Pedrola, bans for Carlos Domínguez (already in the numbers) and David Jiménez, and José Luis Morales stays home for personal reasons, with reserve full-back Adri Fernández likely called up; the new absences go into our team news, so the next data run counts them. Raúl also said Tenerife played a Copa del Rey tie in Andorra on Thursday and called the Thursday-Sunday schedule \"illogical\"; we could not confirm that from a Tenerife source or find Tenerife team news. Both next play on 3 January; no referee was published for round 19 when we checked, so the cards number uses an average referee.",
+   "overall": "Tenerife are 14th with 23 points (DLDWL) and Real Oviedo 12th, two points ahead (LLDLW), after Oviedo won the last two meetings. Oviedo travel badly depleted: coach Raúl confirmed injuries to Chris Ramos, Dani Calvo, Aisar Ahmed and Estanis Pedrola, bans for Carlos Domínguez and David Jiménez, and José Luis Morales stays home for personal reasons; the numbers now count all of them in goals (Domínguez alone about -13% on Oviedo, +6% for Tenerife for the missing defenders). Raúl also said Tenerife played a Copa del Rey tie in Andorra on Thursday; an rtvc.es headline of 15 Dec has Tenerife's coach warning about physical wear before that trip, but no Tenerife team news or press conference for this game was found by 19 Dec evening. Both next play on 3 January, and no referee was published for round 19 when we checked, so the cards number uses an average referee.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.2 goals",
-    "text": "The numbers expect 2.2 goals (Tenerife 1.3, Oviedo 0.9), already taking about 13% off Oviedo and adding 6% to Tenerife for Domínguez's ban. Oviedo's other losses (Ramos and Pedrola in attack, Morales, Calvo and Jiménez at the back) are now in our team news and will be counted by the numbers, so I do not size them again; Tenerife's possible Copa fatigue rests on the opponent coach's word only. I stay at 2.2."
+    "text": "The numbers expect 2.2 goals (Tenerife 1.3, Oviedo 0.9), and they now count Oviedo's absences: Domínguez's ban takes about 13% off Oviedo, Jiménez, Ramos, Calvo and Pedrola about 3% each, and the missing defenders add about 6% twice to Tenerife. Oviedo's 1.3 away goals this season are flagged above that, but this time they lose Ramos, Pedrola and Morales up front, and Tenerife's cup fatigue rests on reports, not a confirmed weakened XI, so I stay at 2.2."
    },
    "corners": {
     "lean": "same",
@@ -5941,13 +5942,13 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.4 cards",
-    "text": "The numbers expect 5.4 cards (Tenerife 2.4, Oviedo 3.0), with about 4% added to Oviedo for 23 cards in their last six; Oviedo average 3.7 away and arrive with two players banned. No referee is named for round 19 yet, so I stay at 5.4 until he is."
+    "text": "The numbers expect 5.4 cards (Tenerife 2.4, Oviedo 3.0), with about 4% added to Oviedo for 23 cards in their last six; Oviedo average 3.7 away and arrive with two players banned. No referee is named for round 19 as of Saturday evening, so the number uses an average official and I stay at 5.4."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 24 shots",
-    "text": "The numbers expect 23.6 shots (Tenerife 12.9, Oviedo 10.7), with about 6% added to Tenerife for form. Oviedo's missing forwards will come into the numbers through team news, and Tenerife's tired legs after a reported Thursday cup tie are a hunch, not a confirmed weakened XI, so I keep 23.6."
+    "text": "The numbers expect 23.6 shots (Tenerife 12.9, Oviedo 10.7), with about 6% added to Tenerife for form; Oviedo average 12.0 away. Oviedo lose three forwards (Ramos, Pedrola, Morales), counted in goals, and Tenerife's tired legs after a reported Thursday cup tie are a hunch, not a confirmed weakened XI; by our shots rule neither is enough to move, so I keep 23.6."
    },
    "shots_on_target": {
     "lean": "same",
@@ -6007,13 +6008,13 @@
    },
    "inputs": {
     "home": {
-     "searched": "No Tenerife team news found as of 18 Dec ~14:00 UTC: rtvc.es preview (16 Dec) has none, laliga.com match page has none, web search 'Tenerife Oviedo bajas' found no Tenerife press conference or injury report"
+     "searched": "Still no Tenerife team news as of 19 Dec ~19:15 UTC: fetched rtvc.es Tenerife-Oviedo page (16 Dec: no injuries, bans, probable XI or quotes); searched 'Tenerife Oviedo previa Álvaro Cervera rueda de prensa bajas convocatoria árbitro': only older Cervera pressers (8, 13, 15 Dec) surfaced, none for this game. Earlier (18 Dec): laliga.com match page and 'Tenerife Oviedo bajas' search, nothing."
     },
     "away": {
      "searched": "Raúl's press conference via EFE/Infobae, 18 Dec (coach-sourced injuries, bans and Morales)"
     },
     "referee": {
-     "searched": "Not published as of 18 Dec ~14:00 UTC: searched 'designaciones arbitrales Segunda División jornada 19' and 'árbitros designados jornada 19 LaLiga Hypermotion 2026-27'; fetched rfef.es designaciones news list (newest Oct 2023) and laliga.com match page (no referee)"
+     "searched": "Not published as of 19 Dec ~19:15 UTC: searched 'designaciones arbitrales Segunda División jornada 20 diciembre 2026' and 'árbitros jornada 19 LaLiga Hypermotion designados' (results only older seasons' rfef.es PDFs and the J19 sanctions list, no 2026-27 designations); laliga.com match pages fetched (Castellón-Granada, Sporting-Leganés) name no referee (Castellón-Granada lists six names without roles, not an appointment); rtvc.es Tenerife-Oviedo page (16 Dec) none. Earlier: rfef.es designaciones news list (newest Oct 2023), 18 Dec."
     },
     "lineups": {
      "status": "probable",
@@ -6021,7 +6022,7 @@
      "searched": "Oviedo only: Raúl says the XI may closely resemble last Saturday's; no Tenerife probable XI found (rtvc, laliga.com)"
     }
    },
-   "written_at": "2026-12-18T19:30:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401878739": {
    "overall": "Brighton are 3rd with 27 points from 15 games but have won one of their last five (LLDDW, with 0-0 draws at Bournemouth and Forest), while Ipswich are 18th with 12 points, in the relegation zone, and have lost four of their last five. The numbers make Brighton clear favourites (68% win, 21% draw, 11% Ipswich). Brighton have a long absence list that two previews (Squawka 17 Dec, Khel Now 18 Dec) agree on: Mitoma, Evan Ferguson, Yohanna, Yalcouyé and Dunk injured and Chema Andrés suspended, with Tzimas a doubt; Ipswich are without Palacios (hamstring) and Furlong is a doubt. These players go into the numbers with this view, so I do not size them again. Adam Herczeg referees (reported from the league's appointments, 16 Dec); his record also comes into the numbers. Both sides play again on 26 December, so no rotation is expected, and no coach quotes were found.",
@@ -6488,12 +6489,12 @@
    "written_at": "2026-12-18T19:25:00Z"
   },
   "401884697": {
-   "overall": "SC Freiburg are 3rd with 27 points (WWDDW), above Bayern after a 4-1 win at Mainz, and on Thursday they reached the Conference League knockouts by beating Kauno Zalgiris, so this comes three days later; VfB Stuttgart are 10th with 17 points in what a Stuttgart paper calls possibly the weakest season under Sebastian Hoeness, with captain Undav on 3 goals in 21 games. It is the last game before the winter break for both (next games 9 January), so no rotation is expected and none was reported. Freiburg are without winger Derry Scherhant (toe injury, probably out for the rest of the year according to coach Julian Schuster), who comes into the numbers on the next data run, and striker Igor Matanovic is a late doubt with a foot injury, though the club is optimistic; Stuttgart have Zagadou back and Jeff Chabot out until January by one report. No referee had been found for this match when the research was done. The numbers give Freiburg the edge (41% win, 26% draw, 33% Stuttgart) and I lean only slightly above them on goals, for Freiburg's strong home scoring this season.",
+   "overall": "SC Freiburg are 4th with 27 points (WWDDW) after a 4-1 win at Mainz, and on Thursday they reached the Conference League knockouts by beating Kauno Zalgiris, so this comes three days later; VfB Stuttgart are 11th with 17 points in what a Stuttgart paper calls possibly the weakest season under Sebastian Hoeness, with captain Undav on 3 goals in 21 games. It is the last game before the winter break for both (next games 9 January), so no rotation is expected and none was reported. Freiburg are without winger Derry Scherhant (toe injury, probably out for the rest of the year according to coach Julian Schuster), now counted in the numbers, and striker Igor Matanovic is a late doubt with a foot injury, though the club is optimistic and bundesliga.com's probable XI has him starting; Stuttgart have Zagadou back and Jeff Chabot out until January by one report. The referee had still not been published when checked again on the evening of 19 December, so the cards number uses an average referee. The numbers give Freiburg a slight edge (38% win, 27% draw, 35% Stuttgart) and I lean only slightly above them on goals, for Freiburg's strong home scoring this season.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 4,
-    "call": "Around 3.4 goals",
-    "text": "The numbers say 3.3 goals (Freiburg 1.8, Stuttgart 1.6). Freiburg have scored 2.4 a game in 10 home games this season and lost only 1 of 12 at home, a run long enough to look real, and Stuttgart have conceded 23 in 13; momentum adds only about 2% for it, so I move about a quarter of that gap, +4%, to about 3.4. I keep it small because Matanovic, who scored twice at Mainz, is a doubt, Scherhant is out (counted on the next data run) and Stuttgart score only 1.3 a game away."
+    "call": "Around 3.3 goals",
+    "text": "The numbers say 3.2 goals (Freiburg 1.6, Stuttgart 1.6), already taking about 9% off Freiburg for Scherhant. Freiburg have scored 2.4 a game in 10 home games this season and lost only 1 of 12 at home, a run long enough to look real, and Stuttgart have conceded 23 in 13; momentum adds only about 2% for it, so I move about a quarter of that gap, +4%, to about 3.3. I keep it small because Matanovic, who scored twice at Mainz, is a doubt and Stuttgart score only 1.3 a game away."
    },
    "corners": {
     "lean": "same",
@@ -6505,26 +6506,25 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.0 cards (2.0 each), close to both sides' season (Freiburg 2.0 at home, 1.4 in the last five; Stuttgart 1.9 away). No referee had been found for this match, so the numbers use an average one until he is named. Nothing points either way, so I stay at 4.0."
+    "text": "The numbers say 4.0 cards (2.0 each), close to both sides' season (Freiburg 2.0 at home, 1.4 in the last five; Stuttgart 1.9 away). The referee had still not been published when checked on the evening of 19 December, so the numbers use an average one until he is named. Nothing points either way, so I stay at 4.0."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29 shots",
-    "text": "The numbers say 29.1 shots (Freiburg 15.8, Stuttgart 13.3). Stuttgart take 16.2 a game away this season (18.4 lately) and momentum already adds about 4% to them and 7% to Freiburg; Freiburg had a Thursday game, but no rotation or plan to sit deeper was reported, and a hunch about tired legs is not enough to go lower. I stay at 29."
+    "text": "The numbers say 29.1 shots (Freiburg 15.8, Stuttgart 13.4). Stuttgart take 16.2 a game away this season (18.4 lately) and momentum already adds about 4% to them and 7% to Freiburg; Freiburg had a Thursday game, but no rotation or plan to sit deeper was reported, and a hunch about tired legs is not enough to go lower. I stay at 29."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 9.7 on target",
-    "text": "The numbers say 9.7 shots on target (Freiburg 5.4, Stuttgart 4.3). Stuttgart's finishing has been poor (24 on target in their last six, already trimmed about 7%) and Freiburg's Matanovic is a doubt, while Freiburg put 5.7 on target a game at home. Nothing new outweighs that, so I stay at 9.7."
+    "call": "Around 9.6 on target",
+    "text": "The numbers say 9.6 shots on target (Freiburg 5.4, Stuttgart 4.3). Stuttgart's finishing has been poor (24 on target in their last six, already trimmed about 7%) and Freiburg's Matanovic is a doubt, while Freiburg put 5.7 on target a game at home. Nothing new outweighs that, so I stay at 9.6."
    },
    "sources": [
-    "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker",
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/news",
+    "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/lineup",
     "https://www.volksstimme.de/panorama/freiburg-wohl-bis-jahresende-ohne-nationalspieler-scherhant-4368772",
     "https://bulinews.com/schuster-confident-matanovic-freiburg-face-stuttgart",
-    "https://www.rotowire.com/soccer/headlines/igor-matanovic-injury-could-be-available-saturday-473966",
-    "https://www.ligainsider.de/matthias-ginter_1835/schuster-vertraut-ginter-auch-mit-mueden-beinen-422130/",
     "https://stuttgart.t-online.de/region/stuttgart/id_101584388/undav-tief-defensiv-luecken-abschiede-baustellen-des-vfb.html"
    ],
    "team_news": {
@@ -6565,35 +6565,35 @@
      "searched": "t-online Stuttgart 18 Dec (Chabot, Zagadou), bundesliga.com match preview; a headtopics page was a recycled 2024 story and was discarded; no suspensions found; checked 18 Dec."
     },
     "referee": {
-     "searched": "Not found as of 18 Dec ~17:50 UTC: DFB Schiedsrichter-Ansetzungen page fetched 08:55 UTC (empty), the IG Schiedsrichter matchday page (fetch blocked; earlier read for other matches of this round), bundesliga.com match page (referee not listed, 07:15 UTC), search 'Schiedsrichteransetzungen Spieltag Freiburg Stuttgart' (only old results)."
+     "searched": "Not found as of 19 Dec ~20:10 Madrid: search 'Freiburg Stuttgart Schiedsrichter Bundesliga 15. Spieltag Schiedsrichteransetzungen' (only old DFB items); bundesliga.com match news page fetched (referee not named; it links 'Die Schiri-Ansetzungen am 14. Spieltag' dated 16.12.2026 but gives no URL to fetch); search for that article (no URL returned); bundesliga.com match line-up page fetched (no officials). DFB page not reachable via results. Earlier, 18 Dec: DFB Schiedsrichter-Ansetzungen page empty, bundesliga.com match page without referee."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/liveticker",
-     "searched": "bundesliga.com predicted XIs (4-2-3-1 both; includes Matanovic and Beste, so not tied to the latest team news)."
+     "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/sport-club-freiburg-vs-vfb-stuttgart/lineup",
+     "searched": "bundesliga.com probable XIs (Freiburg 4-2-3-1 with Matanovic; Stuttgart 4-2-3-1 with Demirovic), checked 19 Dec."
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401885361": {
-   "overall": "Two mid-table sides a point apart: C.D. Nacional are 11th with 16 points (LWWLW) and Moreirense 12th with 15 (WLLLD). The numbers see a close game (39% Nacional, 31% draw, 30% Moreirense) with about 2.5 goals. Searches for current team news, press conferences and probable line-ups found only older seasons, so news was thin and the view rests on form and the numbers; nobody is counted as out. The referee is António Nobre (Conselho de Arbitragem appointment, via A Bola), whose record now goes into the cards number. Nacional go to FC Porto eight days later and Moreirense have 14 days off, so rotation should not matter.",
+   "overall": "Two mid-table sides a point apart: C.D. Nacional are 11th with 16 points (LWWLW) and Moreirense 12th with 15 (WLLLD). The numbers see a close game (39% Nacional, 31% draw, 30% Moreirense) with about 2.5 goals. A second round of searches on 19 Dec again turned up only older seasons' previews and no press conference from Tiago Margarido or Cristiano Bacci, so news is thin, nobody is counted as out on either side and the view rests on form and the numbers. The referee is António Nobre (Conselho de Arbitragem appointment, via A Bola on 16 Dec), whose record (4.2 cards a game) is already in the cards number. Nacional go to FC Porto eight days later and Moreirense have 14 days off, so rotation should not matter.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.5 goals",
-    "text": "The numbers expect 2.5 goals (Nacional 1.3, Moreirense 1.1). Nacional have scored only 1.0 a game at home (0.8 in the last five), a bit below their number, while Moreirense's 1.1 away matches theirs; the gap is not flagged and no news explains it, so I stay at 2.5."
+    "text": "The numbers expect 2.5 goals (Nacional 1.3, Moreirense 1.1), with four past meetings counted. Nacional have scored only 1.0 a game at home (0.8 in the last five), a bit below their number, while Moreirense's 1.1 away matches theirs; the gap is not flagged and no team news explains it, so I stay at 2.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers expect 9.0 corners (Nacional 4.8, Moreirense 4.2). Moreirense's 4.2 is far above their season away (2.3 in seven games), but they have won exactly 4.2 a game in their last five away, and the research found nothing (coach, style change) to say which figure is right, so the recent form backs the number. Nacional's dip is already in (about -2%). I stay at 9.0."
+    "text": "The numbers expect 9.0 corners (Nacional 4.8, Moreirense 4.2). Moreirense's 4.2 is far above their season away (2.3 in seven games), but they have won exactly 4.2 a game in their last five away, and the research found nothing (coach's words, style change) to say which figure is right, so the recent form backs the number. Nacional's dip is already in (about -2%). I stay at 9.0."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers expect 5.0 cards (Nacional 2.3, Moreirense 2.7). Nacional have picked up 3.2 a game in their last five at home and Moreirense 2.8 away, a little above the numbers, but their six-game card counts are close to expected. António Nobre's card record replaces the average referee from the next data run, so I do not size him again; I stay at 5.0."
+    "text": "The numbers expect 4.9 cards (Nacional 2.3, Moreirense 2.6). Nacional have picked up 3.2 a game in their last five at home and Moreirense 2.8 away, a little above the numbers, but their six-game card counts are close to expected. António Nobre's lower card record (4.2 a game) is already counted (-2.5%), so I do not size him again; I stay at 4.9."
    },
    "shots": {
     "lean": "same",
@@ -6611,7 +6611,7 @@
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-18T19:00:00Z",
+    "checked": "2026-12-19T19:20:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -6621,20 +6621,20 @@
    },
    "inputs": {
     "home": {
-     "searched": "18 Dec: searches 'Nacional Moreirense antevisão conferência de imprensa lesões', 'Nacional Moreirense Liga Betclic 15.ª jornada Estádio da Madeira antevisão', 'Nacional Moreirense Tiago Margarido Cristiano Bacci I Liga dezembro 2026 Madeira'; all results were 2024-25/2025-26 pages (rejected). No current Nacional team news."
+     "searched": "18 Dec: 'Nacional Moreirense antevisão conferência de imprensa lesões', '... 15.ª jornada Estádio da Madeira antevisão', '... Tiago Margarido Cristiano Bacci I Liga dezembro 2026 Madeira'. 19 Dec: 'Nacional Moreirense antevisão lesionados suspensos convocados 15.ª jornada', 'Nacional Moreirense Tiago Margarido Bacci antevisão dezembro 2026': results all 2024-25/2025-26 (Sports Mole GW14 undated, Record Margarido pressers, Observador 3 Oct 2025), rejected; the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one. No current Nacional team news."
     },
     "away": {
-     "searched": "18 Dec: same searches; no current Moreirense injury or suspension news found (brief's card bans: none)."
+     "searched": "Same searches 18 and 19 Dec; no current Moreirense injury or suspension news (brief's card bans: none); the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one."
     },
     "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), one fetch shared by the round: António Nobre (VAR Nélson Pereira Cunha)."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), read 18 Dec: António Nobre. The page was blocked to fetch on 19 Dec, not re-verified."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Same searches; no probable XIs for this round found."
+     "searched": "Same searches 18 and 19 Dec; no probable XIs for this round found."
     }
    },
-   "written_at": "2026-12-18T19:45:00Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401884694": {
    "overall": "Union Berlin are 17th with 7 points, have lost five league games in a row and have scored only 11 all season; new coach Jess Thorup has been in charge for about two weeks and lost both his games, the last 1-2 at Stuttgart, where Derrick Köhn was sent off. Hoffenheim are 13th with 16 points (WLLDW) and come in after beating Bayern 3-1. It is the last round before the winter break and both next play on 9-10 January, so no rotation is expected. Köhn (red card) and Hoffenheim's Wouter Burger (fifth yellow) are already in the numbers; one report has Hoffenheim centre-back Ozan Kabak suspended too, and Prass, Conte, Coufal and Machida are doubts after Christian Ilzer said decisions come at short notice. Florian Exner, who books 5.0 a game against a 3.9 average, referees and is already in the numbers; I lean only slightly higher on goals for Hoffenheim's defensive problems.",
@@ -6966,88 +6966,152 @@
    "written_at": "2026-12-18T19:20:00Z"
   },
   "401874777": {
-   "overall": "A mid-table meeting of two big clubs having modest seasons: Atalanta are 9th with 22 points from 15 games and unbeaten in five (WDWDW), Napoli 10th with 20 (DWDLD). Both next play on 3 January, so there is no rotation pressure from the schedule. Atalanta have been scoring freely at home (3.4 a game in their last five), far above what the numbers give them. The brief lists no absences for either side and no referee yet. This is a light view from our numbers alone; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "overall": "A mid-table meeting of two big clubs having modest seasons: Atalanta, under Maurizio Sarri, are 9th with 22 points and nine league games unbeaten, Napoli under Massimiliano Allegri 10th with 20 after a Coppa Italia exit to Fiorentina and a draw with Milan; one Naples outlet calls it a decisive 'last call' for Allegri, though no coach quotes about this game were found. Napoli are short at the back and in midfield: centre-back Alessandro Buongiorno, keeper Alex Meret and Antonio Vergara are out (two outlets each, counted on the next data run), while Beukema and Giovane are ruled out by one outlet and doubtful in another, and Anguissa (hamstring, from the Fiorentina cup game) and Neres are doubts. Atalanta have keeper Carnesecchi missing by one report (Sportiello starts in both probable XIs), with Kessie and Hien doubts. Both play next on 3 January, so no rotation is expected; Maurizio Mariani referees. I lean slightly higher on goals and shots on target, because Atalanta's home scoring this season is far above the numbers and Napoli's makeshift defence is something the missing-player count barely sees.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (Atalanta 1.4, Napoli 1.2), with form (+2.3%) and past meetings (+6.4%) already adding to Atalanta. Atalanta score 2.4 a game at home this season and 3.4 in their last five, far above 1.4, but Napoli have conceded only 5 in their last six, so the opponent explains part of it. The full research will look at that gap; for now I stay at 2.7."
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.7 goals (Atalanta 1.4, Napoli 1.2), with form (+2.2%) and past meetings (+6.5%) already adding to Atalanta. Atalanta score 2.4 a game at home this season (3.4 in the last five) and are nine league games unbeaten, while Napoli line up without Buongiorno and probably Beukema, with Rafa Marin and Badiashile in the middle; the numbers count missing players by their goals and assists, so a weakened Napoli defence hardly moves Atalanta's side. Napoli have conceded only 5 in their last six, so I move a small part of the gap, +5%, to about 2.8."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners (4.8 each), with form already adding 6.4% to Napoli. Atalanta take 5.9 at home this season and Napoli 5.5 away, a little above these. Light view before research, so I stay at 9.7."
+    "text": "The numbers say 9.7 corners (4.8 each), with form already adding 6.4% to Napoli, who win 5.5 a game away (6.4 lately); Atalanta take 5.9 at home this season but only 4.6 in the last five. Both probable XIs are the usual 4-2-3-1 against 4-3-3 with full-backs Bellanova, Zappacosta, Di Lorenzo and Olivera, and nothing in the research points to a change in how either side attacks, so I stay at 9.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.9 cards",
-    "text": "The numbers say 2.9 cards (Atalanta 1.5, Napoli 1.3), with past meetings adding a little. Atalanta are booked 0.9 a game at home this season (1.6 in the last five) and Napoli 1.3 away, close to these. No referee is named yet, so the numbers use an average one; I stay at 2.9."
+    "text": "The numbers say 2.9 cards (Atalanta 1.5, Napoli 1.3), close to the sides' seasons (Atalanta 0.9 at home, 1.6 lately; Napoli 1.3 away). Maurizio Mariani is the referee; his card record goes into the numbers on the next data run, so I do not size him again. The 'decisive game' talk around Allegri could add tension, but that is framing rather than a fact, so I stay at 2.9."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29.6 shots",
-    "text": "The numbers say 29.6 shots (Atalanta 14.9, Napoli 14.7), after form added 6.7% and 14.2%. Atalanta take 18.4 at home this season and Napoli 14.7 away (17.0 lately), so the numbers sit near or below the real season. Light view, so I stay at 29.6."
+    "text": "The numbers say 29.6 shots (Atalanta 14.9, Napoli 14.7), after form already added 6.6% and 14.2%. Atalanta take 18.4 a game at home and Napoli 14.7 away (17.0 lately), so the numbers sit near or a little below the real season; Napoli's injuries hit defenders and midfield doubts (Anguissa) more than their front three of Politano, Hojlund and Lang. No rested attack or low-block plan was reported, so I stay at 29.6."
    },
    "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.9 on target",
-    "text": "The numbers say 9.9 shots on target (Atalanta 5.1, Napoli 4.8), with form already adding 11.2% and 7.2%. Atalanta put 7.4 on target at home this season (8.0 in the last five), well above 5.1, which the full research will look at; Napoli concede few lately (27 in six). Light view, so I stay at 9.9."
+    "lean": "higher",
+    "adjust_pct": 4,
+    "call": "Around 10.3 on target",
+    "text": "The numbers say 9.9 shots on target (Atalanta 5.0, Napoli 4.8), with form already adding 11.2% and 7.1%. Atalanta put 7.4 on target a game at home this season (8.0 in the last five), well above 5.0, and face a Napoli back line missing Buongiorno and probably Beukema; the momentum boost covers part of that gap, so I add only +4%, to about 10.3."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401874777"
+    "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989",
+    "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026",
+    "https://www.calcionapolinews.it/2026/12/anteprima-atalanta-napoli/"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
+    "checked": "2026-12-19T19:25:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Marco Carnesecchi",
+       "reason": "injury, back around matchday 18 (one report; Sportiello in both probable XIs)",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      },
+      {
+       "name": "Franck Kessie",
+       "reason": "muscle problem from the Genoa game (one report; still in both probable XIs)",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      },
+      {
+       "name": "Isak Hien",
+       "reason": "doubt, reason not given (one report)",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Alessandro Buongiorno",
+       "reason": "injury, back around matchday 22",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      },
+      {
+       "name": "Alex Meret",
+       "reason": "injury, back around matchday 22",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989"
+      },
+      {
+       "name": "Antonio Vergara",
+       "reason": "injury, back around matchday 24",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Sam Beukema",
+       "reason": "ruled out by TuttoMercatoWeb, doubtful per NapoliMagazine",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989"
+      },
+      {
+       "name": "Giovane",
+       "reason": "thigh muscle problem from the Coppa Italia v Fiorentina (out per one outlet, doubtful per another)",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989"
+      },
+      {
+       "name": "Andre-Frank Zambo Anguissa",
+       "reason": "hamstring problem from the Coppa Italia v Fiorentina, status unclear",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989"
+      },
+      {
+       "name": "David Neres",
+       "reason": "doubt, reason not given (one report)",
+       "source": "https://www.napolimagazine.com/in-primo-piano/articolo/serie-a-atalanta-napoli-le-probabili-formazioni-focus-sulle-scelte-di-allegri-e-gli-indisponibili-19-12-2026"
+      }
+     ]
+    },
+    "referee": {
+     "name": "Maurizio Mariani",
+     "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Atalanta team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "TuttoMercatoWeb probable line-ups 19 Dec 14:56, NapoliMagazine probable line-ups 19 Dec 07:00, CalcioNapoliNews preview; no Atalanta suspensions or warnings."
     },
     "away": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Napoli team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "TuttoMercatoWeb and NapoliMagazine probable line-ups/absentees 19 Dec, CalcioNapoliNews preview; no Napoli suspensions or warnings."
     },
     "referee": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design; the Serie A (AIA) round-16 appointments will be checked in the full research at 48 h."
+     "searched": "Maurizio Mariani (Aprilia) per TuttoMercatoWeb 19 Dec 14:56 and NapoliMagazine 19 Dec 07:00 quoting the AIA appointments."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light mode: no web research by design; probable XIs to be researched from 48 h."
+     "status": "probable",
+     "source": "https://www.tuttomercatoweb.com/probabili-formazioni/atalanta-napoli-probabili-formazioni-ballottaggi-rowe-zalewski-politano-favasuli-2304989",
+     "searched": "TuttoMercatoWeb and NapoliMagazine probabili formazioni, 19 Dec (both 4-2-3-1 v 4-3-3; Rowe/Zalewski, Pasalic/Ederson, De Bruyne/Lobotka, Politano/Favasuli open)."
     }
    },
-   "written_at": "2026-12-18T09:20:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401882766": {
-   "overall": "Alavés are 9th with 21 points and unbeaten in five (DWWDD); Elche are 19th with 12 points and one win in their last five (LDLLD), and the numbers make Alavés favourites (49%) with about 2.8 goals. Alavés are without keeper Antonio Sivera (sent off, already counted), Facundo Garcés, Mikel Rodríguez and Hugo Novoa, with Guevara (cheekbone surgery planned 18 Dec), Valentini and Boye doubtful. Elche miss Federico Redondo (banned, already counted), Facundo Buonanotte (still serving a red-card ban), Rubén Sánchez and Lemar. The new absences are counted in the next update. An earlier report of an Alavés coaching change was not confirmed by this research, so it still gets no size; both teams next play 14-15 days later and no referee had been named by 18 Dec afternoon.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Under 4.5 goals, about 2.8",
-    "text": "The numbers say 2.8 goals (Alavés 1.7, Elche 1.1), close to Alavés' home average of 2.0 and Elche's 1.4 away, though Elche have scored only 0.6 a game in their last five away. They already count both bans (Sivera in goal adds 6% to Elche, Redondo takes 3.5% off them), and Buonanotte's ban comes off in the next update. Nothing else points either way, so I stay at 2.8."
+    "call": "Under 4.5 goals, about 2.6",
+    "text": "The numbers now say 2.6 goals (Alavés 1.6, Elche 1.0), a little under Alavés' home average of 2.0 and Elche's 1.4 away; Elche have scored only 0.6 a game in their last five away. They now count every absence: Sivera's ban in goal adds 6% to Elche, while Redondo, Buonanotte and Lemar take about 12% off Elche and Rodríguez and Novoa about 5% off Alavés. Nothing else points either way, so I stay at 2.6."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Under 12.5 corners, about 9",
-    "text": "The numbers say 9.2 corners (Alavés 5.0, Elche 4.3). Alavés win 5.0 at home and Elche 6.4 a game in their last five away, which their momentum (+4%) already counts; rivals describe Alavés as vertical, scoring with few passes, which does not point to more corners. I stay at 9.2."
+    "call": "Under 12.5 corners, about 9.3",
+    "text": "The numbers say 9.3 corners (Alavés 5.0, Elche 4.3). Alavés win 5.0 at home and Elche 6.4 a game in their last five away, which their momentum (+4%) already counts; rivals describe Alavés as vertical, scoring with few passes, which does not point to more corners. I stay at 9.3."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 7.5 cards, about 5.3",
-    "text": "The numbers say 5.3 cards (Alavés 2.5, Elche 2.8); Alavés have been booked 3.5 a game in their last five at home and Elche 2.2 away, with momentum and head-to-head already in. Rebbach and Gonzalo Villar are one yellow from a ban, and Elche's position near the bottom can make it edgy, but that is not a fact to size, and the referee was not named yet, so I stay at 5.3."
+    "text": "The numbers say 5.3 cards (Alavés 2.5, Elche 2.8); Alavés have been booked 3.5 a game in their last five at home and Elche 2.2 away, with momentum and head-to-head already in. Rebbach and Gonzalo Villar are one yellow from a ban, and Elche's place near the bottom can make it edgy, but that is not a fact to size, and the referee was still not named by Saturday evening, so I stay at 5.3."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 29.5 shots, about 24",
-    "text": "The numbers say 23.9 shots (Alavés 14.1, Elche 9.8), close to both sides' real season (15.0 at home, 10.4 away), with small momentum moves in. Elche lose Buonanotte, counted in the next update, and nothing concrete in the research points either way, so I stay at 23.9."
+    "text": "The numbers say 23.9 shots (Alavés 14.1, Elche 9.8), close to both sides' real season (15.0 at home, 10.4 away), with small momentum moves in. Elche lose Buonanotte, Redondo and Lemar, which the numbers now count, and nothing concrete in the research points either way, so I stay at 23.9."
    },
    "shots_on_target": {
     "lean": "same",
@@ -7154,7 +7218,7 @@
      "searched": "Comuniate match page (17 Dec), Asesorias Fantasy preview (Elche XI saved 14 Dec)"
     },
     "referee": {
-     "searched": "Not announced yet as of 18 Dec ~14:00 UTC: rfef.es Designaciones list (newest Primera División entry is round 16), quienpita.com designaciones (updated 16 Dec, to round 16), laliga.com match page, comuniate and Asesorias Fantasy previews; searches for La Liga round 17 designaciones returned only older seasons or Primera Federación."
+     "searched": "Not announced yet as of 19 Dec ~19:00 UTC (20:00 Madrid): searched 'árbitros designados jornada 17 LaLiga Celta Atlético Alavés Elche Getafe Levante Deportivo Real Madrid' and 'árbitro Celta Atlético de Madrid Balaídos 20 diciembre 2026 designación' (only old RFEF PDFs and pages from earlier seasons); fetched atleticodemadrid.com referee page (July 2020) and vigoe.es (Jan 2025), neither has this weekend's list; no official jornada 17 designation list or outlet reprint found. Earlier check 18 Dec ~14:00 UTC: rfef.es Designaciones and quienpita.com both only to round 16."
     },
     "lineups": {
      "status": "probable",
@@ -7162,15 +7226,15 @@
      "searched": "Asesorias Fantasy probable XIs (Adrián Rodríguez in goal for Sivera; lists unclear, Elche XI may be stale)"
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-19T19:30:00Z",
+   "overall": "Alavés are 10th with 21 points and unbeaten in five (DWWDD); Elche are 19th with 12 points and one win in their last five (LDLLD), and the numbers make Alavés favourites (49%, Elche 22%) with about 2.6 goals. Alavés are without keeper Antonio Sivera (sent off), Facundo Garcés, Mikel Rodríguez and Hugo Novoa, with Guevara (cheekbone surgery planned 18 Dec), Valentini and Boye doubtful. Elche miss Federico Redondo (5th yellow), Facundo Buonanotte (red-card ban), Rubén Sánchez and Lemar. The numbers now count all of these absences, so nothing in the team news earns a size; an earlier report of an Alavés coaching change was never confirmed. Both teams next play 14-15 days later, and the referee was still not named by Saturday evening (19 Dec), so cards use an average referee."
   },
   "401882761": {
-   "overall": "Getafe (18th) and Levante (17th) both have 13 points from 16 games and are in a poor run (LLDLL and DDLLD), so this is a direct relegation fight before the winter break; the numbers see a close, low-scoring game (37% Getafe, 35% draw, about 2.0 goals). Getafe are without Davinchi (sent off, already counted), Orel Mangala, Christantus Uche and Juanmi, with Carvajal, Djené and Terrats doubtful; Levante miss Dani Requena (banned, already counted, -7% on their goals), Manu Sánchez, Jeremy Toljan and Oriol Rey. The new absences are counted in the next update. An earlier report of tension around Bordalás was not confirmed by this research and no coach spoke about this game in what was found, so neither gets a size. Both teams next play 13-14 days later (Getafe at Real Madrid), and no referee had been named by 18 Dec afternoon.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 3.5 goals, about 2.0",
-    "text": "The numbers say 2.0 goals (Getafe 1.1, Levante 0.9). Levante's 0.9 is far above their 0.5 a game away this season (flagged) but below their last five (1.2), and Requena's ban already takes 7% off; the research found no reason (style, coach) the away drought should return here. With Mangala and Uche out for Getafe, counted in the next update, I stay at 2.0."
+    "text": "The numbers say 2.0 goals (Getafe 1.1, Levante 0.9). Levante's 0.9 is far above their 0.5 a game away this season (flagged) but below their last five (1.2), and Requena's ban already takes 7% off; the research found no reason (style, coach) the away drought should return here. Mangala's absence takes 7% off Getafe and is counted too, so I stay at 2.0."
    },
    "corners": {
     "lean": "same",
@@ -7182,7 +7246,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 2.5 cards, about 5.4",
-    "text": "The numbers say 5.4 cards (Getafe 2.9, Levante 2.5). Levante's 2.5 is far above their 1.4 away this season (flagged) but close to their last five (2.8), so recent games explain it; Getafe are booked 3.2 a game in the last five at home and the head-to-head (+5%) is in. Mario, Ünal, Mandi and Dela are one yellow from a ban. The referee was not named yet, so I stay at 5.4."
+    "text": "The numbers say 5.4 cards (Getafe 2.9, Levante 2.5). Levante's 2.5 is far above their 1.4 away this season (flagged) but close to their last five (2.8), so recent games explain it; Getafe are booked 3.2 a game in the last five at home and the head-to-head (+5%) is in. Mario, Ünal, Mandi and Dela are one yellow from a ban. The referee was still not named by Saturday evening, so I stay at 5.4."
    },
    "shots": {
     "lean": "same",
@@ -7280,7 +7344,7 @@
      "searched": "Comuniate match page (18 Dec), Asesorias Fantasy preview (data 18 Dec), Luis Castro press conference report (11 Dec)"
     },
     "referee": {
-     "searched": "Not announced yet as of 18 Dec ~14:00 UTC: rfef.es Designaciones list (newest Primera División entry is round 16), quienpita.com designaciones (updated 16 Dec, to round 16), laliga.com match page, comuniate and Asesorias Fantasy previews; searches for La Liga round 17 designaciones returned only older seasons or Primera Federación."
+     "searched": "Not announced yet as of 19 Dec ~19:00 UTC (20:00 Madrid): searched 'árbitros designados jornada 17 LaLiga Celta Atlético Alavés Elche Getafe Levante Deportivo Real Madrid' and 'árbitro Celta Atlético de Madrid Balaídos 20 diciembre 2026 designación' (only old RFEF PDFs and pages from earlier seasons); fetched atleticodemadrid.com referee page (July 2020) and vigoe.es (Jan 2025), neither has this weekend's list; no official jornada 17 designation list or outlet reprint found. Earlier check 18 Dec ~14:00 UTC: rfef.es Designaciones and quienpita.com both only to round 16."
     },
     "lineups": {
      "status": "probable",
@@ -7288,69 +7352,116 @@
      "searched": "Asesorias Fantasy probable XIs (saved 18 Dec, lists inconsistent)"
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-19T19:30:00Z",
+   "overall": "Getafe (18th) and Levante (17th) both have 13 points from 16 games and are in a poor run (LLDLL and DDLLD), so this is a direct relegation fight before the winter break; the numbers see a close, low-scoring game (37% Getafe, 35% draw, about 2.0 goals). Getafe are without Davinchi (sent off), Orel Mangala, Christantus Uche and Juanmi, with Carvajal, Djené and Terrats doubtful; Levante miss Dani Requena (5th yellow), Manu Sánchez, Jeremy Toljan and Oriol Rey. The numbers now count these absences (Mangala -7% on Getafe's goals, Requena -7% on Levante's). An earlier report of tension around Bordalás was never confirmed and no coach spoke about this game in what was found, so neither gets a size. Both teams next play 13-14 days later (Getafe at Real Madrid), and the referee was still not named by Saturday evening (19 Dec), so cards use an average referee."
   },
   "401882763": {
-   "overall": "Deportivo (11th, 19 points, DLLWD) host Real Madrid (2nd, 40 points, WLWDW) at Riazor in the last game before the winter break, and the numbers make Madrid strong favourites (66% away win) with about 3.2 goals. Madrid arrive scoring freely (20 goals in their last six, already in their momentum) and just beat Osasuna 5-0; one report this week (Infobae/Europa Press, 17 Dec) says Vinicius may or may not start, which is not checked yet. No absences are known to the numbers for either side and no referee is named yet. This is a light view about 59 hours out with no research of its own; full research on team news, the referee and line-ups comes two days before kick-off, and every size stays at 0 until then.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 1.5 goals, about 3.2",
-    "text": "The numbers say 3.2 goals (Deportivo 0.9, Madrid 2.2); Madrid score 2.5 a game away this season and 3.0 in the last five, and their momentum (+3.5%) is already in. Whether Vinicius starts is unclear from one report, so I stay at 3.2 until the full research."
+    "text": "The numbers say 3.2 goals (Deportivo 0.9, Madrid 2.3); Madrid score 2.5 a game away this season and 3.0 in the last five, and their momentum (+3.5%) is already in. Huijsen and Asencio out at the back is counted in the next update and helps Deportivo a little, while Yeremay's fitness is unclear on one report only, too thin to size, so I stay at 3.2."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 8.5 corners, about 12",
-    "text": "The numbers say 11.8 corners, 7.1 for Madrid, who have won 8.6 a game in their last five away; their momentum (+7.7%) already counts that. Deportivo win 4.9 at home, as expected. Nothing new points either way, so I stay at 11.8."
+    "text": "The numbers say 11.8 corners, 7.1 for Madrid, who have won 8.6 a game in their last five away; their momentum (+7.8%) already counts that. Deportivo win 4.9 at home, as expected. Nothing new points either way, so I stay at 11.8."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 2.5 cards, about 4.6",
-    "text": "The numbers say 4.6 cards (Deportivo 2.4, Madrid 2.2). Deportivo's 2.4 is far above their home season (1.4 in seven) but close to their last five (2.6), so the flag looks closed by recent games, and the referee is not named yet. I stay at 4.6."
+    "text": "The numbers say 4.6 cards (Deportivo 2.4, Madrid 2.2). Deportivo's 2.4 is far above their home season (1.4 in seven, flagged) but close to their last five (2.6), so recent games explain the gap and the research found no other reason. No referee was named by Saturday evening, so the numbers use an average one and I stay at 4.6."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 24.5 shots, about 31",
-    "text": "The numbers say 30.8 shots, with Madrid on 20.9 against 16.3 away this season (17.8 in the last five); their momentum (+13.7%) is part of that. The season flag points lower, but our past views leaned lower on shots too often and a flag alone is not enough, so I stay at 30.8 until the research finds a concrete reason."
+    "text": "The numbers say 30.8 shots, with Madrid on 21.0 against 16.3 away this season (17.8 in the last five); their momentum (+13.6%) is part of that. The season flag points lower, but the research found no concrete reason (no rotation news, no tactical change) and our lessons say a flag alone is not enough to cut shots, so I stay at 30.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 7.5 on target, about 10.6",
-    "text": "The numbers say 10.6 shots on target (Deportivo 3.4, Madrid 7.1), close to Madrid's 6.7 away (7.0 in the last five); Deportivo's momentum (-9.7%) and Madrid's (+6.7%) are in. I stay at 10.6."
+    "text": "The numbers say 10.6 shots on target (Deportivo 3.4, Madrid 7.2), close to Madrid's 6.7 away (7.0 in the last five); Deportivo's momentum (-9.7%) and Madrid's (+6.6%) are in. Nothing in the news moves this, so I stay at 10.6."
    },
    "sources": [
-    "https://www.infobae.com/espana/agencias/2026/12/17/ultima-ronda-antes-del-paron-navideno-con-barcelona-real-sociedad-y-deportivo-real-madrid/",
-    "https://matchday-numbers.github.io/#/match/401882763"
+    "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026",
+    "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/ruedas-de-prensa/mourinho-avila-real-madrid-copa-del-rey-17-12-2026",
+    "https://www.infobae.com/espana/agencias/2026/12/17/ultima-ronda-antes-del-paron-navideno-con-barcelona-real-sociedad-y-deportivo-real-madrid/"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:25:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-19T19:00:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Bright Ede",
+       "reason": "right hamstring injury, back after the Christmas break (one report)",
+       "source": "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid"
+      },
+      {
+       "name": "Noé Carrillo",
+       "reason": "soleus injury, several weeks (one report)",
+       "source": "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid"
+      },
+      {
+       "name": "Yeremay",
+       "reason": "injury, diagnosis pending",
+       "source": "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid"
+      },
+      {
+       "name": "Zakaria",
+       "reason": "muscle discomfort",
+       "source": "https://www.comuniate.com/partido/26/4/17/deportivo-real-madrid"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Dean Huijsen",
+       "reason": "right knee lateral ligament sprain, in recovery",
+       "source": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026"
+      },
+      {
+       "name": "Raúl Asencio",
+       "reason": "right tibia stress fracture, in recovery",
+       "source": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Rodrygo",
+       "reason": "ACL and meniscus injury on one page, but trained with the group for part of the 18 Dec session",
+       "source": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/entrenamientos/el-equipo-se-esta-entrenando-18-12-2026"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Deportivo team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "Comuniate match preview (items to 16 Dec; only outlet with Deportivo news, not cross-checked); searches for a Deportivo coach press conference found only 2024-25 pages"
     },
     "away": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Real Madrid team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "Comuniate match preview + realmadrid.com training report 18 Dec (Huijsen and Asencio still recovering) + Mourinho press conference list 17 Dec (after the Copa tie); no pre-Deportivo press conference found"
     },
     "referee": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); the referee comes from the LaLiga/RFEF designaciones arbitrales page in the full research at 48 h (La Liga usually names referees 1-3 days before); this run's RFEF check (17 Dec) had no Primera Division jornada 17 list yet."
+     "searched": "Not announced yet for Deportivo-Real Madrid as of 19 Dec ~19:00 UTC (20:00 Madrid): searched 'árbitros designados jornada 17 LaLiga Celta Atlético Alavés Elche Getafe Levante Deportivo Real Madrid' and 'árbitro Celta Atlético de Madrid Balaídos 20 diciembre 2026 designación' (only old RFEF PDFs and pages from earlier seasons); fetched atleticodemadrid.com referee page (July 2020) and vigoe.es (Jan 2025), neither has this weekend's list; no official jornada 17 designation list or outlet reprint found. Earlier check 18 Dec ~14:00 UTC: rfef.es Designaciones and quienpita.com both only to round 16. Also searched 'Deportivo Real Madrid árbitro designado Riazor jornada 17 VAR' (old pages only); the Comuniate preview says not named and the realmadrid.com match-date page (30 Nov) has no referee."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable line-ups are looked for in the full research at 48 h."
+     "searched": "Comuniate preview shows probable XIs only as graphics (names not readable); a Comuniate headline on Mourinho's possible XI was not read; no other probable XI found within the budget"
     }
    },
-   "written_at": "2026-12-18T09:25:00Z"
+   "written_at": "2026-12-19T19:30:00Z",
+   "overall": "Deportivo (12th, 19 points, DLLWD) host Real Madrid (2nd, 40 points, WLWDW) at Riazor in the last game before the winter break, and the numbers make Madrid strong favourites (67% away win, 12% home win) with about 3.2 goals. Madrid, coached by José Mourinho since August, arrive scoring freely (20 goals in their last six, already in their momentum) after a Copa del Rey tie against Ávila three days earlier; both teams then rest until 2-3 January, so there is little reason to rotate, but no XI hints were found. The club's own training report has Dean Huijsen and Raúl Asencio still recovering, so both go in as out and the numbers count them in the next update; Rodrygo is listed out long-term on one page but trained with the group for part of Friday's session, so he stays a doubt. Deportivo's news comes from one outlet only: Bright Ede and Noé Carrillo injured, Yeremay awaiting a diagnosis and Zakaria with muscle discomfort, all shown as doubts and not counted. News was thin, no referee was named by Saturday evening (19 Dec), and I found nothing the numbers cannot see that is solid enough to size, so every stat stays at the numbers."
   },
   "401883085": {
-   "overall": "FC Andorra are 16th with 20 points after three straight wins, five points clear of Cádiz, who are 21st on 15 and have not won in three weeks. Cádiz also went out of the Copa del Rey to Sporting after 120 minutes this week, and Borja Jiménez had not planned on Ibon Sánchez playing all of it; still, he says they go to Andorra \"convinced we can win\", that they are better away than at home, and that Andorra struggle against long throw-ins and transitions. Cádiz's real away scoring (1.6 a game, 2.0 in the last five) is well above the 1.1 the numbers expect, which fits his words. García Pascual's fifth-yellow ban comes from our card data and is already counted; we found no Andorra team news, and no referee was published for round 19 when we checked. It is the last game of the year for both (next on 3 January), with a forecast of -2 to -3 C at kick-off in Encamp.",
+   "overall": "FC Andorra are 16th with 20 points after three straight wins, five points clear of Cádiz, who are 21st on 15 and have not won in three weeks. Cádiz also went out of the Copa del Rey to Sporting after 120 minutes this week, and Borja Jiménez had not planned on Ibon Sánchez playing all of it; still, he says they go to Andorra \"convinced we can win\", that they are better away than at home, and that Andorra struggle against long throw-ins and transitions. Cádiz's real away scoring (1.6 a game, 2.0 in the last five) is well above the 1.1 the numbers expect, which fits his words. García Pascual's fifth-yellow ban comes from our card data and is already counted; we still found no Andorra or Cádiz team news for this game by Saturday evening, and no referee was published for round 19 when we checked. It is the last game of the year for both (next on 3 January), with a forecast of -2 to -3 C at kick-off in Encamp.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 4,
@@ -7367,7 +7478,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 5.0 cards, close to both sides' seasons (Andorra 2.1 at home, Cádiz 2.6 away). A relegation-area game could get tense, but that is not a fact, and the referee for round 19 was not published when we checked, so the number uses an average official. I stay at 5.0."
+    "text": "The numbers say 5.0 cards, close to both sides' seasons (Andorra 2.1 at home, Cádiz 2.6 away). A relegation-area game could get tense, but that is not a fact, and the referee for round 19 was still not published on Saturday evening, so the number uses an average official. I stay at 5.0."
    },
    "shots": {
     "lean": "same",
@@ -7379,7 +7490,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.3 on target",
-    "text": "The numbers say 9.3 shots on target (Andorra 6.1, Cádiz 3.2). Andorra hit 7.7 a game at home this season and Cádiz 3.6 away (4.4 in the last five), both near or above the numbers, and momentum already adds to both; the goals lean covers Cádiz's finishing. I stay at 9.3."
+    "text": "The numbers say 9.3 shots on target (Andorra 6.0, Cádiz 3.2). Andorra hit 7.7 a game at home this season and Cádiz 3.6 away (4.4 in the last five), both near or above the numbers, and momentum already adds to both; the goals lean covers Cádiz's finishing. I stay at 9.3."
    },
    "sources": [
     "https://www.andaluciainformacion.es/cadiz/corazon-cadista/borja-jimenez-vamos-andorra-convencidos-poder-ganar/202612181355063570102.html",
@@ -7395,28 +7506,28 @@
    },
    "inputs": {
     "home": {
-     "searched": "No FC Andorra injury list found as of 18 Dec ~14:00 UTC: three andaluciainformacion previews (18 Dec) and a web search for Andorra team news; coach Carles Manso named but no absences reported"
+     "searched": "No FC Andorra team news as of 19 Dec ~19:15 UTC: searched 'FC Andorra Cádiz previa Manso rueda de prensa bajas convocatoria' (only old-season previews); earlier (18 Dec) three andaluciainformacion previews and a team-news search named no absences."
     },
     "away": {
-     "searched": "Borja Jiménez's press conference via andaluciainformacion and Infobae (18 Dec): no absences named, Ibon Sánchez played 120 min in the Copa; García Pascual's 5th-yellow ban is from our card data only, not confirmed in the pages read, so the side is left unknown and the card-data ban stands"
+     "searched": "No Cádiz absences named as of 19 Dec ~19:15 UTC: same search found no Cádiz page for this match; Borja Jiménez's press conference (18 Dec, andaluciainformacion, Infobae) named none; García Pascual's 5th-yellow ban is from our card data only, so the side is left unknown and the card-data ban stands."
     },
     "referee": {
-     "searched": "Not published as of 18 Dec ~14:00 UTC: searched 'designaciones arbitrales Segunda División jornada 19' and 'árbitros designados jornada 19 LaLiga Hypermotion 2026-27'; fetched rfef.es designaciones news list (newest Oct 2023); previews name none"
+     "searched": "Not published as of 19 Dec ~19:15 UTC: searched 'designaciones arbitrales Segunda División jornada 20 diciembre 2026' and 'árbitros jornada 19 LaLiga Hypermotion designados' (results only older seasons' rfef.es PDFs and the J19 sanctions list, no 2026-27 designations); laliga.com match pages fetched (Castellón-Granada, Sporting-Leganés) name no referee (Castellón-Granada lists six names without roles, not an appointment); rtvc.es Tenerife-Oviedo page (16 Dec) none. Earlier: rfef.es designaciones news list (newest Oct 2023), 18 Dec."
     },
     "lineups": {
      "status": "not found",
      "searched": "andaluciainformacion previews (18 Dec): no probable XI for either side"
     }
    },
-   "written_at": "2026-12-18T19:30:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401883081": {
-   "overall": "Sporting Gijón are 12th with 25 points but without a win in five (DLLDD) and have scored only 16 in 18 league games, 0.8 a game at home and 0.4 in their last five; they also played 120 minutes in the Copa del Rey this week to knock out Cádiz. Their attack is thin: Andrés Ferrari is banned after a straight red at Eibar (already in the numbers), and one outlet has Álex Corredera (hamstring), Manu Rodríguez (shoulder surgery) and Konrad de la Fuente (knee) out, with joint top scorer Alejo Sarco and Emanuel Gularte doubts. Leganés are 17th on 20 (WWDLD) and Luis Carrión wants to finish the year with a win and a clean sheet; they lose Miguel Atienza (fifth yellow, counted), Rubén Peña and Morata (hamstring tear), per the club. Both next play on 3-4 January; no referee was published for round 19 when we checked. The numbers expect 1.4 Sporting goals, far above anything they have managed at home, and with these absences I lean lower on goals and shots on target.",
+   "overall": "Sporting Gijón are 13th with 25 points but without a win in five (DLLDD) and have scored only 16 in 18 league games, 0.8 a game at home and 0.4 in their last five; they also played 120 minutes in the Copa del Rey this week to knock out Cádiz. Their attack is thin: Andrés Ferrari is banned after a straight red at Eibar (already in the numbers), and one outlet has Álex Corredera (hamstring), Manu Rodríguez (shoulder surgery) and Konrad de la Fuente (knee) out, with joint top scorer Alejo Sarco and Emanuel Gularte doubts. Leganés are 17th on 20 (WWDLD) and Luis Carrión wants to finish the year with a win and a clean sheet; they lose Miguel Atienza (fifth yellow, counted), Rubén Peña and Morata (hamstring tear), per the club. Both next play on 3-4 January; no referee was published for round 19 by Saturday evening. The numbers expect 1.4 Sporting goals, far above anything they have managed at home, and with these absences I lean lower on goals and shots on target.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -10,
-    "call": "About 2.1 goals",
-    "text": "The numbers say 2.3 goals, 1.4 for Sporting against 0.8 a game at home this season and 0.4 in the last five; momentum takes off under 1%. The research gives a concrete reason the gap is real now: besides Ferrari (counted), Sporting are missing Corredera, Manu Rodríguez and De la Fuente by one outlet's report (not in the numbers), Sarco is a doubt and their best scorers have only three goals each, while Leganés aim for a clean sheet. I move about half of Sporting's gap: 2.3 x 0.90 is about 2.1."
+    "call": "About 2 goals",
+    "text": "The numbers say 2.2 goals, 1.4 for Sporting against 0.8 a game at home this season and 0.4 in the last five; momentum takes off under 1%, and Morata's and Atienza's absences already take about 17% off Leganés. The research gives a concrete reason Sporting's gap is real now: besides Ferrari (counted), one outlet has Corredera, Manu Rodríguez and De la Fuente out (not in the numbers), Sarco is a doubt, and Leganés aim for a clean sheet. I move about half of Sporting's gap: 2.2 x 0.90 is about 2.0."
    },
    "corners": {
     "lean": "same",
@@ -7428,7 +7539,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6 cards",
-    "text": "The numbers say 6.2 cards; both sides have been booked a lot lately (Sporting 3.8 a game in their last five at home, Leganés 25 in six) and momentum already adds about 7% and 11%. Sporting lost Ferrari to a straight red and Leganés lose Atienza to yellows, but the referee for round 19 was not published when we checked, so I stay at 6.2."
+    "text": "The numbers say 6.2 cards; both sides have been booked a lot lately (Sporting 3.8 a game in their last five at home, Leganés 25 in six) and momentum already adds about 7% and 11%. Sporting lost Ferrari to a straight red and Leganés lose Atienza to yellows, but the referee for round 19 was still not published on Saturday evening, so I stay at 6.2."
    },
    "shots": {
     "lean": "same",
@@ -7516,80 +7627,83 @@
      "searched": "cdleganes.com Carrión press conference (18 Dec) and madridactual (18 Dec)"
     },
     "referee": {
-     "searched": "Not published as of 18 Dec ~14:00 UTC: searched 'designaciones arbitrales Segunda División jornada 19' and 'árbitros designados jornada 19 LaLiga Hypermotion 2026-27'; fetched rfef.es designaciones news list (newest Oct 2023); elopi23 preview names none"
+     "searched": "Not published as of 19 Dec ~19:15 UTC: searched 'designaciones arbitrales Segunda División jornada 20 diciembre 2026' and 'árbitros jornada 19 LaLiga Hypermotion designados' (results only older seasons' rfef.es PDFs and the J19 sanctions list, no 2026-27 designations); laliga.com match pages fetched (Castellón-Granada, Sporting-Leganés) name no referee (Castellón-Granada lists six names without roles, not an appointment); rtvc.es Tenerife-Oviedo page (16 Dec) none. Earlier: rfef.es designaciones news list (newest Oct 2023), 18 Dec."
     },
     "lineups": {
      "status": "not found",
      "searched": "elopi23 preview and Carrión's press conference (several midfielders can replace Atienza, no names); no probable XI found"
     }
    },
-   "written_at": "2026-12-18T19:30:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401882286": {
-   "overall": "Castellón lead the table with 43 points from 18 games (WDWWW) and have conceded only once in their last six, while Granada are 3rd on 32 (DWDLD), so this is a top-three meeting with the leaders clear favourites at home. Our card data has Castellón without Iñigo Córdoba and Granada without Gerard Gumbau (both fifth yellows); the numbers count both, Gumbau's more (12% of Granada's goal involvement, about -9%). Granada next play on 2 January and Castellón on 3 January, after the winter break, so no rotation from the schedule. This is a light view written about 56 hours out from the numbers alone; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "overall": "Castellón lead Segunda with 43 points from 18 games (13 wins, 4 draws, 1 loss), have won their last five and conceded once in six; Granada are 4th on 32 (DWDLD), so this is a top-of-the-table meeting at Castalia with the leaders clear favourites. Our card data has Castellón without Iñigo Córdoba and Granada without Gerard Gumbau (both fifth yellows), and the numbers count both, Gumbau's more (about -9% on Granada's goals); no other absences were found for either side, and neither coach's words about this game turned up. Recent meetings are close: Castellón won 3-2 in April, after a 0-0 in Granada in January. One preview says Granada played a cup tie three days before and may rotate, but we could not confirm that, and both teams then rest until 2-3 January. No referee was published for round 19 by Saturday evening, so the cards number uses an average official.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.5 goals",
-    "text": "The numbers say 2.5 goals (Castellón 1.7, Granada 0.8). Granada have scored 1.3 a game away this season but only 0.8 in their last five, and Castellón's defence has conceded once in six; Gumbau's ban already takes off about 9%. The recent away form matches the numbers, so I stay at 2.5."
+    "text": "The numbers say 2.5 goals (Castellón 1.7, Granada 0.8). Granada's 0.8 is flagged well below their 1.3 a game away this season, but they have scored only 0.8 in their last five away, Castellón have let in one goal in six, and Gumbau's ban already takes about 9% off; the research found no reason the season figure should return here. Castellón score 2.2 at home, above their 1.7, which roughly balances it, so I stay at 2.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers say 9.2 corners, 5.9 for Castellón, more than their 4.4 a game at home this season; momentum adds about 5% after Granada conceded 39 in their last six. Granada take few away (3.0 a game). Nothing else points either way before the team news, so I stay at about 9."
+    "text": "The numbers say 9.2 corners, 5.9 for Castellón, more than their 4.4 a game at home this season; momentum adds about 5% because Granada conceded 39 in their last six, so the opponent explains much of that. Granada take only 3.0 away and momentum already trims them 7%. No line-up or tactical news points either way, so I stay at about 9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6 cards",
-    "text": "The numbers say 5.7 cards. Granada have been booked 3.8 a game in their last five away and momentum already adds about 7%; Castellón's 3.0 lately is also in it (+4%). The referee is not appointed yet and his record will be counted once named, so I stay at 5.7."
+    "text": "The numbers say 5.7 cards. Granada have been booked 3.8 a game in their last five away and Castellón 3.0 lately at home, and momentum already adds about 7% and 4%; both lose a player to a fifth yellow. A top-of-the-table game could be tense, but the referee for round 19 was not published by Saturday evening, so the number uses an average official and I stay at 5.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 24 shots",
-    "text": "The numbers say 23.8 shots, only 8.9 for Granada against their 13.0 a game away this season; momentum takes off 10% because Castellón have allowed just 43 shots in their last six, so the leaders' defence explains much of the gap. With no concrete news on either attack, shots stay at 23.8."
+    "text": "The numbers say 23.8 shots, only 8.9 for Granada against their 13.0 a game away this season (12.8 in the last five). Momentum takes off 10% because Castellón have allowed just 43 shots in their last six, so the leaders' defence explains much of the gap; one preview's claim of Granada rotation after a cup tie is unconfirmed, and by our shots rule not a reason to move. I stay at 23.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 9 on target",
-    "text": "The numbers say 8.6 shots on target (Castellón 5.5, Granada 3.1). Castellón put 4.4 a game on target at home this season, a bit under the numbers, and Granada's quiet run is already taken off by momentum (-10.7%). I stay at 8.6 until the full research."
+    "call": "Around 8.6 on target",
+    "text": "The numbers say 8.6 shots on target (Castellón 5.5, Granada 3.1). Castellón put 4.4 a game on target at home this season, a bit under the numbers, while Granada's 3.0 in the last five away matches their figure and momentum already takes off 10.7% for their quiet run. With no team news beyond the two card bans, I stay at 8.6."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401882286"
+    "https://www.laliga.com/es-GB/partido/temporada-2026-2027-laliga-hypermotion-cd-castellon-granada-cf-19",
+    "https://futboltotal.futbol/partido/castellon-vs-granada-cf-segunda-division-2026-12-20",
+    "https://starting11.com/fixtures/castellon-vs-granada-cf",
+    "https://www.elgoldigital.com/futbol/copa-del-rey/almeria-granada-copa-del-rey-pacheta-jorge-pascual/"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:15:00Z",
+    "checked": "2026-12-19T19:10:00Z",
     "home": null,
     "away": null,
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Castellón team news is due in the full research at 48 h. Card bans in the brief: Iñigo Córdoba (5th yellow)."
+     "searched": "No Castellón team news as of 19 Dec ~19:10 UTC beyond our card-data ban (Iñigo Córdoba, 5th yellow, not confirmed by a page): searched 'Castellón Granada jornada 19 Hypermotion previa bajas árbitro rueda de prensa' and two similar queries (only old-season officialpress.es / elgoldigital pages); fetched laliga.com match page (Previa and Alineaciones tabs empty), futboltotal and starting11 previews (no injuries)."
     },
     "away": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Granada team news is due in the full research at 48 h. Card bans in the brief: Gerard Gumbau (5th yellow)."
+     "searched": "No Granada team news as of 19 Dec ~19:10 UTC beyond our card-data ban (Gerard Gumbau, 5th yellow, not confirmed by a page): same searches and pages (laliga.com, futboltotal, starting11); starting11 claims a Granada cup tie three days before and likely rotation, with no source, and no report of that tie was found; elgoldigital's Pacheta article is from 2 Dec (another game)."
     },
     "referee": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); RFEF/LaLiga 'designaciones arbitrales' for Segunda usually come 1-3 days before; to be checked at 48 h."
+     "searched": "Not published as of 19 Dec ~19:15 UTC: searched 'designaciones arbitrales Segunda División jornada 20 diciembre 2026' and 'árbitros jornada 19 LaLiga Hypermotion designados' (results only older seasons' rfef.es PDFs and the J19 sanctions list, no 2026-27 designations); laliga.com match pages fetched (Castellón-Granada, Sporting-Leganés) name no referee (Castellón-Granada lists six names without roles, not an appointment); rtvc.es Tenerife-Oviedo page (16 Dec) none. Earlier: rfef.es designaciones news list (newest Oct 2023), 18 Dec."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); probable XIs to be researched from 48 h."
+     "searched": "starting11 shows formations only, no names; laliga.com Alineaciones tab empty; no probable XI or press conference found for either coach (19 Dec)."
     }
    },
-   "written_at": "2026-12-18T09:15:00Z"
+   "written_at": "2026-12-19T19:25:00Z"
   },
   "401885365": {
-   "overall": "Estrela da Amadora, 14th with 14 points from 14 games (LLDWL) and beaten by FC Porto last weekend, host Marítimo, 17th with 8 points and a game in hand, without a league win in 11 matches. The numbers make Estrela favourites (52%) and expect an open game with about 3.1 goals. Marítimo coach João Pereira has four midfielders out: Rodrigo Andrade (banned, already in the numbers) and the injured Ibrahim Alani, Yellu Santiago and Raphael Guzzo (two outlets, 18 Dec; the numbers count them from the next run); his side also played three games in under ten days, including a 4-1 Taça win at Lusitânia de Lourosa, and he admits they are 'far from' their best, though he says they come to win. No Estrela team news or coach's words were found. The referee is Vítor Ferreira, whose record goes into the cards number; neither side plays again for a week.",
+   "overall": "Estrela da Amadora, 14th with 14 points from 14 games (LLDWL), host Marítimo, 17th with 8 points and a game in hand, without a league win in 11 matches. The numbers make Estrela favourites (53%) and expect an open game with about 3.1 goals. Marítimo coach João Pereira has four midfielders out: Rodrigo Andrade (banned) and the injured Ibrahim Alani, Yellu Santiago and Raphael Guzzo (two outlets, 18 Dec), all in the numbers' missing list; his side also played three games in under ten days, and he admits they are 'far from' their best, though he says they come to win. Searches on 18 and 19 Dec found no current Estrela team news or coach's words, so their side is unknown and nobody is counted out. The referee is Vítor Ferreira, whose record is in the cards number; neither side plays again for a week.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.1 goals",
-    "text": "The numbers say 3.1 goals (Estrela 1.9, Maritimo 1.2), well above Estrela's real 1.3 a game at home (1.4 lately), but Marítimo have conceded 16 in their last six and now miss four midfielders, so the opponent explains much of that gap and I stay at the numbers on Estrela's side. Andrade is already counted and Alani, Santiago and Guzzo will be from the next run; a tired, patched-up midfield could leak more, but Marítimo also lose some of their own build-up, so the two roughly cancel and I stay at 3.1."
+    "text": "The numbers say 3.1 goals (Estrela 1.9, Maritimo 1.2), well above Estrela's real 1.3 a game at home (1.4 lately), but Marítimo have conceded 16 in their last six and now miss four midfielders, so the opponent explains much of that gap and I stay at the numbers on Estrela's side. Guzzo's absence is already counted (-5.6% on Marítimo's goals) and the others are in the missing list; a tired, patched-up midfield could leak more, but Marítimo also lose some of their own build-up, so the two roughly cancel and I stay at 3.1."
    },
    "corners": {
     "lean": "same",
@@ -7601,13 +7715,13 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 4.9 cards (Estrela 2.2, Maritimo 2.6), close to both real seasons. Marítimo have been booked 4.2 a game in their last five away and field a reshuffled, tired midfield, which can mean late tackles, but that is a hunch; Vítor Ferreira's own card record replaces the average referee from the next run, so I do not size him again. I stay at 4.9."
+    "text": "The numbers say 4.8 cards (Estrela 2.2, Maritimo 2.6), close to both real seasons. Marítimo have been booked 4.2 a game in their last five away and field a reshuffled, tired midfield, which can mean late tackles, but that is a hunch; Vítor Ferreira's record (4.5 a game in two games) is already counted, so I do not size him again. I stay at 4.8."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.5 shots (Estrela 13.9, Maritimo 12.6), with form counted (Estrela -3.3%, Marítimo +9.4%). Estrela's real figures are lower (11.6 at home, 8.2 in the last five), and Marítimo's depleted midfield could cut their volume, but the injured players come into the numbers from the next run and the shots lesson asks for more than a trend before going lower, so I stay at 26.5."
+    "text": "The numbers say 26.5 shots (Estrela 13.9, Maritimo 12.6), with form counted (Estrela -3.3%, Marítimo +9.4%). Estrela's real figures are lower (11.6 at home, 8.2 in the last five), and Marítimo's depleted midfield could cut their volume, but the absences are in the numbers and the shots lesson asks for more than a trend before going lower, so I stay at 26.5."
    },
    "shots_on_target": {
     "lean": "same",
@@ -7621,7 +7735,7 @@
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-18T19:00:00Z",
+    "checked": "2026-12-19T19:20:00Z",
     "home": null,
     "away": {
      "out": [
@@ -7655,174 +7769,238 @@
    },
    "inputs": {
     "home": {
-     "searched": "18 Dec: Observador preview (no Estrela injuries or bans mentioned), searches 'Estrela da Amadora Marítimo antevisão conferência de imprensa lesões' and '... Estádio José Gomes' returned old pages; Estrela coach's press conference not found."
+     "searched": "18 Dec: Observador preview (no Estrela injuries or bans), searches 'Estrela da Amadora Marítimo antevisão conferência de imprensa lesões' and '... Estádio José Gomes' returned old pages. 19 Dec: 'Estrela da Amadora Marítimo antevisão lesões baixas conferência de imprensa', 'Estrela da Amadora Marítimo 15.ª jornada Estádio José Gomes antevisão onze provável': results 2023-24/2024-25, rejected; the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one. Estrela coach's press conference not found."
     },
     "away": {
-     "searched": "18 Dec: Observador and Record, both reporting coach João Pereira's press conference: Rodrigo Andrade suspended, Alani, Yellu Santiago and Guzzo injured."
+     "searched": "18 Dec: Observador and Record, both reporting coach João Pereira's press conference: Rodrigo Andrade suspended, Alani, Yellu Santiago and Guzzo injured. Not re-checked 19 Dec."
     },
     "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), one fetch shared by the round: Vítor Ferreira (VAR Ricardo Moreira); also in Observador 18 Dec."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações): Vítor Ferreira (VAR Ricardo Moreira); also in Observador 18 Dec."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Record and Observador 18 Dec: João Pereira would not say who starts in midfield; no probable Estrela XI found."
+     "searched": "Record and Observador 18 Dec: João Pereira would not say who starts in midfield; 19 Dec search for 'onze provável' found no probable XI."
     }
    },
-   "written_at": "2026-12-18T19:45:00Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401885359": {
-   "overall": "Santa Clara, 4th with 25 points from 14 games (WLWDL), host Vitória de Guimarães, 13th with 14 points from 14 games (DLDDW). Santa Clara are chasing the European places, while Vitória sit in mid-table after a run of draws. The numbers see a tight, low-scoring game (2.0 goals, 40% home win, 34% draw). Vitória lose Matija Mitrovic, sent off in their last match, and the numbers already count him; Vitória do not play again until 3 January, Santa Clara on 27 December, so rotation is unlikely. This is a light view from our numbers alone, about 59 hours out; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "overall": "Santa Clara, 4th with 25 points from 14 games (WLWDL), host Vitória de Guimarães, 13th with 14 points (DLDDW). Santa Clara are in the race for the European places, while Vitória sit in mid-table after a run of draws; no coach's words on priorities were found. The numbers see a tight, low-scoring game (2.0 goals, 40% home win, 34% draw). Vitória lose Matija Mitrovic, sent off in their last match, and the numbers already count him; the full research on 19 Dec found no dated injury news, press conference or probable XI for either side (search results were older seasons), so nobody else is counted and news was thin. The referee had not been confirmed by our research (the round's appointments page could not be read), so an average referee stands in for the cards number; Vitória do not play again until 3 January and Santa Clara on 27 December, so rotation is unlikely.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2 goals",
-    "text": "The numbers say 2.0 goals (Santa Clara 1.1, Vitória 0.9), with form, four past meetings and Mitrovic's ban counted. Santa Clara score 1.6 at home this season (1.4 in the last five), above the 1.1 here, but Vitória concede little (4 in their last six), which explains part of it; I wait for the full research and stay at 2.0."
+    "text": "The numbers say 2.0 goals (Santa Clara 1.1, Vitória 0.9), with form, four past meetings and Mitrovic's ban counted. Santa Clara score 1.6 at home this season (1.4 in the last five), above the 1.1 here, but Vitória concede little (4 in their last six), so the opponent explains part of that gap, and the research found no reason (new coach, style change) to back the season figure. I stay at 2.0."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 or 10 corners",
-    "text": "The numbers say 9.5 corners (Santa Clara 4.4, Vitória 5.1), already counting Vitória's +5.8% form. Real figures sit close: Santa Clara 3.7 at home (4.8 lately), Vitória 4.5 away (5.4 lately), so I stay at 9.5."
+    "text": "The numbers say 9.5 corners (Santa Clara 4.4, Vitória 5.1), already counting Vitória's +5.8% form. Real figures sit close: Santa Clara 3.7 at home (4.8 lately), Vitória 4.5 away (5.4 lately), and no tactical news turned up, so I stay at 9.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6 cards",
-    "text": "The numbers say 6.3 cards (Santa Clara 3.2, Vitória 3.1), already a high figure, with form (+3.6% and +5.4%) and meetings counted. Both sides' real season is similar (3.0 at home, 3.3 away), and Vitória had a man sent off last time. No referee is named yet, so an average one is used until the appointment; I stay at 6.3."
+    "text": "The numbers say 6.3 cards (Santa Clara 3.2, Vitória 3.1), already a high figure, with both sides' rising card form (+3.6% and +5.4%) and the meetings counted. Both real seasons are similar (3.0 at home, 3.3 away), and Vitória had a man sent off last time. No referee could be confirmed, so an average one is used until the appointment is found; I stay at 6.3."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 24 shots",
-    "text": "The numbers say 24.1 shots (Santa Clara 11.5, Vitória 12.6), with Vitória's form already adding 13.6% (Santa Clara conceded 96 in their last six). Santa Clara take 13.1 at home this season, a little above the numbers; under our shots lesson I stay at 24.1 without a concrete fact."
+    "text": "The numbers say 24.1 shots (Santa Clara 11.5, Vitória 12.6), with Vitória's form already adding 13.6% (Santa Clara conceded 96 in their last six). Santa Clara take 13.1 at home this season, a little above the numbers; under our shots lesson I stay at 24.1 without a concrete fact, and none turned up."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 7 shots on target",
-    "text": "The numbers say 6.9 shots on target (Santa Clara 3.6, Vitória 3.4), matching Santa Clara's 3.6 at home; Vitória manage 2.3 away this season but 3.6 in their last five. Form and meetings are counted, so I stay at 6.9 until the full research."
+    "text": "The numbers say 6.9 shots on target (Santa Clara 3.6, Vitória 3.4), matching Santa Clara's 3.6 at home; Vitória manage 2.3 away this season but 3.6 in their last five. Form and meetings are counted and no team news was found, so I stay at 6.9."
    },
    "sources": [
     "https://matchday-numbers.github.io/#/match/401885359"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:16:01Z",
+    "checked": "2026-12-19T19:20:00Z",
     "home": null,
     "away": null,
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Santa Clara team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "19 Dec: 'Santa Clara Vitória de Guimarães antevisão conferência de imprensa lesões', 'Santa Clara Vitória SC Vasco Matos Luís Pinto antevisão Estádio de São Miguel domingo': results undated or older seasons (soccerway/flashscore coach pieces not dated), none current; the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one. No current Santa Clara team news."
     },
     "away": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Vitória de Guimarães team news is due in the full research at 48 h. Card bans in the brief: Matija Mitrovic (sent off last match), already in the numbers."
+     "searched": "Same searches 19 Dec; no current Vitória SC news beyond the brief's card ban (Matija Mitrovic, sent off last match, already counted); the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one."
     },
     "referee": {
-     "searched": "Light mode about 59 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Conselho de Arbitragem FPF nomeações to be checked in the full research at 48 h."
+     "searched": "19 Dec: search 'árbitros 15.ª jornada Liga Betclic nomeações': A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026) found but blocked to fetch (permission request unanswered); Record '15.ª jornada' árbitros page was from 19 Dec 2024 and Notícias ao Minuto / A Bola results from 2025, rejected. Santa Clara-Vitória appointment not confirmed."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light mode: no web research by design; probable XIs to be researched from 48 h."
+     "searched": "Same searches 19 Dec; no probable XIs found."
     }
    },
-   "written_at": "2026-12-18T09:16:01Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401875505": {
-   "overall": "PSV, top with 38 points from 16 games and five straight wins, host PEC Zwolle, 14th with 17 points (DWDDL). The numbers make PSV heavy favourites (85% to win) and expect a one-sided game: 4.5 goals and about 22 PSV shots. It is the last game before the winter break for both (next games 9-10 January), so rotation is unlikely. No absences are in the brief for either side and no referee is named yet. This is a light view from our numbers alone, about 58 hours out; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "overall": "PSV, top with 38 points from 16 games and five straight wins, host PEC Zwolle, 14th with 17 points (DWDDL). The numbers make PSV heavy favourites (85% to win) and expect a one-sided game: 4.5 goals and about 22 PSV shots. It is the last game before the winter break for both (PSV go to Feyenoord on 10 January, PEC host Utrecht on 9 January), so rotation is unlikely and no rotation hint was found. One team-news page (starting11, date unreliable, not confirmed by the clubs or a second outlet) lists PSV without Mauro, Nagalo, Pléa, Mijnans and Schouten and PEC without Thomas, Krastev, Fichtinger, Rahajaan and keeper de Graaff; these are shown as doubtful, not counted, and not sized. The referee is not confirmed yet (a VI headline points to Hensgens but the page could not be read), and no press conference or probable XI was found, so news was thin and the view stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 goals",
-    "text": "The numbers say 4.5 goals (PSV 3.6, PEC 0.9), with form and six past meetings counted (h2h +4.5% for PSV). PSV score 2.9 at home this season and 2.4 in their last five, below the 3.6 here, and PEC have conceded only 5 in their last six; that points a little lower, but it is not a flagged gap and form already takes some of it off, so before research I stay at 4.5."
+    "text": "The numbers say 4.5 goals (PSV 3.6, PEC 0.9), with form and six past meetings counted (h2h +4.5% for PSV). PSV score 2.9 at home this season and 2.4 in their last five, below the 3.6 here, and PEC have conceded only 5 in their last six, which points a little lower; one unconfirmed list also has PSV's Pléa and Mijnans out. That list could not be dated or confirmed, so it is not enough to size, and I stay at 4.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 11 corners",
-    "text": "The numbers say 11.2 corners (PSV 7.4, PEC 3.7). PSV win 6.8 at home this season but only 4.4 in their last five, while PEC win 5.0 away, above their 3.7 here; the two gaps roughly cancel, so I stay at 11.2."
+    "text": "The numbers say 11.2 corners (PSV 7.4, PEC 3.7). PSV win 6.8 at home this season but only 4.4 in their last five, while PEC win 5.0 away, above their 3.7 here; the two gaps roughly cancel and no tactical news turned up, so I stay at 11.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 cards",
-    "text": "The numbers say 3.1 cards (PSV 1.2, PEC 1.9), with form (+3.7%, +2.4%) and meetings counted. Both sides' real season is close (PSV 1.5 at home, PEC 1.4 away). No referee is named yet, so an average one is used until the KNVB appointment; I stay at 3.1."
+    "text": "The numbers say 3.1 cards (PSV 1.2, PEC 1.9), with form (+3.7%, +2.4%) and meetings counted. Both sides' real season is close (PSV 1.5 at home, PEC 1.4 away). The referee is not confirmed: a VI appointments headline mentions Hensgens for PSV's last game of 2026, but the page could not be read, so an average referee is used until the appointment is confirmed; I stay at 3.1."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 32 shots",
-    "text": "The numbers say 32.4 shots (PSV 22.1, PEC 10.4), with PEC's form already adding 14.5%. PSV take 19.7 at home this season and 14.0 in their last five, below the numbers, but under our shots lesson a trend alone is not a reason to go lower, so I stay at 32.4 until the research."
+    "text": "The numbers say 32.5 shots (PSV 22.1, PEC 10.4), with PEC's form already adding 14.5%. PSV take 19.7 at home this season and only 14.0 in their last five, below the numbers, and an unconfirmed list has several PSV attackers out, but under our shots lesson a trend or a single undated report is not a concrete reason to go lower, so I stay at 32.5."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 11 or 12 shots on target",
-    "text": "The numbers say 11.6 shots on target (PSV 8.1, PEC 3.5), with form counted (PSV -3.0%). PSV put 7.0 on target at home this season but only 4.8 in their last five, and PEC 4.1 away; the full research will check whether PSV's dip is real, and until then I stay at 11.6."
+    "call": "Around 11.7 on target",
+    "text": "The numbers say 11.7 shots on target (PSV 8.1, PEC 3.5), with form counted (PSV -2.9%). PSV put 7.0 on target at home this season but only 4.8 in their last five, and PEC 4.1 away; the research found no confirmed absence, line-up or coach comment to explain PSV's dip, so I stay at 11.7."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401875505"
+    "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle",
+    "https://eredivisie.nl/competitie/wedstrijd/psv-pec-zwolle/"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:16:01Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-19T19:10:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Mauro",
+       "reason": "groin injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Nagalo",
+       "reason": "health problems (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Pléa",
+       "reason": "surgery (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Mijnans",
+       "reason": "calf injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Schouten",
+       "reason": "knee injury, ACL (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Perisic",
+       "reason": "injury doubt (one report)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Thomas",
+       "reason": "knee injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Krastev",
+       "reason": "Achilles injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Fichtinger",
+       "reason": "knee injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "Rahajaan",
+       "reason": "injury (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      },
+      {
+       "name": "de Graaff",
+       "reason": "goalkeeper listed inactive (one report, unconfirmed)",
+       "source": "https://starting11.com/fixtures/psv-eindhoven-vs-pec-zwolle"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 58 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); PSV Eindhoven team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "19 Dec 2026 ~20:10 Madrid: starting11.com PSV v PEC Zwolle page (single source, date unreliable) lists absences, put in doubtful; eredivisie.nl match page had no content; voetbalprimeur and vi.nl results were 2024-2025 pages; no club or second-outlet confirmation found, so nobody counted as out."
     },
     "away": {
-     "searched": "Light mode about 58 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); PEC Zwolle team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "19 Dec 2026 ~20:10 Madrid: same starting11.com page (single source, unconfirmed) lists PEC absences, put in doubtful; eredivisie.nl match page empty; no club or second-outlet confirmation found, so nobody counted as out."
     },
     "referee": {
-     "searched": "Light mode about 58 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); KNVB scheidsrechters appointments to be checked in the full research at 48 h."
+     "searched": "19 Dec 2026 ~20:10 Madrid: KNVB round 17 appointments via the VI page \"scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens\" (fetch blocked, not retried; title suggests Hensgens but unread, so not used); starting11 and eredivisie.nl match pages list no referee; search \"PSV PEC Zwolle 20 december 2026 Hensgens persconferentie\" returned no appointment page."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light mode: no web research by design; probable XIs to be researched from 48 h."
+     "searched": "19 Dec 2026: starting11.com shows position slots only; voetbalprimeur \"Vermoedelijke opstelling PSV\" (Oct 2025) and vi.nl (Feb 2024) results were old; no probable XI for this match found."
     }
    },
-   "written_at": "2026-12-18T09:16:01Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401885360": {
-   "overall": "Rio Ave, 15th with 12 points from 14 games (LLDDW), host Benfica, 2nd with 37 points and five straight wins, so the numbers make Benfica clear favourites (75%, with 16% draw and 8% Rio Ave) and expect about 3.6 goals, most of them Benfica's. Benfica play their derby at home to Sporting eight days later, which is far enough away that rotation here should be limited; Rio Ave have 13 days until they visit Vitória de Guimarães. Nobody is in the brief's missing list. The referee is Luís Godinho, named in the round-15 appointments reported by A Bola. This is a light first view from the numbers alone; full research on team news, probable line-ups and what the coaches say comes two days before kick-off.",
+   "overall": "Rio Ave, 15th with 12 points from 14 games (LLDDW), host Benfica, 2nd with 37 points and five straight wins, so the numbers make Benfica clear favourites (75%, with 16% draw and 8% Rio Ave) and expect about 3.6 goals, most of them Benfica's. Benfica play their derby at home to Sporting eight days later, far enough away that rotation here should be limited, and no hint of changes was found; Rio Ave have 13 days until they visit Vitória de Guimarães. The full research on 19 Dec found no dated team news, press conference or probable XI for either side (results were from the 2025-26 meetings), so nobody is counted as out and news was thin. The referee is Luís Godinho, named in the round-15 appointments reported by A Bola, and his record is in the cards number.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Rio Ave 0.9, Benfica 2.7). Benfica score 3.0 a game away this season and 3.4 in their last five, and their 20 goals in the last six are already counted (+3.1%); Rio Ave score 1.1 at home. Nothing outside the numbers is known yet, so I stay at 3.6 until the full research."
+    "text": "The numbers say 3.6 goals (Rio Ave 0.9, Benfica 2.7). Benfica score 3.0 a game away this season and 3.4 in their last five, and their 20 goals in the last six are already counted (+3.1%); Rio Ave score 1.1 at home. No team news or line-up hint turned up for either side, so I stay at 3.6."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 10.1 corners (Rio Ave 3.4, Benfica 6.7). Benfica's 6.7 is above their season away (5.1) but matches their last five away (6.8), and Rio Ave's drop (2.4 a game lately) is already in (-7.1%), so recent form backs the number. I stay at 10.1 for now."
+    "text": "The numbers say 10.1 corners (Rio Ave 3.4, Benfica 6.7). Benfica's 6.7 is flagged as above their season away (5.1 in ten games), but it matches their last five away (6.8), and Rio Ave's drop (2.4 a game lately) is already in (-7.1%); a home side that sits back against a favourite tends to concede corners, so the opponent backs the number. I stay at 10.1."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 4.6 cards",
-    "text": "The numbers say 4.6 cards (Rio Ave 2.8, Benfica 1.8). Both sides are flagged: Rio Ave are booked 1.8 at home this season but 2.8 lately, and Benfica 3.1 away but only 1.4 in their last five, so the numbers follow the recent form, with Benfica's -7.9% already counted. Luís Godinho's card record goes into the numbers from the next run, so I stay at 4.6."
+    "call": "Around 4.5 cards",
+    "text": "The numbers say 4.5 cards (Rio Ave 2.8, Benfica 1.7). Both sides are flagged: Rio Ave are booked 1.8 at home this season but 2.8 in their last five, and Benfica 3.1 away but only 1.4 in their last five, so the numbers follow the recent form, with Benfica's -7.9% already counted; the research found no reason to pick the season figures instead. Luís Godinho (4.7 a game in ten) is counted too, so I stay at 4.5."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 27.1 shots (Rio Ave 8.7, Benfica 18.5). Benfica have taken 21.6 a game in their last five away and Rio Ave's lower volume is already counted (-10%), so the numbers sit between season and form. With no news yet, I stay at 27.1."
+    "text": "The numbers say 27.1 shots (Rio Ave 8.7, Benfica 18.5). Benfica have taken 21.6 a game in their last five away (+8.3% counted) and Rio Ave's lower volume is already counted (-10%), so the numbers sit between season and form. With no news and our shots lesson against leaning without a concrete fact, I stay at 27.1."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 shots on target",
-    "text": "The numbers say 9.9 shots on target (Rio Ave 3.3, Benfica 6.5). Benfica hit 5.8 a game away this season and 8.4 in their last five, which form already adds (+4.1%); Rio Ave's 3.3 matches their season. I stay at 9.9 until the full research."
+    "text": "The numbers say 9.9 shots on target (Rio Ave 3.3, Benfica 6.5). Benfica hit 5.8 a game away this season and 8.4 in their last five, which form already adds (+4.1%); Rio Ave's 3.3 matches their season. No team news found, so I stay at 9.9."
    },
    "sources": [
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-18T19:00:00Z",
+    "checked": "2026-12-19T19:20:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -7832,20 +8010,20 @@
    },
    "inputs": {
     "home": {
-     "searched": "Light stage at about 72 h: no web research by design (owner's staged views, 8 Dec 2026); Rio Ave team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "19 Dec: 'Rio Ave Benfica antevisão conferência de imprensa Mourinho lesões', 'Rio Ave Benfica Mourinho antevisão 15.ª jornada Estádio do Rio Ave convocados'; fetched RTP 22 Sep 2025, Record 16 Jan 2026 and Bola na Rede 17 Jan 2026, all about the 2025-26 meetings, rejected; the only round-15 absences list found (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it names players such as Renato Sanches and Arthur Cabral at Benfica, leaves out Marítimo and Académico de Viseu, and misses this week's known bans (Mitrovic, Rodrigo Andrade), so it looks like the 2024-25 round 15, not this one. No current Rio Ave team news."
     },
     "away": {
-     "searched": "Light stage at about 72 h: no web research by design; Benfica team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "Same searches and pages 19 Dec; no current Benfica injury or suspension news (brief's card bans: none)."
     },
     "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), one fetch shared by the round (read this run for the other round-15 matches): Luís Godinho."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), read 18 Dec: Luís Godinho. Blocked to fetch on 19 Dec, not re-verified."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light stage: no web research by design; probable XIs are researched from 48 h."
+     "searched": "Same searches 19 Dec; Bola na Rede probable XIs were for the January 2026 game, rejected."
     }
    },
-   "written_at": "2026-12-18T19:45:00Z"
+   "written_at": "2026-12-19T19:20:00Z"
   },
   "401883300": {
    "overall": "RC Celta Fortuna are 19th with 16 points (LDDLD), in the relegation places, and Eldense 15th on 21 (WLWDL), so this is a meeting of two sides in the bottom half, with the numbers making Celta Fortuna favourites at home. Neither side has a ban in our card data and no team news has been read yet: this is a first view from the numbers and the season figures only, and full research (team news, referee, probable line-ups) comes two days before kick-off. Both teams next play on 4 January, 14 days later, after the winter break, so the schedule gives no reason to rotate. Several season flags point the numbers away from the real season (Eldense's away attack, Celta Fortuna's home corners), but recent form explains most of each gap, so every stat stays with the numbers for now.",
@@ -8078,6 +8256,64 @@
     }
    },
    "written_at": "2026-12-19T09:20:00Z"
+  },
+  "401885363": {
+   "overall": "Braga, 6th with 21 points from 14 games (WWDWL), host Académico de Viseu, level on 21 points in 8th but with one point from their last four (WLLLD). The numbers make Braga favourites (56%, 26% draw, 19% Viseu) and expect about 2.9 goals, with Braga dominating the shot count (30 shots in all, almost two thirds Braga's). Viseu miss Luís Silva through a five-yellow ban, already in the numbers; no other team news or referee is known yet. Braga go to Marítimo six days later and Viseu have 12 days off. This is a light view from our numbers alone, about 72 hours out; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.9 goals",
+    "text": "The numbers say 2.9 goals (Braga 1.9, Viseu 1.0), with both sides' form counted and Luís Silva's ban in. Viseu's 1.0 is flagged as below their season away (1.4 in seven games), but it matches their last five (1.0), and Braga at home are a harder test than most, so the opponent explains much of the gap. With no news yet I stay at 2.9."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 corners",
+    "text": "The numbers say 9.2 corners (Braga 5.9, Viseu 3.3). Braga have won 7.8 a game in their last five at home and Viseu 6.8 in their last five away (2.4 on the season), and form already adds +6.6% and +2.8%. I stay at 9.2 until the full research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5 cards",
+    "text": "The numbers say 4.8 cards (Braga 1.8, Viseu 3.0), close to Braga's 2.0 at home and between Viseu's 3.7 away this season and 2.6 lately. No referee is named yet, so an average one is used; I stay at 4.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 30 shots",
+    "text": "The numbers say 30.1 shots (Braga 19.6, Viseu 10.5), with form already adding a lot (+9.6% Braga, +12.8% Viseu). That is above Braga's 18.0 at home this season, but our shots lesson asks for a concrete fact before leaning either way, and there is no news yet, so I stay at 30.1."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9 shots on target",
+    "text": "The numbers say 9.4 shots on target (Braga 6.2, Viseu 3.2), close to Braga's 6.7 at home and a little under Viseu's 4.0 away. Form is counted, so I stay at 9.4 until the full research."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401885363"
+   ],
+   "team_news": {
+    "checked": "2026-12-19T19:20:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light mode about 72 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Braga team news is due in the full research at 48 h. Card bans in the brief: none."
+    },
+    "away": {
+     "searched": "Light mode about 72 h before kick-off: no web research by design; Académico de Viseu team news is due in the full research at 48 h. Card bans in the brief: Luís Silva (5 yellows), already in the numbers."
+    },
+    "referee": {
+     "searched": "Light mode: no web research by design; Conselho de Arbitragem FPF nomeações to be checked in the full research at 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light mode: no web research by design; probable XIs are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-19T19:20:00Z"
   }
  }
 }
