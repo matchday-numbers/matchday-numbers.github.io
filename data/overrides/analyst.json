@@ -2492,7 +2492,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401879200": {
-   "overall": "Liverpool, in their first season under Andoni Iraola, are 4th with 26 points (WDWLD) and have scored only 0.8 a game in their last five at home; Tottenham under Roberto De Zerbi are 12th with 20 points after a 2-0 defeat at Hull. The numbers favour Liverpool (56% win, 25% draw, 19% Tottenham). Liverpool are without Hugo Ekitike, Ryan Gravenberch, Conor Bradley and Giovanni Leoni, with Virgil van Dijk a doubt; Tottenham are without Savio, Wilson Odobert, Xavi Simons and Mykhailo Mudryk, with Tosin Adarabioyo a major doubt, while De Zerbi says Sandro Tonali and Jan Paul van Hecke can play. The numbers will count the confirmed absences at the next run. Liverpool played a League Cup tie on Wednesday; both next play on 26 December. Chris Kavanagh referees according to a single reprint of the Premier League appointments list; the numbers will use his record.",
+   "overall": "Liverpool, in their first season under Andoni Iraola, are 4th with 26 points (WDWLD) and have scored only 0.8 a game in their last five at home; Tottenham under Roberto De Zerbi are 12th with 20 points after a 2-0 defeat at Hull. The numbers favour Liverpool (56% win, 25% draw, 19% Tottenham). Liverpool are without Hugo Ekitike, Ryan Gravenberch, Conor Bradley and Giovanni Leoni, with Virgil van Dijk a doubt; Tottenham are without Savio, Wilson Odobert, Xavi Simons and Mykhailo Mudryk, with Tosin Adarabioyo a major doubt, while De Zerbi says Sandro Tonali and Jan Paul van Hecke can play. The numbers will count the confirmed absences at the next run. Liverpool played a League Cup tie on Wednesday; both next play on 26 December. Chris Kavanagh referees according to a single reprint of the Premier League appointments list; the numbers will use his record. Deep check: Sports Mole's preview (updated 18 Dec) now lists Van Dijk (knee, a third missed game), Endo and Adarabioyo as out and Van Hecke (illness) as likely to miss; with only that one outlet they stay doubtful and the numbers do not count them. Liverpool made seven changes for the League Cup win over Bournemouth midweek, and Alisson, Szoboszlai, Wirtz, Gakpo and Isak are expected back, so the usual XI is expected; no manager's words about the game were found. Sizes unchanged.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -2524,15 +2524,15 @@
     "text": "The numbers expect 9.2 shots on target (Liverpool 5.2, Tottenham 4.0); form takes about 5% off Liverpool and adds about 8% to Tottenham. Tottenham have put 5.8 a game on target in their last five away, though without Simons, Savio and Odobert. Nothing concrete points either way, so I stay at 9.2."
    },
    "sources": [
+    "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
     "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html",
-    "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-confirms-early-double-fitness-boost-for-liverpool-clash_611217.html",
     "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html",
-    "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/",
-    "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html"
+    "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-confirms-early-double-fitness-boost-for-liverpool-clash_611217.html",
+    "https://www.sportsmole.co.uk/football/spurs/top-four-race/injuries-and-suspensions/tonali-simons-savio-updates-spurs-injury-suspension-list-vs-liverpool_611299.html",
+    "https://www.soccergraph.com/2026/12/premier-league-matchweek-16-referee-appointments.html"
    ],
    "team_news": {
-    "checked": "2026-12-18T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": {
      "out": [
       {
@@ -2558,16 +2558,6 @@
      ],
      "doubtful": [
       {
-       "name": "Virgil van Dijk",
-       "reason": "minor knee issue",
-       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-ekitike-latest-liverpool-injury-suspension-list-vs-bournemouth_611160.html"
-      },
-      {
-       "name": "Wataru Endo",
-       "reason": "calf injury, one tracker only",
-       "source": "https://www.squawka.com/us/epl-premier-league/premier-league-injuries-and-suspensions/"
-      },
-      {
        "name": "Mac Allister",
        "reason": "listed as suspended by one outlet only, unconfirmed",
        "source": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/"
@@ -2576,6 +2566,16 @@
        "name": "Barcola",
        "reason": "listed as suspended by one outlet only, unconfirmed",
        "source": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/"
+      },
+      {
+       "name": "Virgil van Dijk",
+       "reason": "knee injury, Sports Mole lists him out (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
+      },
+      {
+       "name": "Wataru Endo",
+       "reason": "injury, Sports Mole lists him out (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
       }
      ]
     },
@@ -2604,14 +2604,19 @@
      ],
      "doubtful": [
       {
-       "name": "Tosin Adarabioyo",
-       "reason": "suspected calf injury",
-       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-confirms-early-double-fitness-boost-for-liverpool-clash_611217.html"
-      },
-      {
        "name": "Mathys Tel",
        "reason": "fitness doubt, one outlet only",
        "source": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/"
+      },
+      {
+       "name": "Tosin Adarabioyo",
+       "reason": "injured at Hull, Sports Mole lists him out (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
+      },
+      {
+       "name": "Van Hecke",
+       "reason": "illness, expected to miss (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html"
       }
      ]
     },
@@ -2622,21 +2627,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "18 Dec: Sports Mole Liverpool list (14 Dec) and Squawka preview and tracker (17 Dec) agree on Ekitike, Gravenberch, Bradley, Leoni; no Iraola press conference for this match found."
+     "searched": "18 Dec: Sports Mole Liverpool list (14 Dec) and Squawka preview and tracker (17 Dec) agree on Ekitike, Gravenberch, Bradley, Leoni; no Iraola press conference for this match found.; 19 Dec 16:15 UTC deep: Sports Mole preview (upd. 18 Dec) lists Van Dijk, Endo out (single outlet, kept doubtful); press-conference searches gave only old pages"
     },
     "away": {
-     "searched": "18 Dec: Sports Mole 15 Dec (De Zerbi quotes) and 16 Dec injury list, Squawka preview and tracker (17 Dec)."
+     "searched": "18 Dec: Sports Mole 15 Dec (De Zerbi quotes) and 16 Dec injury list, Squawka preview and tracker (17 Dec).; 19 Dec 16:15 UTC deep: Sports Mole preview: Adarabioyo out, Van Hecke (illness) expected to miss (single outlet, kept doubtful)"
     },
     "referee": {
      "searched": "Found 19 Dec in a single source: soccergraph.com's reprint (dated 16 Dec) of the Premier League Matchweek 16 appointment list; premierleague.com's own MW16 officials page was not found (search returned only 2025-26 rounds). The same list's Brentford-Newcastle name (Tom Bramall) matches Newcastle United's own officials page. Chris Kavanagh (VAR John Brooks)."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.squawka.com/ca/news/premier-league/match-preview-liverpool-vs-tottenham-19-12-26-premier-league/",
-     "searched": "Squawka predicted line-ups (17 Dec): Liverpool 4-2-3-1 with Isak, Tottenham 4-2-3-1 with Solanke (it includes Adarabioyo, a major doubt, and leaves out Tonali and van Hecke, said to be available)."
+     "source": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-spurs-prediction-team-news-lineups_611388.html",
+     "searched": "Sports Mole predicted XIs 18 Dec: LFC Alisson; Gomez, Araujo, Jacquet, Kerkez; Szoboszlai, Nyoni; Munoz, Wirtz, Gakpo; Isak. Spurs Kinsky; Porro, Senesi, Van de Ven, Robertson; Fernandes, Bentancur; Kudus, Maddison, Tel; Marmoush."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401882758": {
    "overall": "Sevilla (6th, 26 points, unbeaten in five: DDWWD) host Racing Santander (10th, 21 points, WWWLD) in the last game before the winter break for both (next games on 3 Jan), and the numbers make Sevilla clear favourites (65% home win) with about 3.6 goals. A second outlet (Sports Mole, 17 Dec) now confirms Sevilla's long-term absentees Carmona, Alfon and Miguel Sierra, so they enter the numbers with this update; Isaac Romero, Peque and Marcao are listed out by one outlet only and stay as doubts, while Felix Correia, Fofana, Kochorashvili and Stassin are back and expected to start. Racing were already without Pablo Ramon and Pablo Garcia (counted), and Mantilla and Gueye are now confirmed by two outlets and join them in the numbers; Andres Martin is listed out but also in the same page's probable XI, so he stays a doubt. The numbers expect far more from Sevilla at home (7.3 corners, 20.8 shots) than their real season (4.5 and 15.6), mostly because Racing have conceded heavily lately; no coach quotes or rotation hints were found. The referee for jornada 17 was still not published on Saturday morning, so cards use an average official.",
@@ -2877,7 +2882,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401882760": {
-   "overall": "Osasuna (12th, 19 points, DWDWL) host Villarreal (8th, 24 points, four wins in their last five) in the last game before the winter break (next games on 2 and 3 Jan), and the numbers make the visitors favourites (45% away win, 27% home) with about 2.9 goals. Osasuna come off a 5-0 defeat by Real Madrid and a Copa del Rey exit, but have the league's best home defence (4 conceded) and have not lost to Villarreal in the league since March 2022; Arrasate is expected to keep the same XI, with Budimir (10 league goals) and Moro up front. Two outlets now list Aitor Fernandez, Abel Bretones and Moi Gomez out, so they enter the numbers with this update, while Asier Bonel (one outlet) and Del Castillo (fever) are doubts. For Villarreal, Saliba, Renato Veiga and Buchanan are now confirmed out by two outlets, Diatta is a major doubt, and Foyth and Akhomach have no update; Mikautadze (9 goals) leads the line. The referee for jornada 17 was still not published on Saturday morning, and no press-conference quotes were found.",
+   "overall": "Osasuna (12th, 19 points, DWDWL) host Villarreal (8th, 24 points, four wins in their last five) in the last game before the winter break (next games on 2 and 3 Jan), and the numbers make the visitors favourites (45% away win, 27% home) with about 2.9 goals. Osasuna come off a 5-0 defeat by Real Madrid and a Copa del Rey exit, but have the league's best home defence (4 conceded) and have not lost to Villarreal in the league since March 2022; Arrasate is expected to keep the same XI, with Budimir (10 league goals) and Moro up front. Two outlets now list Aitor Fernandez, Abel Bretones and Moi Gomez out, so they enter the numbers with this update, while Asier Bonel (one outlet) and Del Castillo (fever) are doubts. For Villarreal, Saliba, Renato Veiga and Buchanan are now confirmed out by two outlets, Diatta is a major doubt, and Foyth and Akhomach have no update; Mikautadze (9 goals) leads the line. The referee for jornada 17 was still not published on Saturday morning, and no press-conference quotes were found. Deep check: Aimar Oroz has a fever (Arrasate confirmed it, comuniate) and is a doubt, and Diatta is now out long-term (return around April, comuniate and asesoriasfantasy). Oroz is a regular starter but only a doubt, so the numbers do not count him and I do not size it; Diatta was not a starter. The referee is still not identifiable: LaLiga's match page lists six officials (Orellana Cid, Bárcenas Torres, Iglesias Villanueva, Moreno Aragón, Ríos Vargas, Tejero García) without roles. Sizes unchanged.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -2909,13 +2914,14 @@
     "text": "The numbers say 8.0 shots on target, 4.0 each; Osasuna's last five at home gave only 3.2 and the numbers already cut them for momentum (-6.2%), while Villarreal have hit 6.2 a game on target in their last five away. With no confirmed change to either attack I stay at 8.0."
    },
    "sources": [
-    "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
     "https://www.comuniate.com/partido/26/7/17/osasuna-villarreal",
-    "https://www.comuniate.com/noticias/39729/alineaciones-probables-de-la-jornada-17-de-laliga",
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-osasuna-vs-villarreal/",
+    "https://www.laliga.com/es-CA/partido/temporada-2026-2027-laliga-ea-sports-ca-osasuna-villarreal-cf-17",
+    "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html",
     "https://www.comuniate.com/noticias/39503/inigo-perez-mantiene-la-duda-de-gerard-moreno-para-el-once-y-confirma-las-bajas-de-foyth-akhomach-y-renato-veiga"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:15:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": {
      "out": [
       {
@@ -2944,6 +2950,11 @@
        "name": "Del Castillo",
        "reason": "fever",
        "source": "https://www.comuniate.com/partido/26/7/17/osasuna-villarreal"
+      },
+      {
+       "name": "Aimar Oroz",
+       "reason": "fever, Arrasate confirmed; doubt",
+       "source": "https://www.comuniate.com/partido/26/7/17/osasuna-villarreal"
       }
      ]
     },
@@ -2963,14 +2974,14 @@
        "name": "Tajon Buchanan",
        "reason": "hamstring injury",
        "source": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
+      },
+      {
+       "name": "Alassane Diatta",
+       "reason": "hamstring, out until about April",
+       "source": "https://www.comuniate.com/partido/26/7/17/osasuna-villarreal"
       }
      ],
      "doubtful": [
-      {
-       "name": "Alassane Diatta",
-       "reason": "major doubt (long-term injury)",
-       "source": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
-      },
       {
        "name": "Foyth",
        "reason": "out on 4 Dec, no update found",
@@ -2987,13 +2998,13 @@
    },
    "inputs": {
     "home": {
-     "searched": "Sports Mole preview (17 Dec 15:49) checked against the Comuniate match page (18 Dec); Comuniate probable line-ups (17 Dec); no coach quotes found."
+     "searched": "Sports Mole preview (17 Dec 15:49) checked against the Comuniate match page (18 Dec); Comuniate probable line-ups (17 Dec); no coach quotes found.; 19 Dec 16:20 UTC deep: comuniate (18 Dec) Aimar Oroz fever doubt, Aitor Fernández out; asesoriasfantasy (14 Dec) lists Rosier, Moncayola, Barja one yellow from a ban"
     },
     "away": {
-     "searched": "Sports Mole preview (17 Dec 15:49), Comuniate match page (18 Dec), Comuniate Inigo Perez press conference (4 Dec, older); no newer coach quotes found."
+     "searched": "Sports Mole preview (17 Dec 15:49), Comuniate match page (18 Dec), Comuniate Inigo Perez press conference (4 Dec, older); no newer coach quotes found.; 19 Dec 16:20 UTC deep: comuniate + asesoriasfantasy: Diatta out long-term (back ~April), Saliba, Buchanan, Veiga out"
     },
     "referee": {
-     "searched": "Not announced yet as of 19 Dec ~09:30 UTC: searches 'designaciones arbitrales jornada 17 LaLiga EA Sports árbitros Sevilla Racing Valencia Espanyol Barcelona Real Sociedad', 'árbitro Sevilla-Racing Santander 19 diciembre designado VAR Primera jornada 17 colegiado', 'árbitros jornada 17 LaLiga Barcelona ... colegiados designados', 'arbitrará el Barcelona Real Sociedad Camp Nou árbitro designado Competición'; fetched the rfef.es designaciones pages the searches returned (round 17 of 2019-20 and the last round of 2018, both old seasons); no 2026-27 round 17 list found. The Sports Mole previews (17 Dec) and the Comuniate Rayo preview (17 Dec) say the referee is not named. Earlier checks (18 Dec): rfef.es arbitros news and quienpita.com had only up to round 16."
+     "searched": "Not announced yet as of 19 Dec ~09:30 UTC: searches 'designaciones arbitrales jornada 17 LaLiga EA Sports árbitros Sevilla Racing Valencia Espanyol Barcelona Real Sociedad', 'árbitro Sevilla-Racing Santander 19 diciembre designado VAR Primera jornada 17 colegiado', 'árbitros jornada 17 LaLiga Barcelona ... colegiados designados', 'arbitrará el Barcelona Real Sociedad Camp Nou árbitro designado Competición'; fetched the rfef.es designaciones pages the searches returned (round 17 of 2019-20 and the last round of 2018, both old seasons); no 2026-27 round 17 list found. The Sports Mole previews (17 Dec) and the Comuniate Rayo preview (17 Dec) say the referee is not named. Earlier checks (18 Dec): rfef.es arbitros news and quienpita.com had only up to round 16.; 19 Dec 16:20 UTC: searched 'Osasuna Villarreal árbitro designado jornada 17'; laliga.com match page (stored 18 Dec 19:45 UTC) lists six officials (Orellana Cid, Bárcenas Torres, Iglesias Villanueva, Moreno Aragón, Ríos Vargas, Tejero García) WITHOUT roles, so no referee entered; no AS/Marca designation article in results"
     },
     "lineups": {
      "status": "probable",
@@ -3001,7 +3012,7 @@
      "searched": "Sports Mole predicted line-ups (17 Dec 15:49); Comuniate probable line-ups (17 Dec)"
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401883082": {
    "overall": "CD Sabadell are 14th with 22 points from 18 games and stuck on four straight draws (LDDDD, three goals in their last six), while Las Palmas are 9th on 27 (LWWLD), five points better off; Sabadell won the earlier meeting 3-1 on 22 November. Las Palmas should be without Jesé, whose fifth yellow card our own card data shows; the numbers already take about 11% off their goals for it, but still no club or press page confirms the ban. The final check on Saturday morning found nothing new: no preview with team news, no probable line-ups, and the LaLiga match page still lists no referee, so the cards number uses an average official. Both teams next play 14-15 days later, after the winter break, so the schedule gives no reason to rotate, and the view stays with the numbers.",
@@ -3847,7 +3858,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401884699": {
-   "overall": "Leaders Dortmund (30 points, WWLWW) visit fifth-placed Leipzig (22 points, WWDLL) in the headline game of the last round before the winter break; both next play on 8-9 January, so no rotation is expected. Leipzig are three league games without a win after a 1-3 home loss to Mainz and a 4-1 defeat at Cologne, and coach Martín Demichelis said his side must stand more compactly behind the ball and be better without it (dpa). Dortmund are without Felix Nmecha (fifth yellow, now confirmed by the league and dpa; the numbers already take about 19% off their goals) and, per the league's list, keeper Gregor Kobel (knee), Emre Can, Inácio and Reggiani; Leipzig are without Guiu, Ouédraogo and Seiwald, all counted from the next data run. Lukeba and Estève are doubtful (dpa says they are available again, another outlet lists Lukeba out; Estève is in the league's probable XI). Robert Schröder referees and his record is in the numbers; Leipzig's tighter plan and Kobel's absence pull opposite ways on goals, so I stay at the numbers.",
+   "overall": "Leaders Dortmund (30 points, WWLWW) visit fifth-placed Leipzig (22 points, WWDLL) in the headline game of the last round before the winter break; both next play on 8-9 January, so no rotation is expected. Leipzig are three league games without a win after a 1-3 home loss to Mainz and a 4-1 defeat at Cologne, and coach Martín Demichelis said his side must stand more compactly behind the ball and be better without it (dpa). Dortmund are without Felix Nmecha (fifth yellow, now confirmed by the league and dpa; the numbers already take about 19% off their goals) and, per the league's list, keeper Gregor Kobel (knee), Emre Can, Inácio and Reggiani; Leipzig are without Guiu, Ouédraogo and Seiwald, all counted from the next data run. Lukeba and Estève are doubtful (dpa says they are available again, another outlet lists Lukeba out; Estève is in the league's probable XI). Robert Schröder referees and his record is in the numbers; Leipzig's tighter plan and Kobel's absence pull opposite ways on goals, so I stay at the numbers. Deep check: Lukeba's status still conflicts (Sport BILD via bulinews: return unlikely; dpa: available), so he stays doubtful, and Estève is expected to be fit; Nmecha's ban (5th yellow) is confirmed by two sources and already counted. Dortmund (30 points, unbeaten away) go top at the winter break with a win after a full week to prepare, while Leipzig have one point from three games; no coach's words were found. Sizes unchanged.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -3879,14 +3890,16 @@
     "text": "The numbers say 10.3 on target, Leipzig's side up 9% from 44 on target in six. Nmecha's absence trims Dortmund's attack, which the numbers count through goals; Dortmund average 4.2 on target away, close to the 4.5 here, with Guirassy and Silva expected up front. The other confirmed absences are counted by the numbers, so I stay at 10.3."
    },
    "sources": [
-    "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-14-spieltag-ausfalle-verletzungen-sperren-40460",
-    "https://khelnow.com/football/rb-leipzig-vs-borussia-dortmund-preview-bundesliga-202612",
-    "https://www.volksstimme.de/panorama/rb-leipzig-will-kompakter-stehen-gegen-dortmund-4375807",
+    "https://bulinews.com/lukeba-unlikely-fit-for-leipzig-showdown-dortmund",
+    "https://aktiencheck.de/artikel/bvb-aktie-nmecha-fehlt-in-leipzig-gesperrt",
     "https://www.bvb.de/de/en/news/news-overview/news.html/2026/12/17/Which-of-Dortmunds-Records-Will-Be-Put-to-the-Test.html",
+    "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-14-spieltag-ausfalle-verletzungen-sperren-40460",
+    "https://www.volksstimme.de/panorama/rb-leipzig-will-kompakter-stehen-gegen-dortmund-4375807",
+    "https://khelnow.com/football/rb-leipzig-vs-borussia-dortmund-preview-bundesliga-202612",
     "https://ig-schiedsrichter.de/gerach-eroeffnet-bundesliga-spieltag-in-muenchen-schroeder-pfeift-leipzig-gegen-dortmund/"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": {
      "out": [
       {
@@ -3971,10 +3984,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "bundesliga.com matchday-14 absences (18 Dec, competition site): Guiu, Ouédraogo, Seiwald out, also on Khel Now (17 Dec); dpa via Volksstimme (17 Dec): Lukeba and Estève available again, Khel Now lists Lukeba out: conflict, doubtful."
+     "searched": "bundesliga.com matchday-14 absences (18 Dec, competition site): Guiu, Ouédraogo, Seiwald out, also on Khel Now (17 Dec); dpa via Volksstimme (17 Dec): Lukeba and Estève available again, Khel Now lists Lukeba out: conflict, doubtful.; 19 Dec 16:15 UTC deep: bulinews (Sport BILD) Lukeba return unlikely vs dpa available: kept doubtful; Estève expected available"
     },
     "away": {
-     "searched": "bundesliga.com matchday-14 absences (18 Dec): Nmecha (yellow-card ban), Kobel (knee), Can, Inácio, Reggiani out; Nmecha and Kobel also in dpa/Volksstimme (17 Dec); Khel Now adds Lerma, Konstantelias, Svensson (single source). bvb.de (17 Dec) had no team news."
+     "searched": "bundesliga.com matchday-14 absences (18 Dec): Nmecha (yellow-card ban), Kobel (knee), Can, Inácio, Reggiani out; Nmecha and Kobel also in dpa/Volksstimme (17 Dec); Khel Now adds Lerma, Konstantelias, Svensson (single source). bvb.de (17 Dec) had no team news.; 19 Dec 16:15 UTC deep: aktiencheck 13 Dec + bundesliga.com: Nmecha banned; bvb.de 17 Dec preview; Kovac press conference not found"
     },
     "referee": {
      "searched": "Found: Robert Schröder. Referee: DFB matchday-14 appointments as reprinted by IG Schiedsrichter (16 Dec 2026); no change found on 19 Dec, no fresh fetch needed."
@@ -3985,7 +3998,7 @@
      "searched": "bundesliga.com probable XIs (18 Dec): Leipzig Vandevoordt; Baku, Orbán, Estève, Raum; Baumgartner, El Aynaoui, Banzuzi; Gruda, Rômulo, Nusa. Dortmund Meyer; Gadou, Anton, Schlotterbeck; Veerman; Ryerson, Bellingham, Sabitzer, Beier; Guirassy, Silva. Khel Now similar (Chukwuemeka for Sabitzer, Koné at centre-back)."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401875511": {
    "overall": "Excelsior, 10th with 20 points from 15 games and three straight wins (LLWWW), host AZ, 5th on 27 points but beaten in their last two (WWDLL). AZ are in the race for the European places and Excelsior sit safely mid-table; it is the last game before the winter break for both (next games 9 January), so rotation is unlikely. New this morning: AZ coach Leeroy Echteld said on 20 November, reported by NH Nieuws and FCUpdate, that Kees Smit (groin), Lewis Schouten and Weslley Patati would only be back after the winter break, so they now go in as out and the numbers will count them from the next run; Jizz Hornkamp, Jeroen Zoet, Ayoub Oufkir and Stije Resink stay doubtful (no second source or no update). News for Excelsior was thin: one page (FotMob, 18 Dec) lists nobody out and no newer report was found. The referee is still not confirmed: the round's appointments article could not be read, and the one name seen (Allard Lindhout, on FotMob) is not an official list, so cards use an average referee.",
@@ -4152,7 +4165,7 @@
    "written_at": "2026-12-19T09:20:00Z"
   },
   "401885366": {
-   "overall": "Alverca (9th, 18 points from 14 games, LDWWL) host Gil Vicente (7th, 21 points, DWWLL) in a mid-table game three points apart, with neither side near the top or the bottom; the numbers see it as very even (36% Alverca, 31% draw, 33% Gil Vicente). Gil Vicente's right-back Ricardo Esgaio is banned after his fifth yellow (two outlets, already counted) and 21-year-old José Silva should replace him; a Sports Mole preview also lists Tchaptchet and Elimbi as injured and Lausen as a doubt, and says coach Luis Pinto is back on the touchline after his ban. For Alverca the same preview lists Meupiyou and Abdulai as out and expects Diogo Spencer to be fit; with only one outlet, those absences are shown as doubtful and not counted, and none is a main scorer. Both sides then get nine to eleven days off, so rotation is unlikely, and no coach's words about this game were found. The referee is Luís Filipe (Conselho de Arbitragem appointment, via A Bola), whose short record is already in the numbers.",
+   "overall": "Alverca (9th, 18 points from 14 games, LDWWL) host Gil Vicente (7th, 21 points, DWWLL) in a mid-table game three points apart, with neither side near the top or the bottom; the numbers see it as very even (36% Alverca, 31% draw, 33% Gil Vicente). Gil Vicente's right-back Ricardo Esgaio is banned after his fifth yellow (two outlets, already counted) and 21-year-old José Silva should replace him; a Sports Mole preview also lists Tchaptchet and Elimbi as injured and Lausen as a doubt, and says coach Luis Pinto is back on the touchline after his ban. For Alverca the same preview lists Meupiyou and Abdulai as out and expects Diogo Spencer to be fit; with only one outlet, those absences are shown as doubtful and not counted, and none is a main scorer. Both sides then get nine to eleven days off, so rotation is unlikely, and no coach's words about this game were found. The referee is Luís Filipe (Conselho de Arbitragem appointment, via A Bola), whose short record is already in the numbers. Deep check: Sports Mole's preview (19 Dec) lists Meupiyou and Abdulai as out for Alverca and Spencer as fit after a knock at Guimarães; with one outlet they stay doubtful. Gil Vicente have not scored in two games (0-1 v Estrela, 0-4 v Sporting) and coach Luís Pinto is back on the touchline after a ban; Esgaio's ban is already counted. Sizes unchanged.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -4189,7 +4202,7 @@
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
+    "checked": "2026-12-19T16:17:36Z",
     "home": {
      "out": [],
      "doubtful": [
@@ -4238,10 +4251,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "19 Dec: Sports Mole Alverca vs Gil Vicente preview (17 Dec): Meupiyou and Abdulai out, Spencer expected fit; searches 'Alverca Gil Vicente onzes prováveis lesionados suspensos' and with coach names; no club or second-outlet confirmation found (Portuguese results were older seasons)."
+     "searched": "19 Dec: Sports Mole Alverca vs Gil Vicente preview (17 Dec): Meupiyou and Abdulai out, Spencer expected fit; searches 'Alverca Gil Vicente onzes prováveis lesionados suspensos' and with coach names; no club or second-outlet confirmation found (Portuguese results were older seasons).; 19 Dec 16:20 UTC deep: Sports Mole 19 Dec: Meupiyou, Abdulai out (one outlet, kept doubtful), Spencer fit"
     },
     "away": {
-     "searched": "Diário de Jogo 17 Dec and Sports Mole 17 Dec (Esgaio banned, two outlets); Sports Mole also Tchaptchet, Elimbi injured, Lausen doubt (one outlet)."
+     "searched": "Diário de Jogo 17 Dec and Sports Mole 17 Dec (Esgaio banned, two outlets); Sports Mole also Tchaptchet, Elimbi injured, Lausen doubt (one outlet).; 19 Dec 16:20 UTC deep: Sports Mole: Esgaio banned (2 outlets), Tchaptchet, Elimbi injured (one outlet), Lausen doubt"
     },
     "referee": {
      "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, Conselho de Arbitragem nomeações): Luís Filipe (VAR Luís Ferreira). Not re-fetched."
@@ -4249,10 +4262,10 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/alverca/preview/alverca-vs-gil-vicente-prediction-team-news-lineups_611401.html",
-     "searched": "Sports Mole 17 Dec: Alverca Mendes; Bojang, Gomez, Baseya; Spencer, Luccas, Gui, James; Figueiredo, Camara, Vidigal. Gil Vicente Lucão; J. Silva, Buatu, Espigares, Moreira; Prioste, Carlos; Murilo, Garcia, G. Martins; Kaba."
+     "searched": "Sports Mole 19 Dec: Alverca Mendes; Bojang, Gomez, Baseya; Spencer, Luccas, Gui, James; Figueiredo, Camara, Vidigal. Gil Vicente Lucão; J. Silva, Buatu, Espigares, Moreira; Prioste, Carlos; Murilo, Garcia, G. Martins; Kaba."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-19T16:17:36Z"
   },
   "401874813": {
    "overall": "Roma are 4th with 33 points but come into this after two defeats, to Bologna and in the derby against Lazio, and Gian Piero Gasperini watches from the stands: he was banned for two games for protesting at the derby, so Tullio Gritti sits on the bench. Roma are also without wing-backs Nahuel Molina (about a month) and Wesley, with Mario Hermoso a doubt after a knock in the derby and one report also listing Pellegrini and Mancini out. Juventus are 7th with 24 points after losing 2-1 at home to Monza, but get Randal Kolo Muani back from a two-match ban; Ekhator (flu) and Yildiz (flu or a short return) are doubts and Spalletti gave no press conference. This is the last game of 2026 for both (next games 2-3 January), so there is no reason to rest anyone. Colombo referees; once the merge runs, the numbers count Molina, Wesley and his card record, and this view only sizes Juventus' real attacking level away this season with Kolo Muani back, plus Roma's recent card count.",
