@@ -4943,11 +4943,12 @@
    "written_at": "2026-12-19T16:20:00Z"
   },
   "401875506": {
+   "overall": "NEC Nijmegen are 9th with 20 points from 16 games and won 1-0 at AZ on 13 December (WLLWW); ADO Den Haag are 17th of 18 with 10 points from 15 (LWLLD, 0-0 at Willem II on 13 December) and deep in relegation trouble. The numbers make NEC clear favourites (61% win, 21% draw, 17% ADO). Nobody is in the missing list, and this is the last round before the winter break (both next play on 10 January), so no rotation pressure. Teuben is the referee (KNVB appointment). News was thin: no current team-news or preview page with injuries turned up, and nothing explains why the numbers expect more goals than either side's real season shows, so the view stays at the numbers. Final check on match morning: one match page (Breaking The Lines) lists NEC without defenders Sandler, Nuytinck and Schuurs and midfielder Ayodele Thomas (disciplinary), with Chery doubtful, and ADO without Reischl and Barany; no second outlet confirms it, so they are shown as doubts and not counted, and with NEC's top scorer Tahaui expected to start nothing here moves the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 goals",
-    "text": "The numbers expect 3.5 goals (NEC 2.3, ADO 1.2), with only tiny form moves in. Both are flagged above the real season: NEC score 1.5 a game at home (2.0 in the last five) and ADO 0.6 away (1.2 in the last five). The recent runs sit closer to the numbers, and NEC have 25 goals this season (top scorer Adam Tahaui), ADO 19 (Nigel Thomas); the research found no reason (new coach, injuries, style change) to lean on the season figures, so I stay at 3.5."
+    "text": "The numbers expect 3.5 goals (NEC 2.3, ADO 1.2), with only tiny form moves in. Both are flagged above the real season: NEC score 1.5 a game at home (2.0 in the last five) and ADO 0.6 away (1.2 in the last five). The recent runs sit closer to the numbers, and NEC have 25 goals this season (top scorer Adam Tahaui), ADO 19 (Nigel Thomas); the research found no reason (new coach, injuries, style change) to lean on the season figures, so I stay at 3.5. One unconfirmed report has three NEC centre-backs out (Sandler, Nuytinck, Schuurs), which would help ADO a little, but with a single source and ADO scoring 0.6 away this season it does not justify a lean."
    },
    "corners": {
     "lean": "same",
@@ -4973,15 +4974,57 @@
     "call": "Around 10.5 on target",
     "text": "The numbers expect 10.5 shots on target (NEC 6.8, ADO 3.7). ADO's figure is flagged as well above their away season (2.4), but their last five away averaged 4.6, so the recent run backs the numbers; NEC's home figure is 5.7. No news gives a reason either way, so I stay at 10.5."
    },
-   "overall": "NEC Nijmegen are 9th with 20 points from 16 games and won 1-0 at AZ on 13 December (WLLWW); ADO Den Haag are 17th of 18 with 10 points from 15 (LWLLD, 0-0 at Willem II on 13 December) and deep in relegation trouble. The numbers make NEC clear favourites (61% win, 21% draw, 17% ADO). Nobody is in the missing list, and this is the last round before the winter break (both next play on 10 January), so no rotation pressure. Teuben is the referee (KNVB appointment). News was thin: no current team-news or preview page with injuries turned up, and nothing explains why the numbers expect more goals than either side's real season shows, so the view stays at the numbers. A second search this morning again found no current team news for either side, so both stay unknown.",
    "sources": [
-    "https://www.fcupdate.nl/voetbalcompetities/nederland/eredivisie/programma-uitslagen/2026-2027/nec-ado-19-12",
+    "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag",
     "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
    ],
    "team_news": {
-    "checked": "2026-12-19T09:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-20T09:25:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Philippe Sandler",
+       "reason": "injury (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      },
+      {
+       "name": "Bram Nuytinck",
+       "reason": "ankle injury (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      },
+      {
+       "name": "Ayodele Thomas",
+       "reason": "disciplinary (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      },
+      {
+       "name": "Perr Schuurs",
+       "reason": "hamstring injury (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      },
+      {
+       "name": "Tjaronn Chery",
+       "reason": "leg injury (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Luka Reischl",
+       "reason": "groin injury (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      },
+      {
+       "name": "Donát Bárány",
+       "reason": "broken arm (one source, unconfirmed)",
+       "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag"
+      }
+     ]
+    },
     "referee": {
      "name": "Teuben",
      "source": "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
@@ -4989,20 +5032,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "Searched 19 Dec: 'NEC ADO Den Haag blessures schorsingen voorbeschouwing' (only older VI injury roundups for other rounds), 'NEC ADO Den Haag zondag 20 december persconferentie afwezig geblesseerd' (nothing for this match); fetched the Sports Mole game page (no team news) and the fcupdate.nl fixture page (fixture only, no absentees). 18 Dec: similar searches, same pages. No current team news for either side."
+     "searched": "20 Dec 09:20 UTC: searches 'NEC ADO Den Haag opstelling blessures 20 december' and 'NEC - ADO Den Haag voorbeschouwing ... selectie ontbreekt'; Sports Mole game page (no team news); Breaking The Lines match page lists absences (single source, so listed as doubtful). No club or second outlet confirmation found."
     },
     "away": {
-     "searched": "Searched 19 Dec: 'NEC ADO Den Haag blessures schorsingen voorbeschouwing' (only older VI injury roundups for other rounds), 'NEC ADO Den Haag zondag 20 december persconferentie afwezig geblesseerd' (nothing for this match); fetched the Sports Mole game page (no team news) and the fcupdate.nl fixture page (fixture only, no absentees). 18 Dec: similar searches, same pages. No current team news for either side."
+     "searched": "20 Dec 09:20 UTC: searches 'NEC ADO Den Haag opstelling blessures 20 december' and 'NEC - ADO Den Haag voorbeschouwing ... selectie ontbreekt'; Sports Mole game page (no team news); Breaking The Lines match page lists absences (single source, so listed as doubtful). No club or second outlet confirmation found."
     },
     "referee": {
      "searched": "KNVB appointments for round 17 (published 14 Dec 2026), read via Voetbal International and voetbalnieuws.nl on 18 Dec; not re-fetched on 19 Dec (the vi.nl page could not be fetched this morning)."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Sports Mole and fcupdate.nl pages list no line-ups (19 Dec)."
+     "status": "probable",
+     "source": "https://breakingthelines.com/game/football/g248e0d982f810e6a/n-e-c-vs-ado-den-haag",
+     "searched": "Breaking The Lines predicted XIs (NEC 3-1-4-2, ADO 4-2-3-1), 20 Dec."
     }
    },
-   "written_at": "2026-12-19T09:20:00Z"
+   "written_at": "2026-12-20T09:25:00Z"
   },
   "401875509": {
    "goals": {
@@ -5190,7 +5234,7 @@
    "written_at": "2026-12-19T19:20:00Z"
   },
   "401874836": {
-   "overall": "Fiorentina are 16th with 12 points from 15 games and close to the drop zone, though they won at Napoli in the Coppa Italia in midweek; Bologna are 8th with 22 points. Palladino, back at the club he used to coach, calls Bologna's situation an emergency: besides Pobega (banned, already in the numbers) he is without Ferguson (thigh tear, 6-8 weeks), Orsolini (chest injury from the cup game), Dovbyk (thigh strain), Enem and Holm, with Bernardeschi, Alhassane and Miranda only just back or doubtful and a youth player called up. Fiorentina miss Pongracic, Valdepenas and Parisi, with Njie a doubt. Both next play on 2-3 January, so nobody is resting players; Chiffi referees. After the merge the numbers take the goal share of every absent player off; this view adds only what they cannot see: fewer Bologna shots with three attackers missing, and fewer Bologna cards without Pobega.",
+   "overall": "Fiorentina are 16th with 12 points from 15 games and close to the drop zone, though they won at Napoli in the Coppa Italia in midweek; Bologna are 8th with 22 points. Palladino, back at the club he used to coach, calls Bologna's situation an emergency: besides Pobega (banned, already in the numbers) he is without Ferguson (thigh tear, 6-8 weeks), Orsolini (chest injury from the cup game), Dovbyk (thigh strain), Enem and Holm, with Bernardeschi, Alhassane and Miranda only just back or doubtful and a youth player called up. Fiorentina miss Pongracic, Valdepenas and Parisi, with Njie a doubt. Both next play on 2-3 January, so nobody is resting players; Chiffi referees. After the merge the numbers take the goal share of every absent player off; this view adds only what they cannot see: fewer Bologna shots with three attackers missing, and fewer Bologna cards without Pobega. Final check this morning: the latest probable XIs (SOS Fanta, 18 Dec evening) have Pellegrino up front for Fiorentina with Atta close to full fitness and Njie still training apart, and for Bologna a back three with Odgaard or Piccoli leading the line and Bernardeschi at least on the bench; Miranda is fit again per Palladino. Nothing new changes the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -5213,7 +5257,7 @@
     "lean": "lower",
     "adjust_pct": -4,
     "call": "Around 26.5 shots",
-    "text": "The numbers expect 27.7 shots (Fiorentina 15.4, Bologna 12.3). The missing-player adjustment only touches goals, and Bologna start without three regular attackers (Orsolini, Dovbyk, Ferguson) plus Pobega, with Odgaard or Piccoli up front: a confirmed weakened attack, so Bologna's 12.3 looks high. Fiorentina's home shots (20.7 a game, 18.8 lately) sit above their 15.4, but form already adds 19% to them, so I add little there. Net, about 26.6."
+    "text": "The numbers expect 27.7 shots (Fiorentina 15.4, Bologna 12.3). The missing-player adjustment only touches goals, and Bologna start without three regular attackers (Orsolini, Dovbyk, Ferguson) plus Pobega, with Odgaard or Piccoli up front: a confirmed weakened attack, so Bologna's 12.3 looks high. Fiorentina's home shots (20.7 a game, 18.8 lately) sit above their 15.4, but form already adds 19% to them, so I add little there. Net, about 26.6. The latest probable XI (Odgaard or Piccoli up front, Mbangula or Bernardeschi wide) confirms the weakened attack."
    },
    "shots_on_target": {
     "lean": "lower",
@@ -5222,15 +5266,13 @@
     "text": "The numbers say 8.7 shots on target (Fiorentina 4.5, Bologna 4.2). The same reasoning as shots: Bologna's 4.2 assumes their usual forwards, and Orsolini, Dovbyk and Ferguson are out; Fiorentina's home season (6.0 a game) is above the numbers, but form already adds 8%. A small lean lower, to about 8.4."
    },
    "sources": [
+    "https://www.sosfanta.com/news/fiorentina-bologna-probabili-formazioni-chi-gioca-mbangula-odgaard-piccoli/",
     "https://calciodangolo.com/fiorentina-bologna-anteprima-probabili-formazioni-consigli-fantacalcio/",
     "https://sport.sky.it/calcio/serie-a/2026/12/18/probabili-formazioni-serie-a-giornata-16-ultime-news",
-    "https://www.tuttomercatoweb.com/probabili-formazioni/probabili-formazioni-serie-a-ultime-16a-giornata-campionato-2304968",
-    "https://www.tuttobolognaweb.it/news/bologna-e-emergenza-totale-a-firenze-con-linfermeria-piena/",
-    "https://www.ilrestodelcarlino.it/bologna/sport/bfc/palladino-emergenza-infortuni-wv2alk8i?_fcb=1797618144",
-    "https://www.vunerebologna.it/bologna-fc-1909/fiorentina-bologna-orsolini-dimesso-miranda-gruppo-bernardeschi-rifinitura/18/12/2026/",
-    "https://www.violanews.com/altre-news/qui-bologna-out-orso-e-la-mediana-per-palladino-e-emergenza-totale/",
-    "https://www.firenzeviola.it/news/vista-fiorentina-bologna-palladino-perde-pezzo-pobega-saltera-gara-franchi-490968",
     "https://calciodangolo.com/fantacalcio-squalificati-16-giornata-comuzzo-monterisi-pobega/",
+    "https://www.tuttobolognaweb.it/news/bologna-e-emergenza-totale-a-firenze-con-linfermeria-piena/",
+    "https://www.vunerebologna.it/bologna-fc-1909/fiorentina-bologna-orsolini-dimesso-miranda-gruppo-bernardeschi-rifinitura/18/12/2026/",
+    "https://www.ilrestodelcarlino.it/bologna/sport/bfc/palladino-emergenza-infortuni-wv2alk8i?_fcb=1797618144",
     "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361"
    ],
    "team_news": {
@@ -5344,11 +5386,11 @@
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.tuttomercatoweb.com/probabili-formazioni/probabili-formazioni-serie-a-ultime-16a-giornata-campionato-2304968",
-     "searched": "TuttoMercatoWeb, Sky Sport and Calciodangolo probable XIs (18 Dec): Fiorentina 4-3-3, Bologna 3-4-2-1 with El Azzouzi, Moro or Libra in midfield and Odgaard or Piccoli up front"
+     "source": "https://www.sosfanta.com/news/fiorentina-bologna-probabili-formazioni-chi-gioca-mbangula-odgaard-piccoli/",
+     "searched": "Final check 20 Dec 09:20 UTC: search 'Fiorentina Bologna probabili formazioni ultime news', read SOS Fanta probable XIs (18 Dec 17:00). Confirmed XIs not out yet."
     }
    },
-   "written_at": "2026-12-18T19:20:00Z"
+   "written_at": "2026-12-20T09:25:00Z"
   },
   "401874785": {
    "overall": "Torino are 13th with 16 points and without a win in five (DLLDD); Cagliari are 12th with 17 points and have scored only 3 in their last six. Neither side is near the top or the bottom, and both next play on 2 January, so there is no rotation pressure. Torino, under Ignazio Abate in his first season, are without Pietro Comuzzo (sent off at Inter, already in the numbers), with keeper Perri a doubt; Cagliari are without Mendy (still serving a red-card ban), with Deiola back from suspension and Mina a doubt. Di Marco referees, and his record will be counted by the numbers after the merge. The one thing the numbers miss is how much less Torino have produced at home this season; I size that only for corners, where the gap is largest.",
