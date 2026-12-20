@@ -8784,62 +8784,68 @@
    "written_at": "2026-12-20T10:25:00Z"
   },
   "401885363": {
-   "overall": "Braga, 6th with 21 points from 14 games (WWDWL), host Académico de Viseu, level on 21 points in 8th but with one point from their last four (WLLLD). The numbers make Braga favourites (56%, 26% draw, 19% Viseu) and expect about 2.9 goals, with Braga dominating the shot count (30 shots in all, almost two thirds Braga's). Viseu miss Luís Silva through a five-yellow ban, already in the numbers; no other team news or referee is known yet. Braga go to Marítimo six days later and Viseu have 12 days off. This is a light view from our numbers alone, about 72 hours out; the full research (team news for both sides, the referee, probable line-ups, what the coaches say) comes two days before kick-off.",
+   "overall": "Braga (7th) and Académico de Viseu (8th) are level on 21 points from 14 games, but come in differently: Braga have won three of their last five (WWDWL) while Viseu have one point from their last four (WLLLD). The numbers make Braga clear favourites (56% home win, about 2.9 goals). Viseu lose Luís Silva to a fifth-yellow ban from our own card data, which the numbers already count; no page published injury or suspension news for either side two days out, and no coach's words about the game turned up, so news is thin. João Gonçalves (Porto) referees, per Record and Flashscore.pt, and the numbers use his card record from the next update. Braga play again at Marítimo six days later and Viseu not until 3 January, so rotation is unlikely; with nothing the numbers can't see, every stat stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Braga 1.9, Viseu 1.0), with both sides' form counted and Luís Silva's ban in. Viseu's 1.0 is flagged as below their season away (1.4 in seven games), but it matches their last five (1.0), and Braga at home are a harder test than most, so the opponent explains much of the gap. With no news yet I stay at 2.9."
+    "text": "The numbers say 2.9 goals (Braga 1.9, Viseu 1.0), with both sides' small form boosts already in. Braga score 2.2 a game at home this season and 2.0 in the last five. Viseu's 1.0 is flagged below their 1.4 a game away, but their last five away games also gave 1.0 and they have one point from four, so I find no reason to move off the numbers and stay at 2.9."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers say 9.2 corners (Braga 5.9, Viseu 3.3). Braga have won 7.8 a game in their last five at home and Viseu 6.8 in their last five away (2.4 on the season), and form already adds +6.6% and +2.8%. I stay at 9.2 until the full research."
+    "text": "The numbers say 9.2 corners (Braga 5.9, Viseu 3.3), with Braga's corner form (+6.6%) and Viseu's (+2.8%) already counted. Braga take 5.4 at home this season but 7.8 lately; Viseu 2.4 away but 6.8 lately. Those recent runs pull in opposite directions from the season figures and the momentum already uses them, so I stay at 9.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 4.8 cards (Braga 1.8, Viseu 3.0), close to Braga's 2.0 at home and between Viseu's 3.7 away this season and 2.6 lately. No referee is named yet, so an average one is used; I stay at 4.8."
+    "text": "The numbers say 4.8 cards (Braga 1.8, Viseu 3.0), close to both seasons (Braga 2.0 at home, Viseu 3.7 away, 2.6 lately). João Gonçalves has been appointed and his record goes into the numbers on the next update, so I do not size him; nothing else points to a tense game, so I stay at 4.8."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 30 shots",
-    "text": "The numbers say 30.1 shots (Braga 19.6, Viseu 10.5), with form already adding a lot (+9.6% Braga, +12.8% Viseu). That is above Braga's 18.0 at home this season, but our shots lesson asks for a concrete fact before leaning either way, and there is no news yet, so I stay at 30.1."
+    "text": "The numbers say 30.1 shots (Braga 19.5, Viseu 10.5), after form already added 9.5% and 12.8%. Braga take 18.0 a game at home and Viseu 9.7 away (15.4 lately), so the total sits near the real seasons. No absence or rotation was reported, so I stay at 30.1."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 shots on target",
-    "text": "The numbers say 9.4 shots on target (Braga 6.2, Viseu 3.2), close to Braga's 6.7 at home and a little under Viseu's 4.0 away. Form is counted, so I stay at 9.4 until the full research."
+    "text": "The numbers say 9.4 shots on target (Braga 6.2, Viseu 3.2). Braga put 6.7 on target at home this season (5.4 lately) and Viseu 4.0 away (4.6 lately), so the numbers are a touch low for Viseu but within normal swings; with no team news either way I stay at 9.4."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401885363"
+    "https://starting11.com/fixtures/sc-braga-vs-academico-viseu",
+    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic",
+    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-fabio-melo-substitui-anzhony-rodrigues-no-sc-braga-academico-de-viseu/4UECKR0n/"
    ],
    "team_news": {
-    "checked": "2026-12-19T19:20:00Z",
+    "checked": "2026-12-20T19:17:15Z",
     "home": null,
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "João Gonçalves",
+     "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Light mode about 72 h before kick-off: no web research by design (owner's staged views, 8 Dec 2026); Braga team news is due in the full research at 48 h. Card bans in the brief: none."
+     "searched": "20 Dec ~19:15 UTC: searches 'Braga Académico de Viseu pré-jogo onzes prováveis lesionados árbitro', an English preview query and a Portuguese press-conference query; read starting11 (no injury list), Record and Flashscore.pt (referee only); no club or A Bola/Record team-news page for this match found. Results otherwise were betting sites (skipped). No Braga absences found."
     },
     "away": {
-     "searched": "Light mode about 72 h before kick-off: no web research by design; Académico de Viseu team news is due in the full research at 48 h. Card bans in the brief: Luís Silva (5 yellows), already in the numbers."
+     "searched": "20 Dec ~19:15 UTC: searches 'Braga Académico de Viseu pré-jogo onzes prováveis lesionados árbitro', an English preview query and a Portuguese press-conference query; read starting11 (no injury list), Record and Flashscore.pt (referee only); no club or A Bola/Record team-news page for this match found. Results otherwise were betting sites (skipped). Only the brief's Luís Silva card ban (our data) known."
     },
     "referee": {
-     "searched": "Light mode: no web research by design; Conselho de Arbitragem FPF nomeações to be checked in the full research at 48 h."
+     "searched": "Record 16 Dec round-15 appointments and Flashscore.pt 18 Dec: João Gonçalves (AF Porto)"
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light mode: no web research by design; probable XIs are researched from 48 h."
+     "source": "https://starting11.com/fixtures/sc-braga-vs-academico-viseu",
+     "searched": "starting11 (positions only, no names) and a Portuguese 'onzes prováveis' search"
     }
    },
-   "written_at": "2026-12-19T19:20:00Z"
+   "written_at": "2026-12-20T19:17:15Z"
   },
   "401885358": {
    "overall": "Sporting CP, 3rd with 30 points from 14 games (WWLWW), host bottom side Estoril, 18th with 6 points from 13 games (LLLDW), so the numbers make Sporting heavy favourites (76%, 16% draw, 8% Estoril) and expect about 3.6 goals, most of them Sporting's. Maxi Araújo misses the game with a five-yellow ban, which the numbers already count (about -7% on Sporting's goals); Sporting go to Benfica for the derby seven days later, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked, no referee is known to us and nobody else is counted as out. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
