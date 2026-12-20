@@ -5790,7 +5790,7 @@
    "written_at": "2026-12-20T10:25:00Z"
   },
   "401882759": {
-   "overall": "Rayo Vallecano are 14th with 18 points (LWWLL) and host bottom side Málaga, who have 5 points from 16 games and have lost five in a row; the numbers make Rayo clear favourites (71%) with about 3.1 goals. This is Paco López's first game in charge of Málaga after replacing Funes Mori on 15 Dec: Comuniate (17 Dec) says he has used 4-4-2, 4-3-3 and back threes, wants a team that defends well but attacks vertically, and may play two strikers, so the shape is still a guess. Rayo are without Pedro Díaz (suspended), keeper Augusto Batalla and Luiz Felipe, with Lejeune and Vertrouwd doubts (Sports Mole's probable XI has Lejeune starting) and Unai López back from a ban; Málaga miss Carlos Puga (banned), Dotor, Rafita, Aaron Ochoa and Lobete, all counted by the numbers, while Diego Murillo (listed out by Sports Mole, a doubt elsewhere) and Dani Lorenzo (out until mid-January on one page, in Sports Mole's XI) stay doubts. The one thing I move is Rayo's attack, which has been far weaker at home this season than the numbers expect; both teams next play 13-14 days later, and the referee was still not confirmed in anything the research could read on Sunday morning, so cards use an average referee.",
+   "overall": "Rayo Vallecano are 14th with 18 points (LWWLL) and host bottom side Málaga, who have 5 points from 16 games and have lost five in a row; the numbers make Rayo clear favourites (71%) with about 3.1 goals. This is Paco López's first game in charge of Málaga after replacing Funes Mori on 15 Dec: Comuniate (17 Dec) says he has used 4-4-2, 4-3-3 and back threes, wants a team that defends well but attacks vertically, and may play two strikers, so the shape is still a guess. Rayo are without Pedro Díaz (suspended), keeper Augusto Batalla and Luiz Felipe, with Lejeune and Vertrouwd doubts (Sports Mole's probable XI has Lejeune starting) and Unai López back from a ban; Málaga miss Carlos Puga (banned), Dotor, Rafita, Aaron Ochoa and Lobete, all counted by the numbers, while Diego Murillo (listed out by Sports Mole, a doubt elsewhere) and Dani Lorenzo (out until mid-January on one page, in Sports Mole's XI) stay doubts. The one thing I move is Rayo's attack, which has been far weaker at home this season than the numbers expect; both teams next play 13-14 days later, and the referee was still not confirmed in anything the research could read on Sunday morning, so cards use an average referee. Referee: Adrián Cordero Vega.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -8,
@@ -5807,7 +5807,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 6.5 cards, about 4.4",
-    "text": "The numbers expect 4.4 cards (2.2 each), already about 5% down for Rayo and 4% down for Málaga on quiet recent runs; the real seasons are close (Rayo 2.4 at home, Málaga 2.0 away and 2.7 in the last five). Larrubia and Chupe of Málaga were reported one yellow from a ban, and a bottom side under a new coach may play with more edge, but that is not a fact. The referee could not be confirmed, so the numbers use an average one and I stay at 4.4."
+    "text": "The numbers expect 4.4 cards (2.2 each), already about 5% down for Rayo and 4% down for Málaga on quiet recent runs; the real seasons are close (Rayo 2.4 at home, Málaga 2.0 away and 2.7 in the last five). Larrubia and Chupe of Málaga were reported one yellow from a ban, and a bottom side under a new coach may play with more edge, but that is not a fact. The referee could not be confirmed, so the numbers use an average one and I stay at 4.4. Adrián Cordero Vega has now been appointed (LaLiga list via iusport); his card record goes into the numbers at the next data run, so I do not size it here."
    },
    "shots": {
     "lean": "same",
@@ -5825,7 +5825,8 @@
     "https://sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html",
     "https://www.comuniate.com/noticias/39781/el-efecto-paco-lopez-en-el-malaga-chollos-fantasy-y-jugadores-que-pueden-perder-su-sitio",
     "https://www.comuniate.com/noticias/39771/rayo-vallecano-malaga-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
-    "https://www.comuniate.com/partido/26/8/17/rayo-vallecano-malaga"
+    "https://www.comuniate.com/partido/26/8/17/rayo-vallecano-malaga",
+    "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
    ],
    "team_news": {
     "checked": "2026-12-20T09:15:00Z",
@@ -5906,7 +5907,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Adrián Cordero Vega",
+     "source": "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
+    }
    },
    "inputs": {
     "home": {
@@ -5916,7 +5920,7 @@
      "searched": "Sports Mole preview (18 Dec 20:15), Comuniate on Paco López (17 Dec), Comuniate preview and match page; no coach quotes for this game found."
     },
     "referee": {
-     "searched": "Not found as of 20 Dec ~09:45 UTC. Searched 'designaciones arbitrales jornada 17 LaLiga Rayo Málaga Celta Atlético Alavés Elche árbitro' and 'árbitros jornada 17 LaLiga 20 diciembre 2026 Rayo Vallecano Málaga árbitro VAR designado' (only old seasons); fetched the LaLiga match page (laliga.com, copy of 19 Dec 09:55 UTC: no referee), an rfef.es designations PDF (Jan 2017) and old club pages; Sports Mole preview (18 Dec) does not name him. Note: another researcher this run found an iusport article (19 Dec 18:23) reprinting the round's designations, which covers this match, but did not record this match's referee, so it is still a gap: https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
+     "searched": "LaLiga round 17 appointments as reprinted by iusport (19 Dec 2026), fetched 20 Dec 09:45 UTC."
     },
     "lineups": {
      "status": "probable",
@@ -5924,7 +5928,7 @@
      "searched": "Sports Mole predicted line-ups (18 Dec): Rayo with Lejeune and Camello; Málaga possibly a back three with Chupe and Niño up front (its XI also lists the suspended Puga, so treat it with care)."
     }
    },
-   "written_at": "2026-12-20T09:25:00Z"
+   "written_at": "2026-12-20T09:50:00Z"
   },
   "401882764": {
    "overall": "Celta Vigo are 16th with 14 points and without a win in five (DLLLD); Atlético Madrid are 3rd with 35 points but have taken two points from their last three (WWLLD), and the numbers make it close (Atlético 38%, draw 32%, Celta 30%) with about 2.3 goals. Celta are without Aleix Febas (sent off), top scorer Iago Aspas (hamstring), Álvaro Núñez and Sebastián Cáceres, with Borja Iglesias doubtful; Atlético miss Álex Baena, Lookman and Hjulmand, and the numbers count these absences (Baena alone takes about 15% off Atlético's goals). Sørloth and Julián Álvarez are doubts (Álvarez with a foot knock), which the numbers cannot see, and that is the one thing I size. The referee is now known: Juan Martínez Munuera, per iusport's reprint of the round's designations (19 Dec), and his card record goes into the numbers at the next update. Both teams next play 13-14 days later and no coach's words for this game were found; this refresh only looked for the referee, so the team news is from 18 Dec.",
@@ -7404,7 +7408,7 @@
    "written_at": "2026-12-19T19:25:00Z"
   },
   "401882766": {
-   "overall": "Alavés are 10th with 21 points and unbeaten in five (DWWDD); Elche are 19th with 12 points and one win in their last five (LDLLD), so Elche need points to climb out of the bottom three while Alavés sit comfortably mid-table; the numbers make Alavés favourites (49%, Elche 22%) with about 2.6 goals. Alavés are without keeper Antonio Sivera (sent off), Facundo Garcés, Mikel Rodríguez and Hugo Novoa, with Guevara (cheekbone surgery planned 18 Dec), Valentini and Boye doubtful. Elche miss Federico Redondo (5th yellow), Facundo Buonanotte (red-card ban), Rubén Sánchez and Lemar. The numbers count all of these absences, so nothing in the team news earns a size, and an earlier report of an Alavés coaching change was never confirmed. Both teams next play 14-15 days later; this morning's refresh looked only for the referee and could not confirm him, so cards still use an average referee.",
+   "overall": "Alavés are 10th with 21 points and unbeaten in five (DWWDD); Elche are 19th with 12 points and one win in their last five (LDLLD), so Elche need points to climb out of the bottom three while Alavés sit comfortably mid-table; the numbers make Alavés favourites (49%, Elche 22%) with about 2.6 goals. Alavés are without keeper Antonio Sivera (sent off), Facundo Garcés, Mikel Rodríguez and Hugo Novoa, with Guevara (cheekbone surgery planned 18 Dec), Valentini and Boye doubtful. Elche miss Federico Redondo (5th yellow), Facundo Buonanotte (red-card ban), Rubén Sánchez and Lemar. The numbers count all of these absences, so nothing in the team news earns a size, and an earlier report of an Alavés coaching change was never confirmed. Both teams next play 14-15 days later; this morning's refresh looked only for the referee and could not confirm him, so cards still use an average referee. Referee: José María Sánchez Martínez.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -7421,7 +7425,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 7.5 cards, about 5.3",
-    "text": "The numbers say 5.3 cards (Alavés 2.5, Elche 2.8); Alavés have been booked 3.5 a game in their last five at home and Elche 2.2 away, with momentum and head-to-head already in. Rebbach and Gonzalo Villar are one yellow from a ban, and Elche's place near the bottom can make it edgy, but that is not a fact to size. The referee could not be confirmed on Sunday morning, so the numbers use an average one and I stay at 5.3."
+    "text": "The numbers say 5.3 cards (Alavés 2.5, Elche 2.8); Alavés have been booked 3.5 a game in their last five at home and Elche 2.2 away, with momentum and head-to-head already in. Rebbach and Gonzalo Villar are one yellow from a ban, and Elche's place near the bottom can make it edgy, but that is not a fact to size. The referee could not be confirmed on Sunday morning, so the numbers use an average one and I stay at 5.3. José María Sánchez Martínez has now been appointed (LaLiga list via iusport); his card record goes into the numbers at the next data run, so I do not size it here."
    },
    "shots": {
     "lean": "same",
@@ -7437,7 +7441,8 @@
    },
    "sources": [
     "https://www.comuniate.com/partido/26/3/17/alaves-elche",
-    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-alaves-vs-elche/"
+    "https://asesoriasfantasy.com/previa-fantasy-jornada-17-alaves-vs-elche/",
+    "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
    ],
    "team_news": {
     "checked": "2026-12-18T16:00:00Z",
@@ -7523,7 +7528,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "José María Sánchez Martínez",
+     "source": "https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
+    }
    },
    "inputs": {
     "home": {
@@ -7533,7 +7541,7 @@
      "searched": "Comuniate match page (17 Dec), Asesorias Fantasy preview (Elche XI saved 14 Dec); not re-checked in this gaps refresh."
     },
     "referee": {
-     "searched": "Not found as of 20 Dec ~09:45 UTC. Searched 'designaciones arbitrales jornada 17 LaLiga Rayo Málaga Celta Atlético Alavés Elche árbitro' and 'árbitros jornada 17 LaLiga 20 diciembre 2026 Rayo Vallecano Málaga árbitro VAR designado' (only old seasons); fetched the LaLiga match page (laliga.com, copy of 19 Dec 09:55 UTC: no referee), an rfef.es designations PDF (Jan 2017) and old club pages; Sports Mole preview (18 Dec) does not name him. Note: another researcher this run found an iusport article (19 Dec 18:23) reprinting the round's designations, which covers this match, but did not record this match's referee, so it is still a gap: https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico"
+     "searched": "LaLiga round 17 appointments as reprinted by iusport (19 Dec 2026), fetched 20 Dec 09:45 UTC."
     },
     "lineups": {
      "status": "probable",
@@ -7541,7 +7549,7 @@
      "searched": "Asesorias Fantasy probable XIs (Adrián Rodríguez in goal for Sivera; Elche XI may be stale); not searched again in gaps mode."
     }
    },
-   "written_at": "2026-12-20T09:25:00Z"
+   "written_at": "2026-12-20T09:50:00Z"
   },
   "401882761": {
    "overall": "Getafe (18th) and Levante (17th) both have 13 points from 16 games and are on poor runs (LLDLL and DDLLD), so this is a direct relegation fight before the winter break; the numbers see a close, low-scoring game (37% Getafe, 35% draw, about 2.0 goals). Getafe are without Davinchi (sent off), Orel Mangala, Christantus Uche and Juanmi, with Carvajal, Djené and Terrats doubtful; Levante miss Dani Requena (5th yellow), Manu Sánchez, Jeremy Toljan and Oriol Rey, and the numbers count these absences (Mangala -7% on Getafe's goals, Requena -7% on Levante's). An earlier report of tension around Bordalás was never confirmed and no coach spoke about this game in what was found, so neither gets a size. The referee is now known: José Luis Munuera Montero, per iusport's reprint of the round's designations (19 Dec), and the numbers use his card record from the next update. Both teams next play 13-14 days later (Getafe at Real Madrid); this refresh only looked for the referee, so the team news is from 18 Dec.",
