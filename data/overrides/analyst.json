@@ -1,241 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401875016": {
-   "overall": "A top-half meeting on the last league weekend before the winter break: Lazio lead Serie A with 39 points from 15 games after the 2-1 derby win over Roma, and promoted Frosinone are 6th on 27, strong at home (2.9 goals a game there). Both sides next play in the league on 2 January, but Lazio have the Supercoppa against Inter next week; Corriere dello Sport says Gattuso is still weighing his options and no source has him planning big changes, so I do not size rotation. Lazio's team news changed a little since Wednesday: Marusic has recovered and should be on the bench, Pedraza is out with a muscle strain (Corriere dello Sport, and he had already left the Roma squad), while captain Zaccagni (a knock from the derby, said not to be serious) and Nuno Tavares are doubts expected to start by Fantamaster. Frosinone lose Monterisi to a fifth-yellow ban (already counted), Birligea is a doubt and Raimondo and Kvernadze are back. Simone Sozza referees and his record (4.0 cards a game) is already in the cards number; nothing found points clearly away from the numbers, so every stat stays where they are.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Frosinone 1.7, Lazio 2.0), already counting Monterisi's ban (-1.7% for Frosinone, +6.2% for Lazio), recent form and two past meetings. Frosinone score 2.9 a game at home this season, well above the 1.7 here, but Lazio are top and conceded only 6 in their last six, so the opponent explains the gap. Pedraza's absence is a full-back, not a scorer, and Zaccagni is expected to start despite his knock, so I stay at 3.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.9 corners",
-    "text": "The numbers say 10.9 corners (Frosinone 6.2, Lazio 4.7), with recent form already adding +8.3% for Frosinone (50 corners in their last six) and +2.9% for Lazio. Both sides' real season figures (6.5 at home, 5.4 away) sit close to these, and the deep research found no change of style or shape that the numbers miss. I stay at 10.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.4 cards",
-    "text": "The numbers say 5.4 cards (Frosinone 2.7, Lazio 2.6), already including referee Simone Sozza's record (+7.7%, 4.0 cards a game) and form (+5.1% Frosinone, -1.8% Lazio). Both clubs have been booked far less this season (Frosinone 1.4 at home, though 3.0 in their last five; Lazio 1.3 away), but nothing found gives a reason this match should follow the season figure rather than the referee and history, and it is not a derby. I stay at 5.4."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 34 shots",
-    "text": "The numbers say 33.7 shots (Frosinone 18.8, Lazio 14.9), with form already adding +12.6% for Frosinone (124 shots in their last six) and +3.1% for Lazio. Real season figures (19.2 at home, 14.4 away) match, Lazio's usual front three (Isaksen, Noslin, Zaccagni) is expected to start, and Frosinone's attack is near full strength with Raimondo and Kvernadze back. No concrete fact points either way, so I stay at 33.7."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11.6 shots on target",
-    "text": "The numbers say 11.6 shots on target (Frosinone 6.5, Lazio 5.0), with form adding +13.7% for Frosinone and +3.3% for Lazio. Frosinone's real home figure (7.8) is higher, but momentum already covers most of that and Lazio concede little; Lazio's 4.6 away is close to their 5.0. I stay at 11.6."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
-    "https://www.fantamaster.it/probabili-formazioni-frosinone-lazio-16-giornata-seriea-2026-2027/",
-    "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare",
-    "https://www.pazzidifanta.com/indisponibili/lazio-frosinone-zaccagni-infortunio-serie-a-202627-461477",
-    "https://www.sololalazio.it/2026/12/16/serie-a-frosinone-lazio-a-sozza/",
-    "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361"
-   ],
-   "team_news": {
-    "checked": "2026-12-18T16:19:47Z",
-    "home": {
-     "out": [
-      {
-       "name": "Ilario Monterisi",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Daniel Birligea",
-       "reason": "fitness test",
-       "source": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Alfonso Pedraza",
-       "reason": "muscle strain",
-       "source": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Mattia Zaccagni",
-       "reason": "knock from the derby, expected to start",
-       "source": "https://www.pazzidifanta.com/indisponibili/lazio-frosinone-zaccagni-infortunio-serie-a-202627-461477"
-      },
-      {
-       "name": "Nuno Tavares",
-       "reason": "to be assessed after returning from injury",
-       "source": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare"
-      },
-      {
-       "name": "Mario Sutalo",
-       "reason": "flexor injury (one report)",
-       "source": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Simone Sozza",
-     "source": "https://www.tuttomercatoweb.com/serie-a/serie-a-arbitri-16a-giornata-roma-juve-colombo-marinelli-milan-como-2304361"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Deep run 18 Dec: Fantamaster probable XIs (updated 18 Dec 14:32 UTC; Raimondo and Kvernadze recovered) plus Sports Mole preview; Monterisi ban confirmed by two outlets on 16 Dec. No Alvini press conference found."
-    },
-    "away": {
-     "searched": "Deep run 18 Dec: Corriere dello Sport 16 Dec (Pedraza strain, Marusic recovered, Tavares and Zaccagni to be assessed), Pazzi di Fanta citing Sky Sport (Zaccagni knock), Fantamaster probable XI; Gattuso pre-match press conference searched, not found."
-    },
-    "referee": {
-     "searched": "AIA round-16 designations via TuttoMercatoWeb 16 Dec (Simone Sozza), also Solo la Lazio."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.fantamaster.it/probabili-formazioni-frosinone-lazio-16-giornata-seriea-2026-2027/",
-     "searched": "Fantamaster probable XIs (Frosinone 4-2-3-1, Lazio 4-3-3 with Isaksen, Noslin, Zaccagni) and Corriere dello Sport."
-    }
-   },
-   "written_at": "2026-12-18T16:19:47Z"
-  },
-  "401875503": {
-   "overall": "A relegation six-pointer before the winter break: Telstar are 16th with 11 points from 16 games (DLLDL, the latest a 4-1 loss at PSV), Willem II last on 8, three points behind, but unbeaten in four with two straight clean sheets since Jurgen Streppel replaced John Stegeman in October. The Telstar camp told NH Nieuws they must win to close the gap; Tyrone Owusu is out and already counted (-16.9% on Telstar's goals), Nokkvi Thorisson (knee) is a doubt and Caschilli is being assessed, while Valk, Seedorf and Demircan are training again. Willem II's absences (Hoogma, Lachkar, Delanghe, van Aalst) still rest on Sports Mole alone, so they stay as doubts. Referee Bos is appointed (KNVB list via Voetbal International) and both clubs' next league games are three weeks away, so no rotation is expected; the deep check found no newer team news.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (Telstar 1.6, Willem II 1.1), already taking Owusu's absence off (-16.9% on Telstar's goals, he had 22% of their goal involvement). Telstar have scored only 1.0 a game in their last five at home and Willem II have kept two clean sheets under Streppel, but Telstar have also gone 11 games without a clean sheet, so the pressure points both ways. I stay at 2.7."
-   },
-   "corners": {
-    "lean": "lower",
-    "adjust_pct": -5,
-    "call": "About 10 corners",
-    "text": "The numbers say 10.5 corners (Telstar 6.3, Willem II 4.2). Willem II have taken only 1.9 corners a game away this season and 1.0 in their last five, and Streppel's side has been built on defending (two clean sheets in a row), so their 4.2 looks high; momentum already took 4.9% off, so I move a mild 5% lower, to about 10.0."
-   },
-   "cards": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Around 3 cards",
-    "text": "The numbers say 2.9 cards (Telstar 1.0, Willem II 2.0), including referee Bos's record and form. This is a bottom-of-the-table six-pointer the home side say they must win, a tension the numbers' history between these sides does not fully carry, so I add a mild 3%, to about 3.0."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 29 shots",
-    "text": "The numbers say 28.9 shots (Telstar 18.4, Willem II 10.5), with Willem II's poor recent shooting already taking 5% off them. Telstar's last five home games brought only 10.6 shots, but with Willem II's weak attack they should have more of the ball here, and the lesson on shots asks for a concrete fact before leaning lower; Owusu's absence is already counted, so I stay at 28.9."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.7 shots on target",
-    "text": "The numbers say 9.7 shots on target (Telstar 5.6, Willem II 4.0). Willem II have managed only 2.4 a game away this season (3.2 in the last five), well below 4.0, but Telstar concede a lot (no clean sheet in 11) and form already takes 3.3% off Willem II, so the opponent explains much of the gap. I stay at 9.7."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html",
-    "https://www.nhnieuws.nl/nieuws/366582/zonder-owusu-leeft-telstar-toe-naar-willem-ii-moeten-winnen-om-de-aansluiting-te-vinden",
-    "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
-   ],
-   "team_news": {
-    "checked": "2026-12-18T16:19:47Z",
-    "home": {
-     "out": [
-      {
-       "name": "Tyrone Owusu",
-       "reason": "injured",
-       "source": "https://www.nhnieuws.nl/nieuws/366582/zonder-owusu-leeft-telstar-toe-naar-willem-ii-moeten-winnen-om-de-aansluiting-te-vinden"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Nokkvi Thorisson",
-       "reason": "suspected knee injury, went off at PSV (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Gabi Caschilli",
-       "reason": "injured per NH Nieuws, being assessed per Sports Mole",
-       "source": "https://www.nhnieuws.nl/nieuws/366582/zonder-owusu-leeft-telstar-toe-naar-willem-ii-moeten-winnen-om-de-aansluiting-te-vinden"
-      },
-      {
-       "name": "Jelani Seedorf",
-       "reason": "training again, probably back",
-       "source": "https://www.nhnieuws.nl/nieuws/366582/zonder-owusu-leeft-telstar-toe-naar-willem-ii-moeten-winnen-om-de-aansluiting-te-vinden"
-      },
-      {
-       "name": "Emirhan Demircan",
-       "reason": "training again, probably back",
-       "source": "https://www.nhnieuws.nl/nieuws/366582/zonder-owusu-leeft-telstar-toe-naar-willem-ii-moeten-winnen-om-de-aansluiting-te-vinden"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Justin Hoogma",
-       "reason": "knee injury, reported out (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Amine Lachkar",
-       "reason": "groin injury, reported out (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Maxime Delanghe",
-       "reason": "reported out (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Uriel van Aalst",
-       "reason": "injured (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Thomas Didillon-Hodl",
-       "reason": "doubtful (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      },
-      {
-       "name": "Finn Stam",
-       "reason": "doubtful (one report)",
-       "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Bos",
-     "source": "https://www.vi.nl/nieuws/scheidsrechtersaanstellingen-psv-treft-in-laatste-duel-van-2026-hensgens"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Deep run 18 Dec: Sports Mole preview (updated 17 Dec 10:27), NH Nieuws 16 Dec; searched NH Nieuws for newer Telstar squad news (none found); fcupdate match page has no team news."
-    },
-    "away": {
-     "searched": "Deep run 18 Dec: Sports Mole preview (updated 17 Dec); no club or second-outlet confirmation of Willem II absences found, so all stay doubtful."
-    },
-    "referee": {
-     "searched": "KNVB matchday-17 appointments via Voetbal International, 14 Dec 2026 (Bos)."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/telstar/preview/telstar-vs-willem-ii-prediction-team-news-lineups_611282.html",
-     "searched": "Sports Mole predicted XIs (Telstar Mendes up front without Thorisson/Owusu; Willem II De Leeuw in goal, Haen up front)."
-    }
-   },
-   "written_at": "2026-12-18T16:19:47Z"
-  },
   "401884700": {
    "overall": "Bayern are 4th with 26 points, four behind leaders Dortmund, and come in after a 1-3 defeat at Hoffenheim, where the club says eight first-team players were missing; they have scored only 1.2 a game in their last five at home. Harry Kane (torn ankle ligament), Joshua Kimmich (three-match ban), Manuel Neuer (foot), Jamal Musiala, Konrad Laimer and Ismael Saibari are out, and the numbers count all six on goals (Kane alone takes about 14% off Bayern), which is why they say 3.4 goals; Michael Olise (foot) and keeper Jonas Urbig (head knock) are still doubts, though Max Eberl said neither has a structural injury. Werder Bremen are 7th with 19 points and three games without a win, without Marco Friedl (red card), Jens Stage and Moussa N'Diaye, with Youri Regeer likely out too. It is the last Bundesliga game of 2026 for both, with the next league games 22-23 days away, so no rotation is expected; Bayern's players spoke only of needing the three points at home. Referee Timo Gerach (4.3 cards a game) is now in the numbers; today's deep check found nothing new that changes my sizes, which cover only what the numbers cannot see: a Bayern attack without Kane and Musiala on shots, and Werder's scoring against a patched-up Bayern.",
    "goals": {
@@ -7055,45 +6820,43 @@
    "written_at": "2026-12-21T16:17:33Z"
   },
   "401879202": {
-   "overall": "Chelsea (23 points, 9th in our table and 8th on the club's own match-week page, three points off 4th, unbeaten in three league games) host Aston Villa (22 points, 11th, unbeaten in 11 league games after a 6-0 win at Coventry) on Monday night; neither coach has said anything about priorities, so this is a plain mid-table game between two in-form sides. The numbers make Chelsea slight favourites (41% win, 26% draw, 33% Villa) and expect an open game of about 3.3 goals and 6.1 cards. Chelsea lose Emmanuel Emegha for a few weeks (hamstring, confirmed by Xabi Alonso on the club site) and the numbers now count him; Joao Pedro is back in training but still a doubt, Caicedo is fine, and Colwill and Pedro Neto are both one booking from a ban, with Alonso wanting them to play without fear. For Villa, Squawka's list of absences (Onana, Goretzka, Lindelof out, Mings and Ruggeri doubts) is still the only source and the Villa fan site's preview names none of them, so they are shown as doubts and not counted. John Brooks referees (confirmed on Chelsea's key-facts page, with James Bell on VAR) and his record is in the cards number; Villa play again in five days and Chelsea in six, with no rotation hint for this game.",
+   "overall": "Chelsea (23 points, 9th in our table and 8th on the club's own match-week page, three points off 4th, unbeaten in three league games) host Aston Villa (22 points, 11th, unbeaten in 11 league games after a 6-0 win at Coventry) on Monday night; neither coach has said anything about priorities, so this is a plain mid-table game between two in-form sides. The numbers make Chelsea slight favourites (41% win, 26% draw, 33% Villa) and expect an open game of about 3.3 goals and 6.1 cards. Chelsea lose Emmanuel Emegha for a few weeks (hamstring, confirmed by Xabi Alonso on the club site) and the numbers now count him; Joao Pedro is back in training but still a doubt, Caicedo is fine, and Colwill and Pedro Neto are both one booking from a ban, with Alonso wanting them to play without fear. For Villa, Squawka's list of absences (Onana, Goretzka, Lindelof out, Mings and Ruggeri doubts) is still the only source and the Villa fan site's preview names none of them, so they are shown as doubts and not counted. John Brooks referees (confirmed on Chelsea's key-facts page, with James Bell on VAR) and his record is in the cards number; Villa play again in five days and Chelsea in six, with no rotation hint for this game. Confirmed XIs (official team sheet via The False 9 and 101 Great Goals, 19:04 GMT): Cole Palmer and Joao Pedro both start on the bench for Chelsea, with Danny Welbeck leading the line in a 4-2-3-1 (Estevao, Rogers, Neto behind him); Colwill and Neto start. Villa start Jackson up front with Mings on the bench and Onana, Goretzka and Lindelof not in the squad. That takes Chelsea's two most productive attackers this season (Palmer 4 goals and 40 shots, Joao Pedro 5 goals in 6 games) out of the first hour or so, which the numbers do not know, so I trim goals and shots on target a little.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.3 goals",
-    "text": "The numbers expect 3.3 goals (Chelsea 1.8, Villa 1.5), down from 3.5 now that Emegha's absence takes about 8% off Chelsea, with Villa's form adding about 3%. Chelsea's 1.8 is flagged against 2.4 a game at home this season: they are joint top scorers in the league (30 in 15) with the best shot accuracy (40.4%), but that comes from eight home games, Emegha is out and Joao Pedro is short of match fitness, so I see no new reason to move. Villa's defensive doubts rest on one preview only, so I stay at 3.3."
+    "lean": "lower",
+    "adjust_pct": -6,
+    "call": "About 3.1 goals",
+    "text": "The numbers expect 3.3 goals (Chelsea 1.8, Villa 1.5), with Emegha's absence already taking about 8% off Chelsea. The confirmed XIs bench Cole Palmer and Joao Pedro, who between them have about 9 of Chelsea's 30 league goals, with Welbeck starting up front; both can come on, so I take about a tenth off Chelsea's share, -6% on the total, to about 3.1."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers expect 10.2 corners, 5.8 for Chelsea and 4.4 for Villa. Villa have won 8.2 a game in their last five away against 4.0 over the season, a short run that includes the 6-0 at Coventry and that form adds only a little to; Chelsea's 6.1 at home is close to their number. Both are expected in a 4-2-3-1 with nothing new on style, so I stay at 10.2."
+    "text": "The numbers expect 10.2 corners, 5.8 for Chelsea and 4.4 for Villa. Villa have won 8.2 a game in their last five away against 4.0 over the season, a short run that includes the 6-0 at Coventry and that form adds only a little to; Chelsea's 6.1 at home is close to their number. Both are expected in a 4-2-3-1 with nothing new on style, so I stay at 10.2. Confirmed XIs: both sides in 4-2-3-1 as expected, with Chelsea's wide players (Estevao, Neto) starting, so nothing changes here."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6 cards",
-    "text": "The numbers expect 6.1 cards (Chelsea 3.0, Villa 3.1), now including John Brooks's record (4.4 a game in 41, about +10%) and busy recent runs for both sides (+6% Chelsea, +11% Villa). Chelsea's 3.0 is flagged against 0.8 a game at home, but that is from five games and their last five average 2.2, and I found no reason it holds here. Colwill and Neto are one yellow from a ban and Alonso says he will 'have a word', which could make them a little more careful, but that alone is not enough to size, so I stay at 6.1."
+    "text": "The numbers expect 6.1 cards (Chelsea 3.0, Villa 3.1), now including John Brooks's record (4.4 a game in 41, about +10%) and busy recent runs for both sides (+6% Chelsea, +11% Villa). Chelsea's 3.0 is flagged against 0.8 a game at home, but that is from five games and their last five average 2.2, and I found no reason it holds here. Colwill and Neto are one yellow from a ban and Alonso says he will 'have a word', which could make them a little more careful, but that alone is not enough to size, so I stay at 6.1. Confirmed XIs: Colwill and Neto, one booking from a ban, both start; nothing in the team sheets changes the cards picture."
    },
    "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers expect 27.9 shots (Chelsea 16.3, Villa 11.6), with about 5% added to Villa for form (18.8 a game in their last five away against 13.3 over the season). Chelsea's 15.8 at home is close to their number, and losing Emegha up front is now in through the team news; with no confirmed rotation and our past leans on shots wrong too often, I keep 27.9."
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "About 26.8 shots",
+    "text": "The numbers expect 27.9 shots (Chelsea 16.3, Villa 11.6), with Villa's form adding about 5%. Palmer is Chelsea's main shooter (40 shots in 15 league games) and he and Joao Pedro both start on the bench, a concrete line-up fact the numbers can't see, so I take 4% off, to about 26.8; Villa's side, with Jackson starting, stays as the numbers have it."
    },
    "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 shots on target",
-    "text": "The numbers expect 9.6 shots on target (Chelsea 5.3, Villa 4.4). Chelsea put 7.0 a game on target at home this season and lead the league for shot accuracy, but form takes about 5% off them because Villa have conceded few on target lately, while Villa hit 6.8 in their last five away. These pull in different ways and nothing new changes the picture, so I stay at 9.6."
+    "lean": "lower",
+    "adjust_pct": -5,
+    "call": "About 9.1 shots on target",
+    "text": "The numbers expect 9.6 shots on target (Chelsea 5.3, Villa 4.4). With Palmer and Joao Pedro, Chelsea's most accurate finishers, starting on the bench and Welbeck up front, I take 5% off, to about 9.1, mostly from Chelsea's side."
    },
    "sources": [
+    "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
+    "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
     "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics",
-    "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-delivers-triple-chelsea-injury-update-ahead-of-aston-villa-showdown_611374.html",
-    "https://www.sportsmole.co.uk/football/chelsea/news/we-will-have-a-word-alonso-admits-concern-over-chelsea-duos-availability_611376.html",
-    "https://www.irishnews.com/sport/soccer/joao-pedro-expected-to-return-from-injury-when-chelsea-take-on-aston-villa-52XJS4LX7ZPQDI7ZHEV3GXPPLI/",
-    "https://readastonvilla.com/2026/12/18/aston-villa-chelsea-preview-december-2026/index.md",
-    "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
+    "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/",
+    "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"
    ],
    "team_news": {
     "checked": "2026-12-21T16:18:05Z",
@@ -7174,50 +6937,51 @@
      "searched": "Chelsea official key-facts page: referee John Brooks, VAR James Bell (read 21 Dec); also Soccergraph's reprint of the matchweek 16 list (16 Dec)"
     },
     "lineups": {
-     "status": "probable",
-     "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/",
-     "searched": "Squawka predicted XIs (18 Dec), both 4-2-3-1, low reliability; Sports Mole (17 Dec) says Colwill and Neto expected to start. Not chased further: the 20:07 line-up check covers this match."
+     "status": "confirmed",
+     "source": "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
+     "searched": "Confirmed line-ups searched at 19:15 UTC; The False 9 (official team sheet, 19:04 GMT) and 101 Great Goals agree"
     }
    },
-   "written_at": "2026-12-21T16:18:05Z"
+   "written_at": "2026-12-21T19:16:48Z"
   },
   "401882765": {
-   "overall": "Athletic Club (6th, 27 points from 17, LWDWD) under Edin Terzic, in his first season, host Real Betis (4th, 31 points from 16, WDLWD) under Manuel Pellegrini on Monday night, two sides chasing the European places in the last La Liga game before the winter break; both play next on 3-4 January, so there is no rotation from the schedule and the probable XIs look like first-choice sides. The numbers make Athletic favourites (47% home win, 28% draw) with about 2.8 goals, and they count Betis's four absences (Ceballos, Valentín Gómez, Antony, Lo Celso); Pablo Fornals has a muscle contracture and one outlet calls him practically ruled out, with Betis said to prefer him fit after the break, but no second source confirms it, so he stays a doubt. Athletic are without Gorka Guruzeta for the season (Terzic, reported 27 Nov), added to the team news now, and Yeray is a one-report doubt; Terzic spoke on Sunday but no quotes were found. Jesús Gil Manzano referees (LaLiga's match page) and his record is now in the cards number. Betis have been far more productive away this season than the numbers expect here (1.9 goals and 15.7 shots a game over 11 away games), so I keep a modest lean towards that, small because Athletic are hard to shoot against at San Mamés, Betis lose several creators and they have won once there since 2013.",
+   "overall": "Athletic Club (6th, 27 points from 17, LWDWD) under Edin Terzic, in his first season, host Real Betis (4th, 31 points from 16, WDLWD) under Manuel Pellegrini on Monday night, two sides chasing the European places in the last La Liga game before the winter break; both play next on 3-4 January, so there is no rotation from the schedule and the probable XIs look like first-choice sides. The numbers make Athletic favourites (47% home win, 28% draw) with about 2.8 goals, and they count Betis's four absences (Ceballos, Valentín Gómez, Antony, Lo Celso); Pablo Fornals has a muscle contracture and one outlet calls him practically ruled out, with Betis said to prefer him fit after the break, but no second source confirms it, so he stays a doubt. Athletic are without Gorka Guruzeta for the season (Terzic, reported 27 Nov), added to the team news now, and Yeray is a one-report doubt; Terzic spoke on Sunday but no quotes were found. Jesús Gil Manzano referees (LaLiga's match page) and his record is now in the cards number. Betis have been far more productive away this season than the numbers expect here (1.9 goals and 15.7 shots a game over 11 away games), so I keep a modest lean towards that, small because Athletic are hard to shoot against at San Mamés, Betis lose several creators and they have won once there since 2013. Confirmed XIs (Bilbao Hiria 19:55 and El Pespunte 20:03 Madrid): Athletic start in a 4-2-3-1 with Unai Simon; Rincon, Vivian, Laporte, Yuri; Gerenabarrena, Ruiz de Galarreta; Robert Navarro, Sancet, Nico Williams; Inaki Williams (Berenguer on the bench, Yeray out with a soleus injury, Djalo left out). Betis start Valles; Bellerin, Bartra, Natan, Junior Firpo; Deossa, Marc Roca; Ruibal, Isco, Abde; Cucho Hernandez, and Pablo Fornals is confirmed out. Losing Fornals as well trims a little more from Betis's attack, so I shave the small leans on goals, shots and shots on target by a point each.",
    "goals": {
     "lean": "higher",
-    "adjust_pct": 4,
+    "adjust_pct": 3,
     "call": "Under 4.5 goals, about 2.9",
-    "text": "The numbers say 2.8 goals (Athletic 1.6, Betis 1.1), with past meetings (+4.2% and +2.0%), Athletic's form and the four Betis absences (about -9% on Betis) in; Guruzeta's season-long absence will come in through the team news, small because Athletic have scored 2.2 a game at home lately without him. Betis score 1.9 a game away this season (flagged) and 1.8 in the last five, a gap that has held across 11 away games, but they are short of creators and Athletic concede little at home (7 in their last six). I move only a small part of the gap, +4% to about 2.9."
+    "text": "The numbers say 2.8 goals (Athletic 1.6, Betis 1.1), with past meetings (+4.2% and +2.0%), Athletic's form and the four Betis absences (about -9% on Betis) in; Guruzeta's season-long absence will come in through the team news, small because Athletic have scored 2.2 a game at home lately without him. Betis score 1.9 a game away this season (flagged) and 1.8 in the last five, a gap that has held across 11 away games, but they are short of creators and Athletic concede little at home (7 in their last six). I move only a small part of the gap. Confirmed XIs: Fornals is out too (not counted by the numbers) while Isco and Cucho start for Betis, and Athletic field their usual attack with Robert Navarro for Berenguer, so I trim the lean to +3%, about 2.9."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 6.5 corners, about 10",
-    "text": "The numbers say 10.3 corners (Athletic 6.4, Betis 3.9), close to Athletic's 6.1 at home (7.4 in the last five) and a little below Betis's 4.5 away (5.8 in the last five), not flagged; Athletic's momentum (+1.7%) is in. Both probable XIs are the usual wide sides (Berenguer and the Williams brothers; Abde and Riquelme for Betis) and nothing new points either way, so I stay at 10.3."
+    "text": "The numbers say 10.3 corners (Athletic 6.4, Betis 3.9), close to Athletic's 6.1 at home (7.4 in the last five) and a little below Betis's 4.5 away (5.8 in the last five), not flagged; Athletic's momentum (+1.7%) is in. Both probable XIs are the usual wide sides (Berenguer and the Williams brothers; Abde and Riquelme for Betis) and nothing new points either way, so I stay at 10.3. Confirmed XIs: Athletic go wide with Nico Williams and Robert Navarro (Berenguer on the bench), Betis with Abde and Ruibal; nothing that changes the corners picture."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 6.5 cards, about 4.5",
-    "text": "The numbers now say 4.5 cards (Athletic 2.5, Betis 2.1), up from 4.2 because Jesús Gil Manzano's record (5.1 a game in 58, about +9%) is in; that is close to Athletic's 2.5 at home (3.0 in the last five) and a little above Betis's 1.6 away (2.2 in the last five). A game between European-place rivals gives no other concrete reason to move, so I stay at 4.5."
+    "text": "The numbers now say 4.5 cards (Athletic 2.5, Betis 2.1), up from 4.2 because Jesús Gil Manzano's record (5.1 a game in 58, about +9%) is in; that is close to Athletic's 2.5 at home (3.0 in the last five) and a little above Betis's 1.6 away (2.2 in the last five). A game between European-place rivals gives no other concrete reason to move, so I stay at 4.5. Confirmed XIs hold no surprise for cards: Gil Manzano referees, both sides as expected."
    },
    "shots": {
     "lean": "higher",
-    "adjust_pct": 5,
+    "adjust_pct": 4,
     "call": "Over 20.5 shots, about 28",
-    "text": "The numbers say 26.9 shots (Athletic 17.2, Betis 9.6), with Athletic's strong recent run already adding 13.5%. Betis take 15.7 shots a game away this season (flagged) and 15.6 in the last five, a gap that has held across 11 games, while their momentum (-3.5%) has not moved towards it. Athletic allow only about 11.5 shots a game lately, so the opponent explains much of the gap; I keep a modest 5%, to about 28.2, well short of half of it."
+    "text": "The numbers say 26.9 shots (Athletic 17.2, Betis 9.6), with Athletic's strong recent run already adding 13.5%. Betis take 15.7 shots a game away this season (flagged) and 15.6 in the last five, a gap that has held across 11 games, while their momentum (-3.5%) has not moved towards it. Athletic allow only about 11.5 shots a game lately, so the opponent explains much of the gap; Confirmed XIs bring Fornals's absence on top of the counted ones, so I trim to 4%, about 28.0, well short of half the gap."
    },
    "shots_on_target": {
     "lean": "higher",
-    "adjust_pct": 4,
-    "call": "Over 5.5 on target, about 9.5",
-    "text": "The numbers say 9.1 shots on target (Athletic 5.4, Betis 3.7); Betis put 5.7 on target a game away this season (flagged) and 5.2 in the last five, while their momentum (-4.5%) pulls the other way. With Antony and Lo Celso out and Fornals doubtful, Betis are a little less dangerous than in some of those games, so I add only 4%, to about 9.5."
+    "adjust_pct": 3,
+    "call": "Over 5.5 on target, about 9.4",
+    "text": "The numbers say 9.1 shots on target (Athletic 5.4, Betis 3.7); Betis put 5.7 on target a game away this season (flagged) and 5.2 in the last five, while their momentum (-4.5%) pulls the other way. With Antony and Lo Celso out and Fornals now confirmed out in the team sheets, Betis are a little less dangerous than in some of those games, so I add only 3%, to about 9.4."
    },
    "sources": [
-    "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
-    "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
-    "https://www.athletic-club.eus/noticias/2026/12/20/en-directo-rueda-de-prensa-de-edin/",
+    "https://bilbaohiria.com/deportes/alineacion-athletic-betis-san-mames-navarro-laporte-sancet",
+    "https://www.elpespunte.es/deportes/asi-sale-betis-san-mames-once-confirmado-pellegrini-athletic-club/20261221200320170128.html",
     "https://www.comuniate.com/noticias/39380/terzic-sobre-vivian-maroan-guruzeta-yeray-y-berenguer",
+    "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
     "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
    ],
    "team_news": {
@@ -7285,12 +7049,12 @@
      "searched": "laliga.com match page lists Jesús Gil Manzano first among the officials (stored copy 20 Dec); 21 Dec search 'Athletic Real Betis convocatoria bajas Fornals Yeray arbitro Gil Manzano' found no outlet reprint."
     },
     "lineups": {
-     "status": "probable",
-     "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
-     "searched": "El Gol Digital probable XIs (18 Dec), Comuniate close to them; not chased further, the 20:07 line-up check covers this match."
+     "status": "confirmed",
+     "source": "https://bilbaohiria.com/deportes/alineacion-athletic-betis-san-mames-navarro-laporte-sancet",
+     "searched": "Confirmed line-ups searched at 19:15 UTC; Bilbao Hiria (Athletic XI, 19:55 Madrid) and El Pespunte (Betis XI, 20:03 Madrid)"
     }
    },
-   "written_at": "2026-12-21T16:18:05Z"
+   "written_at": "2026-12-21T19:16:48Z"
   },
   "401885362": {
    "overall": "Leaders FC Porto (1st, 40 points from 14 games, WWWDW) visit Famalicão (10th, 17 points, LWLWD) on Monday night; the numbers make Porto clear favourites (51%, 29% draw, 20% Famalicão) with about 2.5 goals. Porto score 2.1 a game away this season and have 12 goals in their last six, while Famalicão have scored 10 in their last six; both play again a week later (Famalicão at Casa Pia on 29 Dec, Porto at home to Nacional on 28 Dec), so the schedule gives no reason to rotate, and no rotation hint was found. A second, deeper search on the afternoon of 21 Dec again found no current preview, press conference, probable XI or team news for this match (every result was from last season), so nobody is counted as out, news is thin and the view rests on the numbers, form and the season figures. Miguel Nogueira referees (A Bola's round-15 appointments, 16 Dec), and his low card record (3.9 a game in seven) is already in the numbers; the official line-ups will be checked about an hour before kick-off.",
