@@ -1,1485 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401915731": {
-   "overall": "Ajax (10th, 9 points) are sure of at least the play-offs and need a win to get near the usual top-8 total of about 12; Getafe (25th, 4 points) are alive only on paper, with the usual top-24 cut-off of about 9 out of reach, so this last league-phase game is probably their last in Europe, and both play again on Sunday 20 Dec (Ajax at Go Ahead Eagles, Getafe at home to Levante). Jorthy Mokio is now counted out for Ajax: FCUpdate (3 Dec) reported an injury with no return date and Sports Mole (15 Dec) still lists him, two outlets for a long absence; Sports Mole's other names (Dolberg, Marcos Leonardo, ter Stegen, Bounida, Wijndal for Ajax; Carvajal, Mangala, Djene, Juanmi, Femenia, Uche for Getafe, Terrats a doubt) still rest on one dated outlet and stay doubtful. Míchel Sánchez rested Klaassen and Brandt in the 3 Dec cup game because of the schedule, but no press-conference words or rotation hint for tonight were found. Antoni Bandic is named as referee only by two German live tickers, not by UEFA or a major outlet quoting the appointment, so cards keep an average referee; with no confirmed change to either attack every stat stays at the numbers, and the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Ajax 1.8, Getafe 1.0), with recent form already counted (+1.6% Ajax, -3.2% Getafe). Mokio's absence goes into the numbers with this view, so I don't size it; the bigger names (Dolberg and Marcos Leonardo for Ajax, Uche for Getafe) are still single-outlet reports, and Sports Mole's probable XIs look like recent weeks. Ajax's 2.5 a game at home came mostly against Eredivisie sides and Getafe are a tougher opponent, so I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.2 corners",
-    "text": "The numbers say 8.2 corners (Ajax 4.5, Getafe 3.7). Ajax averaged 6.5 corners at home this season but only 4.8 in their last five, close to the numbers, and Getafe have won 5.0 a game in their last five away. No team news or tactical change found that the numbers miss, so I stay at 8.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.2 cards",
-    "text": "The numbers say 5.2 cards (Ajax 2.3, Getafe 2.9). Ajax take only 1.3 cards a game at home this season, but Getafe pick up 3.3 a game away, so the opponent explains the higher Ajax figure here. Antoni Bandic is listed as referee by the t-online and ran.joyn live tickers, both data feeds rather than UEFA or a major outlet quoting the appointment, so his record is not entered and I don't size him; I stay at 5.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 27.5 shots",
-    "text": "The numbers say 27.5 shots (Ajax 14.6, Getafe 13.0), with recent form already adding about 9% to Ajax and 11% to Getafe. Ajax take 22.3 shots a game at home this season (18.6 in the last five), well above 14.6, but Getafe are a tougher opponent than usual. Sánchez rested regulars in a cup game on 3 Dec, but nobody has said he will rotate tonight, so under our shots lesson I stay at 27.5."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.8 on target",
-    "text": "The numbers say 9.8 shots on target (Ajax 5.4, Getafe 4.4), with form already adding 12.9% to Ajax. Ajax's real home figure is 7.3, while Getafe's away figure in our data is 2.2 but 6.4 in their last five, so the two season flags pull in opposite directions. Both statz.ai and Sports Mole have Arokodare leading Ajax's line and nothing confirmed changes either attack, so I stay at 9.8."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
-    "https://statz.ai/h2h/ajax-vs-getafe/19873996",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://www.fcupdate.nl/voetbalnieuws/2026/12/michel-hakt-knoop-door-en-gooit-ajax-elftal-om-tegen-den-bosch",
-    "https://ran.joyn.de/sports/ticker/ma12520638-ajax-amsterdam-getafe-cf"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Jorthy Mokio",
-       "reason": "injured, no return date (FCUpdate 3 Dec; still listed by Sports Mole 15 Dec)",
-       "source": "https://www.fcupdate.nl/voetbalnieuws/2026/12/michel-hakt-knoop-door-en-gooit-ajax-elftal-om-tegen-den-bosch"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Marcos Leonardo",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Marc-Andre ter Stegen",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Rayane Bounida",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Kasper Dolberg",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Owen Wijndal",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Dani Carvajal",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Orel Mangala",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Djene Dakonam",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Juanmi",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Kiko Femenia",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Christantus Uche",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      },
-      {
-       "name": "Ramon Terrats",
-       "reason": "fitness problem in the first half against Real Sociedad (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): searches for today's Ajax press conference and team news returned only older pages. FCUpdate (3 Dec) reports Mokio injured with no return date, ter Stegen among the injured keepers and Gaaei back; with Sports Mole (15 Dec) that is two outlets for Mokio's long injury, so he is counted out. The rest of Sports Mole's list stays doubtful (one dated outlet). Earlier: 17 Dec: Sports Mole preview (15 Dec 12:37) lists Mokio, Marcos Leonardo, ter Stegen, Bounida, Dolberg, Wijndal injured, no suspensions; one outlet (Squawka's undated list is not a second dated outlet), so all doubtful, nobody counted. Earlier (16 Dec): Searches 'Ajax Getafe Conference League preview team news Farioli press conference', 'Ajax Getafe voorbeschouwing Michel Sanchez persconferentie blessures', 'sportsmole Ajax vs Getafe prediction team news lineups' (16 Dec): only Aug 2026 items and an undated Squawka list (byline '3 months ago'), no club or second-outlet confirmation; Sports Mole's 15 Dec preview was not reachable from the results. Nobody counted as out."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no page newer than Sports Mole (15 Dec) found for Getafe; its list stays doubtful (one outlet). Earlier: 17 Dec: Sports Mole preview (15 Dec) lists Carvajal, Mangala, Djene, Juanmi, Femenia, Uche injured and Terrats a doubt, no suspensions; one outlet, so all doubtful, nobody counted. Earlier (16 Dec): Same searches (16 Dec): only the undated Squawka list (Terrats, Mangala, Femenia, Djene, Carvajal, Uche, Juanmi), no club, Spanish outlet or second-outlet confirmation. Nobody counted as out."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Antoni Bandic is named by the t-online and ran.joyn live tickers (ran.joyn copy 16 Dec 19:18 UTC): two data tickers, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: UEFA lineups page (fetched 07:49 UTC, no officials), UEFA matchday 6 briefing (14 Dec, none), Sports Mole preview (no referee), search 'UEFA Conference League matchday 6 referee appointments' (no list). t-online ticker names Antoni Bandic: data ticker, not an official appointment, not entered. Earlier (16 Dec): UEFA match page uefa.com .../2050401 lineups tab (15-16 Dec: no officials); searches 'Conference League matchday 6 referee appointments', 'Conference League jornada 6 arbitros designados Getafe Ajax': no UEFA list by 16 Dec 08:00 UTC. t-online.de ticker names Antoni Bandic: one data ticker, not the official page, so not entered."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Ajax Paes; Kehrer, Blind, Janse, Rosa; Klaassen, Amrabat, Brandt; Edvardsen, Arokodare, Ouazane. Getafe Soria; Garcia, Boselli, Romero, Davinchi; Satriano, Francho, Martin, Azon; Unal, Mayoral. Also statz.ai (15 Dec). Earlier (16 Dec): statz.ai probable XIs (copy 15 Dec 10:36 UTC); no Dutch or Spanish predicted line-ups found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915627": {
-   "overall": "Monaco top the table with 13 points, already at the usual top-8 total, while Lincoln Red Imps (34th, 3 points) cannot realistically reach the top 24; it is the last league-phase game for both, and Monaco's next match is not until 2 January against Nice, so the calendar gives them no reason to rest players. A deeper search on 17 Dec found nothing newer than Sports Mole (14 Dec, one outlet): Paris Brunner (hamstring) and Golovin (calf) for Monaco and Ethan Jolley (leg) for Lincoln stay doubtful, not counted, and no coach words for this game turned up. Its probable Monaco XI is close to full strength (Balogun, Fati, Zakaria, Vanderson), which backs the numbers' big home figures against a side that conceded 12 goals and 129 shots in its last six, even though Monaco's own home season is much lower. Oliver Reitala is named as referee only by one t-online live ticker, not by UEFA, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.0 goals",
-    "text": "The numbers say 4.0 goals (Monaco 3.3, Lincoln 0.7). Monaco score 1.9 a game at home this season, but against Ligue 1 sides; Lincoln have conceded 12 in their last six European games, so the opponent explains the gap. Sports Mole's probable XI has Balogun and Fati in a near full-strength side and Brunner's hamstring is a single report, so I stay at 4.0."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.9 corners",
-    "text": "The numbers say 10.9 corners (Monaco 8.5, Lincoln 2.4); recent form already adds 9.2% to Monaco and takes 8.7% off Lincoln, who won only 5 corners in their last six. Monaco's 4.9 at home this season came against far stronger opponents than Lincoln, who conceded 59 corners in their last six, so the opponent explains the gap and I stay at 10.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.1 cards",
-    "text": "The numbers say 4.1 cards (Monaco 1.9, Lincoln 2.2). Oliver Reitala is listed as referee only by a t-online live ticker; UEFA's pages show no officials and no outlet quotes an appointment, so the numbers use an average referee and I don't size him. Nothing about either side's discipline is new, so I stay at 4.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.3 shots (Monaco 23.5, Lincoln 6.7). Monaco's 13.1 a game at home this season is far below 23.5, but Lincoln conceded 129 shots in their last six and the numbers already add 7.6% for that, so the opponent explains the gap. Sports Mole's probable XI shows no rotation, and our shots lesson keeps me at the numbers without a concrete fact, so I stay at 30.3."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11 on target",
-    "text": "The numbers say 11.0 shots on target (Monaco 8.5, Lincoln 2.5). Lincoln conceded 46 on target in their last six (already +7.6% for Monaco), while Monaco's 5.1 at home this season came against stronger defences. Brunner's absence is a single report and the probable XI shows no rotation, so I stay at 11.0."
-   },
-   "sources": [
-    "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62664/monaco-lincoln-red-imps-uefa-conference-league-im-liveticker.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Paris Brunner",
-       "reason": "hamstring strain (Sports Mole only, 14 Dec)",
-       "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
-      },
-      {
-       "name": "Aleksandr Golovin",
-       "reason": "calf, doubt (Sports Mole only, 14 Dec)",
-       "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Ethan Jolley",
-       "reason": "leg injury, game-time decision (Sports Mole only, 14 Dec)",
-       "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
-      },
-      {
-       "name": "Bernardo Lopes",
-       "reason": "minor knock, may be available (Sports Mole only, 14 Dec)",
-       "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
-      },
-      {
-       "name": "Nano",
-       "reason": "minor knock, may be available (Sports Mole only, 14 Dec)",
-       "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): searches for a Monaco press conference or newer team news found only an old August ligue1.com article; Sports Mole (14 Dec) is still the only list (Brunner out, Golovin doubt), one outlet, so doubtful. Earlier: 17 Dec: Sports Mole preview (14 Dec 23:35 UTC): Brunner out (hamstring), Golovin doubt (calf), no suspensions; one outlet, no club confirmation, so doubtful. Earlier (16 Dec): Searches 'Monaco Lincoln Red Imps conference de presse compo probable', 'Monaco Lincoln entraineur conference de presse blesses' (16 Dec): only a 10 Dec Brighton-Monaco compo and older pages; Squawka lists Vanderson, Brunner, Golovin but is undated ('3 months ago'); no club or second-outlet confirmation."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no Lincoln or Gibraltar outlet page found; Sports Mole (14 Dec) still the only list, one outlet, so doubtful. Earlier: 17 Dec: Sports Mole preview (14 Dec): Jolley doubt (leg), Bernardo Lopes and Nano minor knocks, no suspensions; one outlet, so doubtful. Earlier (16 Dec): Same searches and Squawka page (no Lincoln absences listed); no Gibraltar outlet or club news found on 16 Dec."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. The t-online live ticker (copy 16 Dec 21:00 UTC) names Oliver Reitala: one data ticker, not an official appointment, so not entered. Earlier: 17 Dec: Sports Mole preview (no referee), UEFA matchday 6 briefing (14 Dec, none), search 'UEFA Conference League matchday 6 referee appointments' (no list). Not published as far as found. Earlier (16 Dec): t-online.de live ticker (copy 14 Dec, referee field empty); UEFA match page has no officials; search 'Conference League matchday 6 referee appointments' found no list by 16 Dec 08:00 UTC."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://sportsmole.co.uk/football/as-monaco/europa-conference-league/preview/monaco-vs-lincoln-prediction-team-news-lineups_611213.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (14 Dec): Monaco Hradecky; Vanderson, Sane, Teze, Nazinho; Zakaria, Camara, Idumbo; Fati, Abline; Balogun. Lincoln Hankins; Eersteling, Cardozo, Torrilla, Rutjens, Nano; Mandi, Garcia, Mula; Flalhi, Gomez. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915626": {
-   "overall": "Atalanta (6th, 10 points) are sure of the play-offs and need about a win to reach the usual top-8 total; Mjällby (20th, 7 points) need about two points to be safe in the top 24, so both have something to play for in this last league-phase game, and Atalanta host Napoli in Serie A three days later. A deeper search on 17 Dec found no Sarri press conference for this game (only older ones) and nothing newer than Sports Mole (15 Dec, one outlet): Raspadori (thigh) and keeper Carnesecchi (meniscus) out and Kessie unlikely, Mjällby without long-term absentees Stavitski and Dalsgaard, all shown as doubtful, not counted. Its probable Atalanta XI (Sportiello; Scamacca, De Ketelaere, Rowe) is still a strong side, so nothing points to a weakened attack before Napoli. The referee is not confirmed: an earlier t-online ticker named Manfredas Lukjancukas, but the ran.joyn ticker names none and UEFA has published nothing, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.3 goals",
-    "text": "The numbers say 3.3 goals (Atalanta 2.7, Mjällby 0.6), with Atalanta's 20 goals in their last six already adding 2.9%. One preview reports Raspadori and Kessie missing, but its probable XI still has Scamacca, De Ketelaere and Rowe in attack, so I see no clearly weaker side. Mjällby need points, which may open the game but cuts both ways, so I stay at 3.3."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.8 corners",
-    "text": "The numbers say 9.8 corners (Atalanta 6.6, Mjällby 3.1). Atalanta won 5.7 at home this season and 4.2 in their last five, a little below the numbers, while Mjällby's 27 corners in their last five (already +4.2%) show they get forward. No tactical or team news changes it, so I stay at 9.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.3 cards",
-    "text": "The numbers say 4.3 cards (Atalanta 2.2, Mjällby 2.0). Atalanta take just 0.9 cards a game at home this season (1.8 in the last five), well under 2.2, and a deeper search found no reason why this game should follow that low season figure or not. The referee is unconfirmed: one t-online ticker named Manfredas Lukjancukas, but a second ticker names nobody and UEFA has published no officials, so the numbers use an average referee; I stay at 4.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 32 shots",
-    "text": "The numbers say 31.8 shots (Atalanta 21.4, Mjällby 10.4), with form already adding 3.9% and 9.3%. Atalanta's real home average is 17.7, but Mjällby are a weaker opponent than most Serie A sides, and Sports Mole's probable XI before the Napoli game is close to Atalanta's usual side. Under our shots lesson that is no reason to move, so I stay at 31.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.4 on target",
-    "text": "The numbers say 10.4 shots on target (Atalanta 7.3, Mjällby 3.1), close to Atalanta's real 7.1 at home this season, with form already adding 4.8% to each side. Nothing new found about either attack, so I stay at 10.4."
-   },
-   "sources": [
-    "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html",
-    "https://www.t-online.de/sport/live-ticker/fussball/conference-league/sdc_fm-62654/bergamo-mjaellby-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://ran.joyn.de/sports/ticker/ma12520614-atalanta-mjaellby-aif"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Giacomo Raspadori",
-       "reason": "thigh injury (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-      },
-      {
-       "name": "Marco Carnesecchi",
-       "reason": "meniscus, not expected back before year end (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-      },
-      {
-       "name": "Franck Kessie",
-       "reason": "possible right-thigh flexor problem, unlikely to be risked (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Timo Stavitski",
-       "reason": "back injury since May, expected back before year end (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-      },
-      {
-       "name": "Villum Dalsgaard",
-       "reason": "injured since early September, could return later this month (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): search for Sarri's pre-match press conference returned only pre-Ajax and pre-Riga conferences; Il Giorno 22 Oct is about an older game. Sports Mole (15 Dec) still the only list, one outlet, so doubtful. Earlier: 17 Dec: Sports Mole preview (15 Dec 21:07): Raspadori out (thigh), Carnesecchi out (meniscus), Kessie possible thigh problem, no suspensions; one outlet, so doubtful. Earlier (16 Dec): Searches 'Atalanta Mjallby Conference League preview probable lineups injuries', 'Atalanta-Mjallby arbitro designato probabili formazioni Sarri', 'Atalanta Mjallby Sarri conferenza stampa Napoli turnover' (16 Dec): only press conferences from earlier matchdays; Squawka lists Raspadori, Hien, Carnesecchi but is undated ('3 months ago'); no club or second-outlet confirmation."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no Mjällby or Swedish outlet page found; Sports Mole (15 Dec) still the only list, one outlet, so doubtful. Earlier: 17 Dec: Sports Mole preview (15 Dec): Stavitski (back) and Dalsgaard out long-term, no suspensions; one outlet, so doubtful. Earlier (16 Dec): Same searches (16 Dec); no Mjallby or Swedish outlet page surfaced, Squawka lists no absences."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. The ran.joyn live ticker (copy 16 Dec 22:34 UTC) names no referee; only the earlier t-online ticker named Manfredas Lukjancukas, one data ticker, so not entered. Earlier: 17 Dec: Sports Mole (no referee), UEFA matchday 6 briefing (none), search 'UEFA Conference League matchday 6 referee appointments' (no list). t-online ticker (searched 17 Dec) names Manfredas Lukjancukas: data ticker, not an official appointment, not entered. Earlier (16 Dec): t-online.de live ticker (copy 11 Dec, field empty); UEFA lineups page has no officials; searches 'Atalanta-Mjallby arbitro designato' (only an old designations piece) and 'Conference League matchday 6 referee appointments': no list by 16 Dec 08:00 UTC."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Atalanta Sportiello; Zappacosta, Scalvini, Kolasinac, Bernasconi; Ederson, Gaetano; Elmas, De Ketelaere; Rowe, Scamacca. Mjällby Lundin; Iqbal, Pettersson, Noren; Agnarsson, Gustavsson, Gustafson, Granath; Youssef, Kjaer, Bergstrom. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915623": {
-   "overall": "Borac Banja Luka (30th) and Riga (33rd) both have 3 points and the usual top-24 cut-off of about 9 is out of reach for both, so this last league-phase game is mostly about pride and coefficient points. Borac are without centre-back Bart Meijers, banned after three yellows in our own card data; the numbers already count it by adding 6.2% to Riga's goals. A deeper search on 17 Dec again found no team news or coach words for either side; starting11 (16 Dec) lists no injuries, and says Borac are a settled side (80% of the XI kept over six games, the same eleven in the last two) while Riga rotate a lot (51% kept), which is their normal pattern and already in their recent numbers. Willy Delajod is named as referee by the t-online ticker and starting11, both data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Borac 1.7, Riga 1.2). Borac's Bart Meijers is banned (three yellows) and the numbers already add 6.2% to Riga's goals for his absence, so I don't count it again. Borac conceded 9 in their last six, neither side has much to play for and no other absences were found, so I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.3 corners",
-    "text": "The numbers say 9.3 corners (Borac 5.3, Riga 4.0). Borac conceded 49 corners in their recent games, which already adds 4.2% to Riga. No team or tactical news found, so I stay at 9.3."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.1 cards",
-    "text": "The numbers say 4.1 cards (Borac 2.0, Riga 2.0); Borac's 18 cards in their last six already add 2.0% and Riga's low count takes 6.7% off. Willy Delajod is listed as referee by the t-online ticker and starting11, but both are data listings and UEFA has published no officials, so his record is not entered and I don't size it. I stay at 4.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30.6 shots",
-    "text": "The numbers say 30.6 shots (Borac 15.9, Riga 14.8); Borac allowed 130 shots in their recent games, which already adds 15.5% to Riga. Riga's habit of rotating is their usual way of working and in their recent figures, not a new fact about tonight, so under our shots lesson I stay at 30.6."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 on target",
-    "text": "The numbers say 9.6 shots on target (Borac 5.3, Riga 4.2), with form counted on both sides (+3.7% and +5.4%). Meijers' ban is a defensive loss already in the numbers through Riga's goals; nothing else new, so I stay at 9.6."
-   },
-   "sources": [
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://starting11.com/fixtures/borac-banja-luka-vs-riga",
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62655/borac-banja-luka-riga-fc-uefa-conference-league-im-liveticker.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): searches 'Borac Riga preview team news', t-online ticker and starting11 (16 Dec 05:03: no injuries listed, Borac 'settled'); no club or Bosnian outlet news. Meijers' ban from our own card data kept by leaving this side unknown. Earlier: 17 Dec: search 'Borac Riga Konferencijska liga povrede kartoni 17. decembar sastav' and Sports Mole search: only prediction/live pages, no preview, no club or Bosnian outlet news. Meijers' card ban from our own data kept by leaving this side unknown. Earlier (16 Dec): Search 'Borac Banja Luka Riga FC Konferencijska liga trener konferencija' (16 Dec): only live-score/prediction pages and the UEFA lineups page (squad list); no club or outlet team news. Card ban from our own data: Bart Meijers (3 yellows), kept by leaving this side unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same searches and pages; starting11 lists no Riga absences (aggregator, weak) and no Latvian outlet surfaced, so the side stays unknown. Earlier: 17 Dec: same searches; no Riga FC or Latvian outlet news found. Earlier (16 Dec): Same search (16 Dec); no Riga FC club page or Latvian outlet news found."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Willy Delajod is named by the t-online ticker and starting11 (updated 16 Dec 05:03): two data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (16 Dec) names Willy Delajod: data ticker, not entered. Earlier (16 Dec): UEFA lineups page (no officials); search 'Conference League matchday 6 referee appointments': no list by 16 Dec 08:00 UTC. t-online.de ticker (copy 16 Dec 06:04 UTC) names Willy Delajod: single data ticker, not the official page, so not entered."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: starting11 shows formation diagrams only, no names. 17 Dec: no preview with probable XIs (no Sports Mole page for this game). Earlier (16 Dec): Same search; no probable XI page found for either side. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915614": {
-   "overall": "Braga (19th, 7 points) need about two more points to be safe in the top 24, so they have a real reason to go for it, while Egnatia (17th, 8 points) are already sure of the play-offs with the top 8 out of reach; Braga play Académico de Viseu five days later, so the calendar gives Carlos Vicens little reason to rest players. A deeper search on 17 Dec found nothing newer than Sports Mole (15 Dec, one outlet): Braga without Lagerbielke and Niakate, Barisic a doubt, Jonas Wind missing from recent squads, and Egnatia without Sota and Bakayoko, all shown as doubtful; a Flashscore headline about a stomach bug in Braga's squad turned up, but its date and content could not be checked, so it is not used. Egnatia's Altin Kryeziu stays banned in the numbers (three yellows in our card data, -4.5% on their goals), although Sports Mole puts him in its XI. Slovenian referee Martin Matosa, appointed by UEFA as reported by Flashscore Portugal, is now in the numbers (+3.8% on cards), so every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Braga 2.3, Egnatia 0.6). Braga need points and have five days until their next game, and Sports Mole's probable XI (Horta, Gabri Martinez back from a domestic ban, Navarro up front) is close to full strength, which the numbers already assume; Lagerbielke and Niakate are defenders and only one outlet lists them. Kryeziu's ban is counted (-4.5% on Egnatia's goals) although that preview has him starting, an unresolved conflict, so I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.3 corners",
-    "text": "The numbers say 9.3 corners (Braga 6.4, Egnatia 2.9). Braga won 47 corners in their last six (already +5.0%) against a season home figure of 5.2; with Braga needing points, the home-heavy split looks right. I stay at 9.3."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards (Braga 2.0, Egnatia 2.7), now including Slovenian referee Martin Matosa (5.0 cards a game in 5 games in our data, +3.8%), whose appointment Flashscore Portugal reported with his full team (VAR Asmir Sagrkovic). That is counted, and recent card counts are in too (-2.2% Braga, +1.2% Egnatia), so I don't size anything on top and stay at 4.7."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers say 25.1 shots (Braga 16.9, Egnatia 8.2), close to Braga's real 17.4 at home this season. No confirmed absence or line-up news changes either attack (the stomach-bug headline could not be checked), so under our shots lesson I stay at 25.1."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 on target",
-    "text": "The numbers say 9.6 shots on target (Braga 6.5, Egnatia 3.1), in line with Braga's 6.4 at home this season; Egnatia's recent accuracy already adds 5.1%. Nothing new found, so I stay at 9.6."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
-    "https://www.flashscore.pt/noticias/futebol-liga-conferencia-liga-conferencia-arbitro-esloveno-martin-matosa-no-sc-braga-egnatia/reC0cuaf/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Gustaf Lagerbielke",
-       "reason": "muscle injury (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html"
-      },
-      {
-       "name": "Sikou Niakate",
-       "reason": "ruptured Achilles (Sports Mole only, 15 Dec)",
-       "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html"
-      },
-      {
-       "name": "Adrian Barisic",
-       "reason": "forced off in the first half against Benfica (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html"
-      },
-      {
-       "name": "Jonas Wind",
-       "reason": "not in the matchday squad for the last 3 games, reason not given (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html"
-      }
-     ]
-    },
-    "away": null,
-    "referee": {
-     "name": "Martin Matosa",
-     "source": "https://www.flashscore.pt/noticias/futebol-liga-conferencia-liga-conferencia-arbitro-esloveno-martin-matosa-no-sc-braga-egnatia/reC0cuaf/"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no page newer than Sports Mole (15 Dec) found; Flashscore PT titles 'Carlos Vicens e o surto gastrointestinal no SC Braga' and 'Vicens quer SC Braga com mais energia' seen in results only, undated and not fetched, so not used. Sports Mole list stays doubtful (one outlet). Earlier: 17 Dec: Sports Mole preview (15 Dec 12:55): Lagerbielke (muscle), Niakate (Achilles) out, Barisic doubt, Wind not in the last 3 squads, Gabri Martinez back from a domestic ban; one outlet, so doubtful. Earlier (16 Dec): Searches 'Braga Egnatia onzes provaveis arbitro conferencia de imprensa', 'Sp. Braga Egnatia Vicens conferencia de imprensa Liga Conferencia baixas' (16 Dec): only older Vicens items (Aug-Oct 2026); Sky Sports match page (15 Dec) has no news. No Braga team news found."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): still only Sports Mole (15 Dec): Sota expected out, Bakayoko out (cruciate), four players not in the UEFA squad; one outlet, no Albanian outlet found. Side left unknown so Kryeziu's ban from our card data stays (Sports Mole has him in its XI: conflict unresolved). Earlier: 17 Dec: Sports Mole preview (15 Dec): Sota expected out, Bakayoko out (cruciate), Hoxha, Duka, Bakalli, Cullhaj not in the UEFA league-phase squad; one outlet. Side left unknown so Kryeziu's ban from our card data stays in the numbers (Sports Mole has him in its XI: conflict unresolved). Earlier (16 Dec): Same searches (16 Dec); A Bola 13 Dec report on Egnatia's 2-2 at Vllaznia has no injury news. Card ban from our own data: Altin Kryeziu (3 yellows), kept by leaving this side unknown."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Flashscore Portugal news article: UEFA appointed Martin Matosa (Slovenia), assistants Matej Zunic and Aleksandar Kasapovic, VAR Asmir Sagrkovic, fourth official Mateo Tozan, announced on Tuesday 15 Dec. National outlet quoting the appointment. Earlier: 17 Dec: Flashscore Portugal news article: UEFA appointed Martin Matosa (Slovenia), assistants Matej Zunic and Aleksandar Kasapovic, VAR Asmir Sagrkovic, fourth official Mateo Tozan, announced 'this Tuesday' (15 Dec). National outlet quoting the appointment; UEFA's own page not fetched. Earlier (16 Dec): t-online.de live ticker (copy 15 Dec 13:05, field empty), Sky Sports match page (15 Dec, no officials), search 'Braga Egnatia arbitro': no appointment found by 16 Dec 08:00 UTC."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/braga/europa-conference-league/preview/braga-vs-egnatia-rrogozhine-prediction-team-news-lineups_611244.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Braga Fontes; Gomez, Barcia, Arrey-Mbi, Bajrami; Tiknaz, Moutinho; P Victor, Horta, G Martinez; Navarro. Egnatia Dajsinani; Jaime, Bitri, Ajetovikj, Yago; Kryeziu, Aleksi, Medeirus; Gruda, Adjessa, Albanese. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915615": {
-   "overall": "CSKA Sofia (26th, 4 points) and Thun (31st, 3 points) are both alive on paper, but the usual top-24 cut-off of about 9 points is out of reach for both, so this last league-phase game matters little for qualification. A deeper search on 17 Dec again found no team news, probable XI or press-conference words for either side (UEFA's page lists only the squads, with Markus Gisdol coaching CSKA and Gian-Luca Privitelli Thun); starting11 lists no absences, has CSKA keeping 75% of their XI over six games and Thun 69%, and expects Thun to rotate before a Swiss league game three days later, but that is the site's own guess, not a coach's word. Thun came into the previous round with 'defensive problems' (bluewin, 9 Dec), which their 12 goals conceded in six already show in the numbers. Tobias Stieler is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.2 goals",
-    "text": "The numbers say 3.2 goals (CSKA 1.8, Thun 1.4), with form almost neutral (-0.4% CSKA, -1.4% Thun). Thun conceded 12 in their last six, which the numbers already see, and a further search on 17 Dec found no absences on either side, so I stay at 3.2."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.9 corners",
-    "text": "The numbers say 8.9 corners (CSKA 5.5, Thun 3.5); CSKA's 30 corners in their last five already add 3.1%. No team or tactical news found, so I stay at 8.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.2 cards",
-    "text": "The numbers say 4.2 cards (CSKA 1.8, Thun 2.4). Tobias Stieler is listed as referee by the t-online ticker and starting11, but both are data listings, not UEFA's page or a national outlet quoting the appointment, so his record is not entered and the numbers use an average referee. Little is at stake, which gives no clear direction for cards, so I stay at 4.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 31 shots",
-    "text": "The numbers say 31.4 shots (CSKA 19.9, Thun 11.5), with CSKA's recent shooting already adding 12.3%. A possible Thun rotation before their league game is only an automated note on starting11, not a concrete fact, so under our shots lesson I stay at 31.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 on target",
-    "text": "The numbers say 9.9 shots on target (CSKA 5.5, Thun 4.5), with CSKA's form already adding 8.1%. Nothing new was found about either attack, and Thun's possible rotation is only starting11's guess, so I stay at 9.9."
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62656/cska-sofia-thun-uefa-conference-league-im-liveticker.html",
-    "https://www.bluewin.ch/en/sport/football/thun-faces-a-challenge-in-the-conference-league-li.3705160",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://starting11.com/fixtures/cska-sofia-vs-fc-thun",
-    "https://www.uefa.com/uefaconferenceleague/match/2050415--cska-sofia-vs-thun/lineups/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): preview searches, UEFA squad page (copy 16 Dec 18:44 UTC, no availability news) and starting11 (copy 16 Dec 17:48 UTC, no absences, probable XI not published): no CSKA team news. Earlier: 17 Dec: Sports Mole search (no page for this game), t-online ticker (empty line-up fields), UEFA briefing: no CSKA team news. Earlier (16 Dec): Search 'CSKA Sofia FC Thun Conference League preview team news Thursday' (16 Dec); starting11.com and sport.sky.de fixture pages: no injury or suspension list. No Bulgarian-language search (budget)."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same searches and pages: no Thun team news; no Swiss outlet preview surfaced. Earlier: 17 Dec: German search 'Thun CSKA Sofia Vorschau Ausfaelle' (fixture/prediction pages only), bluewin 9-10 Dec article (no injuries): no Thun team news. Earlier (16 Dec): Search 'FC Thun CSKA Sofia Lustrinelli Conference League Sofia Verletzte Vorschau' (16 Dec): only fixture pages and a 9 Dec bluewin article with no injuries; starting11 and sky.de: no list."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Tobias Stieler is named by the t-online ticker and starting11 (copy 16 Dec 17:48 UTC): data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (copy 16 Dec 17:35 UTC) names Tobias Stieler: data ticker, not an official appointment, not entered. Earlier (16 Dec): Searches 'Conference League matchday 6 referee appointments 17 December 2026' and 'UEFA Conference League league phase final matchday referee designations' (16 Dec): only old matchinfo pages; UEFA lineups pages and sport.sky.de pages list no officials. Not published as of 16 Dec ~09:00 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: starting11 shows empty formations. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915613": {
-   "overall": "Craiova (8th, 10 points) are through to at least the play-offs and a win would likely take them to the usual top-8 total of about 12; Copenhagen (15th, 8 points) are also through, but the top 8 is out of reach, so the hosts have more riding on this last league-phase game. Copenhagen arrive in poor shape: they lost 3-0 at Midtjylland on 13 Dec and went out of the Danish Cup (sport.ro), and Bo Svensson's side have scored only 4 in their last six, which the numbers already count. A deeper search on 17 Dec found no team news, probable XI or press-conference words for either side (Romanian searches gave only older Craiova pressers); starting11 lists no absences and marks Copenhagen as a side that rotates (64% of the XI kept), a general pattern rather than news about tonight. Damian Sylwestrzak is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.0 goals",
-    "text": "The numbers say 3.0 goals (Craiova 1.4, Copenhagen 1.5). Copenhagen's cup exit and poor scoring (4 in six) are already in their -4.2% form adjustment, and Craiova have a reason to push for the win. No absences found on either side, so I stay at 3.0."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.3 corners",
-    "text": "The numbers say 8.3 corners (Craiova 3.7, Copenhagen 4.6), with Copenhagen's recent drop (22 in six) already taking 2.6% off. Nothing on tactics or line-ups found, so I stay at 8.3."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.3 cards",
-    "text": "The numbers say 4.3 cards (Craiova 2.5, Copenhagen 1.8), with Craiova's 19 cards in six already counted. Damian Sylwestrzak is listed as referee by the t-online ticker and starting11, but those are data listings, not an official appointment, so his record is not entered and the numbers use an average referee. I stay at 4.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 21.7 shots",
-    "text": "The numbers say 21.7 shots (Craiova 11.7, Copenhagen 10.0); Copenhagen's falling shot count is already counted (-7.2%). starting11 marks Copenhagen as a side that rotates, but that is a general note, not a fact about this game, so under our shots lesson I stay at 21.7."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.7 on target",
-    "text": "The numbers say 8.7 shots on target (Craiova 5.0, Copenhagen 3.7), with Copenhagen's form already taking 6.2% off. Nothing new found, so I stay at 8.7."
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62670/universitatea-craiova-kopenhagen-uefa-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://starting11.com/fixtures/universitatea-craiova-vs-fc-copenhagen",
-    "https://www.uefa.com/uefaconferenceleague/match/2050411--univ-craiova-vs-copenhagen/lineups/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): preview search, UEFA squad page (copy 16 Dec 18:36 UTC, no availability news), starting11 (updated 16 Dec, no absences); Romanian press-conference search returned only older Craiova pressers. No Craiova team news. Earlier: 17 Dec: Sports Mole search (no page for this game), t-online ticker (empty line-up fields), UEFA briefing: no Craiova team news. Earlier (16 Dec): Searches 'Universitatea Craiova FC Copenhagen Conference League preview team news', 'Craiova Copenhaga Conference League Mangia conferinta de presa accidentati suspendati' (16 Dec): only older Craiova articles; starting11 and sport.sky.de pages list no injuries."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same searches and pages: no Copenhagen team news (starting11 asks whether Elyounoussi starts, no source, not a doubt). Earlier: 17 Dec: same searches and pages: no Copenhagen team news. Earlier (16 Dec): Same searches (16 Dec); sport.ro (13 Dec) on Copenhagen's cup exit has no injury news; starting11 and sky.de list none."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Damian Sylwestrzak is named by the t-online ticker and starting11 (copy 17 Dec 12:48 UTC): data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (copy date not stated) names Damian Sylwestrzak: data ticker, not entered. Earlier (16 Dec): Searches 'Conference League matchday 6 referee appointments 17 December 2026' and 'UEFA Conference League league phase final matchday referee designations' (16 Dec): only old matchinfo pages; UEFA lineups pages and sport.sky.de pages list no officials. Not published as of 16 Dec ~09:00 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915625": {
-   "overall": "Sint-Truiden (2nd, 13 points) are already at the usual top-8 total, while Lugano (7th, 10 points) are through to the play-offs and need about a win to make the top 8, so the home side has more riding on this last league-phase game. Mattia Croci-Torti rotates a lot (starting11: 47% of his XI kept over six games) and in November said the Swiss league came first when he changed his side against Žalgiris (tio.ch, 4 Nov), but that was before a top-8 place was in reach and nothing says he will rotate tonight; both clubs play league games three days later. starting11 still lists midfielder Vuklisevic off the roster, one source only, so he is shown as doubtful, and a deeper search on 17 Dec again found nothing on Sint-Truiden's squad and no probable XIs. Vassilis Fotias is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.5 goals",
-    "text": "The numbers say 3.5 goals (Lugano 1.8, Sint-Truiden 1.7), with both sides' good scoring form already counted (+1.2% and +1.8%). Vuklisevic's absence is a single aggregator report and his role is unknown, so I don't size it. I stay at 3.5."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 corners",
-    "text": "The numbers say 8.5 corners (Lugano 4.0, Sint-Truiden 4.6), with Sint-Truiden's lower recent count already taking 1.4% off. Lugano needing the win could tilt corners their way, but that is not a concrete fact, so I stay at 8.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.8 cards",
-    "text": "The numbers say 3.8 cards (Lugano 2.0, Sint-Truiden 1.8). Vassilis Fotias is listed as referee by the t-online ticker and starting11, but those are data listings, not an official appointment, so his record is not entered and the numbers use an average referee. I stay at 3.8."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30.6 shots",
-    "text": "The numbers say 30.6 shots (Lugano 13.5, Sint-Truiden 17.1), with Sint-Truiden's form adding 4.0%. Lugano's heavy rotation is their normal way of working and already in their recent numbers, and the November words about the league coming first were about a different game, so under our shots lesson I stay at 30.6."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.2 on target",
-    "text": "The numbers say 10.2 shots on target (Lugano 4.5, Sint-Truiden 5.7), with form nearly neutral (+1.4%, -1.2%). Nothing new found, so I stay at 10.2."
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62662/fc-lugano-sint-truiden-uefa-conference-league-im-liveticker.html",
-    "https://starting11.com/fixtures/fc-lugano-vs-sint-truiden",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://www.tio.ch/sport/calcio/1960902/il-lugano-di-coppa-prova-a-rimanere-perfetto"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Vuklisevic",
-       "reason": "listed off the roster, no reason given (starting11 only)",
-       "source": "https://starting11.com/fixtures/fc-lugano-vs-sint-truiden"
-      }
-     ]
-    },
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): starting11 (copy 17 Dec 06:42 UTC) still lists Vuklisevic off the roster, no reason, single aggregator, so doubtful; Croci-Torti press items found are from 4-5 Nov (tio.ch, RSI), no presser for this game. Earlier: starting11.com fixture page (16 Dec 07:48 UTC): Vuklisevic off the roster, single source, so doubtful; searches 'FC Lugano Sint-Truiden Conference League preview team news injuries' and 'Croci-Torti conferenza stampa formazione assenti' (16 Dec): only older RSI/tio.ch pages; sport.sky.de: no news."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): starting11 lists no Sint-Truiden absences (aggregator, weak) and no Belgian outlet preview surfaced, so the side stays unknown. Earlier: 17 Dec: Dutch search 'Sint-Truiden Lugano voorbeschouwing blessures geschorst' (no Belgian preview), Sports Mole search (no page), sporza.be blocked, t-online ticker (empty line-ups): no Sint-Truiden team news; side left unknown. Earlier (16 Dec): Same searches (16 Dec); starting11 lists no Sint-Truiden absences and no Belgian outlet preview surfaced, so the side is left unknown."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Vassilis Fotias is named by the t-online ticker and starting11 (copy 17 Dec 06:42 UTC): data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (copy 16 Dec 16:04 UTC) names Vasilis Fotias: data ticker, not entered. Earlier (16 Dec): Searches 'Conference League matchday 6 referee appointments 17 December 2026' and 'UEFA Conference League league phase final matchday referee designations' (16 Dec): only old matchinfo pages; UEFA lineups pages and sport.sky.de pages list no officials. Not published as of 16 Dec ~09:00 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: starting11 shows 4-3-3 shapes for both, no names. 17 Dec: no probable XI found (no Sports Mole preview, t-online line-up fields empty). Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915730": {
-   "overall": "Midtjylland (21st, 7 points) need about two more points to be safe in the top 24, while Hajduk Split (22nd, 6 points) probably need a win, a long shot, so both have something to play for in this last league-phase game. Midtjylland come in after beating Copenhagen 3-0 on 13 Dec (sport.ro), while Hajduk have lost three in a row. Hajduk are without both regular centre-backs, Dario Maresic (three yellows) and Dennis Hadzikadunic (sent off last match), from our own card data; the numbers already count both, adding about 12% to Midtjylland's goals, though a deeper search on 17 Dec still found no outlet confirming them and no other team news or coach words (starting11 lists no injuries and expects Hajduk to rotate before a league game three days later, its own guess). Elchin Masiyev is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.8 goals",
-    "text": "The numbers say 3.8 goals (Midtjylland 2.9, Hajduk 0.9). The missing Hajduk centre-backs, Maresic and Hadzikadunic, already add 6.2% each to Midtjylland's goals, so I don't count them again. Hajduk need a win, which may open the game, but their attack has 6 goals in six (already -2.9%), so I stay at 3.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers say 9.0 corners (Midtjylland 5.3, Hajduk 3.7), with form already counted (-3.2% and +3.8%). Nothing on tactics found, so I stay at 9.0."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.1 cards",
-    "text": "The numbers say 4.1 cards (Midtjylland 1.8, Hajduk 2.3). Elchin Masiyev is listed as referee by the t-online ticker and starting11, but those are data listings, not an official appointment, so his record is not entered and the numbers use an average referee. Hajduk's red card and yellow-card ban last time fit their card record, which the numbers already use, so I stay at 4.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 24.5 shots",
-    "text": "The numbers say 24.5 shots (Midtjylland 13.6, Hajduk 10.9). Midtjylland played a cup game on Sunday and starting11 expects Hajduk to rotate, but neither coach has said so, so under our shots lesson I stay at 24.5."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.2 on target",
-    "text": "The numbers say 9.2 shots on target (Midtjylland 5.6, Hajduk 3.7). The weakened Hajduk defence is already counted through Midtjylland's goals and nothing else new was found, so I stay at 9.2."
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62663/midtjylland-hajduk-split-uefa-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://starting11.com/fixtures/fc-midtjylland-vs-hnk-hajduk-split"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): preview searches and starting11 (copy 16 Dec 19:12 UTC: no Midtjylland injuries, 'rotates', 64% of XI kept): no club or Danish outlet team news. Earlier: 17 Dec: Sports Mole search (no page for this game), t-online ticker (empty line-ups), statszone preview (no team news; betting-tips site, not used): no Midtjylland news. Earlier (16 Dec): Search 'FC Midtjylland Hajduk Conference League Tullberg pressemode skade Herning torsdag' (16 Dec): nothing current; starting11, UEFA lineups page (squad list) and sport.sky.de: no injuries listed."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Croatian searches returned only old Hajduk pages; starting11 lists no injuries. Card bans from our own data (Maresic, Hadzikadunic) not confirmed by any outlet but kept by leaving this side unknown. Earlier: 17 Dec: same searches and pages: no Hajduk news. Card bans from our own data (Maresic, Hadzikadunic) kept by leaving this side unknown. Earlier (16 Dec): Croatian search (16 Dec) found only a 26 Nov index.hr preview of the STVV game; starting11 and the UEFA page list no news. Card-based bans from our own data: Dario Maresic (3 yellows), Dennis Hadzikadunic (sent off), kept by leaving this side unknown."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Elchin Masiyev is named by the t-online ticker and starting11 ('Elcin', copy 16 Dec 19:12 UTC): data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (copy 17 Dec 06:43 UTC) names Elchin Masiyev: data ticker, not entered. Earlier (16 Dec): Searches 'Conference League matchday 6 referee appointments 17 December 2026' and 'UEFA Conference League league phase final matchday referee designations' (16 Dec): only old matchinfo pages; UEFA lineups pages and sport.sky.de pages list no officials. Not published as of 16 Dec ~09:00 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915729": {
-   "overall": "Nordsjælland (13th, 8 points) are already sure of the play-offs and the top 8 is out of reach; KuPS (36th, 1 point) are mathematically out and play their last European game of the season. That looks like a dead rubber, and Nordsjælland played a cup game three days ago, but a deeper search on 17 Dec again found no line-up or coach words showing either side resting players (starting11 expects rotation, its own guess), so it is not sized. Both sides have a ban from our own card data, Nordsjælland's Noah Markmann (three yellows) and KuPS's Petteri Pennanen (sent off), who has been involved in half of KuPS's goals; the numbers already take 36.7% off KuPS's goals for him, and no outlet was found confirming or contradicting either ban. Mateo Erceg is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Nordsjælland 2.4, KuPS 0.5). Pennanen's ban already takes 36.7% off KuPS's goals and Markmann's is in too (-3.3% Nordsjælland, +6.2% KuPS), while Nordsjælland's 19 goals in six add 4.9%. KuPS have nothing left to play for, which could mean a weaker side, but nothing confirms it, so I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners (Nordsjælland 6.5, KuPS 3.0); KuPS conceded 44 corners in their last six (already +4.5% for Nordsjælland). Nothing new found, so I stay at 9.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.2 cards",
-    "text": "The numbers say 4.2 cards (Nordsjælland 2.0, KuPS 2.2). Mateo Erceg is listed as referee by the t-online ticker and starting11, but those are data listings, not an official appointment, so his record is not entered and the numbers use an average referee. With KuPS out and little at stake for either side, there is no clear push either way, so I stay at 4.2."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 26.7 shots",
-    "text": "The numbers say 26.7 shots (Nordsjælland 17.2, KuPS 9.5); KuPS conceded 126 shots in their last six, already +7.9% for Nordsjælland. Nordsjælland's cup game three days ago makes changes possible, but no coach or probable XI confirms a rotated attack, so under our shots lesson I stay at 26.7."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 on target",
-    "text": "The numbers say 9.6 shots on target (Nordsjælland 6.1, KuPS 3.4). Without Pennanen KuPS lose their main source of goals, which the numbers already count through goals; nothing else new, so I stay at 9.6."
-   },
-   "sources": [
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62665/nordsjaelland-kups-kuopio-uefa-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://starting11.com/fixtures/fc-nordsjaelland-vs-kups"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): preview searches and starting11 (copy 17 Dec 00:00 UTC: no injuries, cup game three days earlier, 64% of XI kept): no club or Danish outlet news. Markmann's ban from our own data kept by leaving this side unknown. Earlier: 17 Dec: Sports Mole search (no page for this game), t-online ticker (empty line-ups), UEFA briefing: no Nordsjaelland news. Markmann's ban from our own data kept by leaving this side unknown. Earlier (16 Dec): Danish search 'FC Nordsjaelland KuPS Jens Olsen pressemode Markmann karantaene' (16 Dec): no news; starting11, UEFA lineups page and sport.sky.de: no injuries. Card ban from our own data: Noah Markmann (3 yellows), kept by leaving this side unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same; starting11 lists no KuPS absences, no Finnish outlet found. Pennanen's ban from our own data kept by leaving this side unknown. Earlier: 17 Dec: same searches and pages: no KuPS news. Pennanen's ban from our own data kept by leaving this side unknown. Earlier (16 Dec): Finnish search 'KuPS Nordsjaelland Nuutinen Pennanen kielto' (16 Dec): only the UEFA player page (not fetched) and older articles; starting11: none listed. Ban from our own data: Petteri Pennanen (sent off), kept by leaving this side unknown."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Mateo Erceg is named by the t-online ticker and starting11 (copy 17 Dec 00:00 UTC): data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. t-online ticker (copy 16 Dec 10:36 UTC) names Mateo Erceg: data ticker, not entered. Earlier (16 Dec): Searches 'Conference League matchday 6 referee appointments 17 December 2026' and 'UEFA Conference League league phase final matchday referee designations' (16 Dec): only old matchinfo pages; UEFA lineups pages and sport.sky.de pages list no officials. Not published as of 16 Dec ~09:00 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): No probable XI found: starting11 fixture page shows empty position templates; searches above gave no predicted line-ups. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915624": {
-   "overall": "Twente (12th, 9 points) are sure of the play-offs and need a win for a chance of the top 8, a long shot; Kairat Almaty (24th, 5 points) are alive on paper but the usual top-24 cut-off is out of reach. Twente go to Feyenoord in the Eredivisie three days later, but John van den Brom has named the same eleven two matches running (starting11: 82% of the XI kept over six games), and a deeper search on 17 Dec found no coach words, rotation hint or team news for either side. Twente's recent home form is weaker than the numbers (1.2 goals and 17.6 shots a game in their last five against 2.4 and 21.0 here), but over the season they are close (2.0 and 24.4), and Kairat are a weaker opponent than most. Patrik Kolaric is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.1 goals",
-    "text": "The numbers say 3.1 goals (Twente 2.4, Kairat 0.8). Twente scored only 1.2 a game in their last five at home but 2.0 over the season, and Kairat have 4 goals in six (already -0.7%). No confirmed absences and no confirmed rotation before Feyenoord, so I stay at 3.1."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.9 corners",
-    "text": "The numbers say 8.9 corners (Twente 6.5, Kairat 2.4). Twente averaged 7.9 corners at home this season but only 4.2 in their last five, and Kairat's low corner count is already counted (-5.4%). Without a reason for Twente's recent drop, I stay at 8.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.3 cards",
-    "text": "The numbers say 4.3 cards (Twente 1.5, Kairat 2.8), with Kairat's form adding 5.4%. Patrik Kolaric is listed as referee by the t-online ticker and starting11, but UEFA's page lists no officials and no outlet quotes an appointment, so his record is not entered and the numbers use an average referee. I stay at 4.3."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28.7 shots",
-    "text": "The numbers say 28.7 shots (Twente 21.0, Kairat 7.8). Twente's last five home games averaged 17.6 shots but the season 24.4, and van den Brom has kept a settled side, so there is no concrete fact such as a rotated attack; under our shots lesson I stay at 28.7."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.3 on target",
-    "text": "The numbers say 10.3 shots on target (Twente 7.6, Kairat 2.7), close to Twente's season home figure (8.0); Kairat's form already takes 8.8% off. Nothing new found, so I stay at 10.3."
-   },
-   "sources": [
-    "https://www.uefa.com/uefaconferenceleague/match/2050409--twente-vs-kairat-almaty/lineups/",
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62669/twente-kairat-uefa-conference-league-im-liveticker.html",
-    "https://starting11.com/fixtures/twente-vs-kairat-almaty"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA squad page (coaches only), t-online ticker, starting11 (updated 16 Dec 05:03: no injuries listed, same XI two matches running) and Dutch searches ('voorbeschouwing'): no club or Dutch outlet team news. Earlier: 17 Dec: search 'Twente Kairat Almaty preview team news 17 December' (only prediction sites, not used; no Dutch outlet); UEFA lineups page (copy 16 Dec 23:58 UTC, squad lists only, no absences). Earlier (16 Dec): Search 'FC Twente Kairat Almaty voorbeschouwing blessures Oosting' (16 Dec): only old NOS/fcupdate pieces from other matches; t-online ticker and UEFA match page: no news."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same pages: no Kairat absences listed, no Kazakh outlet found. Earlier: 17 Dec: same search and UEFA page: no Kairat news. Earlier (16 Dec): Same search and pages (16 Dec); no Kairat or Kazakh outlet news page surfaced."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Patrik Kolaric is named by the t-online ticker (copy 17 Dec 02:23 UTC) and starting11: data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. Also searched 'uefa.com Conference League matchinfo Twente Kairat Almaty referee Kolaric'. t-online ticker (copy 17 Dec 02:23 UTC) names Patrik Kolaric: data ticker, not entered. Earlier (16 Dec): t-online.de tickers (referee field blank, copies 14 Dec), uefa.com match and lineups pages (no officials), searches 'uefa.com matchinfo officials referee' and the UEFA matchday 5 briefing (no matchday 6 info): no UEFA appointment by 16 Dec ~09:30 UTC. Also searched 'scheidsrechter Twente Kairat'."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: starting11 XI diagrams empty. 17 Dec: no probable XI found (UEFA page lists squads only). Earlier (16 Dec): Search and pages above: no probable XI page found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915619": {
-   "overall": "Inter Club d'Escaldes (32nd, 3 points) are alive only on paper, with the usual top-24 cut-off out of reach, while AGF (14th, 8 points) are already sure of the play-offs and cannot realistically make the top 8, so little is at stake in this last league-phase game at the Encamp stadium. AGF have scored 14 in their last six (already +2.5% in the numbers) and Inter 5. A deeper search on 17 Dec found no team news, probable XI or words from either coach (Joel Martinez for Inter, Jakob Poulsen for AGF, per UEFA's squad page), and neither side's next game is known. Dominik Stary is named as referee by one t-online ticker only, not UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Inter 1.2, AGF 1.7), with form already counted (-3.1% Inter, +2.5% AGF). AGF have little to play for and might change players, but nothing confirms it, so I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.7 corners",
-    "text": "The numbers say 8.7 corners (Inter 4.2, AGF 4.5). Nothing on tactics or line-ups found, so I stay at 8.7."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.9 cards",
-    "text": "The numbers say 3.9 cards (Inter 1.8, AGF 2.0), with both sides' lower recent counts already taking about 2% off. Dominik Stary is listed as referee by a single t-online ticker, not an official appointment, so the numbers use an average referee and I don't size him. I stay at 3.9."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25.4 shots",
-    "text": "The numbers say 25.4 shots (Inter 12.5, AGF 12.9); Inter took only 35 shots in their last five and conceded 103, both already counted. Nothing concrete found, so under our shots lesson I stay at 25.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.3 on target",
-    "text": "The numbers say 9.3 shots on target (Inter 4.3, AGF 5.0); Inter conceded 41 on target in their last five (already +4.7% for AGF). Nothing new, so I stay at 9.3."
-   },
-   "sources": [
-    "https://www.uefa.com/uefaconferenceleague/news/02ac-2247f730220b-7fee35dea59e-1000--conference-league-matchday-6-briefing-league-phase-set-for-/",
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62659/inter-club-descaldes-agf-uefa-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/match/2050414--inter-escaldes-vs-aarhus/lineups/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA squad page (coaches only), t-online ticker and sky.de: no Inter absences or team news; no Andorran outlet found. Earlier: 17 Dec: search 'Inter Club d'Escaldes AGF Conference League preview team news': only UEFA squad pages, sky.de, a prediction site (not used) and listings; no preview with absences. Earlier (16 Dec): Searches 'Inter Club d'Escaldes AGF Conference League forhandsomtale Andorra truppen', 'AGF Inter Escaldes Rosler trup' (16 Dec): only UEFA squad pages, sky.de and flashscore listings; t-online ticker (14 Dec) and UEFA match page: no news."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): same pages and Danish searches ('optakt trup skader', 'pressemøde'): no AGF team news. Earlier: 17 Dec: same search: no AGF team news. Earlier (16 Dec): Same searches and pages (16 Dec): no AGF injury or suspension news found."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Dominik Stary is named only by the t-online ticker (copy 17 Dec 10:22 UTC): one data ticker, not an official appointment, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. No ticker or outlet names a referee for this game. Earlier (16 Dec): t-online.de tickers (referee field blank, copies 14 Dec), uefa.com match and lineups pages (no officials), searches 'uefa.com matchinfo officials referee' and the UEFA matchday 5 briefing (no matchday 6 info): no UEFA appointment by 16 Dec ~09:30 UTC."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): Searches and pages above: no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915621": {
-   "overall": "Jablonec (23rd, 5 points) and Iberia 1999 (27th, 4 points) are both alive on paper, but the usual top-24 cut-off of about 9 points is out of reach for both, so this last league-phase game matters little for qualification. Jablonec are without defender Dusan Pavlovic, banned after three yellows in our own card data; the numbers already add 6.2% to Iberia's goals for it. A deeper search on 17 Dec found no Czech or Georgian preview, team news or coach words; starting11 lists no injuries and has Iberia naming the same eleven two matches running. UEFA appointed German referee Sascha Stegemann, and his card record is now in the numbers (+3.5%), so every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.6 goals",
-    "text": "The numbers say 2.6 goals (Jablonec 1.6, Iberia 0.9). Pavlovic's ban is already counted (+6.2% on Iberia's goals) and Iberia have scored only 4 in six (already -3.0%). No other absences found, so I stay at 2.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 corners",
-    "text": "The numbers say 8.5 corners (Jablonec 4.9, Iberia 3.6); Iberia won only 8 in their last five (already -3.8%). Nothing new found, so I stay at 8.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.6 cards",
-    "text": "The numbers say 4.6 cards (Jablonec 2.3, Iberia 2.3), now including UEFA's appointed referee Sascha Stegemann (4.2 cards a game in 44 games in our data, +3.5%) and recent counts (+4.8% Jablonec, -2.2% Iberia). That is all counted and nothing else about either side's discipline is new, so I stay at 4.6."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28 shots",
-    "text": "The numbers say 27.9 shots (Jablonec 17.4, Iberia 10.5); Iberia conceded 98 in their last five (already +9.7% for Jablonec). Iberia kept the same eleven two games running, so there is no sign of change, and I stay at 27.9."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.3 on target",
-    "text": "The numbers say 8.3 shots on target (Jablonec 4.8, Iberia 3.5), with form already counted (-1.4% and -7.1%). Nothing new found, so I stay at 8.3."
-   },
-   "sources": [
-    "https://fr.uefa.com/uefaconferenceleague/match/2050412--jablonec-vs-iberia-tbilisi/matchinfo/",
-    "https://www.ceskenoviny.cz/index_view.php?id=2897214",
-    "https://starting11.com/fixtures/fk-jablonec-vs-fc-iberia-1999"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": {
-     "name": "Sascha Stegemann",
-     "source": "https://fr.uefa.com/uefaconferenceleague/match/2050412--jablonec-vs-iberia-tbilisi/matchinfo/"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Czech searches ('sestava absence') and starting11 (updated 16 Dec 05:03: no injuries, 67% of XI kept): no club or outlet news. Pavlovic's ban from our own data kept by leaving this side unknown. Earlier: 17 Dec: Czech search 'Jablonec Iberia 1999 Evropska konferencni liga predzapasovy rozhodci absence': listings only (sky.de, starting11, sportscafe); ceskenoviny id=2897214 is the 5 Nov Riga-Jablonec report (old). Pavlovic's ban from our own data kept by leaving this side unknown. Earlier (16 Dec): Searches 'Jablonec Iberia 1999 sestava omluveni Pavlovic' and '... rozhodci' (16 Dec): listings only; starting11 page: no injuries. Card ban from our own data: Dusan Pavlovic (3 yellows), kept by leaving this side unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): starting11 lists no Iberia absences (same eleven two matches running); no Georgian outlet found. Earlier: 17 Dec: same search: no Iberia 1999 news, no Georgian outlet. Earlier (16 Dec): Same searches and starting11 page (16 Dec): no Iberia absences listed; no Georgian outlet page found."
-    },
-    "referee": {
-     "searched": "UEFA matchinfo page (copy 16 Dec 03:55 UTC): Sascha Stegemann (GER); starting11 agrees (17 Dec deep run). Earlier: UEFA matchinfo page (copy 16 Dec 03:55 UTC): Sascha Stegemann (GER)."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: starting11 diagrams empty. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has blank formations; no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915618": {
-   "overall": "Brann (9th, 10 points) need about two more points for the usual top-8 total, while Gent (18th, 8 points) are sure of the play-offs but cannot realistically reach the top 8, so the visitors have more to play for in this last league-phase game. starting11 lists four Brann players out (Sorensen, Kjartansson, Pedersen, Tronstad) and two doubtful (Torsvik, Knudsen), but a deeper search on 17 Dec found no second source or dates, so they stay doubtful and are not counted; nothing was found on Gent's squad either (starting11 lists none, no Belgian preview surfaced). Rik De Mil's Gent have kept 91% of their XI over six games and have a league game three days later; no words from him or Eirik Horneland about this game were found. Nikola Dabanovic is named as referee by the t-online ticker and starting11, data listings rather than UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Gent 1.7, Brann 1.1), with form almost neutral (+1.3%, +0.6%). If Kjartansson and Tronstad are out, as one aggregator says, Brann lose attacking options, but that is not confirmed and long absences would already show in their recent results. I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 11 corners",
-    "text": "The numbers say 11.1 corners (Gent 6.6, Brann 4.5), with both sides' recent corner counts already counted (+2.0% and +3.6%). Nothing on tactics found, so I stay at 11.1."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.0 cards",
-    "text": "The numbers say 3.0 cards (Gent 1.5, Brann 1.5), a low figure from both sides' records. Nikola Dabanovic is listed as referee by the t-online ticker and starting11, but those are data listings, not an official appointment, so his record is not entered and I don't size it. I stay at 3.0."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28.4 shots",
-    "text": "The numbers say 28.4 shots (Gent 16.8, Brann 11.6). The unconfirmed Brann absences are not a concrete enough fact for our shots lesson, so I stay at 28.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 on target",
-    "text": "The numbers say 9.6 shots on target (Gent 5.7, Brann 3.9); Gent's recent drop (22 on target in six) already takes 10.5% off. Nothing new confirmed, so I stay at 9.6."
-   },
-   "sources": [
-    "https://starting11.com/fixtures/gent-vs-brann",
-    "https://belganewsagency.eu/kaa-gent-and-union-saint-gilloise-fight-for-conference-league-survival-this-week",
-    "https://www.t-online.de/sport/live-ticker/fussball/uefa-conference-league/sdc_fm-62658/kaa-gent-brann-uefa-conference-league-im-liveticker.html",
-    "https://www.uefa.com/uefaconferenceleague/match/2050405--gent-vs-brann/lineups/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Sorensen",
-       "reason": "ankle injury (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      },
-      {
-       "name": "Kjartansson",
-       "reason": "knee injury (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      },
-      {
-       "name": "Pedersen",
-       "reason": "injury (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      },
-      {
-       "name": "Tronstad",
-       "reason": "knee injury (ACL) (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      },
-      {
-       "name": "Torsvik",
-       "reason": "injury, doubtful (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      },
-      {
-       "name": "Knudsen",
-       "reason": "head injury, doubtful (starting11 only, undated)",
-       "source": "https://starting11.com/fixtures/gent-vs-brann"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA squad page (coaches only), t-online ticker, starting11 (no Gent absences, aggregator, weak) and Dutch searches ('voorbeschouwing'); sporza.be not retried (refused earlier). No reliable Gent team news, side left unknown. Earlier: 17 Dec: sporza.be fetch refused (robots); Belga News Agency article (undated) has no absences; no Belgian preview found. Side left unknown. Earlier (16 Dec): starting11.com fixture page (15-16 Dec): no Gent absences listed (aggregator, not a club source); UEFA match page .../2050405 (shell, no news); sporza.be not fetchable; no Belgian preview found by search on 16 Dec. Side left unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Norwegian searches ('skade tropp') found nothing; starting11 (copy 17 Dec 06:37 UTC) still the only source for the Brann list, undated, so all doubtful. Earlier: 17 Dec: no second outlet found for the starting11 list; kept as doubtful. Earlier (16 Dec): starting11 lists Sorensen, Kjartansson, Pedersen, Tronstad out and Torsvik, Knudsen doubtful (single aggregator, no dates, no first names), so all shown as doubtful; Norwegian search (16 Dec) returned only UEFA pages; no club or second-outlet confirmation."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Nikola Dabanovic is named by the t-online ticker (copy 17 Dec 14:34 UTC) and starting11: data listings, not an official appointment or a major outlet quoting one, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. starting11's Nikola Dabanovic remains one non-official source, not entered. Earlier (16 Dec): t-online.de tickers (referee field blank, copies 14 Dec), uefa.com match and lineups pages (no officials), searches 'uefa.com matchinfo officials referee' and the UEFA matchday 5 briefing (no matchday 6 info): no UEFA appointment by 16 Dec ~09:30 UTC. starting11 names Nikola Dabanovic: one non-official source, not entered."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: no probable XI found. Earlier (16 Dec): starting11 page has position slots but no names; no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915620": {
-   "overall": "Freiburg (4th, 12 points) are already at the usual top-8 total, while Kauno Žalgiris (35th, 3 points) cannot realistically reach the top 24; Freiburg host Stuttgart in the Bundesliga three days later. Julian Schuster said on 5 Dec (dpa) that forward Scherhant will probably miss the rest of 2026 with a toe injury, and Niklas Beste's ankle status is not known; Freiburg have scored 12 in their last six without Scherhant, which the numbers already see. Both sides have bans from our own card data, Lirim Kastrati for Žalgiris (sent off) and Yannick Engelhardt for Freiburg (three yellows), both in the numbers. A deeper search on 17 Dec found no press-conference words or named rotation before Stuttgart, and Urs Schnyder is named as referee only by one t-online ticker, not UEFA, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Žalgiris 0.8, Freiburg 2.0); Engelhardt's ban already takes 5.6% off Freiburg. Scherhant is out (coach Schuster via dpa), but Freiburg have scored 12 in six without him and the numbers' form already adds 1.1%, so his absence does not show in their output and I don't size it. Freiburg score 1.5 a game away this season (2.2 in the last five), but Žalgiris conceded 14 in six, so the opponent explains the gap and I stay at 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 corners",
-    "text": "The numbers say 8.5 corners (Žalgiris 3.4, Freiburg 5.1). Freiburg won only 16 corners in their last six (already -4.2%) and Žalgiris' low count is in too (-3.4%). Nothing new found, so I stay at 8.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.0 cards",
-    "text": "The numbers say 4.0 cards (Žalgiris 2.1, Freiburg 1.9), with recent counts already counted. Urs Schnyder is listed as referee by a single t-online ticker and UEFA's page shows no officials, so his record is not entered and I don't size it. I stay at 4.0."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 24.4 shots",
-    "text": "The numbers say 24.4 shots (Žalgiris 8.8, Freiburg 15.5). Rotation before Stuttgart is possible but not confirmed by the coach or a probable XI, so under our shots lesson I stay at 24.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 on target",
-    "text": "The numbers say 8.5 shots on target (Žalgiris 2.9, Freiburg 5.6). Freiburg's 5.6 is above their real away season (4.0) but close to their last five (5.2), most of them without the injured Scherhant, and Žalgiris are weaker than Freiburg's usual opponents, so the numbers look right. I stay at 8.5."
-   },
-   "sources": [
-    "https://www.bundesliga.com/de/bundesliga/news/fk-kauno-zalgiris-sport-club-freiburg-conference-league-6-spieltag-40424",
-    "https://www.volksstimme.de/panorama/freiburg-wohl-bis-jahresende-ohne-nationalspieler-scherhant-4368772"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA squad page (no officials or news) and preview search: no Žalgiris team news; no Lithuanian outlet found. Kastrati's ban from our own data kept by leaving this side unknown. Earlier: 17 Dec: bundesliga.com preview (14 Dec, copy 16 Dec): no Zalgiris news; no Lithuanian outlet found. Kastrati's ban from our own data kept by leaving this side unknown. Earlier (16 Dec): starting11 fixture page (15-16 Dec): no Zalgiris absences listed; no Lithuanian outlet page found by search on 16 Dec. Card ban from our own data: Lirim Kastrati (sent off), kept by leaving this side unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): dpa/Volksstimme (5 Dec): coach Schuster says Scherhant will probably miss the rest of 2026 (toe); Beste (ankle) status not found. Side left unknown on purpose: filling it would drop Engelhardt's card-data ban, which no outlet confirms; Scherhant has missed Freiburg's recent games, so their form already reflects it. Earlier: 17 Dec: bundesliga.com preview (14 Dec): no injuries, suspensions or line-up, no mention of Scherhant or Engelhardt. Engelhardt's ban from our own data kept by leaving this side unknown. Earlier (16 Dec): starting11 lists Scherhant out (toe injury), single aggregator source, so only mentioned; SC Freiburg site has only the 30 Aug fixture article; press conference not found (16 Dec). Ban from our own data: Yannick Engelhardt (3 yellows), kept by leaving this side unknown."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found; search 'Schiedsrichter Schnyder' found no official source. Urs Schnyder is named only by the t-online ticker: one data ticker, not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments' found no UEFA list; UEFA's matchday 6 briefing (14 Dec) and the UEFA lineups pages list no officials. bundesliga.com preview names no referee; t-online ticker names Urs Schnyder: data ticker, not entered. Earlier (16 Dec): UEFA match pages (no officials) and searches for appointments (16 Dec): none found. t-online.de ticker (copy 16 Dec 04:52 UTC) names Urs Schnyder: single data ticker, not the official page, so not entered."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "17 Dec deep: not found. 17 Dec: bundesliga.com preview has no line-ups; no probable XI found. Earlier (16 Dec): starting11 (generic rotation note, no names); no probable XI found. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915617": {
-   "overall": "Pafos (29th) and Hearts (28th) both have 4 points; our guide puts the usual top-24 cut-off at about 9, out of reach, but Edinburgh News reads it that a win could be enough for Hearts, so the final table will decide and both have a reason to go for it. Hearts arrive on five straight league wins and play Rangers on Sunday; Wouter Vrancken spoke of 'managing minutes and rotating so players stay fresh' and said 'we need everybody', a general line about his squad rather than a stated plan for tonight. Hearts are without Ageu (calf, out for weeks, the coach said; in the numbers), Magnusson is 50-50, McEntee good for 45-60 minutes, and Sports Mole (one outlet) adds Miller, Milne, Kingsley and Halkett as unavailable, shown as doubtful; a deeper search on 17 Dec found no Pafos absences and no words from Rene Hake. Juan Martínez Munuera is named as referee only by a t-online ticker, not UEFA, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.0 goals",
-    "text": "The numbers say 3.0 goals (Pafos 1.9, Hearts 1.2), with Hearts' 18 goals in their last six already adding 4.4%. Ageu's absence is in the numbers, and the extra Hearts names from Sports Mole are mostly defenders reported by one outlet, so I don't size them; Sports Mole lists no Pafos absences. Both sides need a win to have a chance, which may open the game, but that is not a concrete fact, so I stay at 3.0."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.8 corners",
-    "text": "The numbers say 10.8 corners (Pafos 5.5, Hearts 5.2), with both sides' recent corner counts already counted (+2.0% and +2.8%). Vrancken said Hearts stayed patient against a deep Motherwell side, but nothing tactical was found for this game, so I stay at 10.8."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.9 cards",
-    "text": "The numbers say 3.9 cards (Pafos 2.0, Hearts 1.9), with Pafos's form adding 4.2%. A t-online live ticker lists Juan Martínez Munuera as referee, but UEFA's page shows no officials and no outlet quotes the appointment, so his record is not entered and I don't size it. I stay at 3.9."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 28.3 shots",
-    "text": "The numbers say 28.3 shots (Pafos 14.2, Hearts 14.1), with Hearts' shooting form already adding 8.0%. Vrancken talked about managing minutes and rotating in general, but named no changes for tonight, so under our shots lesson I stay at 28.3."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.4 on target",
-    "text": "The numbers say 9.4 shots on target (4.7 each), with form adding 1.8% and 3.1%. Nothing new was found beyond Hearts' absences, which go into the numbers through goals, so I stay at 9.4."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html",
-    "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-update-on-four-players-for-pafos-ageu-out-for-weeks-9503125",
-    "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-defy-science-in-cyprus-which-players-are-ready-for-pafos-in-uefa-conference-league-crunch-9503281",
-    "https://www.uefa.com/uefaconferenceleague/match/2050407--pafos-vs-hearts/lineups/"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Ageu",
-       "reason": "calf strain, out for weeks (coach Vrancken quoted)",
-       "source": "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-update-on-four-players-for-pafos-ageu-out-for-weeks-9503125"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Tomas Magnusson",
-       "reason": "calf, 50-50",
-       "source": "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-defy-science-in-cyprus-which-players-are-ready-for-pafos-in-uefa-conference-league-crunch-9503281"
-      },
-      {
-       "name": "Oisin McEntee",
-       "reason": "back from calf injury, 45-60 minutes at most",
-       "source": "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-defy-science-in-cyprus-which-players-are-ready-for-pafos-in-uefa-conference-league-crunch-9503281"
-      },
-      {
-       "name": "Malachi Fagan-Walcott",
-       "reason": "not in the Conference League squad (one report)",
-       "source": "https://www.edinburghnews.scotsman.com/sport/football/hearts/hearts-defy-science-in-cyprus-which-players-are-ready-for-pafos-in-uefa-conference-league-crunch-9503281"
-      },
-      {
-       "name": "Calvin Miller",
-       "reason": "listed unavailable by Sports Mole only (15 Dec), not in Edinburgh News",
-       "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html"
-      },
-      {
-       "name": "Harry Milne",
-       "reason": "listed unavailable by Sports Mole only (15 Dec), not in Edinburgh News",
-       "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html"
-      },
-      {
-       "name": "Stephen Kingsley",
-       "reason": "listed unavailable by Sports Mole only (15 Dec), not in Edinburgh News",
-       "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html"
-      },
-      {
-       "name": "Craig Halkett",
-       "reason": "listed unavailable by Sports Mole only (15 Dec), not in Edinburgh News",
-       "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA squad page (no news), Sports Mole (15 Dec, no Pafos absences) and searches: no Pafos absences; no Cypriot outlet found. Earlier: 17 Dec: Sports Mole preview (15 Dec 12:57 UTC) lists no Pafos absences or suspensions (one outlet; no Cypriot outlet found); UEFA lineups page squad list only. Search 'Pafos Hearts preview team news Conference League 17 December'. Earlier (16 Dec): Searches 'Pafos Hearts Hake Vrancken Pafos injuries preview', 'Pafos vs Heart of Midlothian preview Sports Mole' (16 Dec); UEFA lineups page (squad lists only), Sports Mole Pafos injury index (only old items), t-online ticker: no Pafos news; no Cypriot outlet preview found."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Edinburgh News (14 Dec 17:00 GMT): McEntee back, Magnusson 50-50, Guendouz and Mato likely to travel, Fagan-Walcott and others not in the European squad; Ageu out for weeks (coach quoted). No newer page found. Earlier: 17 Dec: Sports Mole preview (15 Dec) adds Miller, Milne, Kingsley, Halkett unavailable (one outlet, doubtful) and has Ageu a doubt; Ageu kept out (coach quoted by Edinburgh News). Earlier (16 Dec): Edinburgh News 13 Dec 17:45 and 14 Dec 17:00 (Vrancken quoted on Ageu, Magnusson, McEntee, Guendouz, Mato)."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found; search 'Martinez Munuera' found no official source. The t-online ticker names Juan Martinez Munuera: one data ticker, not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments Pafos Hearts Red Star Trabzonspor' (no list); UEFA lineups page .../2050407 (no officials); Sports Mole (no referee). t-online ticker names Juan Martinez Munuera: data ticker, not entered. Earlier (16 Dec): UEFA lineups page .../2050407 (no officials); UEFA matchinfo page not reachable from the links found (16 Dec). t-online.de ticker (16 Dec copy) names Juan Martinez Munuera: single data ticker, not the official page, so not entered."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/pafos/europa-conference-league/preview/pafos-vs-hearts-prediction-team-news-lineups_611245.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Pafos Majecki; Goldar, Luiz, Mmaee, Sema; Brito, Pepe; Correia, Silva, Biel; Lele. Its Hearts XI has names that do not match Edinburgh News' squad reports, so it is used with caution. Earlier (16 Dec): Searches above and both Edinburgh News pages: no predicted XI for either side. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915616": {
-   "overall": "Brighton (5th, 11 points) need about one more point for the usual top-8 total, while Panathinaikos (11th, 9 points) are through to the play-offs and need a win for an outside chance of the top 8, so both have a reason to play properly in this last league-phase game. Brighton are without Kaoru Mitoma, Evan Ferguson, Malick Yalcouyé and Zadok Yohanna, all in the numbers; the Sussex Express (15 Dec) confirms those return dates, has Lewis Dunk unlikely and Chema Andrés back from his ban, but says nothing about rotation before Ipswich on Sunday, and no Hürzeler words for this game were found. Sports Mole lists seven injured for Panathinaikos (including Ounahi, Ingason and van Drongelen), one outlet only, so they stay doubtful and are not counted. UEFA has appointed Serbian referee Miloš Milanović, whose record is in the numbers, and nothing beyond that points either way, so every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.5 goals (Panathinaikos 0.9, Brighton 1.6), now with Mitoma, Ferguson, Yalcouyé and Yohanna counted (Yalcouyé alone -4.9%). Brighton score 1.2 a game away this season (0.8 in the last five), but Panathinaikos are a weaker host than most Premier League sides, and their reported defensive injuries (Ingason, van Drongelen) come from one outlet, so I stay at 2.5."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.9 corners",
-    "text": "The numbers say 8.9 corners (Panathinaikos 4.3, Brighton 4.6), close to Brighton's real away figure (4.6), with form already counted (-1.1% and -4.3%). Nothing on tactics changes it, so I stay at 8.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.5 cards",
-    "text": "The numbers say 3.5 cards (Panathinaikos 1.6, Brighton 1.9), including UEFA's appointed referee Miloš Milanović (3.8 cards a game in 6 games in our data, -1.0%). That is counted and nothing else about either side's discipline is new, so I stay at 3.5."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 26.8 shots",
-    "text": "The numbers say 26.8 shots (Panathinaikos 11.5, Brighton 15.3); Brighton's 120 shots in their last six already add 5.4%. The predicted XIs differ only at striker (Rutter or Kostoulas) and out wide, and no rotation was announced, so under our shots lesson I stay at 26.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.2 on target",
-    "text": "The numbers say 9.2 shots on target (Panathinaikos 3.6, Brighton 5.6). Brighton's 5.6 is above their real away season (4.0) but close to their last five (5.0), and the opponent is weaker than their usual away hosts; their missing attackers go into the numbers through goals. I stay at 9.2."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
-    "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html",
-    "https://www.fantasyfootballscout.co.uk/2026/12/11/dunk-andres-mitoma-brighton-injury-latest-for-fpl-gameweek-15",
-    "https://www.uefa.com/uefaconferenceleague/match/2050406--panathinaikos-vs-brighton/matchinfo/",
-    "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/mitoma-dunk-ferguson-brighton-injury-list-in-full-and-return-dates-ahead-of-panathinaikos-and-ipswich-9507101"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Sotiris Kontouris",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Santino Andino",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Azzedine Ounahi",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Rick van Drongelen",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Pavlos Pantelidis",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Stavros Ioannou",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Sverrir Ingi Ingason",
-       "reason": "injured (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      },
-      {
-       "name": "Anass Salah-Eddine",
-       "reason": "not eligible for the competition (Sports Mole only)",
-       "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Kaoru Mitoma",
-       "reason": "hamstring injury",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      },
-      {
-       "name": "Evan Ferguson",
-       "reason": "ankle injury, January target",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      },
-      {
-       "name": "Malick Yalcouye",
-       "reason": "knee injury, early January",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      },
-      {
-       "name": "Zadok Yohanna",
-       "reason": "thigh injury",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Lewis Dunk",
-       "reason": "groin/hip/pelvic problem, unlikely for Panathinaikos (Sussex Express 15 Dec)",
-       "source": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/mitoma-dunk-ferguson-brighton-injury-list-in-full-and-return-dates-ahead-of-panathinaikos-and-ipswich-9507101"
-      },
-      {
-       "name": "Stefanos Tzimas",
-       "reason": "building fitness after knee injury",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      },
-      {
-       "name": "Mats Wieffer",
-       "reason": "reported not in the Conference League squad (one report)",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      },
-      {
-       "name": "Yankuba Minteh",
-       "reason": "reported not in the Conference League squad (one report)",
-       "source": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Milos Milanovic",
-     "source": "https://www.uefa.com/uefaconferenceleague/match/2050406--panathinaikos-vs-brighton/matchinfo/"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no page newer than Sports Mole (15 Dec) found for Panathinaikos; its list stays doubtful (one outlet). Earlier: Sports Mole preview (15 Dec 18:15) lists the Panathinaikos injuries; no second outlet found, so all shown as doubtful."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): Sussex Express (15 Dec 11:35 GMT): Mitoma, Ferguson, Yalcouyé, Yohanna, Tzimas out until January or later, Dunk unlikely, Chema Andrés back from his ban; plus The False 9 (16 Dec) and Sports Mole (15 Dec). Earlier: Sports Mole (15 Dec), The False 9 (16 Dec 08:50), Fantasy Football Scout (11 Dec, Hurzeler quotes)."
-    },
-    "referee": {
-     "searched": "UEFA matchinfo page (copy 17 Dec 06:19 UTC): Miloš Milanović (SRB), with assistants, VAR and fourth official; t-online ticker agrees. Earlier: UEFA matchinfo page (copy 16 Dec 06:04 UTC): Milos Milanovic (SRB)."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). Sports Mole (15 Dec) and The False 9 (16 Dec) predicted XIs; they differ at right back, wide and striker. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
-  "401915622": {
-   "overall": "Trabzonspor (3rd, 12 points) are already at the usual top-8 total, and Thomas Reis said before the last round that a top-8 finish is his first aim in the competition (beIN Sports, 9 Dec), so they have a reason to take this seriously; Red Star (16th, 8 points) are sure of the play-offs but cannot realistically reach the top 8. Sports Mole (15 Dec, one outlet) has Red Star without Ristic, Glazer, Dieng and Avdic, and Trabzonspor without Mohamed Salah (thigh), Yokuslu, Dju and Batagov, with Fabinho a doubt; a deeper search on 17 Dec found no second outlet, so they stay doubtful and are not counted. Red Star's Rade Krunic stays banned in the numbers (three yellows in our card data, -11.4% on their goals), although Sports Mole puts him in its probable XI, a conflict no club or UEFA statement resolved. Portuguese referee Luís Godinho is named by a small Turkish news site and a t-online ticker, not by UEFA or a major outlet, so cards keep an average referee and every stat stays at the numbers; the 20:07 run will compare the official line-ups.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.6 goals",
-    "text": "The numbers say 2.6 goals (Red Star 1.1, Trabzonspor 1.5). Krunic's ban is counted (-11.4% on Red Star's goals, +6.2% on Trabzonspor's), although Sports Mole has him in its XI, and its reported absences on both sides (Dieng for Red Star, Dju and Salah for Trabzonspor) come from one outlet only. Trabzonspor's probable XI still has Onuachu up front, so I stay at 2.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners (Red Star 4.9, Trabzonspor 4.8); Red Star's 39 corners in their last six already add 5.5%. Nothing new found, so I stay at 9.7."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.1 cards",
-    "text": "The numbers say 5.1 cards (Red Star 2.6, Trabzonspor 2.5), with Red Star's 20 cards in six already adding 7.4%. Luís Godinho is named as referee by politikam.com, a small Turkish news site, and a t-online ticker, but not by UEFA or a major outlet quoting the appointment, so his record is not entered and I don't size it. I stay at 5.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.0 shots (Red Star 17.4, Trabzonspor 12.5); Red Star's 126 shots in their last six already add 20.5%. Sports Mole's probable XIs show no heavy rotation on either side and the reported absences are single-source, so under our shots lesson I stay at 30.0."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.4 on target",
-    "text": "The numbers say 9.4 shots on target (Red Star 4.3, Trabzonspor 5.1), with form already counted (+6.0% and -4.2%). Nothing new found, so I stay at 9.4."
-   },
-   "sources": [
-    "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html",
-    "https://www.uefa.com/uefaconferenceleague/match/2050404--crvena-zvezda-vs-trabzonspor/lineups/",
-    "https://beinsports.com.tr/haber/thomas-reisten-sakat-oyuncularla-ilgili-aciklama-karar-verecegim",
-    "https://www.politikam.com/kizilyildiz-trabzonspor-macinin-hakemi-luis-godinho-17-aralik-2026"
-   ],
-   "team_news": {
-    "checked": "2026-12-17T16:20:00Z",
-    "home": null,
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Mohamed Salah",
-       "reason": "thigh injury (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
-      },
-      {
-       "name": "Okay Yokuslu",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
-      },
-      {
-       "name": "Franculino Dju",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
-      },
-      {
-       "name": "Arseniy Batagov",
-       "reason": "injured (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
-      },
-      {
-       "name": "Fabinho",
-       "reason": "forced off against Fenerbahce, doubt (Sports Mole only, 15 Dec)",
-       "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html"
-      }
-     ]
-    },
-    "referee": null
-   },
-   "inputs": {
-    "home": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): no Serbian outlet or club page found; Sports Mole (15 Dec) still the only list (one outlet). Side left unknown so Krunic's ban from our card data stays (Sports Mole has him in its XI: conflict unresolved). Earlier: 17 Dec: Sports Mole preview (15 Dec 20:02 UTC): Ristic, Glazer, Dieng, Avdic unavailable, Elsnik could return, no suspensions; one outlet, no Serbian outlet found (search 'Crvena zvezda Trabzonspor Konferencijska liga sudija 17. decembar'). Side left unknown so Krunic's ban from our card data stays (Sports Mole has him in its XI: conflict unresolved). Earlier (16 Dec): Searches 'Crvena zvezda Trabzonspor Konferencijska liga sastav povrede', 'Zvezda Trabzonspor Riera Krunic suspendiran', 'Red Star Belgrade vs Trabzonspor preview team news lineups' (16 Dec): only 2022 pages and odds sites (not used); UEFA lineups page, sportscafe and t-online: no news. Card ban from our own data: Rade Krunic (3 yellows), kept by leaving this side unknown."
-    },
-    "away": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): beIN Sports Turkey (9 Dec, before the Jablonec game): Reis on injured players partly training and a top-8 target; no newer Turkish team news found. Sports Mole list stays doubtful (one outlet). Earlier: 17 Dec: Sports Mole preview (15 Dec): Salah (thigh), Yokuslu, Dju, Batagov out, Fabinho doubt, Simsir returning; one outlet, so doubtful. Turkish search gave only old/unrelated pages. Earlier (16 Dec): Same searches (16 Dec); a Fanatik headline on Reis and rotation (date unknown) was not fetched; no Turkish outlet team news confirmed."
-    },
-    "referee": {
-     "searched": "17 Dec deep run (15:00-16:15 UTC): UEFA's match and line-up pages (fetched 16-17 Dec) name no officials and no UEFA appointment list was found. Luís Godinho is named by politikam.com (Balıkesir news site, 15 Dec) and the t-online ticker: a minor outlet and a data ticker, not an official appointment or a major outlet, so not entered. Earlier: 17 Dec: search 'UEFA Conference League matchday 6 referee appointments Pafos Hearts Red Star Trabzonspor' (no list); UEFA lineups page .../2050404 (no officials); Sports Mole (none). t-online ticker names Luis Miguel Branco Godinho: data ticker, not entered. Earlier (16 Dec): UEFA lineups page (no officials), sportscafe (15 Dec: no information yet). t-online.de ticker (copy 15 Dec 18:19 UTC) names Luis Miguel Branco Godinho: single data ticker, not the official page, so not entered."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://sportsmole.co.uk/football/red-star-belgrade/europa-conference-league/preview/red-star-vs-trabzonspor-prediction-team-news-lineups_611264.html",
-     "searched": "17 Dec deep: not chased (the 20:07 run checks the official XIs). 17 Dec: Sports Mole probable XIs (15 Dec): Red Star Matheus; Gashtarov, Gudelj, Nakayama; Kostov, Krunic, Ivanic, Handel; Bukari, Arnautovic, Lucic. Trabzonspor Onana; Pina, Savic, Ozkacar, Cabral; Tufan, Mendy, Muci; Simsir, Onuachu, Saviolo. | 20:07 line-up check: official XIs not out yet at 19:12 UTC (UEFA match pages, live blogs, national outlets returned only pre-match copies); view kept as it was."
-    }
-   },
-   "written_at": "2026-12-17T16:20:00Z"
-  },
   "401875016": {
    "overall": "A top-half meeting on the last league weekend before the winter break: Lazio lead Serie A with 39 points from 15 games after the 2-1 derby win over Roma, and promoted Frosinone are 6th on 27, strong at home (2.9 goals a game there). Both sides next play in the league on 2 January, but Lazio have the Supercoppa against Inter next week; Corriere dello Sport says Gattuso is still weighing his options and no source has him planning big changes, so I do not size rotation. Lazio's team news changed a little since Wednesday: Marusic has recovered and should be on the bench, Pedraza is out with a muscle strain (Corriere dello Sport, and he had already left the Roma squad), while captain Zaccagni (a knock from the derby, said not to be serious) and Nuno Tavares are doubts expected to start by Fantamaster. Frosinone lose Monterisi to a fifth-yellow ban (already counted), Birligea is a doubt and Raimondo and Kvernadze are back. Simone Sozza referees and his record (4.0 cards a game) is already in the cards number; nothing found points clearly away from the numbers, so every stat stays where they are.",
    "goals": {
@@ -8377,42 +6898,42 @@
    "written_at": "2026-12-20T16:35:00Z"
   },
   "401885360": {
-   "overall": "Rio Ave, 15th with 12 points from 14 games (LLDDW), host Benfica, 2nd with 37 points and five straight wins, so the numbers make Benfica clear favourites (76%, with 16% draw and 8% Rio Ave) and expect about 3.6 goals, most of them Benfica's. Benfica play the derby at home to Sporting eight days later, far enough away that rotation here should be limited, and no hint of changes was found; Rio Ave have 13 days until they visit Vitória de Guimarães. A further search on 20 Dec again found no dated team news, preview or probable XI for either side (results were from the January 2026 meeting) and the pre-match press conferences are not out yet, so nobody is counted as out and news is thin. The referee is Luís Godinho, named in the round-15 appointments reported by A Bola, and his record is in the cards number.",
+   "overall": "Rio Ave, 15th with 12 points from 14 games (LLDDW), host Benfica, 2nd with 37 points and five straight wins, so the numbers make Benfica clear favourites (76%, 16% draw, 8% Rio Ave) and expect about 3.6 goals, most of them Benfica's. Benfica host Sporting in the derby eight days later, far enough away that rotation here should be limited, and no hint of changes was found; Rio Ave have 13 days until they visit Vitória de Guimarães. A third search on the morning of 21 Dec again found only older-season pages, with no dated team news, press conference or probable XI for either side, so nobody is counted as out and news is thin. Luís Godinho referees, confirmed again on A Bola's round-15 appointments page, and his record (4.7 cards a game) is already in the cards number.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Rio Ave 0.9, Benfica 2.7). Benfica score 3.0 a game away this season and 3.4 in their last five, and their 20 goals in the last six are already counted (+3.1%); Rio Ave score 1.1 at home. No team news or line-up hint turned up for either side, so I stay at 3.6."
+    "text": "The numbers say 3.6 goals (Rio Ave 0.9, Benfica 2.7). Benfica score 3.0 a game away this season and 3.4 in their last five, and their 20 goals in the last six are already counted (+3.1%); Rio Ave score 1.1 at home and have been leaky lately. No team news or line-up hint turned up for either side, so I stay at 3.6."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 10.1 corners (Rio Ave 3.4, Benfica 6.7). Benfica's 6.7 is flagged as above their season away (5.1 in ten games), but it matches their last five away (6.8), and Rio Ave's drop (2.4 a game lately) is already in (-7.1%); a home side that sits back against a favourite tends to concede corners, so the opponent backs the number. I stay at 10.1."
+    "text": "The numbers say 10.1 corners (Rio Ave 3.4, Benfica 6.7). Benfica's 6.7 is flagged as above their season away (5.1 in ten games), but it matches their last five away (6.8), and Rio Ave's drop to 2.4 a game lately is already in (-7.2%); a home side that sits back against the favourite tends to concede corners, so the opponent backs the number. I stay at 10.1."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards (Rio Ave 2.8, Benfica 1.7). Both sides are flagged: Rio Ave are booked 1.8 at home this season but 2.8 in their last five, and Benfica 3.1 away but only 1.4 in their last five, so the numbers follow the recent form, with Benfica's -7.9% already counted; the research found no reason to pick the season figures instead. Luís Godinho (4.7 a game in ten) is counted too, so I stay at 4.5."
+    "text": "The numbers say 4.5 cards (Rio Ave 2.8, Benfica 1.8). Both sides are flagged: Rio Ave are booked 1.8 at home this season but 2.8 in their last five, and Benfica 3.1 away but only 1.4 in their last five, so the numbers follow recent form, with Benfica's -7.9% already counted; no reason turned up to prefer the season figures. Luís Godinho (4.7 a game in ten, -1.6%) is counted too, so I stay at 4.5."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 27.1 shots (Rio Ave 8.6, Benfica 18.4). Benfica have taken 21.6 a game in their last five away (+8.2% counted) and Rio Ave's lower volume is already counted (-10.1%), so the numbers sit between season and form. With no news and our shots lesson against leaning without a concrete fact, I stay at 27.1."
+    "text": "The numbers say 27.1 shots (Rio Ave 8.6, Benfica 18.4). Benfica have taken 21.6 a game in their last five away (+8.2% counted) and Rio Ave's lower volume is already counted (-10.0%), so the numbers sit between season and form. With no news and our shots lesson against leaning without a concrete fact, I stay at 27.1."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 shots on target",
-    "text": "The numbers say 9.9 shots on target (Rio Ave 3.3, Benfica 6.5). Benfica hit 5.8 a game away this season and 8.4 in their last five, which form already adds (+4.1%); Rio Ave's 3.3 matches their season. No team news found, so I stay at 9.9."
+    "text": "The numbers say 9.8 shots on target (Rio Ave 3.3, Benfica 6.5). Benfica hit 5.8 a game away this season and 8.4 in their last five, which form and past meetings already add (+3.9% and +4.1%); Rio Ave's 3.3 matches their season. No team news found, so I stay at 9.8."
    },
    "sources": [
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-20T08:00:00Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -8422,80 +6943,81 @@
    },
    "inputs": {
     "home": {
-     "searched": "20 Dec: 'Rio Ave Benfica Liga 15.ª jornada Mourinho conferência de imprensa lesões Rio Ave baixas': results were January 2026 pieces (Record 16 Jan 2026), stale; no Sports Mole preview found; press conferences not out yet (match 21 Dec). 19 Dec: RTP 22 Sep 2025, Record 16 Jan 2026, Bola na Rede 17 Jan 2026, all older meetings; the only round-15 absences list found earlier (pt.soccerway.com 'Ausências Liga Portugal: Mais problemas centrais para João Pereira resolver', undated) was not used: it looks like the 2024-25 round 15, not this one. No current Rio Ave team news."
+     "searched": "21 Dec ~09:15-09:35 UTC: searched 'Rio Ave Benfica jornada 15 onze provável ausências conferência de imprensa' and 'Ausências Liga Portugal 15.ª jornada baixas dezembro 2026'; results were only older-season pages (Jan 2026, 2025, 2024 meetings); the soccerway round-15 absences page opened but is undated and lists another season's games, so not used. No dated 20-21 Dec preview, press conference or absence list found. Earlier searches on 19-20 Dec found the same (Record 16 Jan 2026, Bola na Rede 17 Jan 2026). No current Rio Ave team news."
     },
     "away": {
-     "searched": "Same searches 19 and 20 Dec; no current Benfica injury or suspension news (brief's card bans: none); press conference not out yet."
+     "searched": "21 Dec ~09:15-09:35 UTC: searched 'Rio Ave Benfica jornada 15 onze provável ausências conferência de imprensa' and 'Ausências Liga Portugal 15.ª jornada baixas dezembro 2026'; results were only older-season pages (Jan 2026, 2025, 2024 meetings); the soccerway round-15 absences page opened but is undated and lists another season's games, so not used. No dated 20-21 Dec preview, press conference or absence list found. No current Benfica injury or suspension news; our card data has no Benfica ban."
     },
     "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026, reprints the Conselho de Arbitragem FPF nomeações), read 18 Dec: Luís Godinho. Blocked to fetch on 19-20 Dec, not re-verified."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026 19:14), read again by the main session on 21 Dec: Luís Godinho."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Same searches 19 and 20 Dec; Bola na Rede probable XIs were for the January 2026 game, rejected."
+     "searched": "21 Dec: same searches gave no probable XIs for this match; Bola na Rede XIs found earlier were for the January 2026 game, rejected."
     }
    },
-   "written_at": "2026-12-20T10:25:00Z"
+   "written_at": "2026-12-21T09:50:00Z"
   },
   "401883300": {
-   "overall": "RC Celta Fortuna, Celta's reserve side, are 20th with 16 points (LDDLD), in the relegation places, and Eldense 15th on 21 (WLWDL), so this is a bottom-half meeting on Monday evening with the numbers making Celta Fortuna slight favourites at home. Neither side has a ban in our card data, and Sunday's full research found no team news, press conference or probable XI for either team, nor a referee; news was thin, so this view rests on the numbers, form and the season figures. Sources also disagree on the venue (Balaídos per LaLiga and our data, the Barreiro per one other page). Both teams next play on 4 January, 14 days later, so the schedule gives no reason to rotate, although a reserve side's squad can change with the first team's needs; no report of that was found for this game. Several season flags point the numbers away from the real season (Eldense's away attack, Celta Fortuna's home corners), but recent form explains most of each gap, so every stat stays with the numbers.",
+   "overall": "RC Celta Fortuna, Celta's reserve side, are 20th with 16 points (LDDLD), in the relegation places, and Eldense 16th on 21 (WLWDL), so this is a bottom-half meeting on Monday evening with the numbers making Celta Fortuna slight favourites at home (46%, 29% draw). Neither side has a ban in our card data, and searches on 20 and 21 Dec found no team news, press conference or probable XI for either team, so news was thin and this view rests on the numbers, form and the season figures. Gorka Etayo Herrera referees: he is listed first among the officials on LaLiga's match page (no role labels), and his record goes into the cards number from the next update. Both teams next play on 4 January, 14 days later, so the schedule gives no reason to rotate, although a reserve side's squad can change with the first team's needs; no report of that was found. Several season flags point the numbers away from the real season (Eldense's away attack, Celta Fortuna's home corners), but recent form explains most of each gap, so every stat stays with the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (Celta Fortuna 1.6, Eldense 1.1). Eldense's 1.1 is flagged at nearly twice their real away season (0.6 a game), but their last five away gave 1.4 and Celta Fortuna concede plenty; Celta Fortuna's own home scoring has dropped to 0.8 in their last five, which momentum trims a little. The research found no injury, coach's words or style change to explain either gap, so I stay at 2.7."
+    "text": "The numbers say 2.7 goals (Celta Fortuna 1.6, Eldense 1.1). Eldense's 1.1 is flagged at nearly twice their real away season (0.6 a game), but their last five away gave 1.4 and Celta Fortuna concede plenty; Celta Fortuna's own home scoring has dropped to 0.8 in their last five, which momentum trims a little (-0.6%). No injury, coach's words or style change turned up to explain either gap, so I stay at 2.7."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 9.9 corners, 5.0 for Celta Fortuna. That is flagged well above their home season (3.3 a game), but their last five at home gave 5.2, so recent form already backs the number; Eldense's corners are up too (5.8 in the last five away) and momentum adds about 6% for it. With no tactical news found, I stay at 9.9."
+    "text": "The numbers say 9.9 corners, 5.0 for Celta Fortuna and 4.9 for Eldense. Celta Fortuna's 5.0 is flagged well above their home season (3.3 a game), but their last five at home gave 5.2, so recent form already backs the number; Eldense's corners are up too (5.8 in the last five away) and momentum adds 5.8% for it. With no tactical news found, I stay at 9.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6 cards",
-    "text": "The numbers say 5.8 cards, a bit above both sides' season figures (Celta Fortuna 2.5 at home, Eldense 3.2 away), with recent bookings already in momentum (about +5% and +3%). No referee had been named on the LaLiga page or anywhere else by Sunday morning, so the number uses an average official; his record will count once he is named. I stay at 5.8."
+    "text": "The numbers say 5.8 cards, a bit above both sides' season figures (Celta Fortuna 2.5 at home, Eldense 3.2 away), with recent bookings already in momentum (+5.1% and +2.8%). Gorka Etayo Herrera is now named on LaLiga's match page, and his own record replaces the average official from the next update, so I do not size him; nothing else points to a tense game, so I stay at 5.8."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.3 shots (Celta Fortuna 12.9, Eldense 13.4). Eldense's 13.4 is flagged above their away season (10.2), but they have taken 17.2 a game in their last five away and momentum already adds 12% for it, while Celta Fortuna's 12.9 matches their home season. No concrete fact points either way, so by our shots rule I stay at 26.3."
+    "text": "The numbers say 26.3 shots (Celta Fortuna 13.0, Eldense 13.4). Eldense's 13.4 is flagged above their away season (10.2), but they have taken 17.2 a game in their last five away and momentum already adds 12.2% for it, while Celta Fortuna's 13.0 matches their home season. No concrete fact points either way, so by our shots rule I stay at 26.3."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.8 on target",
-    "text": "The numbers say 8.8 shots on target (Celta Fortuna 4.7, Eldense 4.1). Eldense's figure is flagged well above their away season (2.6) but sits below their last five away (5.8), and momentum already adds about 7%; Celta Fortuna's 4.7 is close to their 5.2 at home. With no team news either way, I stay at 8.8."
+    "text": "The numbers say 8.8 shots on target (Celta Fortuna 4.7, Eldense 4.1). Eldense's figure is flagged well above their away season (2.6) but sits below their last five away (5.8), and momentum already adds 7.1%; Celta Fortuna's 4.7 is close to their 5.2 at home. With no team news either way, I stay at 8.8."
    },
    "sources": [
-    "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19",
-    "https://futboltotal.futbol/partido/celta-de-vigo-ii-vs-eldense-segunda-division-2026-12-20",
-    "https://www.fichajes.com/directo/2898256530260599368-celta-de-vigo-ii-vs-eldense"
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
    ],
    "team_news": {
-    "checked": "2026-12-20T09:15:00Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": null,
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "Gorka Etayo Herrera",
+     "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "No Celta Fortuna team news on 20 Dec ~09:15 UTC: searched 'Celta Fortuna Eldense previa bajas Hypermotion jornada 19' and 'Celta Fortuna Eldense Balaídos lunes previa Calleja bajas árbitro' (only older-season elgoldigital previews and Celta first-team pages); fetched laliga.com match page (no injuries, Alineaciones empty), futboltotal (no news), fichajes.com (one unnamed-team, status-unknown entry for Waldo Rubio, not usable)."
+     "searched": "21 Dec ~09:20 UTC: searched 'Celta Fortuna Eldense previa Barreiro bajas' and 'Celta Fortuna Eldense Balaídos lunes 21 diciembre convocatoria Hypermotion jornada 19'; results were older previews (jornadas 12 and 15) and undated rccelta.es medical-report and squad links (not fetched, budget used); laliga.com match page fetched, no absences listed. 20 Dec searches (futboltotal, fichajes.com) found nothing either. No current Celta Fortuna team news."
     },
     "away": {
-     "searched": "No Eldense team news on 20 Dec ~09:15 UTC: same searches and pages (laliga.com, futboltotal, fichajes.com); no press conference found."
+     "searched": "21 Dec: same searches returned nothing on Eldense; laliga.com match page lists no absences; no press conference found."
     },
     "referee": {
-     "searched": "20 Dec ~09:15 UTC: searched 'designaciones arbitrales Segunda División jornada 19 árbitros Sporting Leganés Castellón Granada Celta Fortuna Eldense', 'Castellón Granada árbitro colegiado Castalia domingo sanción' (RFEF results were old seasons only; fetched an rfef.es designaciones article dated 31 Dec 2018, irrelevant); nothing from RFEF, AS, Marca or club sites. laliga.com match page (retrieved 20 Dec 06:40 UTC) lists no officials; fichajes.com lists no referee. Monday's appointments may not be out yet."
+     "searched": "21 Dec: laliga.com match page (stored copy 21 Dec 06:29 UTC) lists Gorka Etayo Herrera first among six officials without role labels (first-listed = referee on these pages); no RFEF designations page for this round found (only a 2019 one)."
     },
     "lineups": {
      "status": "not found",
-     "searched": "laliga.com Alineaciones tab empty; futboltotal and fichajes.com none; no probable XI found (20 Dec)."
+     "searched": "21 Dec: laliga.com line-ups tab empty; no probable XI found in either search."
     }
    },
-   "written_at": "2026-12-20T09:20:00Z"
+   "written_at": "2026-12-21T09:50:00Z"
   },
   "401879202": {
    "overall": "Chelsea are 9th with 23 points (LLWWD) and Aston Villa 11th with 22 (DDWDW), two mid-table sides one point apart on Monday night with no stated priorities from either coach; Villa arrive in form after a 6-0 win at Coventry. The numbers make Chelsea slight favourites (45% win, 25% draw, 30% Villa) and expect an open game of about 3.5 goals and 5.6 cards. Chelsea lose Emegha for a few weeks (hamstring, confirmed by Xabi Alonso), Joao Pedro is a doubt and Caicedo should be fine, Alonso says; one preview (Squawka) also lists Anselmino, James and Hato out and, for Villa, Onana, Goretzka and Lindelof out with Mings and Ruggeri doubts, all single-source, so they are shown as doubts. Villa play again five days later and Chelsea six, and Emery's only remark was that he has plenty of players, so no clear rotation. John Brooks is named as referee in Soccergraph's reprint of the league's matchweek 16 list; the official page was not seen directly.",
@@ -8623,44 +7145,44 @@
    "written_at": "2026-12-20T09:40:00Z"
   },
   "401882765": {
-   "overall": "Athletic Club (6th, 27 points, LWDWD) host Real Betis (4th, 31 points from 16 games, WDLWD) on Monday night, two sides chasing the European places in the last La Liga game before the winter break (next games on 3 and 4 January, so no rotation from the schedule, and both outlets' probable XIs look like first-choice sides). The numbers make Athletic favourites (45% home win, 28% draw) with about 2.9 goals, and Athletic's strong recent attacking run is already in. Betis are without Dani Ceballos, Valentín Gómez, Antony and Lo Celso (two outlets each, counted by the numbers from the next update), with Pablo Fornals a doubt (a muscle problem, not training with the group on Friday) but Natan and Junior Firpo back; Athletic have Daniel Vivian back and only Yeray as a one-report doubt. Betis have been far more productive away this season than the numbers expect here (1.9 goals and 15.7 shots a game over 11 away games, and much the same in the last five), so I lean modestly towards that, kept small because Athletic are hard to shoot against at San Mamés and Betis now lose several creators. Neither coach's words for this game were found, and the Monday referee had not been published by Sunday morning.",
+   "overall": "Athletic Club (6th, 27 points, LWDWD) host Real Betis (4th, 31 points from 16 games, WDLWD) on Monday night, two sides chasing the European places in the last La Liga game before the winter break (next games on 3 and 4 January, so no rotation from the schedule, and both outlets' probable XIs look like first-choice sides). The numbers make Athletic favourites (47% home win, 28% draw) with about 2.8 goals, and they now count Betis's absences: Dani Ceballos, Valentín Gómez, Antony and Lo Celso are out (two outlets each). Pablo Fornals has a muscle contracture and El Gol Digital (18 Dec) calls him practically ruled out, but no second outlet or the club confirms it, so he stays a doubt and is not counted; Athletic have Daniel Vivian back and only Yeray as a one-report doubt. Jesús Gil Manzano referees, listed first among the officials on LaLiga's match page, and his record goes into the cards number from the next update. Betis have been far more productive away this season than the numbers expect here (1.9 goals and 15.7 shots a game over 11 away games, much the same in the last five), so I keep a modest lean towards that, small because Athletic are hard to shoot against at San Mamés and Betis lose several creators.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 4,
-    "call": "Under 4.5 goals, about 3.0",
-    "text": "The numbers say 2.9 goals (Athletic 1.6, Betis 1.2), with past meetings (+4.2% and +2.0%) and Athletic's form in. Betis score 1.9 a game away this season (flagged) and 1.8 in the last five, so the gap has held across 11 away games, but Antony, Lo Celso and Ceballos are out (counted from the next update) and Athletic concede little at home (7 in their last six). I move only a small part of the gap, +4% to about 3.0."
+    "call": "Under 4.5 goals, about 2.9",
+    "text": "The numbers say 2.8 goals (Athletic 1.6, Betis 1.1), with past meetings (+4.2% and +2.0%), Athletic's form and now the four Betis absences (about -9% on Betis) in. Betis score 1.9 a game away this season (flagged) and 1.8 in the last five, so the gap has held across 11 away games, but they are short of creators and Athletic concede little at home (7 in their last six). I move only a small part of the gap, +4% to about 2.9."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Over 6.5 corners, about 10",
-    "text": "The numbers say 10.3 corners (Athletic 6.4, Betis 3.9), close to Athletic's 6.1 at home (7.4 in the last five) and a little below Betis's 4.5 away (5.8 in the last five), not flagged; Athletic's momentum (+1.8%) is in. Both probable XIs are the usual wide sides (Nico and Iñaki Williams; Abde for Betis) and nothing new points either way, so I stay at 10.3."
+    "text": "The numbers say 10.3 corners (Athletic 6.4, Betis 3.9), close to Athletic's 6.1 at home (7.4 in the last five) and a little below Betis's 4.5 away (5.8 in the last five), not flagged; Athletic's momentum (+1.7%) is in. Both probable XIs are the usual wide sides (Berenguer, Nico and Iñaki Williams; Abde and Riquelme for Betis) and nothing new points either way, so I stay at 10.3."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Under 6.5 cards, about 4.2",
-    "text": "The numbers say 4.2 cards (Athletic 2.3, Betis 1.9), close to Athletic's 2.5 at home (3.0 in the last five) and Betis's 1.6 away (2.2 in the last five), with momentum and past meetings already in. The Monday referee was not in the round's published list by Sunday morning, so the numbers use an average official; a match between two European-place rivals gives no concrete reason to move, so I stay at 4.2."
+    "text": "The numbers say 4.2 cards (Athletic 2.3, Betis 1.9), close to Athletic's 2.5 at home (3.0 in the last five) and Betis's 1.6 away (2.2 in the last five), with momentum and past meetings already in. Jesús Gil Manzano is now named on LaLiga's match page, and his own record replaces the average referee from the next update, so I do not size him; a game between European-place rivals gives no other concrete reason to move, so I stay at 4.2."
    },
    "shots": {
     "lean": "higher",
     "adjust_pct": 5,
     "call": "Over 20.5 shots, about 28",
-    "text": "The numbers say 26.9 shots (Athletic 17.2, Betis 9.6), with Athletic's strong recent run already adding 13.4%. Betis take 15.7 shots a game away this season (flagged) and 15.6 in the last five, a gap that has held across 11 games, while their momentum (-3.4%) has not moved towards it. Athletic allow only about 11.5 shots a game lately, so the opponent explains much of the gap; I add a modest 5%, to about 28.2, well short of half of it."
+    "text": "The numbers say 26.9 shots (Athletic 17.2, Betis 9.6), with Athletic's strong recent run already adding 13.5%. Betis take 15.7 shots a game away this season (flagged) and 15.6 in the last five, a gap that has held across 11 games, while their momentum (-3.5%) has not moved towards it. Athletic allow only about 11.5 shots a game lately, so the opponent explains much of the gap; I keep a modest 5%, to about 28.2, well short of half of it."
    },
    "shots_on_target": {
     "lean": "higher",
     "adjust_pct": 4,
     "call": "Over 5.5 on target, about 9.5",
-    "text": "The numbers say 9.1 shots on target (Athletic 5.4, Betis 3.7); Betis put 5.7 on target a game away this season (flagged) and 5.2 in the last five, while their momentum (-4.3%) pulls the other way. With Antony and Lo Celso out and Fornals doubtful, Betis are a little less dangerous than in some of those games, so I add only 4%, to about 9.5."
+    "text": "The numbers say 9.1 shots on target (Athletic 5.4, Betis 3.7); Betis put 5.7 on target a game away this season (flagged) and 5.2 in the last five, while their momentum (-4.5%) pulls the other way. With Antony and Lo Celso out and Fornals doubtful, Betis are a little less dangerous than in some of those games, so I add only 4%, to about 9.5."
    },
    "sources": [
-    "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
     "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
-    "https://www.comuniate.com/noticias/39782/ultima-hora-de-fornals-llegara-a-la-jornada-17"
+    "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
+    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
    ],
    "team_news": {
-    "checked": "2026-12-20T09:40:00Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": {
      "out": [],
      "doubtful": [
@@ -8697,33 +7219,36 @@
      "doubtful": [
       {
        "name": "Pablo Fornals",
-       "reason": "muscle contracture, not training with the group on 18 Dec; club has not confirmed",
+       "reason": "muscle contracture, did not train on 18 Dec; one outlet says practically ruled out, not confirmed by the club or a second outlet",
        "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Jesús Gil Manzano",
+     "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Comuniate Athletic-Betis preview (18 Dec 17:11): Vivian back, Yeray doubt; Valverde's pre-match press conference searched but only old ones found. Only one outlet had Athletic news."
+     "searched": "Comuniate Athletic-Betis preview (18 Dec 17:11): Vivian back, Yeray doubt. 21 Dec ~09:25 UTC: searches for late changes found none; laliga.com match page lists no absences. Valverde's pre-match press conference not found."
     },
     "away": {
-     "searched": "Comuniate preview (18 Dec) and El Gol Digital (18 Dec 15:33) both list Ceballos, Valentín Gómez, Antony and Lo Celso out; Comuniate on Fornals (17 Dec); Natan and Junior Firpo back. No Pellegrini press conference found."
+     "searched": "Comuniate (18 Dec) and El Gol Digital (18 Dec 15:33, read again by the main session on 21 Dec) both list Ceballos, Valentín Gómez, Antony and Lo Celso out; El Gol Digital calls Fornals practically ruled out (no second source). 21 Dec: no later Betis news found; laliga.com match page lists no absences."
     },
     "referee": {
-     "searched": "Not published yet as of 20 Dec ~09:40 UTC: searched 'árbitro Athletic Real Betis San Mamés 21 diciembre designado VAR' (only old results); the iusport reprint of the round 17 designations (19 Dec 18:23, https://iusport.com/art/141858/alberola-rojas-arbitro-del-depor-real-madrid-y-martinez-munuera-del-celta-atletico) covers only the Sunday games; quienpita.com designations only to round 16; the rfef.es round 17 page found was from 2019-20. Monday's designation not out yet."
+     "searched": "21 Dec: laliga.com match page (stored copy 20 Dec) lists Jesús Gil Manzano first among six officials without role labels (first-listed = referee on these pages); no outlet reprint of the Monday designation found."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
-     "searched": "Comuniate (18 Dec) and El Gol Digital (18 Dec) probable XIs: Athletic with Unai Simón, Laporte, Paredes, Sancet, Berenguer, Nico and Iñaki Williams; Betis with Vallés, Bartra, Natan, Roca, Deossa, Isco, Abde and Cucho Hernández (the two outlets differ on a few names)."
+     "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
+     "searched": "El Gol Digital (18 Dec) probable XIs: Betis Vallés; Ortiz, Bartra, Natan, Fran García; Deossa, Marc Roca, Isco; Riquelme, Abde, Cucho. Athletic Unai Simón; Rincón, Paredes, Laporte, Yuri (or Johaneko); Prados, De Galarreta, Sancet; Berenguer, Nico Williams, Iñaki Williams. Comuniate (18 Dec) close to these. laliga.com line-ups section empty on 21 Dec."
     }
    },
-   "written_at": "2026-12-20T09:25:00Z"
+   "written_at": "2026-12-21T09:50:00Z"
   },
   "401885362": {
-   "overall": "Leaders FC Porto (1st, 40 points from 14 games, WWWDW) visit Famalicão (10th, 17 points, LWLWD) on Monday night; the numbers make Porto clear favourites (51%, 29% draw, 20% Famalicão) with about 2.5 goals. Porto score 2.1 a game away this season and have 12 goals in their last six, while Famalicão have scored 10 in their last six; both play again a week later (Famalicão at Casa Pia, Porto at home to Nacional), so rotation is unlikely from the schedule. The full research on 20 Dec found no current preview, press conference or team news for this match (results were older seasons, and the coaches speak on Sunday), so nobody is counted as out and news is thin. The referee looks to be Miguel Nogueira: A Bola's round-15 appointments article (16 Dec) is headed 'Miguel Nogueira apitará o Famalicão-FC Porto', though the page itself could not be read; his record replaces the average referee in the cards number once merged.",
+   "overall": "Leaders FC Porto (1st, 40 points from 14 games, WWWDW) visit Famalicão (10th, 17 points, LWLWD) on Monday night; the numbers make Porto clear favourites (51%, 29% draw, 20% Famalicão) with about 2.5 goals. Porto score 2.1 a game away this season and have 12 goals in their last six, while Famalicão have scored 10 in their last six; both play again a week later (Famalicão at Casa Pia, Porto at home to Nacional), so the schedule gives no reason to rotate. Searches on 20 and 21 Dec found no current preview, press conference or team news for this match (results were older seasons), so nobody is counted as out and news is thin. Miguel Nogueira referees, now confirmed on A Bola's round-15 appointments page, and his low card record (3.9 a game in seven) is already in the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -8734,19 +7259,19 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.6 corners",
-    "text": "The numbers say 9.6 corners (Famalicão 4.5, Porto 5.1). Famalicão's 4.5 is flagged as well below their season at home (6.0 a game), but they have won only 4.6 in their last five, and against the league leaders they should have less of the ball than usual, so the opponent explains the gap. Porto's 5.6 away is close to their number; I stay at 9.6."
+    "text": "The numbers say 9.6 corners (Famalicão 4.5, Porto 5.1). Famalicão's 4.5 is flagged as well below their season at home (6.0 a game), but they have won only 4.6 in their last five, and against the leaders they should have less of the ball than usual, so the opponent explains the gap. Porto's 5.6 away is close to their number; I stay at 9.6."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 5.4 cards",
-    "text": "The numbers say 5.4 cards (Famalicão 2.6, Porto 2.9), with form adding 5.5% for Porto (21 cards in their last six) and past meetings about 4-6% for each. Famalicão are booked 2.0 at home this season, a little below the numbers. Miguel Nogueira appears to referee (A Bola headline), and his own record will replace the average referee once merged, so I do not size him; I stay at 5.4."
+    "call": "Around 5.2 cards",
+    "text": "The numbers say 5.2 cards (Famalicão 2.4, Porto 2.7), with Porto's form (+5.5%, 21 cards in their last six) and past meetings (+4-6% each) in, and Miguel Nogueira's record (3.9 a game in seven, -4.7%) now taking a little off. Famalicão are booked 2.0 at home this season, close to their number. Nothing the numbers can't see points to a tense game, so I stay at 5.2."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 23.5 shots",
-    "text": "The numbers say 23.4 shots (Famalicão 10.6, Porto 12.8), with Porto's recent volume (87 shots in six, +7.0%) already counted. Porto take 12.9 away this season (15.0 lately) and Famalicão 11.2 at home (9.4 lately); with no line-up or game-plan news, the shots lesson keeps me at 23.4."
+    "text": "The numbers say 23.4 shots (Famalicão 10.6, Porto 12.8), with Porto's recent volume (87 shots in six, +6.8%) already counted. Porto take 12.9 away this season (15.0 lately) and Famalicão 11.2 at home (9.4 lately); with no line-up or game-plan news, the shots lesson keeps me at 23.4."
    },
    "shots_on_target": {
     "lean": "same",
@@ -8758,7 +7283,7 @@
     "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-20T08:00:00Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -8768,46 +7293,46 @@
    },
    "inputs": {
     "home": {
-     "searched": "20 Dec: 'Famalicão FC Porto Liga 15.ª jornada árbitro Farioli Armando Evangelista conferência de imprensa lesões'; 'Famalicão vs Porto prediction team news lineups Primeira Liga Gameweek 15 sportsmole' (only old-season previews); 'Famalicão FC Porto antevisão Liga 21 dezembro lesionados onzes prováveis' (2025 pages; soccerway antevisão fetched was the 9 Nov 2025 match, discarded). No current Famalicão team news; press conferences expected 20 Dec."
+     "searched": "21 Dec ~09:20 UTC: searched 'Famalicão FC Porto jornada 15 convocados ausências Farioli antevisão' (results: Dec 2025 Taça de Portugal Famalicão-FC Porto, Nov 2025 and Apr 2026 previews, nothing from 20-21 Dec 2026); soccerway Famalicão-FC Porto preview opened was the 9 Nov 2025 match, discarded. 20 Dec searches found the same. No current Famalicão team news."
     },
     "away": {
-     "searched": "Same three searches 20 Dec; no current FC Porto injury or suspension news (brief's card bans: none)."
+     "searched": "21 Dec: same search and pages; no current FC Porto injury or suspension news; our card data has no Porto ban."
     },
     "referee": {
-     "searched": "20 Dec: A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026) search-result headline 'Miguel Nogueira apitará o Famalicão-FC Porto'; the page itself was blocked to fetch, so read from the headline only."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026), read by the main session on 21 Dec: Miguel Nogueira (earlier only the search headline)."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Same searches 20 Dec; no probable XIs for this match found."
+     "searched": "21 Dec: no probable XIs for this match in the search results."
     }
    },
-   "written_at": "2026-12-20T10:25:00Z"
+   "written_at": "2026-12-21T09:50:00Z"
   },
   "401885363": {
-   "overall": "Braga (7th) and Académico de Viseu (8th) are level on 21 points from 14 games, but come in differently: Braga have won three of their last five (WWDWL) while Viseu have one point from their last four (WLLLD). The numbers make Braga clear favourites (56% home win, about 2.9 goals). Viseu lose Luís Silva to a fifth-yellow ban from our own card data, which the numbers already count; no page published injury or suspension news for either side two days out, and no coach's words about the game turned up, so news is thin. João Gonçalves (Porto) referees, per Record and Flashscore.pt, and the numbers use his card record from the next update. Braga play again at Marítimo six days later and Viseu not until 3 January, so rotation is unlikely; with nothing the numbers can't see, every stat stays at the numbers.",
+   "overall": "Braga (7th) and Académico de Viseu (8th) are level on 21 points from 14 games but come in differently: Braga have won three of their last five (WWDWL) while Viseu have one point from their last four (WLLLD), and the numbers make Braga clear favourites (55% home win, about 2.9 goals). Viseu lose Luís Silva to a fifth-yellow ban from our own card data, which the numbers already count; searches on 20 and 21 Dec found no injury or suspension news and no coach's words for either side (results were older seasons or statistics pages), so news is thin. João Gonçalves referees (Record, and A Bola's round-15 list), and his high card record over only three games is now in the numbers. Braga play again at Marítimo six days later and Viseu not until 3 January, so rotation is unlikely; with nothing the numbers can't see, every stat stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals (Braga 1.9, Viseu 1.0), with both sides' small form boosts already in. Braga score 2.2 a game at home this season and 2.0 in the last five. Viseu's 1.0 is flagged below their 1.4 a game away, but their last five away games also gave 1.0 and they have one point from four, so I find no reason to move off the numbers and stay at 2.9."
+    "text": "The numbers say 2.9 goals (Braga 1.9, Viseu 1.0), with both sides' small form boosts already in. Braga score 2.2 a game at home this season and 2.0 in the last five. Viseu's 1.0 is flagged below their 1.4 a game away, but their last five away also gave 1.0, they have one point from four and Luís Silva's ban is counted, so I find no reason to move and stay at 2.9."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 corners",
-    "text": "The numbers say 9.2 corners (Braga 5.9, Viseu 3.3), with Braga's corner form (+6.6%) and Viseu's (+2.8%) already counted. Braga take 5.4 at home this season but 7.8 lately; Viseu 2.4 away but 6.8 lately. Those recent runs pull in opposite directions from the season figures and the momentum already uses them, so I stay at 9.2."
+    "text": "The numbers say 9.2 corners (Braga 6.0, Viseu 3.2), with Braga's corner form (+6.4%) and Viseu's (+3.1%) already counted. Braga take 5.4 at home this season but 7.8 lately; Viseu 2.4 away but 6.8 lately. Those recent runs pull in opposite directions from the season figures and momentum already uses them, so I stay at 9.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5 cards",
-    "text": "The numbers say 4.8 cards (Braga 1.8, Viseu 3.0), close to both seasons (Braga 2.0 at home, Viseu 3.7 away, 2.6 lately). João Gonçalves has been appointed and his record goes into the numbers on the next update, so I do not size him; nothing else points to a tense game, so I stay at 4.8."
+    "text": "The numbers say 5.0 cards (Braga 1.9, Viseu 3.1), close to both seasons (Braga 2.0 at home, Viseu 3.7 away, 2.6 lately). João Gonçalves's record (7.3 a game, but in only three games) is now counted (+4.7%, blended with average games), so I do not size him again; nothing else points to a tense game, so I stay at 5.0."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 30 shots",
-    "text": "The numbers say 30.1 shots (Braga 19.5, Viseu 10.5), after form already added 9.5% and 12.8%. Braga take 18.0 a game at home and Viseu 9.7 away (15.4 lately), so the total sits near the real seasons. No absence or rotation was reported, so I stay at 30.1."
+    "text": "The numbers say 30.0 shots (Braga 19.5, Viseu 10.5), after form already added 9.7% and 12.7%. Braga take 18.0 a game at home and Viseu 9.7 away (15.4 lately), so the total sits near the real seasons. No absence or rotation was reported, so by our shots rule I stay at 30.0."
    },
    "shots_on_target": {
     "lean": "same",
@@ -8816,12 +7341,11 @@
     "text": "The numbers say 9.4 shots on target (Braga 6.2, Viseu 3.2). Braga put 6.7 on target at home this season (5.4 lately) and Viseu 4.0 away (4.6 lately), so the numbers are a touch low for Viseu but within normal swings; with no team news either way I stay at 9.4."
    },
    "sources": [
-    "https://starting11.com/fixtures/sc-braga-vs-academico-viseu",
-    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic",
-    "https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-fabio-melo-substitui-anzhony-rodrigues-no-sc-braga-academico-de-viseu/4UECKR0n/"
+    "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217",
+    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic"
    ],
    "team_news": {
-    "checked": "2026-12-20T19:17:15Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": null,
     "away": null,
     "referee": {
@@ -8831,79 +7355,82 @@
    },
    "inputs": {
     "home": {
-     "searched": "20 Dec ~19:15 UTC: searches 'Braga Académico de Viseu pré-jogo onzes prováveis lesionados árbitro', an English preview query and a Portuguese press-conference query; read starting11 (no injury list), Record and Flashscore.pt (referee only); no club or A Bola/Record team-news page for this match found. Results otherwise were betting sites (skipped). No Braga absences found."
+     "searched": "21 Dec ~09:25 UTC: searched 'Braga Académico de Viseu jornada 15 antevisão ausências lesionados' (results: statistics and prediction sites, not used; Flashscore absences pages undated or another season). 20 Dec: starting11 (no injury list), Record and Flashscore.pt (referee only). No Braga absences found."
     },
     "away": {
-     "searched": "20 Dec ~19:15 UTC: searches 'Braga Académico de Viseu pré-jogo onzes prováveis lesionados árbitro', an English preview query and a Portuguese press-conference query; read starting11 (no injury list), Record and Flashscore.pt (referee only); no club or A Bola/Record team-news page for this match found. Results otherwise were betting sites (skipped). Only the brief's Luís Silva card ban (our data) known."
+     "searched": "21 Dec: same search and pages; no Viseu team news. Only the Luís Silva card ban from our own data is known."
     },
     "referee": {
-     "searched": "Record 16 Dec round-15 appointments and Flashscore.pt 18 Dec: João Gonçalves (AF Porto)"
+     "searched": "Record 16 Dec round-15 appointments and Flashscore.pt 18 Dec: João Gonçalves; also on A Bola's round-15 page read by the main session on 21 Dec."
     },
     "lineups": {
      "status": "not found",
      "source": "https://starting11.com/fixtures/sc-braga-vs-academico-viseu",
-     "searched": "starting11 (positions only, no names) and a Portuguese 'onzes prováveis' search"
+     "searched": "starting11 (positions only, no names); no 'onzes prováveis' page found on 20-21 Dec."
     }
    },
-   "written_at": "2026-12-20T19:17:15Z"
+   "written_at": "2026-12-21T09:50:00Z"
   },
   "401885358": {
-   "overall": "Sporting CP, 3rd with 30 points from 14 games (WWLWW), host bottom side Estoril, 18th with 6 points from 13 games (LLLDW), so the numbers make Sporting heavy favourites (76%, 16% draw, 8% Estoril) and expect about 3.6 goals, most of them Sporting's. Maxi Araújo misses the game with a five-yellow ban, which the numbers already count (about -7% on Sporting's goals); Sporting go to Benfica for the derby seven days later, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked, no referee is known to us and nobody else is counted as out. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Sporting CP, 3rd with 30 points from 14 games (WWLWW), host bottom side Estoril, 18th with 6 points from 13 games (LLLDW), and the numbers make Sporting heavy favourites (76%, 16% draw, 8% Estoril) with about 3.6 goals, most of them Sporting's. Maxi Araújo misses the game with a five-yellow ban from our card data, which the numbers already count (about -7% on Sporting's goals, +6% on Estoril's). Sporting go to Benfica for the derby seven days later, so some rotation is possible, but the full research on 21 Dec found nothing current: searches returned only older-season previews and press conferences, so no injury, coach's words or probable XI is known for either side and news was thin. David Silva referees (A Bola's round-15 appointments, 16 Dec), and his record goes into the cards number from the next update. With nothing the numbers can't see, every stat stays at the numbers; Sporting's flagged shot figures are explained by a weak, shot-conceding opponent rather than by any known change.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Sporting 2.7, Estoril 0.9), with Maxi Araújo's ban already taking about 7% off Sporting and adding about 6% to Estoril. Sporting score 2.2 a game at home this season (1.8 in the last five), below the 2.7 here, but Estoril have conceded 13 in their last six and sit bottom, so the opponent explains much of that gap. No team news checked yet, so I stay at 3.6."
+    "text": "The numbers say 3.6 goals (Sporting 2.7, Estoril 0.9), with Maxi Araújo's ban already taking about 7% off Sporting and adding about 6% to Estoril. Sporting score 2.2 a game at home this season (1.8 in the last five), below the 2.7 here, but Estoril sit bottom and have conceded 13 in their last six, so the opponent explains much of that gap. No team news or rotation hint before the derby was found, so I stay at 3.6."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners (Sporting 6.2, Estoril 3.4), with Sporting's form adding 3%. Sporting win 5.9 a game at home (4.6 lately) and Estoril 2.8 away (4.8 lately), both close to their numbers against this kind of opponent. Nothing known yet points either way, so I stay at 9.7."
+    "text": "The numbers say 9.7 corners (Sporting 6.2, Estoril 3.4), with Sporting's form adding 2.9% and past meetings 1.9%. Sporting win 5.9 a game at home (4.6 lately) and Estoril 2.8 away (4.8 lately), both close to their numbers against this kind of opponent. No tactical or line-up news was found, so I stay at 9.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.4 cards",
-    "text": "The numbers say 4.4 cards (Sporting 1.9, Estoril 2.5). Estoril's 2.5 is flagged as far above their season away (0.8 a game, but in only four games, and 1.6 in their last five), while a bottom side chasing a favourite usually picks up more bookings than its average, so the small sample and the opponent explain much of the gap. The referee is not known to us yet, so an average one is used; I stay at 4.4 until the full research."
+    "text": "The numbers say 4.4 cards (Sporting 1.9, Estoril 2.5). Estoril's 2.5 is flagged as far above their season away (0.8 a game, but in only four games, and 1.6 in their last five), and a bottom side chasing a favourite usually picks up more bookings than its average, so the small sample and the opponent explain much of the gap. David Silva has been appointed and his own record replaces the average referee from the next update, so I do not size him; I stay at 4.4."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29 shots",
-    "text": "The numbers say 28.8 shots (Sporting 19.7, Estoril 9.1), with Sporting's form already adding 12.9% after Estoril conceded 104 shots in their last six. Sporting's 19.7 is flagged as above their season at home (15.4, and 14.0 lately), but Estoril allow far more shots than most visitors, and our shots lesson asks for a concrete fact before leaning lower; none is known yet, so I stay at 28.8."
+    "text": "The numbers say 28.8 shots (Sporting 19.7, Estoril 9.1), with Sporting's form already adding 13.0% after Estoril conceded 104 shots in their last six. Sporting's 19.7 is flagged above their home season (15.4, 14.0 lately), but Estoril allow far more shots than most visitors, and our shots lesson needs a concrete fact (a rotated attack, a stated plan) before leaning lower; the research found none, so I stay at 28.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.7 shots on target",
-    "text": "The numbers say 9.7 shots on target (Sporting 6.8, Estoril 2.9). Sporting's 6.8 is flagged as above their season at home (5.0, but 5.8 in the last five), and Estoril have conceded 33 on target in their last six, so the weak opponent explains part of the gap. With no team news checked yet, I stay at 9.7."
+    "text": "The numbers say 9.7 shots on target (Sporting 6.8, Estoril 2.9). Sporting's 6.8 is flagged above their home season (5.0, but 5.8 in the last five), and Estoril have conceded 33 on target in their last six, so the weak opponent explains part of the gap. With no team news or line-up hint found, I stay at 9.7."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401885358"
+    "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
    ],
    "team_news": {
-    "checked": "2026-12-20T10:25:00Z",
+    "checked": "2026-12-21T09:50:00Z",
     "home": null,
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "David Silva",
+     "source": "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 60 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "21 Dec ~09:15-09:35 UTC (full research): searched 'Sporting Estoril jornada 15 antevisão onze provável lesionados conferência de imprensa' and 'Sporting Estoril 22 dezembro Rui Borges Estoril Praia convocados árbitro nomeado'; results were March 2025 and Jan 2024 Sporting-Estoril previews and a 2025 Rui Borges press conference (stale); a Bola na Rede piece announcing Rui Borges's pre-match press conference and an RTP piece appeared undated and were not opened (fetch budget used); the main session ran one more search for the press conference and found only 2025 pages. Nothing dated 20-21 Dec 2026. No current Sporting team news; only Maxi Araújo's card ban (our data) is known."
     },
     "away": {
-     "searched": "Light stage, about 60 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "21 Dec ~09:15-09:35 UTC (full research): searched 'Sporting Estoril jornada 15 antevisão onze provável lesionados conferência de imprensa' and 'Sporting Estoril 22 dezembro Rui Borges Estoril Praia convocados árbitro nomeado'; results were March 2025 and Jan 2024 Sporting-Estoril previews and a 2025 Rui Borges press conference (stale); a Bola na Rede piece announcing Rui Borges's pre-match press conference and an RTP piece appeared undated and were not opened (fetch budget used); the main session ran one more search for the press conference and found only 2025 pages. Nothing dated 20-21 Dec 2026. No current Estoril team news."
     },
     "referee": {
-     "searched": "Light stage, about 60 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026 19:14), read by the main session on 21 Dec: David Silva (assistants Carlos Campos, Nélson Cunha; VAR Cláudia Ribeiro)."
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light stage, about 60 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "21 Dec: same two searches; no probable XIs ('onze provável') for this match, only older-season ones."
     }
    },
-   "written_at": "2026-12-20T10:25:00Z"
+   "written_at": "2026-12-21T09:50:00Z"
   }
  }
 }
