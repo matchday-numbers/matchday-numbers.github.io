@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-21T19:17:19+00:00",
+ "written_at": "2026-12-21T19:46:46+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-21T16:19:16Z",
+  "latest_at": "2026-12-21T19:16:58Z",
   "failed": [],
   "runs": [
+   {
+    "id": 50878595503,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-21T19:16:58Z",
+    "title": "Analyst view: confirmed XIs for Chelsea-Villa and Athletic-Betis (20:\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50878595503",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 50844453717,
     "event": "push",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 50690868475,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-20T22:50:01Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/50690868475",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-21T16:19:37.978777+00:00",
-  "live_meta_updated_at": "2026-12-21T16:19:37.978777+00:00",
+  "repo_meta_updated_at": "2026-12-21T19:17:19.497299+00:00",
+  "live_meta_updated_at": "2026-12-21T19:17:19.497299+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
