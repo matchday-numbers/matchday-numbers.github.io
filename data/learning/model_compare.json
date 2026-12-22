@@ -1,89 +1,89 @@
 {
- "matches": 421,
+ "matches": 505,
  "same": 199,
- "differ": 222,
+ "differ": 306,
  "stats": {
   "goals": {
    "miss": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
    "1x2": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
    "lines": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
-   "take80_model2": 0.811,
-   "take80_model3": 0.811,
+   "take80_model2": 0.82,
+   "take80_model3": 0.82,
    "verdict": "too early"
   },
   "corners": {
    "miss": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
    "lines": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
-   "take80_model2": 0.847,
-   "take80_model3": 0.847,
+   "take80_model2": 0.866,
+   "take80_model3": 0.866,
    "verdict": "too early"
   },
   "cards": {
    "miss": {
-    "model3_gain": 0.023,
-    "z": 2.07,
-    "n": 210
+    "model3_gain": 0.0193,
+    "z": 2.18,
+    "n": 284
    },
    "lines": {
-    "model3_gain": 0.003,
-    "z": 2.15,
-    "n": 210
+    "model3_gain": 0.0022,
+    "z": 1.95,
+    "n": 284
    },
-   "take80_model2": 0.814,
-   "take80_model3": 0.838,
+   "take80_model2": 0.827,
+   "take80_model3": 0.849,
    "verdict": "model 3 better"
   },
   "shots": {
    "miss": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
    "lines": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 222
+    "n": 306
    },
-   "take80_model2": 0.82,
-   "take80_model3": 0.82,
+   "take80_model2": 0.83,
+   "take80_model3": 0.83,
    "verdict": "too early"
   },
   "shots_on_target": {
    "miss": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 221
+    "n": 305
    },
    "lines": {
     "model3_gain": 0.0,
     "z": 0.0,
-    "n": 221
+    "n": 305
    },
-   "take80_model2": 0.837,
-   "take80_model3": 0.837,
+   "take80_model2": 0.82,
+   "take80_model3": 0.82,
    "verdict": "too early"
   }
  },
  "overall": "model 3 better",
- "made_at": "2026-12-15 07:39 UTC"
+ "made_at": "2026-12-22 07:39 UTC"
 }

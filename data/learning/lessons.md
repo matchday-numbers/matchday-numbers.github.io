@@ -13,6 +13,19 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   game or "both sides cautious" is not enough. Explain the circumstances in the text as always.
 
 ## Held lessons, no change possible yet
+- 2026-12-22: still held, no change this week. Largest |z| held: [bias] europa-league shots on target +1.41 (n = 53,
+  z = 3.31, held again) — same as 15 Dec: one joint European fit, Champions League shots on target run the other way
+  (−1.43, n = 36, z = −2.69, held), so no joint setting can fix both. [adjust] cards (−0.05, n = 527, z = −3.19),
+  momentum on cards (n = 458, z = −3.2) and referee on cards (n = 327, z = −2.74) still held on the whole season, mostly
+  pre-1 Dec matches (that change is kept; live model 3 beats model 2 on cards, z = 2.18, n = 284). Queued: europa-league
+  shots +1.81 (n = 53, z = 2.52); bundesliga shots +2.12 (n = 54, z = 2.24) and shots on target +1.02 (n = 54, z = 2.28,
+  first time held); ligue-1 shots +2.25 (n = 45, z = 2.6); serie-a corners +0.89 (n = 60, z = 2.39, held 5th time);
+  primeira-liga corners +1.02 (n = 42, z = 2.03, first time held); premier-league shots on target +0.90 (n = 69,
+  z = 2.84); [take80] goals 82% of 568 (given 85%), z = −2.14 (held 2nd time; no non-owner setting to test). Good news
+  held: [error] shots better than league averages by 0.28 (n = 618, z = 2.89), goals by 0.04 (z = 2.54), shots on target
+  by 0.08 (z = 2.12, first time held); [views] corners lean right 25 of 37 (68%, z = 2.14): nothing to fix.
+  [views] shots (z = −2.02) is the 8 Dec line's target, now kept. Retest league-level biases once this season can be
+  added to the backtest.
 - 2026-12-15: still held, no change this week. The largest |z| held finding was a tie (3.31): [adjust] cards (the
   1 Dec change's target, now kept; on post-change matches it is −0.03, z = −1.77, not a SIGNAL) and [bias]
   europa-league shots on target +1.41 (n = 53, z = 3.31, held: WATCH 8 Dec). The Europe bias has no setting to test:
@@ -47,6 +60,9 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   Working as intended; no change needed.
 
 ## Watching (not acted on yet)
+- 2026-12-22: WATCH: [take] shots on target −0.05 vs the numbers (n = 141, z = −1.58, was NOISE); [take] cards +0.05
+  better (n = 53, z = 1.88); derby on cards hurt 0.44 (n = 16); serie-a shots on target +0.91 (n = 60, z = 2.0);
+  premier-league goals +0.32 and shots +1.07 (n = 70); ligue-1 corners +0.94 (n = 45); europa-league goals +0.38.
 - 2026-12-15: WATCH: [take] shots −0.17 (n = 109, z = −1.99, was SIGNAL); views on corners right 21 of 31 (z = 1.98);
   bundesliga shots on target +1.01 (n = 45); derby on cards hurt 0.44 (n = 16); ligue-1 corners +0.94 (n = 45),
   primeira-liga corners +0.95 (n = 35); serie-a shots +1.55 (n = 50); europa-league goals +0.38, bundesliga goals +0.46.
@@ -75,7 +91,7 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
 - 2026-11-17: [bias] la-liga goals −1.08 (n = 10), premier-league corners −1.55 (n = 10), conference-league goals −0.60 (n = 18).
 
 ## Applied (see changelog.md)
-- 2026-12-08: [views] shots (n = 144, z = −2.83, held): line added to "For the subjective view" (lean lower on shots
+- 2026-12-08 (KEPT 22 Dec): [views] shots (n = 144, z = −2.83, held): line added to "For the subjective view" (lean lower on shots
   only with a concrete new fact). Check: the views-on-shots finding at the next 2 reviews (15 and 22 Dec).
 - 2026-12-01 (KEPT 15 Dec): [adjust] cards: adjustments hurt by 0.08 per match vs base (n = 244, z = −2.76), HELD (SIGNAL 24 Nov,
   n = 119, z = −2.07); inside it momentum on cards (n = 226, z = −2.68) and referee on cards (n = 210, z = −2.51).

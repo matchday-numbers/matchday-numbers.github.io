@@ -3,7 +3,7 @@
 One entry per change: date; finding (kind/key, n, z); change (file, old -> new); backtest before/after;
 status (on trial / kept / reverted); check (target finding at the next 2 reviews).
 
-- 2026-12-08 — **on trial** (check 1 of 2 on 15 Dec: improving. Since 9 Dec the views leaned on shots only 2 times in
+- 2026-12-08 — **kept** (check 2 of 2 on 22 Dec: since 15 Dec the views leaned on shots 7 more times, all right ([views] shots overall 64 of 153, 42%, was 57 of 146; still SIGNAL only because of the pre-8 Dec views); [take] shots fell to NOISE (−0.10, n = 116, z = −1.18; was −0.21 SIGNAL 8 Dec, −0.17 WATCH 15 Dec).) Earlier: (check 1 of 2 on 15 Dec: improving. Since 9 Dec the views leaned on shots only 2 times in
   125 scored matches, both right; [views] shots overall 57 of 146 (39%), still SIGNAL on the old views; [take] shots
   down from SIGNAL −0.21 to WATCH −0.17, n = 109, z = −1.99. Decide 22 Dec). Finding: [views] shots, lean right 55 of 144 (38%), z = −2.83, HELD (SIGNAL 1 Dec).
   Change: a line in lessons.md "For the subjective view" (route for view lessons; no model setting touched):
