@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-23T16:10:35+00:00",
+ "written_at": "2026-12-23T19:07:41+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-23T10:24:33Z",
+  "latest_at": "2026-12-23T16:10:13Z",
   "failed": [],
   "runs": [
+   {
+    "id": 51377966326,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-23T16:10:13Z",
+    "title": "Analyst views: prune old views (17:07 deep run, no matches today)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51377966326",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 51308810353,
     "event": "schedule",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 51164379302,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-22T20:40:01Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51164379302",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-23T10:24:57.095644+00:00",
-  "live_meta_updated_at": "2026-12-23T10:24:57.095644+00:00",
+  "repo_meta_updated_at": "2026-12-23T16:10:35.915801+00:00",
+  "live_meta_updated_at": "2026-12-23T16:10:35.915801+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
