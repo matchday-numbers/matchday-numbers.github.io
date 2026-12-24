@@ -1,102 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401885360": {
-   "overall": "Rio Ave (15th, 12 points from 14 games, LLDDW, coached by Vasco Seabra) host Benfica (2nd, 37 points, three behind leader Porto, seven straight league wins under Marco Silva), and the numbers make Benfica clear favourites (76%, 16% draw, 8% Rio Ave) with about 3.6 goals, most of them Benfica's. Benfica host Sporting eight days later, so heavy rotation is unlikely and nothing pointed to it; Marco Silva asked for 'a strong Benfica, close to our best version', and Seabra for a Rio Ave 'close to perfection'. The deep check on 21 Dec found one dated preview: it lists Rio Ave's Zé Carlos and Marios Vrousai as injured and Benfica's Leandro Barreiro as doubtful (muscle); Barreiro, Lenglet and Jhon Durán were ruled out by Marco Silva before the Europa League game on 10 Dec, but nothing newer confirms them for tonight, so all are shown as doubts, not counted. Luís Godinho referees (João Casegas on VAR) and his record, 4.7 cards a game, is already in the cards number.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Rio Ave 0.9, Benfica 2.7). Benfica score 3.0 a game away this season and 3.4 in their last five, and their 20 goals in the last six are already counted (+3.1%); Rio Ave score 1.1 at home and Tamble Monteiro has scored in their last two. Benfica's doubts (Barreiro, Durán, Lenglet) are squad players behind Pavlidis and the starting midfield, and Rio Ave's injured Zé Carlos and Vrousai are only in one report, so nothing is firm enough to move; I stay at 3.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 10.1 corners (Rio Ave 3.4, Benfica 6.7). Benfica's 6.7 is flagged as above their season away (5.1 in ten games), but it matches their last five away (6.8), and Rio Ave's drop to 2.4 a game lately is already in (-7.2%); a home side expected to sit back against the favourite tends to concede corners, so the opponent backs the number. I stay at 10.1."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards (Rio Ave 2.8, Benfica 1.8). Both sides are flagged: Rio Ave are booked 1.8 at home this season but 2.8 in their last five, and Benfica 3.1 away but only 1.4 in their last five, so the numbers follow recent form, with Benfica's -7.9% already counted; the deep check found no reason to prefer the season figures. Luís Godinho (4.7 a game in ten, -1.6%) is counted too, so I stay at 4.5."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 27 shots",
-    "text": "The numbers say 27.1 shots (Rio Ave 8.6, Benfica 18.4). Benfica have taken 21.6 a game in their last five away (+8.2% counted) and Rio Ave's lower volume is already counted (-10.0%), so the numbers sit between season and form. Benfica's doubts are not first-choice attackers and no rotation was hinted with Sporting eight days away, so under our shots lesson I stay at 27.1."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 shots on target",
-    "text": "The numbers say 9.8 shots on target (Rio Ave 3.3, Benfica 6.5). Benfica hit 5.8 a game away this season and 8.4 in their last five, which form and past meetings already add (+3.9% and +4.1%); Rio Ave's 3.3 matches their season. The reported Rio Ave injuries (Zé Carlos, Vrousai) come from one page only, so I stay at 9.8."
-   },
-   "sources": [
-    "https://worldofsports.io/a/primeira-liga/benfica-visita-rio-ave-a-procura-da-oitava-vitoria-seguida-na-liga-4580-21221-1797812044",
-    "https://www.abola.pt/noticias/benfica-marco-silva-revela-tres-ausencias-2026120914562519250",
-    "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
-   ],
-   "team_news": {
-    "checked": "2026-12-21T16:19:07Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Zé Carlos",
-       "reason": "injured (one report)",
-       "source": "https://worldofsports.io/a/primeira-liga/benfica-visita-rio-ave-a-procura-da-oitava-vitoria-seguida-na-liga-4580-21221-1797812044"
-      },
-      {
-       "name": "Marios Vrousai",
-       "reason": "injured (one report)",
-       "source": "https://worldofsports.io/a/primeira-liga/benfica-visita-rio-ave-a-procura-da-oitava-vitoria-seguida-na-liga-4580-21221-1797812044"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Leandro Barreiro",
-       "reason": "muscle injury, doubtful",
-       "source": "https://worldofsports.io/a/primeira-liga/benfica-visita-rio-ave-a-procura-da-oitava-vitoria-seguida-na-liga-4580-21221-1797812044"
-      },
-      {
-       "name": "Clément Lenglet",
-       "reason": "physical problem, ruled out 10 Dec; no update",
-       "source": "https://www.abola.pt/noticias/benfica-marco-silva-revela-tres-ausencias-2026120914562519250"
-      },
-      {
-       "name": "Jhon Durán",
-       "reason": "physical problem, ruled out 10 Dec; no update",
-       "source": "https://www.abola.pt/noticias/benfica-marco-silva-revela-tres-ausencias-2026120914562519250"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Luís Godinho",
-     "source": "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "21 Dec ~16:20 UTC (deep run): searched 'Rio Ave Benfica ... conferência de imprensa convocados lesionados dezembro 2026' and 'Benfica Marco Silva antevisão Rio Ave Barreiro lesão Vrousai Zé Carlos'; zerozero and O Jogo previews failed to open; Flashscore Bruma piece is the 2025-26 game (rejected); read worldofsports.io preview dated 21 Dec 2026 and A Bola 9 Dec 2026 (Marco Silva's absences before OFI). Rio Ave: Zé Carlos and Vrousai injured per worldofsports only (single outlet), so shown as doubts."
-    },
-    "away": {
-     "searched": "21 Dec ~16:20 UTC (deep run): searched 'Rio Ave Benfica ... conferência de imprensa convocados lesionados dezembro 2026' and 'Benfica Marco Silva antevisão Rio Ave Barreiro lesão Vrousai Zé Carlos'; zerozero and O Jogo previews failed to open; Flashscore Bruma piece is the 2025-26 game (rejected); read worldofsports.io preview dated 21 Dec 2026 and A Bola 9 Dec 2026 (Marco Silva's absences before OFI). Benfica: Barreiro doubtful (worldofsports 21 Dec); Barreiro, Lenglet, Durán out per Marco Silva on 9 Dec (A Bola) for the 10 Dec game, no newer confirmation."
-    },
-    "referee": {
-     "searched": "A Bola round-15 appointments (16 Dec 2026) and worldofsports preview 21 Dec: Luís Godinho, VAR João Casegas."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "21 Dec deep run: Bola na Rede probable XIs page in results is for an older meeting; no dated probable XI for this match."
-    }
-   },
-   "written_at": "2026-12-21T16:19:07Z"
-  },
   "401883300": {
    "overall": "RC Celta Fortuna, Celta's reserve side, are 20th with 16 points from 18 games (3 wins, 7 draws, 8 defeats; LDDLD), in the relegation places, and Eldense 16th on 21 (WLWDL), so this is a bottom-half meeting at Balaídos on Monday evening, with the numbers making Celta Fortuna slight favourites (46%, 29% draw). Celta Fortuna's main scorer is A. Marín with 9 goals (LaLiga's page); a deeper search on the afternoon of 21 Dec again found no team news, press conference or probable XI for either side, so nobody is counted as out and the view rests on the numbers, form and the season figures. Gorka Etayo Herrera is listed first among the officials on LaLiga's match page (no role labels), and his record (5.0 cards a game in 26) is now in the numbers. Both teams next play on 4 January, 14 days later, so the schedule gives no reason to rotate, although a reserve side's squad can change with the first team's needs; no report of that was found.",
    "goals": {
@@ -657,352 +561,761 @@
    "written_at": "2026-12-22T20:05:00Z"
   },
   "401878737": {
-   "overall": "Aston Villa, 7th with 25 points (DWDWW), host Leeds United, 5th with 27 points (WLWDW), on Boxing Day; the numbers give Villa 40%, the draw 30% and Leeds 29%, with about 2.6 goals. João Gomes (sent off last match) misses out for Villa and Ethan Ampadu (fifth yellow) for Leeds; both bans are already in the numbers. Both play again within four days (Villa host Liverpool on 30 Dec, Leeds go to Hull on 29 Dec), so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Aston Villa, 7th with 25 points and unbeaten in 12 league games (three wins in the last four, 2-0 at Chelsea on Monday), host Leeds United, 5th with 27 points, on Boxing Day; the numbers give Villa 40%, the draw 30% and Leeds 29%, with about 2.6 goals. Villa miss João Gomes (red card at Chelsea) and, in Emery's own words, Amadou Onana, Victor Lindelöf and Leon Goretzka; Leeds miss Ethan Ampadu (fifth yellow, which Farke called perhaps his most important player) and Brenden Aaronson, with Anton Stach and Gabriel Gudmundsson extremely doubtful and Jean-Matteo Bahoya doubtful. The bans are already in the numbers and the other confirmed absences will be counted once this team news is merged; the doubts are not. Robert Jones referees (announced by Leeds), and his record will be counted too. Both play again within four days (Villa host Liverpool on 30 Dec, Leeds go to Hull on 29 Dec), but neither coach hinted at rotation. I lean a little higher on goals for Villa's scoring run and Leeds' weakened midfield; everything else stays at the numbers.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.6 goals",
-    "text": "The numbers say 2.6 goals (Villa 1.4, Leeds 1.2), already trimming Villa about 5% for João Gomes' ban and Leeds 1.5% for Ampadu's. Villa's 1.4 is flagged as low next to their season at home (1.9 a game, 2.8 in the last five), but momentum already lifts them a little and Leeds have conceded only 4 in their last six; without research to say the gap is real here, I stay at 2.6."
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 2.7 goals",
+    "text": "The numbers say 2.6 goals (Villa 1.4, Leeds 1.2), flagged as low for Villa, who score 1.9 a game at home this season and 2.8 in their last five, 16 in their last six across a 12-game unbeaten run; momentum adds only about 0.6% for that. Leeds have conceded just 4 in their last six, which explains part of the gap, but they now lose Ampadu in front of the defence and probably Stach and Gudmundsson too, none of which the numbers see for Villa's side. Villa's own absentees (Onana, Lindelöf, Goretzka) are defenders and midfielders who score little. I go about 5% up, to roughly 2.7."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 9.6 corners (Villa 5.6, Leeds 4.0). Villa have won 6.6 a game at home this season and 41 in their last six, while Leeds have given away only 23 in their last six; momentum counts both. Nothing else is known yet, so I stay at 9.6."
+    "text": "The numbers say 9.6 corners (Villa 5.6, Leeds 4.0). Villa win 6.6 a game at home and 41 in their last six, while Leeds have given away only 23 in their last six; momentum weighs both. Leeds are expected in a back three with wing-backs (Bard likely for Gudmundsson), which says nothing clear about corners, so I stay at 9.6."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.3 cards (Villa 1.7, Leeds 2.6), with Villa's 17 cards in their last six already adding about 4%. The referee is not known to us yet, so the numbers use an average one; I stay at 4.3 until he is named."
+    "text": "The numbers say 4.3 cards (Villa 1.7, Leeds 2.6), with Villa's 17 cards in their last six already adding about 4%. Robert Jones has been appointed (Leeds announced it on 22 Dec) and his card record goes into the numbers once this is merged, so I do not count him again. Nothing else points either way: I stay at 4.3."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.2 shots (Villa 13.8, Leeds 12.3); Leeds' 89 shots in their last six already add about 5%. Villa take 15.8 a game at home, a bit above what the numbers expect, but with no team news yet and the shots lesson asking for concrete facts, I stay at 26.2."
+    "text": "The numbers say 26.2 shots (Villa 13.9, Leeds 12.3); Leeds' 89 shots in their last six already add about 5%. Villa take 15.8 a game at home and Leeds are among the most physical sides, per Farke, but the shots lesson asks for a concrete fact before moving and the absences on both sides are mostly defensive, so I stay at 26.2."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8 on target",
-    "text": "The numbers say 8.2 on target (Villa 4.6, Leeds 3.6); Leeds' side is trimmed about 6% because Villa have allowed only 18 on target in their last six. Villa manage 5.7 a game at home this season; nothing new points either way yet, so I stay at 8.2."
+    "text": "The numbers say 8.2 on target (Villa 4.6, Leeds 3.6); Leeds' side is trimmed about 6% because Villa have allowed only 18 on target in their last six. Villa manage 5.7 a game at home, with Jackson on 9 league goals and Alysson scoring twice at Chelsea, but I keep the small lean to goals alone and stay at 8.2."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878737"
+    "https://thefalse9.com/2026/12/aston-villa-vs-leeds-united-lineups-team-news-gomes-ampadu-26-december.html",
+    "https://dave.sport/news/aston-villa-vs-leeds-preview-boxing-day/",
+    "https://dave.sport/news/aston-villa-vs-leeds-injury-news/",
+    "https://dave.sport/news/aston-villa-news-today-24-december-2026/",
+    "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
+    "checked": "2026-12-24T19:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "João Gomes",
+       "reason": "suspended, red card at Chelsea",
+       "source": "https://thefalse9.com/2026/12/aston-villa-vs-leeds-united-lineups-team-news-gomes-ampadu-26-december.html"
+      },
+      {
+       "name": "Amadou Onana",
+       "reason": "knee injury (Emery)",
+       "source": "https://thefalse9.com/2026/12/aston-villa-vs-leeds-united-lineups-team-news-gomes-ampadu-26-december.html"
+      },
+      {
+       "name": "Victor Lindelöf",
+       "reason": "hamstring injury (Emery)",
+       "source": "https://dave.sport/news/aston-villa-news-today-24-december-2026/"
+      },
+      {
+       "name": "Leon Goretzka",
+       "reason": "injured, not training with the group (Emery)",
+       "source": "https://dave.sport/news/aston-villa-news-today-24-december-2026/"
+      }
+     ],
+     "doubtful": []
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Ethan Ampadu",
+       "reason": "suspended, 5th league yellow",
+       "source": "https://dave.sport/news/aston-villa-vs-leeds-injury-news/"
+      },
+      {
+       "name": "Brenden Aaronson",
+       "reason": "foot surgery",
+       "source": "https://dave.sport/news/aston-villa-vs-leeds-injury-news/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Gabriel Gudmundsson",
+       "reason": "adductor, extremely doubtful",
+       "source": "https://dave.sport/news/aston-villa-vs-leeds-injury-news/"
+      },
+      {
+       "name": "Anton Stach",
+       "reason": "ribs, extremely doubtful",
+       "source": "https://dave.sport/news/aston-villa-vs-leeds-injury-news/"
+      },
+      {
+       "name": "Jean-Matteo Bahoya",
+       "reason": "groin, Farke hopeful",
+       "source": "https://dave.sport/news/aston-villa-vs-leeds-injury-news/"
+      }
+     ]
+    },
+    "referee": {
+     "name": "Robert Jones",
+     "source": "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 65 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "The False 9 team news and dave.sport preview/injury/news pages, 24/12 (Emery press conference quotes)"
     },
     "away": {
-     "searched": "Light stage, about 65 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "dave.sport injury news (Leeds club quotes) and The False 9 team news, 24/12; leedsunited.com officials page"
     },
     "referee": {
-     "searched": "Light stage, about 65 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Leeds United club site 'Officials announced for Aston Villa trip', 22/12/2026"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 65 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://thefalse9.com/2026/12/aston-villa-vs-leeds-united-lineups-team-news-gomes-ampadu-26-december.html",
+     "searched": "The False 9 predicted XIs, 24/12 15:45 GMT (author's prediction)"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401879197": {
-   "overall": "Everton, 14th with 18 points and without a win in five (DLDLL), host Sunderland, 16th with 14 points (LLWDD); the numbers give Everton 40%, the draw 32% and Sunderland 28%, with about 2.3 goals. James Garner misses out for Everton with a fifth-yellow ban, already in the numbers. Everton host Manchester City three days later and Sunderland go to Manchester United on 30 Dec, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Everton, 14th with 18 points and winless in six or seven league games (three straight defeats), host Sunderland, 16th with 14 points; the numbers give Everton 40%, the draw 32% and Sunderland 28%, with about 2.3 goals. Everton miss James Garner (fifth yellow, already counted) and Christian Nørgaard (Achilles, out until April), and Moyes says the squad is thin; Hayden Hackney carries a knock. Sunderland are much harder hit: Le Bris ruled out Granit Xhaka and Brian Brobbey, and one report lists Enzo Le Fée, Chris Rigg, Chemsdine Talbi, Omar Alderete and Alan Browne as unavailable too, with Goal counting ten first-team players sidelined. Xhaka, Brobbey and Nørgaard will be counted once this team news is merged; the rest will not. Everton host Manchester City three days later and Sunderland go to Manchester United on 30 Dec. The referee is not confirmed (one outlet names Tony Harrington), so the numbers use an average one. I lean slightly lower on goals for Sunderland's depleted attack and stay at the numbers elsewhere.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.3 goals",
-    "text": "The numbers say 2.3 goals (Everton 1.3, Sunderland 1.0), with Garner's ban taking about 2% off Everton. Everton have conceded 13 in their last six and Sunderland 11, which momentum already counts; both sides scored only 6 in that run. I stay at 2.3."
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 2.2 goals",
+    "text": "The numbers say 2.3 goals (Everton 1.3, Sunderland 1.0), with Garner's ban taking about 2% off Everton; Xhaka and Brobbey will come off Sunderland's side after the merge. Beyond them one report has Le Fée, Rigg and Talbi, Sunderland's creators, also missing, and Goal says ten first-team players are out, which the numbers cannot see. Both sides scored only 6 in their last six. I take about 3% off, to roughly 2.2."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners (Everton 5.6, Sunderland 3.9); Everton's 34 corners in their last six add about 6% and Sunderland's 17 take about 3% off. Nothing else is known yet, so I stay at 9.5."
+    "text": "The numbers say 9.5 corners (Everton 5.6, Sunderland 3.9); Everton's 34 corners in their last six add about 6% and Sunderland's 17 take about 3% off. Previews expect Everton to attack and Sunderland to sit deeper and counter, but that is a writer's opinion and the numbers already lean that way, so I stay at 9.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 3.8 cards (Everton 1.8, Sunderland 1.9). Both sides sit in the bottom half and Everton have been booked 2.4 a game at home lately, but the referee is not known to us yet and the numbers use an average one, so I stay at 3.8."
+    "text": "The numbers say 3.8 cards (Everton 1.8, Sunderland 1.9). Two bottom-half sides with Everton booked 2.4 a game at home lately; only one outlet names Tony Harrington as referee and no official list was found, so the numbers keep an average referee and I stay at 3.8."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.3 shots (Everton 15.4, Sunderland 10.9); Everton's side is already up about 5% because Sunderland have allowed 91 shots in their last six. No team news yet and the shots lesson asks for a concrete fact before moving, so I stay at 26.3."
+    "text": "The numbers say 26.3 shots (Everton 15.4, Sunderland 10.9); Everton's side is already up about 5% because Sunderland have allowed 91 shots in their last six. Sunderland's missing attackers could mean fewer shots from them, but most of those absences rest on one report and the shots lesson asks for a firm fact, so I stay at 26.3."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8 on target",
-    "text": "The numbers say 7.9 on target (Everton 4.6, Sunderland 3.4). Both sides have been below expectation on target lately (Everton 21, Sunderland 18 in their last six), which momentum already weighs; I stay at 7.9."
+    "text": "The numbers say 7.9 on target (Everton 4.6, Sunderland 3.4). Both sides have been below expectation lately (Everton 21, Sunderland 18 in their last six), which momentum already weighs; Moyes criticised Thierno Barry after the Forest defeat but says he is fine. I stay at 7.9."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401879197"
+    "https://lastwordonsports.com/football/2026/12/24/everton-vs-sunderland/",
+    "https://dave.sport/news/everton-injury-update-norgaard-garner/",
+    "https://readeverton.com/everton-without-james-garner-for-sunderland-as-suspension-forces-moyes-into-a/",
+    "https://www.sportsjoe.ie/football/david-moyes-everton-sunderland-367991",
+    "https://www.goal.com/en-gb/news/sunderland-injury-blow-granit-xhaka-brian-brobbey-ruled-out/blt7267fff8dddc67e1"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-24T19:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "James Garner",
+       "reason": "suspended, 5th yellow",
+       "source": "https://readeverton.com/everton-without-james-garner-for-sunderland-as-suspension-forces-moyes-into-a/"
+      },
+      {
+       "name": "Christian Nørgaard",
+       "reason": "Achilles injury, out until April",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Hayden Hackney",
+       "reason": "knock from the Forest game",
+       "source": "https://www.sportsjoe.ie/football/david-moyes-everton-sunderland-367991"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Granit Xhaka",
+       "reason": "calf injury (Le Bris)",
+       "source": "https://www.goal.com/en-gb/news/sunderland-injury-blow-granit-xhaka-brian-brobbey-ruled-out/blt7267fff8dddc67e1"
+      },
+      {
+       "name": "Brian Brobbey",
+       "reason": "injury in training (Le Bris)",
+       "source": "https://www.goal.com/en-gb/news/sunderland-injury-blow-granit-xhaka-brian-brobbey-ruled-out/blt7267fff8dddc67e1"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Enzo Le Fée",
+       "reason": "knee ligament, may not be ready",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      },
+      {
+       "name": "Chris Rigg",
+       "reason": "injury, major doubt",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      },
+      {
+       "name": "Chemsdine Talbi",
+       "reason": "unavailable (one report)",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      },
+      {
+       "name": "Omar Alderete",
+       "reason": "unavailable (one report)",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      },
+      {
+       "name": "Alan Browne",
+       "reason": "unavailable (one report)",
+       "source": "https://dave.sport/news/everton-injury-update-norgaard-garner/"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "dave.sport injury update, readeverton (citing Liverpool Echo), SportsJOE Moyes press conference, Last Word on Sports preview, 22-24/12; Everton club pages not readable"
     },
     "away": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Goal.com (Le Bris quote), dave.sport and Last Word on Sports previews, 24/12"
     },
     "referee": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); Tony Harrington named only by Last Word on Sports (24/12), not by dave.sport, readeverton, the clubs or the Premier League: not counted as appointed"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://readeverton.com/everton-without-james-garner-for-sunderland-as-suspension-forces-moyes-into-a/",
+     "searched": "readeverton (Armstrong for Garner, 22/12); Last Word predicted XIs unreliable (list the banned Garner); no Sunderland XI found"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401878734": {
-   "overall": "Fulham, 17th with 13 points and without a win in five (LDDLL), host Brighton, 3rd with 30 points (LDDWW); the numbers give Fulham 28%, the draw 31% and Brighton 41%, with about 2.4 goals. Fulham miss Antonee Robinson (sent off last match) and Shea Charles (fifth yellow), both already in the numbers. Brighton go to Tottenham three days later and Fulham host Arsenal on 30 Dec, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Fulham, 17th with 13 points and one point above the bottom three, without a league win in eight (0-3 at Leeds last time), host Brighton, 3rd with 30 points after two straight wins including 4-0 against Ipswich; the numbers give Fulham 28%, the draw 31% and Brighton 41%, with about 2.4 goals. Fulham miss Antonee Robinson (red card) and Shea Charles (fifth yellow), both already counted, plus Oscar Bobb, Josh King, Ryan Sessegnon and keeper Benjamin Lecomte through injury, which will be counted once this team news is merged; Álvaro Arbeloa expects Emile Smith Rowe and Hugo Larsson to be available. Brighton are without Lewis Dunk (hip flexor, his eighth game out) and probably Kaoru Mitoma (back in training after surgery, not expected to play). Arbeloa is under pressure but has the board's backing; Brighton go to Tottenham three days later and Fulham host Arsenal on 30 Dec, with no rotation hints from either coach. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.4 goals",
-    "text": "The numbers say 2.4 goals (Fulham 1.1, Brighton 1.3), already taking about 5% off Fulham for Robinson's and Charles' bans. Fulham have scored 0.8 a game at home in their last five and Brighton have conceded only 4 in their last six, which momentum counts. I stay at 2.4."
+    "text": "The numbers say 2.4 goals (Fulham 1.1, Brighton 1.3), already taking about 5% off Fulham for Robinson's and Charles' bans; Bobb and King will come off too after the merge. Fulham score 0.8 a game at home lately and Brighton have conceded only 4 in their last six, while Brighton's Dunk has been out for seven games, so their form already reflects him. Smith Rowe and Larsson returning offsets a little. I stay at 2.4."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 9.8 corners (Fulham 5.0, Brighton 4.7). Fulham have won only 3.6 a game at home lately and momentum takes about 4% off them; Brighton's 35 in their last six add a little. Nothing else is known yet, so I stay at 9.8."
+    "text": "The numbers say 9.8 corners (Fulham 5.0, Brighton 4.7). Fulham have won only 3.6 a game at home in their last five and momentum takes about 4% off them; Brighton's 35 in their last six add a little. Both are expected in a 4-2-3-1 and nothing changes the picture, so I stay at 9.8."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards, split evenly. Fulham are booked 2.2 a game at home; the referee is not known to us yet and the numbers use an average one, so I stay at 3.6."
+    "text": "The numbers say 3.6 cards, split evenly. Fulham are booked 2.2 a game at home and have had a red and a fifth yellow in the last round; Arbeloa's comments about referees after Leeds drew attention, but that is no reason by itself. No referee has been announced, so the numbers use an average one and I stay at 3.6."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 26.8 shots (Fulham 12.8, Brighton 14.1), with Brighton's 112 shots in their last six already adding about 11%. No team news yet; I stay at 26.8."
+    "text": "The numbers say 26.8 shots (Fulham 12.8, Brighton 14.1), with Brighton's 112 shots in their last six already adding about 11%. Fulham have taken 11.8 a game at home in their last five, down from 15.7 over the season, and momentum trims them about 3%; no new fact moves shots, so I stay at 26.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.5 on target",
-    "text": "The numbers say 8.4 on target (Fulham 4.0, Brighton 4.4). Fulham's 4.0 is flagged as low next to their 5.6 a game at home this season, but they have managed 4.5 in their last five and lose Robinson, so the gap is partly explained; without research behind it, I stay at 8.4."
+    "text": "The numbers say 8.4 on target (Fulham 4.0, Brighton 4.4). Fulham's 4.0 is flagged as low next to their 5.6 a game at home this season, but the gap is explained: 4.5 in the last five, a winless run and now Robinson, Charles, Bobb and King missing. So I stay at 8.4."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878734"
+    "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html",
+    "https://dave.sport/news/fulham-vs-brighton-preview-boxing-day/",
+    "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612",
+    "https://www.brightonandhovenews.org/2026/12/23/brighton-and-hove-albion-boss-gives-key-injury-updates/",
+    "https://www.livescore.com/en/news/football/team/brighton/daily/thursday-brighton-daily-news-20261224/",
+    "https://thefalse9.com/2026/12/antonee-robinson-red-card-ban-brighton-arbeloa-referees-20-december.html"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-24T19:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Antonee Robinson",
+       "reason": "suspended, red card at Leeds",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Shea Charles",
+       "reason": "suspended, 5th yellow",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Oscar Bobb",
+       "reason": "injured",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Josh King",
+       "reason": "injured",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Ryan Sessegnon",
+       "reason": "injured",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Benjamin Lecomte",
+       "reason": "injured",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Emile Smith Rowe",
+       "reason": "back in training, Arbeloa expects him available",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      },
+      {
+       "name": "Hugo Larsson",
+       "reason": "back in training, Arbeloa expects him available",
+       "source": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-to-receive-double-injury-boost-for-brighton-clash_611765.html"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Lewis Dunk",
+       "reason": "hip flexor injury (Hurzeler)",
+       "source": "https://www.brightonandhovenews.org/2026/12/23/brighton-and-hove-albion-boss-gives-key-injury-updates/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Kaoru Mitoma",
+       "reason": "back in training after hamstring surgery, not expected to play",
+       "source": "https://www.brightonandhovenews.org/2026/12/23/brighton-and-hove-albion-boss-gives-key-injury-updates/"
+      },
+      {
+       "name": "Stefanos Tzimas",
+       "reason": "listed injured by one preview only",
+       "source": "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612"
+      },
+      {
+       "name": "Zadok Yohanna",
+       "reason": "listed injured by one preview only",
+       "source": "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612"
+      },
+      {
+       "name": "Evan Ferguson",
+       "reason": "listed injured by one preview only",
+       "source": "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612"
+      },
+      {
+       "name": "Malick Yalcouye",
+       "reason": "listed injured by one preview only",
+       "source": "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Sports Mole (Arbeloa press conference, 24/12), Khel Now and dave.sport previews, The False 9 (Robinson ban), 20-24/12"
     },
     "away": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Brighton and Hove News (PA, Hurzeler injury update, 23/12), LiveScore Brighton daily (24/12), Khel Now preview"
     },
     "referee": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); also searched 'referee Fulham v Brighton Craven Cottage appointed' and '... VAR officials 26 December 2026'; Sky Sports, Khel Now, dave.sport, Sports Mole, Brighton and Hove News and LiveScore name no referee as of 24/12 evening"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612",
+     "searched": "Khel Now predicted XIs, 24/12"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401879196": {
-   "overall": "Ipswich Town, 19th with 12 points after four straight defeats (DLLLL), host Brentford, 6th with 25 points (WDDWL); the numbers make Brentford clear favourites (57%, draw 23%, Ipswich 20%) and expect about 3.4 goals. Brentford keeper Caoimhín Kelleher is banned after a red card, which the numbers already count (about +6% on Ipswich's goals). Both play again on 30 Dec (Ipswich host Chelsea, Brentford go to Coventry), so heavy rotation looks unlikely but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Ipswich Town, 19th with 12 points, ten games without a win and 35 league games without a clean sheet, sacked Gary O'Neil on 20-21 Dec after the 0-4 at Brighton; PA reports England assistant Anthony Barry as the leading candidate, but no appointment had been confirmed by 23 Dec, so who picks the team on Boxing Day is not known. Brentford, 6th with 25 points, lost 1-4 at home to Newcastle last time and play with stand-in keeper Valdimarsson because Caoimhín Kelleher is banned, which the numbers already count (about +6% on Ipswich's goals). Two preview sites list Ipswich's Darnell Furlong and Exequiel Palacios as injured and Brentford's Callum Wilson, Aaron Hickey, Jannik Schuster and Rico Henry likewise, with Nathan Collins a doubt; with no club or major outlet behind them they stay doubtful and are not counted. The numbers make Brentford clear favourites (57%, draw 23%, Ipswich 20%) and expect about 3.4 goals. Both play again on 30 Dec and no referee has been announced. The one thing I move is corners: the numbers expect far more from Ipswich than their pragmatic, deep set-up has produced this season.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.4 goals",
-    "text": "The numbers say 3.4 goals (Ipswich 1.2, Brentford 2.1), with about 6% added to Ipswich for Kelleher's ban and Brentford's 13 goals in their last six counted in momentum. Ipswich have scored only 0.6 a game at home lately, which pulls the other way; with no team news yet, I stay at 3.4."
+    "text": "The numbers say 3.4 goals (Ipswich 1.2, Brentford 2.1), with about 6% added to Ipswich for Kelleher's ban and Brentford's 13 goals in their last six in momentum; Ipswich's 3 in their last six already take about 3% off them. The sacking is the big news, but a caretaker or a coach appointed days before the game could tighten up or open up, and nothing yet says which; the bad run behind it is already in the numbers. I stay at 3.4."
    },
    "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.7 corners (Ipswich 5.0, Brentford 4.8). Ipswich's 5.0 is flagged far above their 2.9 a game at home this season (3.8 lately), and Brentford win 3.6 away; that gap looks real, but the light stage has no research to explain it, so I stay at 9.7 for now and will look at it at the full stage."
+    "lean": "lower",
+    "adjust_pct": -8,
+    "call": "Around 9 corners",
+    "text": "The numbers say 9.7 corners (Ipswich 5.0, Brentford 4.8), but Ipswich have won only 2.9 a game at home this season and 3.8 in their last five, a 74% gap that momentum barely touches (-0.8%). The East Anglian Daily Times describes O'Neil moving from an attacking 4-2-3-1 to a pragmatic wing-back system with a very deep block, and both predicted line-ups keep five at the back, so the low corner count looks real; Brentford also win just 3.6 a game away. With the new coach unknown I take about half of Ipswich's gap, about 8% of the total, to roughly 8.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.0 cards, split evenly. Brentford have been booked only 5 times in their last six (momentum takes 3% off) and Ipswich 2.6 a game at home lately; the referee is not known yet, so I stay at 4.0."
+    "text": "The numbers say 4.0 cards, split evenly. Ipswich have been booked 2.6 a game at home lately (momentum adds about 3.5%) and Brentford only 5 times in their last six (about -3%). No referee has been announced, so the numbers use an average one; a new man in the dugout is no clear reason either way, so I stay at 4.0."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29 shots",
-    "text": "The numbers say 28.8 shots (Ipswich 14.2, Brentford 14.6), with Brentford's side already up about 16% because Ipswich have allowed 108 shots in their last six. Ipswich take 11.3 a game at home, below the 14.2 expected, but no concrete fact yet points lower, so I stay at 28.8."
+    "text": "The numbers say 28.8 shots (Ipswich 14.2, Brentford 14.6), with Brentford's side already up about 16% because Ipswich have allowed 108 shots in their last six. Ipswich take only 11.3 a game at home, below the 14.2 expected, but the deep set-up was O'Neil's and the next coach's plan is not known, so the shots lesson keeps me at 28.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 on target",
-    "text": "The numbers say 9.6 on target (Ipswich 4.6, Brentford 4.9). Brentford's 4.9 is flagged as high next to their 3.6 a game away, but Ipswich have conceded 40 on target in their last six, which explains much of it; I stay at 9.6."
+    "text": "The numbers say 9.6 on target (Ipswich 4.6, Brentford 4.9). Brentford's 4.9 is flagged as high next to their 3.6 a game away, but Ipswich have conceded 40 on target in their last six and no clean sheet in 35 league games, which explains it; Igor Thiago leads the line with Wilson doubtful. I stay at 9.6."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401879196"
+    "https://www.itv.com/news/anglia/2026-12-21/ipswich-town-sack-manager-gary-oneil-after-six-months-in-charge",
+    "https://www.irishexaminer.com/sport/soccer/arid-41953957.html",
+    "https://www.brentfordfc.com/en/news/analysis-stuart-watson-east-anglian-daily-times-ipswich-town-gary-oneil-premier-league",
+    "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155",
+    "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-24T17:00:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Darnell Furlong",
+       "reason": "knee injury (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Exequiel Palacios",
+       "reason": "hamstring injury (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Jaden Philogene",
+       "reason": "illness",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Leif Davis",
+       "reason": "fitness doubt",
+       "source": "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Caoimhín Kelleher",
+       "reason": "suspended, red card v Newcastle",
+       "source": "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Callum Wilson",
+       "reason": "hamstring (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Aaron Hickey",
+       "reason": "hamstring (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Jannik Schuster",
+       "reason": "ankle (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Rico Henry",
+       "reason": "hip (two preview sites only)",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Nathan Collins",
+       "reason": "knee, sources disagree",
+       "source": "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Kaye Furo",
+       "reason": "unspecified (one preview)",
+       "source": "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "ITV Anglia (sacking, 21/12), Irish Examiner/PA (Barry, 22/12), EADT analysis on brentfordfc.com (22/12), Statszone and FootballDream previews (21-23/12); no club, BBC or Sky team-news page found"
     },
     "away": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Statszone and FootballDream previews (21-23/12); brentfordfc.com team-news page blocked to fetch; no Andrews press-conference page found"
     },
     "referee": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Craig Pawson only in a historical stats box). Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155",
+     "searched": "Statszone (3-4-3) and FootballDream (5-4-1) predicted XIs, 21-23/12; they disagree on shape and names"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401878731": {
-   "overall": "Tottenham, 12th with 20 points (WDDLL), host Bournemouth, 11th with 23 points (WDLLD), two mid-table sides in poor runs; the numbers give Spurs 38%, the draw 29% and Bournemouth 33%, with about 2.7 goals. Nobody is listed as missing on either side in our data. Spurs host Brighton three days later and Bournemouth go to Crystal Palace on 30 Dec, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Tottenham, 12th with 20 points and without a league win in four (0-2 at Hull, 1-2 at Liverpool), host Bournemouth, 11th with 23 points and winless in six (1-1 with Coventry last time); the numbers give Spurs 38%, the draw 29% and Bournemouth 33%, with about 2.7 goals. Roberto De Zerbi has Tosin Adarabioyo (calf, 10-15 days), Mykhailo Mudryk, Savio (hamstring, out for five league games already), Wilson Odobert and Xavi Simons (both ACL) out and says everyone else is available, including Luca Williams-Barnett; these will be counted once this team news is merged. Bournemouth's Alex Scott is a doubt after a head knock against Coventry, though Marco Rose did not think it serious; one preview also lists Juanlu Sánchez and Alex Tóth as injured, a single source that is not counted. Spurs host Brighton three days later and Bournemouth go to Crystal Palace on 30 Dec, with no rotation hints. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (Spurs 1.4, Bournemouth 1.3). Bournemouth's 1.3 is flagged as low next to their 1.9 a game away this season, but they have scored only 0.8 a game in their last five, so recent form backs the numbers; I stay at 2.7."
+    "text": "The numbers say 2.7 goals (Spurs 1.4, Bournemouth 1.3). Bournemouth's 1.3 is flagged as low next to their 1.9 a game away this season, but they have scored 0.8 a game in their last five and taken two points from four league games, so recent form backs the numbers; they did create plenty against Coventry. Spurs' absentees will be counted after the merge, and Savio's has been in their form for weeks. I stay at 2.7."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 11 corners",
-    "text": "The numbers say 10.9 corners (Spurs 6.1, Bournemouth 4.9). Bournemouth have won 8.8 a game away lately, while Spurs have conceded only 23 in their last six; momentum weighs both. Nothing else is known yet, so I stay at 10.9."
+    "text": "The numbers say 10.9 corners (Spurs 6.1, Bournemouth 4.9). Bournemouth have won 8.8 a game away in their last five while Spurs have conceded only 23 in their last six; momentum weighs both and the season averages sit close to the numbers. Both are expected in a 4-2-3-1, so I stay at 10.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.6 cards (Spurs 2.1, Bournemouth 2.6). Spurs are booked 1.4 a game at home this season and Bournemouth only 1.0 away lately; the referee is not known yet and the numbers use an average one, so I stay at 4.6."
+    "text": "The numbers say 4.6 cards (Spurs 2.1, Bournemouth 2.6). Spurs are booked 1.4 a game at home this season but 2.2 in their last five, and Bournemouth only 1.0 away lately. No referee has been announced, so the numbers use an average one and I stay at 4.6."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 26.9 shots (Spurs 14.0, Bournemouth 12.9). Bournemouth have taken 19.4 a game away in their last five and Spurs 18.0 at home this season, so the numbers look cautious, but momentum already adds a little and no team news is known yet; I stay at 26.9."
+    "text": "The numbers say 26.9 shots (Spurs 14.0, Bournemouth 12.9). Bournemouth have taken 19.4 a game away in their last five and Spurs 18.0 at home this season, so the numbers look cautious, but the shots lesson works both ways here: momentum already adds a little and no concrete fact (a changed system, a rested attack) points either way. I stay at 26.9."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 on target",
-    "text": "The numbers say 9.5 on target (Spurs 5.1, Bournemouth 4.4), with Spurs' 34 on target in their last six already adding about 8%. Nothing new points either way yet, so I stay at 9.5."
+    "text": "The numbers say 9.5 on target (Spurs 5.1, Bournemouth 4.4), with Spurs' 34 on target in their last six already adding about 8%. Spurs' missing wide players (Savio, Odobert, Simons, Mudryk) have mostly been out during that run, so nothing new points either way; I stay at 9.5."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878731"
+    "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
+    "https://www.livescore.com/en/news/football/premier-league/bournemouth-head-to-spurs-winless-in-six-after-coventrys-late-header-and-a-scott-injury-the-boy-hotspur/"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-24T17:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Tosin Adarabioyo",
+       "reason": "calf injury, 10-15 days (De Zerbi)",
+       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+      },
+      {
+       "name": "Mykhailo Mudryk",
+       "reason": "not fit yet (De Zerbi)",
+       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+      },
+      {
+       "name": "Savio",
+       "reason": "hamstring injury (De Zerbi)",
+       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+      },
+      {
+       "name": "Wilson Odobert",
+       "reason": "ACL injury recovery",
+       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+      },
+      {
+       "name": "Xavi Simons",
+       "reason": "ACL injury recovery",
+       "source": "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html"
+      }
+     ],
+     "doubtful": []
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Alex Scott",
+       "reason": "head knock v Coventry, Rose not worried",
+       "source": "https://www.livescore.com/en/news/football/premier-league/bournemouth-head-to-spurs-winless-in-six-after-coventrys-late-header-and-a-scott-injury-the-boy-hotspur/"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Sports Mole report of De Zerbi's press conference (22-23/12), matching a second preview's injury list (24/12)"
     },
     "away": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "LiveScore/The Boy Hotspur (Rose on Scott, c. 20-24/12) and one preview list (24/12, a betting-affiliate site, not linked); no Bournemouth club or major-outlet team-news page found"
     },
     "referee": {
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee. Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light stage, about 68 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Only one preview (a betting-affiliate site, not used) gave predicted XIs; De Zerbi said all other players are available (Sports Mole 22-23/12)"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401878733": {
-   "overall": "Hull City, 9th with 24 points (WDWWL), host Liverpool, 4th with 29 points (DWLDW); the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss defender Ronald Araujo with a fifth-yellow ban, which the numbers count (about +6% on Hull's goals). Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec, so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Hull City, 9th with 24 points after a six-game unbeaten run ended at Manchester City (wins over Spurs and Bournemouth before that), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss Ronald Araujo (fifth yellow, already counted) and, by Andoni Iraola's words, Ryan Gravenberch (heel), which will be counted once this team news is merged; one report also has Hugo Ekitike and Conor Bradley out until the new year, Giovanni Leoni and Wataru Endo are listed injured, and Virgil van Dijk is a doubt after missing four games. Two preview sites list six Hull players as injured, including in-form striker Oli McBurnie, but with no club or major outlet behind them they stay doubtful and uncounted. Sergej Jakirovic gave his players Christmas Day off; Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec. No referee has been announced. I trim goals slightly because both sides' main strikers look likely to miss out and the numbers count neither.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.6 goals",
-    "text": "The numbers say 2.6 goals (Hull 1.4, Liverpool 1.2), with Araujo's ban adding about 6% to Hull. Liverpool's 1.2 is flagged as low next to their 2.2 a game away this season, but they have scored only 1.0 a game in their last five and 6 in their last six, which momentum counts; without research to say which holds, I stay at 2.6."
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.6 goals (Hull 1.4, Liverpool 1.2), with Araujo's ban adding about 6% to Hull. Liverpool's 1.2 is flagged as low next to their 2.2 a game away, but they have scored 6 in their last six (momentum -2.9%), and one report has Ekitike out; Hull look set to be without McBurnie, their focal point, per two previews. Neither striker is counted, while Liverpool's patched back line (Van Dijk a doubt, Szoboszlai at right-back) pulls the other way. I take about 3% off, to roughly 2.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 11 corners",
-    "text": "The numbers say 10.9 corners (Hull 3.9, Liverpool 7.0), with Liverpool's 46 corners in their last six adding about 5%. Nothing else is known yet, so I stay at 10.9."
+    "text": "The numbers say 10.9 corners (Hull 3.9, Liverpool 7.0), with Liverpool's 46 corners in their last six adding about 5%. Hull are expected in a 5-3-2 and win 4.8 a game at home, a little above the 3.9 here, which the deep shape against Liverpool explains. I stay at 10.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.7 cards (Hull 2.3, Liverpool 1.4). Hull have been booked 3.4 a game at home lately and 20 times in their last six, which momentum counts; the referee is not known yet, so I stay at 3.7."
+    "text": "The numbers say 3.7 cards (Hull 2.3, Liverpool 1.4). Hull have been booked 3.4 a game at home lately and 20 times in their last six, which momentum counts, and Liverpool's Araujo picked up his ban for dissent. No referee has been announced, so the numbers use an average one and I stay at 3.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 32 shots",
-    "text": "The numbers say 32.3 shots (Hull 12.1, Liverpool 20.2), already up for both sides' recent form (Hull +13%, Liverpool +8%). That is high for the Premier League, but our shots lesson asks for a concrete fact before leaning either way and none is known yet, so I stay at 32.3."
+    "text": "The numbers say 32.3 shots (Hull 12.1, Liverpool 20.2), already up for both sides' recent form (Hull +13%, Liverpool +8%). That is high for the Premier League, but the likely absences of McBurnie and Ekitike rest on preview sites and one report, not confirmation, and the shots lesson asks for a firm fact, so I stay at 32.3."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 on target",
-    "text": "The numbers say 10.1 on target (Hull 4.3, Liverpool 5.8); Hull's 29 on target in their last six already add about 9%. Nothing new points either way yet, so I stay at 10.1."
+    "text": "The numbers say 10.1 on target (Hull 4.3, Liverpool 5.8); Hull's 29 on target in their last six already add about 9%. Liverpool's front four of Barcola, Wirtz, Gakpo and Isak is expected to start, so I keep the small lean on goals only and stay at 10.1."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878733"
+    "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html",
+    "https://www.empireofthekop.com/2026/12/19/liverpool-suspension-blow-hull-araujo/",
+    "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392",
+    "https://www.livescore.com/en/news/football/premier-league/you-cannot-train-on-christmas-day-hull-city-boss-sergej-jakirovic-hands-players-festive-break-ahead-of-blockbuster-liverpool-clash-goal/"
    ],
    "team_news": {
-    "checked": "2026-12-23T19:20:00Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-24T17:00:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Timothy Iroegbunam",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Eliot Matazo",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Elliot Stroud",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Oliver McBurnie",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Hidemasa Morita",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Matt Targett",
+       "reason": "listed injured by two preview sites, no club confirmation",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Ryan Giles",
+       "reason": "injury, sources disagree",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Coyle",
+       "reason": "fitness doubt (one preview)",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Ronald Araujo",
+       "reason": "suspended, 5th yellow",
+       "source": "https://www.empireofthekop.com/2026/12/19/liverpool-suspension-blow-hull-araujo/"
+      },
+      {
+       "name": "Ryan Gravenberch",
+       "reason": "heel fracture (Iraola)",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Hugo Ekitike",
+       "reason": "injured until the new year (one report)",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+      },
+      {
+       "name": "Conor Bradley",
+       "reason": "injured until the new year (one report)",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+      },
+      {
+       "name": "Giovanni Leoni",
+       "reason": "injury, close to a return",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+      },
+      {
+       "name": "Wataru Endo",
+       "reason": "injury (preview lists)",
+       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+      },
+      {
+       "name": "Virgil van Dijk",
+       "reason": "minor knee injury, missed four games",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 70 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Statszone preview (21/12, upd 23/12) and a second preview list (23/12); Jakirovic quotes via LiveScore/Goal (c. 22/12); no club or major-outlet team-news page found"
     },
     "away": {
-     "searched": "Light stage, about 70 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "Brit Brief (Iraola quotes, 22/12), Empire of the Kop (Araujo ban, 19/12), Statszone preview (23/12)"
     },
     "referee": {
-     "searched": "Light stage, about 70 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Darren England only for an August game). Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 70 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html",
+     "searched": "Brit Brief and Statszone predicted XIs (22-23/12); Liverpool 4-2-3-1 with Szoboszlai at right-back, Hull 5-3-2"
     }
    },
-   "written_at": "2026-12-23T19:20:00Z"
+   "written_at": "2026-12-24T19:23:09Z"
   },
   "401878732": {
    "overall": "Newcastle United, 8th with 25 points from 16 games (WWLWW), host Manchester City, 2nd with 31 points (DWDDW), on Boxing Day evening at St. James' Park; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Yoane Wissa misses out for Newcastle with a ban for five yellow cards, already taken off Newcastle's goals in the numbers (about -3.6%). Both sides play again within four days (City at Everton on 29 Dec, Newcastle home to Nottingham Forest on 30 Dec), so some rotation is possible, but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
@@ -1061,6 +1374,238 @@
     }
    },
    "written_at": "2026-12-24T09:15:00Z"
+  },
+  "401878736": {
+   "overall": "Coventry City, 15th with 16 points (LWLLD), host Chelsea, 10th with 23 points (LWWDL); the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect a lively game of about 3.5 goals. Chelsea miss Levi Colwill with a fifth-yellow ban, which the numbers already count (about -4% on Chelsea's goals, +6% on Coventry's). Both play again on Wednesday 30 Dec (Coventry host Brentford, Chelsea go to Ipswich), so some rotation is possible but nothing is known yet. Several stats are flagged as far from this season's real figures, mostly Chelsea's away numbers; without research I cannot say whether those gaps hold here. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.5 goals",
+    "text": "The numbers say 3.5 goals (Coventry 1.5, Chelsea 2.0), with Colwill's ban already in. Chelsea's 2.0 is flagged as high next to their 1.6 a game away this season, but they have scored 2.0 a game in their last five and Coventry have conceded 15 in their last six, so recent form backs the numbers; Coventry score 0.8 a game at home lately. I stay at 3.5 until the full research."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 corners",
+    "text": "The numbers say 10.2 corners (Coventry 3.8, Chelsea 6.4). Coventry have conceded 46 corners in their last six, so momentum adds about 6% to Chelsea, and Chelsea have won 6.8 a game away lately. Nothing else is known yet, so I stay at 10.2."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.5 cards",
+    "text": "The numbers say 3.7 cards (Coventry 1.8, Chelsea 1.9). Both are flagged: Coventry are booked only 0.9 a game at home this season, half what the numbers expect, and Chelsea 3.1 a game away, well above their 1.9 here, so the two gaps roughly cancel in the total. The referee is not known yet and the numbers use an average one; I stay at 3.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29 shots",
+    "text": "The numbers say 28.6 shots (Coventry 10.9, Chelsea 17.6). Chelsea's 17.6 is flagged as high next to their 12.4 a game away this season, though they have taken 16.4 in their last five and Coventry have allowed 113 in their last six (momentum +9%). The shots lesson asks for a concrete fact before moving and none is known yet, so I stay at 28.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 on target",
+    "text": "The numbers say 10.2 on target (Coventry 4.4, Chelsea 5.8). Chelsea's 5.8 is flagged as high next to their 4.3 a game away this season, but they have managed 6.2 in their last five and Coventry have conceded 39 on target in their last six. I stay at 10.2."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401878736"
+   ],
+   "team_news": {
+    "checked": "2026-12-24T19:23:09Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "away": {
+     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "referee": {
+     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    }
+   },
+   "written_at": "2026-12-24T19:23:09Z"
+  },
+  "401879195": {
+   "overall": "Manchester United, bottom with 11 points (LLWLL), host Nottingham Forest, 13th with 18 points and unbeaten in five (WDDDW); the numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Our data lists nobody missing on either side. Both play again on Wednesday 30 Dec (United host Sunderland, Forest go to Newcastle), so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked, no referee is known yet and nothing has been read about United's situation at the bottom. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3 goals",
+    "text": "The numbers say 3.1 goals (United 1.6, Forest 1.5). United score 2.1 a game at home this season but have conceded 13 in their last six, which momentum counts, and Forest have scored 8 in their last six. Nothing else is known yet, so I stay at 3.1."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 corners",
+    "text": "The numbers say 9.5 corners (United 5.6, Forest 4.0). Forest have won only 18 corners in their last six (momentum takes about 6% off them) and 2.8 a game away lately. Nothing else is known yet, so I stay at 9.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4 cards",
+    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with both sides' recent bookings adding about 3% each. The referee is not known yet and the numbers use an average one, so I stay at 4.2."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 31 shots",
+    "text": "The numbers say 30.9 shots (United 18.8, Forest 12.1). Forest's 12.1 is flagged as low next to their 16.6 a game away this season, though they have taken 13.4 in their last five; United's 112 shots in their last six already add about 8%. With no research behind the flag and the shots lesson asking for concrete facts, I stay at 30.9."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 on target",
+    "text": "The numbers say 9.9 on target (United 6.0, Forest 3.9). United manage 7.1 a game at home this season and 40 in their last six, which momentum counts. Nothing new points either way yet, so I stay at 9.9."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401879195"
+   ],
+   "team_news": {
+    "checked": "2026-12-24T19:23:09Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "away": {
+     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "referee": {
+     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    }
+   },
+   "written_at": "2026-12-24T19:23:09Z"
+  },
+  "401878735": {
+   "overall": "Crystal Palace, 18th with 12 points (LLDWD), host leaders Arsenal, 1st with 37 points (DDDWW); the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) and expect about 3.0 goals. Our data lists nobody missing on either side. Both play again on Wednesday 30 Dec (Palace host Bournemouth, Arsenal go to Fulham), so some rotation is possible but nothing is known yet. Four stats are flagged as far from this season's real figures, above all Palace's goals at home; without research I cannot say whether those gaps hold here. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3 goals",
+    "text": "The numbers say 3.0 goals (Palace 1.0, Arsenal 2.0). Palace's 1.0 is flagged as low next to their 1.8 a game at home this season (2.0 in the last five, 12 in their last six, which momentum counts at about +4%), and Arsenal's 2.0 as high next to their 1.3 away, though they have scored 2.2 a game in their last five. The two gaps point opposite ways on the total, and there is no research yet to say which holds; I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 corners",
+    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum about -8%) and conceded 49; Arsenal's 5.6 is flagged as high next to their 4.0 a game away, which Palace's recent corners against explain in part. I stay at 9.4 until the full research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.5 cards",
+    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, and past meetings trim the number a little. The referee is not known yet and the numbers use an average one, so I stay at 3.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25 shots",
+    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). Palace have taken only 7.8 a game at home in their last five and allowed 107 shots in their last six, which momentum counts on both sides. The shots lesson asks for a concrete fact before moving, so I stay at 25.0."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.5 on target",
+    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged as low next to their 4.6 a game at home, but it matches their last five (3.4), and Arsenal's side is already up about 8% for Palace's 37 on target allowed in their last six. I stay at 8.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401878735"
+   ],
+   "team_news": {
+    "checked": "2026-12-24T19:23:09Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "away": {
+     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "referee": {
+     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+    }
+   },
+   "written_at": "2026-12-24T19:23:09Z"
+  },
+  "401885351": {
+   "overall": "Santa Clara are 4th with 26 points from 15 games, though their last five read LWDLD; Estrela are 14th with 15 points and a similar LDWLD run, so this is a top-four side at home against a team nearer the bottom than the top. The numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win) and already take off Estrela's Eddy Doué, banned after five yellows. The one thing that stands out is Estrela's scoring away from home: 1.7 goals a game in 7 away matches this season against the 0.8 the numbers expect here. Santa Clara travel to Sporting six days later, Estrela have a 15-day break, and the referee is not known yet. This is a light first pass from our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.2 goals",
+    "text": "The numbers say 2.2 goals, 1.4 for Santa Clara and 0.8 for Estrela. Estrela have scored 1.7 a game away this season (1.4 in their last five), far above the 0.8 expected, but the numbers use three seasons and a stronger home side here, and without research I have no reason yet to say the gap is real for this game. Eddy Doué's ban is already counted (about -4% on Estrela's goals), as are form and the four past meetings, so I stay at 2.2 until the full research."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.7 corners",
+    "text": "The numbers say 9.7 corners, 5.6 for Santa Clara and 4.2 for Estrela. Both sides have actually averaged fewer in these venues this season (Santa Clara 4.5 at home, Estrela 3.1 away), but Santa Clara's recent form (34 in their last six) and Estrela conceding plenty are already in the numbers. Nothing new points either way in this light pass, so I stay at 9.7."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.4 cards",
+    "text": "The numbers say 5.4 cards, 2.6 for Santa Clara and 2.8 for Estrela, close to their real season (2.9 at home and 2.3 away). The referee has not been appointed yet, so the numbers use an average official; his record will be added once he is named. Form and the past meetings are already counted, so I stay at 5.4."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.4 shots",
+    "text": "The numbers say 25.4 shots, 15.3 for Santa Clara and 10.1 for Estrela, a little above Santa Clara's 13.4 a game at home this season. Their recent rise (81 shots in the last six) and Estrela allowing many (97 in six) are already counted by momentum. No concrete fact points to fewer or more shots, so I stay at 25.4."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 7 shots on target",
+    "text": "The numbers say 7.0 shots on target, 4.2 for Santa Clara and 2.8 for Estrela; this season they have averaged 3.8 at home and 3.6 away, about the same in total. Estrela's quieter recent run (15 in their last six) is already in the numbers, as is Doué's absence. With no news yet I stay at 7.0."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401885351"
+   ],
+   "team_news": {
+    "checked": "2026-12-24T19:11:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "away": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "referee": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    }
+   },
+   "written_at": "2026-12-24T19:11:00Z"
   }
  }
 }
