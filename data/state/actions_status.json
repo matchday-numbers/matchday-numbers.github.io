@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-25T18:49:39+00:00",
+ "written_at": "2026-12-25T19:15:58+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-25T10:46:50Z",
+  "latest_at": "2026-12-25T18:49:21Z",
   "failed": [],
   "runs": [
+   {
+    "id": 51831814688,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-25T18:49:21Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51831814688",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 51772804179,
     "event": "schedule",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 51552626566,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-24T09:10:30Z",
-    "title": "Analyst view: Newcastle v Man City (light)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51552626566",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-25T10:47:08.982645+00:00",
-  "live_meta_updated_at": "2026-12-25T10:47:08.982645+00:00",
+  "repo_meta_updated_at": "2026-12-25T18:49:39.411443+00:00",
+  "live_meta_updated_at": "2026-12-25T18:49:39.411443+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
