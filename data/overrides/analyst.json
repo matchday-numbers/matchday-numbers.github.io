@@ -1,114 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401885363": {
-   "overall": "Braga (7th) and Académico de Viseu (8th) are level on 21 points from 14 games, three points off 5th; Braga have won five of six home games since Franclim Carvalho arrived in October but lost 3-2 at Benfica last time, while promoted Viseu have not won in four league games (last: 1-1 with Arouca) and lost four of their last five away. Braga's medical list (A Bola, 21 Dec) has Niakaté (Achilles, long term), Lagerbielke (muscle injury), Barisic (taken off against Benfica, missed the Egnatia game), Tommy Marqués and striker Jonas Wind; all are in the numbers already, so I do not size them again. For Viseu, Sports Mole (20 Dec) confirms Luís Silva's five-yellow ban (already counted) and says Miguel Brau may miss a fourth game with a November injury; one report only, so he is shown as doubtful. Carvalho does not like to rotate and Braga's next game is six days away, so a near full-strength XI is expected (probable: Milosevic up front, Horta and Victor behind). João Gonçalves referees and his card record is in the numbers. Nothing the numbers can't see points either way, so every stat stays at the numbers.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Braga 1.7, Viseu 1.1), already with Wind, Barisic and Lagerbielke out for Braga and Luís Silva's ban for Viseu. Braga score 2.2 a game at home and Viseu have scored 18 and conceded 19 in 14 games; Miguel Brau's possible absence is a single report about a squad player, so I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 corners",
-    "text": "The numbers say 9.2 corners (Braga 6.0, Viseu 3.2), with corner form for both already counted (+6.5% and +3.1%). Braga take 5.4 at home this season but 7.8 lately, Viseu 2.4 away but 6.8 lately; the probable XIs show Braga's usual wide players (Victor, G. Silva) and the absences are mostly defenders, so I stay at 9.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5 cards",
-    "text": "The numbers say 5.0 cards (Braga 1.9, Viseu 3.1), with João Gonçalves's high record (7.3 a game in three games) already counted (+4.7%). Braga's makeshift back line could mean a few more tactical fouls, but that is a hunch, not news, so I stay at 5.0."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 30 shots",
-    "text": "The numbers say 30.0 shots (Braga 19.5, Viseu 10.5), after form added 9.8% and 12.7%. Carvalho does not rotate much, the probable XI is Braga's usual one with Milosevic up front, and only Wind among the attackers is out (counted on goals, not a reason by our shots rule to lean lower), so I stay at 30.0."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.4 shots on target",
-    "text": "The numbers say 9.4 shots on target (Braga 6.2, Viseu 3.2). Braga put 6.7 on target at home this season and Viseu 4.0 away, so the total is close to both seasons; Wind's absence is counted through the missing-players adjustment, so I stay at 9.4."
-   },
-   "sources": [
-    "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301",
-    "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
-    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic"
-   ],
-   "team_news": {
-    "checked": "2026-12-22T16:13:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Sikou Niakaté",
-       "reason": "on Braga's medical list before the game (reason not given)",
-       "source": "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-      },
-      {
-       "name": "Lagerbielke",
-       "reason": "on Braga's medical list before the game (reason not given)",
-       "source": "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-      },
-      {
-       "name": "Adrian Barisic",
-       "reason": "on Braga's medical list before the game (reason not given)",
-       "source": "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-      },
-      {
-       "name": "Tommy Marqués",
-       "reason": "on Braga's medical list before the game (reason not given)",
-       "source": "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-      },
-      {
-       "name": "Jonas Wind",
-       "reason": "on Braga's medical list before the game (reason not given)",
-       "source": "https://www.abola.pt/noticias/sc-braga-preparado-para-o-academico-de-viseu-temos-armas-para-ferir-o-adversario-2026122117073007301"
-      }
-     ],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Luís Silva",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Miguel Brau",
-       "reason": "recovering from a November injury, may miss a 4th game (one report)",
-       "source": "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "João Gonçalves",
-     "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/ja-sao-conhecidos-os-arbitros-para-a-15-jornada-da-liga-betclic"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "A Bola preview 21 Dec (club medical list, Carvalho press conference) and Sports Mole preview 20 Dec: same five absences."
-    },
-    "away": {
-     "searched": "22 Dec 16:05 UTC deep run: searched 'Académico de Viseu Braga convocados Bruno Pinheiro lesão' and 'Bruno Pinheiro antevisão Braga Académico Viseu dezembro 2026'; Sports Mole preview (20 Dec) has Luís Silva banned and Miguel Brau doubtful; no club squad list or Pinheiro press-conference text found."
-    },
-    "referee": {
-     "searched": "Record 16 Dec round-15 appointments: João Gonçalves."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/braga/preview/braga-vs-viseu-prediction-team-news-lineups_611573.html",
-     "searched": "Sports Mole probable XIs (20 Dec): Braga Fontes; Gomez, Barcia, Arrey-Mbi, Travassos; Gorby, Moutinho; Victor, Horta, G. Silva; Milosevic. Viseu Ewerton; Domingos, Correia, Michelis, Costa; Messeguem, Ceitil; Guilherme, Kahraman, Zamora; Clovis."
-    }
-   },
-   "written_at": "2026-12-22T16:13:00Z"
-  },
   "401885358": {
    "overall": "Sporting CP, 3rd with 30 points (WWLWW), host bottom side Estoril, 18th with 6 points from 13 games (LLLDW), and the numbers make Sporting heavy favourites (75%, 16% draw, 8% Estoril) with about 3.6 goals, most of them Sporting's. Confirmed XIs as expected (Record and A Bola, 19:38-19:41 Lisbon): Paulo Fonseca's Sporting start Kaique; Blopa, Felicíssimo, Inácio, Fresneda; Altimira, Silas Andersen, Zalazar; Luís Guilherme, Flávio Gonçalves and Luis Suárez. A Bola calls it eight changes, but that is against the previous game; against the league XI of 12 Dec it is three (Blopa for the banned Maxi Araújo, already counted, plus Zalazar and Luís Guilherme, both regulars, for Simões and Catamo), so this is close to Sporting's usual side, not a rested one before the Benfica derby on 29 Dec. Debast is on the bench, so the one report of a ban was wrong; Nuno Santos (one report says he announced his retirement on 21 Dec) and Alexandropoulos are not in the squad, neither counted. Estoril start their usual back three with Turk, Ferro, Andreou, Holsgrove, João Carvalho, Guitane and Begraoui. David Silva referees and his record is in the cards number. With nothing in the XIs the numbers can't see, every stat stays at the numbers.",
    "goals": {
@@ -1051,216 +943,459 @@
    "written_at": "2026-12-25T09:15:00Z"
   },
   "401878736": {
-   "overall": "Coventry City, 15th with 16 points (LWLLD), host Chelsea, 10th with 23 points (LWWDL); the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect a lively game of about 3.5 goals. Chelsea miss Levi Colwill with a fifth-yellow ban, which the numbers already count (about -4% on Chelsea's goals, +6% on Coventry's). Both play again on Wednesday 30 Dec (Coventry host Brentford, Chelsea go to Ipswich), so some rotation is possible but nothing is known yet. Several stats are flagged as far from this season's real figures, mostly Chelsea's away numbers; without research I cannot say whether those gaps hold here. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Coventry, 15th with 16 points and one win in five (they drew 1-1 at Bournemouth on 19 Dec), host Chelsea, 10th with 23 points after a 2-0 home defeat to Aston Villa; the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect about 3.5 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban, already counted), plus Reece James and Jorrel Hato (Alonso expects them back in 2027), and two outlets have Emmanuel Emegha and Aaron Anselmino out; Joao Pedro is back from a thigh injury (30 minutes against Villa, Alonso decides on Saturday whether he starts) and Cole Palmer is expected to return after a cold. Coventry are without Taiwo Awoniyi and Josh Eccles (two outlets), while Haji Wright, Luke Woolfenden and Jack Rudoni (shoulder) are doubts; the players listed as out will be counted by the numbers after this update. Both play again on Wednesday 30 Dec and no coach has talked about rotation; the referee is not officially named yet. Coventry's thinner attack and Chelsea's returning forwards pull in opposite directions, so I stay at the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 goals",
-    "text": "The numbers say 3.5 goals (Coventry 1.5, Chelsea 2.0), with Colwill's ban already in. Chelsea's 2.0 is flagged as high next to their 1.6 a game away this season, but they have scored 2.0 a game in their last five and Coventry have conceded 15 in their last six, so recent form backs the numbers; Coventry score 0.8 a game at home lately. I stay at 3.5 until the full research."
+    "text": "The numbers say 3.5 goals (Coventry 1.5, Chelsea 2.0). Coventry lose Awoniyi, which the numbers will take off once he is in the team news, and Wright and Rudoni are doubts, so their attack looks thin (0.8 goals a game at home lately); against that, Chelsea's 2.0 already sits above their 1.6 away this season, and Joao Pedro and Palmer coming back plus a Chelsea defence that has conceded 29 in 16 league games point the other way. The two sides roughly cancel, so I stay at 3.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 corners",
-    "text": "The numbers say 10.2 corners (Coventry 3.8, Chelsea 6.4). Coventry have conceded 46 corners in their last six, so momentum adds about 6% to Chelsea, and Chelsea have won 6.8 a game away lately. Nothing else is known yet, so I stay at 10.2."
+    "text": "The numbers say 10.2 corners (Coventry 3.8, Chelsea 6.4), with Chelsea up about 6% because Coventry have conceded 46 corners in their last six. Coventry are expected in a 3-4-3 or 5-4-1, which tends to leave Chelsea the ball and the corners, and that is what the numbers already show; I found nothing on set-piece plans, so I stay at 10.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.7 cards (Coventry 1.8, Chelsea 1.9). Both are flagged: Coventry are booked only 0.9 a game at home this season, half what the numbers expect, and Chelsea 3.1 a game away, well above their 1.9 here, so the two gaps roughly cancel in the total. The referee is not known yet and the numbers use an average one; I stay at 3.7."
+    "text": "The numbers say 3.7 cards (Coventry 1.8, Chelsea 1.9). Coventry are booked only 0.9 a game at home this season and Chelsea 3.1 away, so the two flagged gaps cancel in the total; Chelsea lose Colwill to a fifth-yellow ban and Pedro Neto is one booking from one, which may make him careful. One preview names a referee but the league has not published its list yet, so the numbers use an average referee for now; I stay at 3.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 29 shots",
-    "text": "The numbers say 28.6 shots (Coventry 10.9, Chelsea 17.6). Chelsea's 17.6 is flagged as high next to their 12.4 a game away this season, though they have taken 16.4 in their last five and Coventry have allowed 113 in their last six (momentum +9%). The shots lesson asks for a concrete fact before moving and none is known yet, so I stay at 28.6."
+    "text": "The numbers say 28.6 shots (Coventry 10.9, Chelsea 17.6). Chelsea's 17.6 is far above their 12.4 a game away this season, but they took 16.4 in their last five, Coventry have allowed 113 shots in their last six, and Joao Pedro and Palmer are likely back, so I see no reason to cut it. Coventry's missing forwards (Awoniyi out, Wright doubtful) argue for a little less from them, yet the numbers already have them below their own 13.1 a game at home; I stay at 28.6."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 on target",
-    "text": "The numbers say 10.2 on target (Coventry 4.4, Chelsea 5.8). Chelsea's 5.8 is flagged as high next to their 4.3 a game away this season, but they have managed 6.2 in their last five and Coventry have conceded 39 on target in their last six. I stay at 10.2."
+    "text": "The numbers say 10.2 on target (Coventry 4.4, Chelsea 5.8). Chelsea's 5.8 is flagged against 4.3 away this season, but they managed 6.2 in their last five and Coventry have conceded 39 on target in their last six, and their best finishers are returning. Coventry's thinner attack and Chelsea's stronger one balance out, so I stay at 10.2."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878736"
+    "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
+    "https://sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html",
+    "https://www.livescore.com/en/news/football/premier-league/colwill-suspended-for-coventry-trip-as-alonso-reshuffles-a-defence-that-has-conceded-29-chelsea-news/",
+    "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/",
+    "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
+    "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
    ],
    "team_news": {
-    "checked": "2026-12-24T19:23:09Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-25T19:30:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Taiwo Awoniyi",
+       "reason": "ankle injury",
+       "source": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
+      },
+      {
+       "name": "Josh Eccles",
+       "reason": "ankle injury",
+       "source": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Haji Wright",
+       "reason": "returning from injury, fitness",
+       "source": "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/"
+      },
+      {
+       "name": "Luke Woolfenden",
+       "reason": "knee injury",
+       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Jack Rudoni",
+       "reason": "shoulder knock, being monitored",
+       "source": "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Levi Colwill",
+       "reason": "suspended, 5th yellow",
+       "source": "https://www.livescore.com/en/news/football/premier-league/colwill-suspended-for-coventry-trip-as-alonso-reshuffles-a-defence-that-has-conceded-29-chelsea-news/"
+      },
+      {
+       "name": "Reece James",
+       "reason": "knee injury",
+       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"
+      },
+      {
+       "name": "Jorrel Hato",
+       "reason": "back injury",
+       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"
+      },
+      {
+       "name": "Emmanuel Emegha",
+       "reason": "hamstring injury",
+       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Aaron Anselmino",
+       "reason": "thigh injury",
+       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Jamie Gittens",
+       "reason": "fitness doubt",
+       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "thestatszone preview (24/12) + footballdream (23/12) + LiveScore (Lampard on Rudoni and Wright); no Coventry club page found. Awoniyi and Eccles out in two outlets."
     },
     "away": {
-     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "chelseafc.com Alonso team news + Sports Mole (23/12) + LiveScore on Colwill's ban + thestatszone + footballdream."
     },
     "referee": {
-     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC. One preview (thestatszone) names Farai Hallam, but no official list or second outlet confirms it, so it is not used."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 67 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
+     "searched": "thestatszone and footballdream predicted XIs (Coventry 3-4-3/5-4-1, Chelsea 4-2-3-1 with Palmer and Joao Pedro), Sports Mole on Lacroix for Colwill."
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T19:20:00Z"
   },
   "401879195": {
-   "overall": "Manchester United, bottom with 11 points (LLWLL), host Nottingham Forest, 13th with 18 points and unbeaten in five (WDDDW); the numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Our data lists nobody missing on either side. Both play again on Wednesday 30 Dec (United host Sunderland, Forest go to Newcastle), so some rotation is possible but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked, no referee is known yet and nothing has been read about United's situation at the bottom. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Manchester United are bottom with 11 points, seven behind 13th-placed Forest, and spent Christmas last for the first time since 1936 after a 3-2 defeat at Arsenal (Bruno Fernandes scored twice); Forest are unbeaten in five after a 2-1 home win over Everton. The numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Team news comes from one outlet only, so nothing is counted as out yet: one report says United are without Leny Yoro, Benjamin Sesko, Carlos Baleba and Manuel Ugarte, with Matthijs de Ligt and Lisandro Martinez doubts and Matheus Cunha back, and that Forest miss Chris Wood and James McAtee (both hamstring). Both play again on Wednesday 30 Dec and no coach has spoken about rotation; no referee is named yet. My only move is a few more shots: Forest are the league's fourth-highest shooters and the numbers have them well below their away season.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.1 goals (United 1.6, Forest 1.5). United score 2.1 a game at home this season but have conceded 13 in their last six, which momentum counts, and Forest have scored 8 in their last six. Nothing else is known yet, so I stay at 3.1."
+    "text": "The numbers say 3.1 goals (United 1.6, Forest 1.5). If the single report is right, United's defence and midfield are thin (Yoro, Baleba, Ugarte out, De Ligt and Martinez doubts; they have conceded 49 in 23 games), which helps Forest, but Forest would be without their striker Wood, and United lose Sesko while Cunha returns. None of it is confirmed by a second source and the effects point both ways, so I stay at 3.1."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners (United 5.6, Forest 4.0). Forest have won only 18 corners in their last six (momentum takes about 6% off them) and 2.8 a game away lately. Nothing else is known yet, so I stay at 9.5."
+    "text": "The numbers say 9.5 corners (United 5.6, Forest 4.0). Forest have won only 18 corners in their last six (2.8 a game away lately), which momentum already takes about 6% off; Pochettino tried a back three at Arsenal, but I found nothing on how either side plans to play here, so I stay at 9.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with both sides' recent bookings adding about 3% each. The referee is not known yet and the numbers use an average one, so I stay at 4.2."
+    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with recent bookings adding about 3% on each side and past meetings a little more. A bottom side under pressure at home can make it scrappy, but that is a hunch; the referee is not named yet and the numbers use an average one, so I stay at 4.2."
    },
    "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 31 shots",
-    "text": "The numbers say 30.9 shots (United 18.8, Forest 12.1). Forest's 12.1 is flagged as low next to their 16.6 a game away this season, though they have taken 13.4 in their last five; United's 112 shots in their last six already add about 8%. With no research behind the flag and the shots lesson asking for concrete facts, I stay at 30.9."
+    "lean": "higher",
+    "adjust_pct": 3,
+    "call": "About 32 shots",
+    "text": "The numbers say 30.9 shots (United 18.8, Forest 12.1). Forest's 12.1 is flagged low against their 16.6 a game away this season; The Analyst has them fourth in the league for shots, and they meet a United side that has leaked chances all season and, by one report, misses Baleba and Ugarte in midfield. Momentum already adds about 6% to Forest and Wood may be out, so I move only a little: +3%, about 31.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10 on target",
-    "text": "The numbers say 9.9 on target (United 6.0, Forest 3.9). United manage 7.1 a game at home this season and 40 in their last six, which momentum counts. Nothing new points either way yet, so I stay at 9.9."
+    "text": "The numbers say 9.9 on target (United 6.0, Forest 3.9). Forest put only 24% of their shots on target, the league's worst rate, so more Forest shots barely add here, and United's 6.0 sits below their 7.1 at home but in line with their last five (6.4). I stay at 9.9."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401879195"
+    "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
+    "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026",
+    "https://www.caughtoffside.com/2026/12/18/man-united-injury-news-for-arsenal-clash/?noamp=mobile",
+    "https://sportsmole.co.uk/football/man-utd/relegation-battle/how-to-watch/how-to-watch-man-united-vs-forest-date-time-live-stream-and-tv-channel_611686.html"
    ],
    "team_news": {
-    "checked": "2026-12-24T19:23:09Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-25T19:30:00Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Leny Yoro",
+       "reason": "hamstring injury (one report says out)",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "Benjamin Sesko",
+       "reason": "one report says out",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "Carlos Baleba",
+       "reason": "one report says out",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "Manuel Ugarte",
+       "reason": "one report says out",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "Matthijs de Ligt",
+       "reason": "fitness doubt, missed Arsenal game",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "Lisandro Martinez",
+       "reason": "fitness doubt, missed Arsenal game",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Chris Wood",
+       "reason": "hamstring injury (one report says out)",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      },
+      {
+       "name": "James McAtee",
+       "reason": "hamstring injury (one report says out until January)",
+       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "RotoWire preview (23/12) and CaughtOffside (18/12, pre-Arsenal); searches 'Man United Forest Old Trafford team news', 'Man United team news Forest Pochettino' returned old seasons; no club page or second outlet found, so every absence is listed as doubtful."
     },
     "away": {
-     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "RotoWire preview (23/12); search 'Nottingham Forest team news Glasner press conference' found no club page or second outlet, so Wood and McAtee are doubtful."
     },
     "referee": {
-     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 69 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
+     "searched": "RotoWire predicted XIs (United 4-2-3-1 with Cunha up front; Forest 3-4-2-1 with Delap)."
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T19:20:00Z"
   },
   "401878735": {
-   "overall": "Crystal Palace, 18th with 12 points (LLDWD), host leaders Arsenal, 1st with 37 points (DDDWW); the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) and expect about 3.0 goals. Our data lists nobody missing on either side. Both play again on Wednesday 30 Dec (Palace host Bournemouth, Arsenal go to Fulham), so some rotation is possible but nothing is known yet. Four stats are flagged as far from this season's real figures, above all Palace's goals at home; without research I cannot say whether those gaps hold here. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Crystal Palace, 18th with 12 points and the league's leakiest defence (38 conceded) but unbeaten in three after a 2-2 at Sunderland, host leaders Arsenal, six points clear of Manchester City after beating United 3-2; the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) with about 3.0 goals. Thomas Frank has confirmed Jean-Philippe Mateta (hamstring, a number of weeks) and Ben Chilwell (calf) are out, with Ismaila Sarr, Quinten Timber and Honest Ahanor still missing; these will be counted by the numbers after this update. Jorgen Strand Larsen (ankle) and Tyrick Mitchell are doubts, so Palace may have no fit first- or second-choice striker; for Arsenal one outlet has Bukayo Saka as a thigh doubt, more likely on the bench. Both play again on Wednesday 30 Dec, no coach has spoken about rotation and the referee is not named yet. I lean slightly lower on goals, shots and shots on target, all from Palace's side.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Palace 1.0, Arsenal 2.0). Palace's 1.0 is flagged as low next to their 1.8 a game at home this season (2.0 in the last five, 12 in their last six, which momentum counts at about +4%), and Arsenal's 2.0 as high next to their 1.3 away, though they have scored 2.2 a game in their last five. The two gaps point opposite ways on the total, and there is no research yet to say which holds; I stay at 3.0."
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "About 2.9 goals",
+    "text": "The numbers say 3.0 goals (Palace 1.0, Arsenal 2.0). Palace's 1.8 a game at home this season is flagged, but Arsenal are a far stronger opponent and Mateta's absence will be taken off by the numbers; what they cannot see is that Strand Larsen, the next striker, is also a doubt, and that Saka may only come off the bench. Palace's weak defence keeps Arsenal's 2.0 credible, so I move only a little: -3%, about 2.9."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum about -8%) and conceded 49; Arsenal's 5.6 is flagged as high next to their 4.0 a game away, which Palace's recent corners against explain in part. I stay at 9.4 until the full research."
+    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum -8%) and conceded 49, which explains why Arsenal's 5.6 sits above their 4.0 a game away; losing Chilwell and maybe Mitchell, their wing-backs, cuts Palace's wide play further, but the numbers already have them very low, so I stay at 9.4."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, and past meetings trim the number a little. The referee is not known yet and the numbers use an average one, so I stay at 3.6."
+    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. The referee is not named yet and the numbers use an average one, so I stay at 3.6."
    },
    "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25 shots",
-    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). Palace have taken only 7.8 a game at home in their last five and allowed 107 shots in their last six, which momentum counts on both sides. The shots lesson asks for a concrete fact before moving, so I stay at 25.0."
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "About 24 shots",
+    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). The club confirms Mateta out for weeks with Sarr still missing, and Strand Larsen is doubtful, so Palace's attack is weakened in a way the shots numbers do not count (missing players only move goals); Palace already took just 7.8 a game at home in their last five. Taking about a tenth off Palace's side gives -4%, about 24.0; Arsenal's side stays, since Saka is only a doubt."
    },
    "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.5 on target",
-    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged as low next to their 4.6 a game at home, but it matches their last five (3.4), and Arsenal's side is already up about 8% for Palace's 37 on target allowed in their last six. I stay at 8.6."
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "About 8.3 on target",
+    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged against 4.6 at home this season, but it matches their last five, and without Mateta (out, club-confirmed) and possibly Strand Larsen they lose their main finishers. I take about a tenth off Palace's side: -4%, about 8.3."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878735"
+    "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/",
+    "https://www.livescore.com/en/news/football/premier-league/crystal-palace-dealt-major-injury-blow-ahead-of-arsenal-clash-hayters/",
+    "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
    ],
    "team_news": {
-    "checked": "2026-12-24T19:23:09Z",
-    "home": null,
-    "away": null,
+    "checked": "2026-12-25T19:30:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Jean-Philippe Mateta",
+       "reason": "hamstring injury",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Ben Chilwell",
+       "reason": "calf injury",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Ismaila Sarr",
+       "reason": "injury, not back yet",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Quinten Timber",
+       "reason": "ankle injury",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Honest Ahanor",
+       "reason": "hamstring injury",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Jorgen Strand Larsen",
+       "reason": "ankle knock",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Tyrick Mitchell",
+       "reason": "returning from injury",
+       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Chadi Riad",
+       "reason": "knee injury (one outlet)",
+       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+      },
+      {
+       "name": "Jaydee Canvot",
+       "reason": "flu",
+       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+      }
+     ]
+    },
+    "away": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Bukayo Saka",
+       "reason": "thigh injury (one outlet)",
+       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+      }
+     ]
+    },
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "cpfc.co.uk Frank team news (23/12) + LiveScore + footballdream (23/12)."
     },
     "away": {
-     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "footballdream (23/12, FPL-based) only; searched 'Mateta injury Palace Arsenal Saka Arteta team news Selhurst' and 'Palace v Arsenal Arteta press conference', no Arsenal club page or second outlet found, so Saka is doubtful and nobody is out."
     },
     "referee": {
-     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Light stage, about 72 h before kick-off: no research in this pass (no searches or fetches); team news, referee and probable line-ups are researched two days before kick-off."
+     "status": "probable",
+     "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
+     "searched": "footballdream predicted XIs (written before Mateta's injury news, so Palace's attack will differ); Arsenal with Havertz up front and Saka on the bench."
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T19:20:00Z"
   },
   "401885351": {
-   "overall": "Santa Clara are 4th with 26 points from 15 games, though their last five read LWDLD; Estrela are 14th with 15 points and a similar LDWLD run, so this is a top-four side at home against a team nearer the bottom than the top. The numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win) and already take off Estrela's Eddy Doué, banned after five yellows. The one thing that stands out is Estrela's scoring away from home: 1.7 goals a game in 7 away matches this season against the 0.8 the numbers expect here. Santa Clara travel to Sporting six days later, Estrela have a 15-day break, and the referee is not known yet. This is a light first pass from our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
+   "overall": "Santa Clara are 4th with 26 points from 15 games but have won only one of their last five (LWDLD); Estrela are 14th with 15 points and a similar LDWLD run, so this is a top-four side at home to a team nearer the bottom than the top. The numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win) and already take off Estrela's Eddy Doué, banned after five yellows (worked out from our card data; no outlet confirmed it). News was thin: the full research two days out found no current preview, injury list, press conference or referee appointment for this match (searches returned only last season's pages), so team news and the referee stay unknown and every stat stays at the numbers. The one thing that stands out is Estrela's scoring away from home, 1.7 goals a game in 7 away matches against the 0.8 expected here, but nothing found explains whether that gap is real for this game. Santa Clara visit Sporting six days later and Estrela have a 15-day break, with no word yet on rotation.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.2 goals",
-    "text": "The numbers say 2.2 goals, 1.4 for Santa Clara and 0.8 for Estrela. Estrela have scored 1.7 a game away this season (1.4 in their last five), far above the 0.8 expected, but the numbers use three seasons and a stronger home side here, and without research I have no reason yet to say the gap is real for this game. Eddy Doué's ban is already counted (about -4% on Estrela's goals), as are form and the four past meetings, so I stay at 2.2 until the full research."
+    "text": "The numbers say 2.2 goals, 1.4 for Santa Clara and 0.8 for Estrela. Estrela have scored 1.7 a game away this season (1.4 in their last five), far above the 0.8 expected, but the numbers rate this Santa Clara side highly at home and the research found no reason (a new coach, a change of style, a key signing) to say the gap holds here. Doué's ban (about -4% on Estrela's goals), form and the four past meetings are already counted, so I stay at 2.2."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners, 5.6 for Santa Clara and 4.2 for Estrela. Both sides have actually averaged fewer in these venues this season (Santa Clara 4.5 at home, Estrela 3.1 away), but Santa Clara's recent form (34 in their last six) and Estrela conceding plenty are already in the numbers. Nothing new points either way in this light pass, so I stay at 9.7."
+    "text": "The numbers say 9.7 corners, 5.6 for Santa Clara and 4.2 for Estrela. Both have averaged fewer at these venues this season (Santa Clara 4.5 at home, Estrela 3.1 away), but Santa Clara's recent rise (34 in their last six) and Estrela conceding plenty are already in the numbers through momentum. No team news or tactical detail turned up, so I stay at 9.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.4 cards",
-    "text": "The numbers say 5.4 cards, 2.6 for Santa Clara and 2.8 for Estrela, close to their real season (2.9 at home and 2.3 away). The referee has not been appointed yet, so the numbers use an average official; his record will be added once he is named. Form and the past meetings are already counted, so I stay at 5.4."
+    "text": "The numbers say 5.4 cards, 2.6 for Santa Clara and 2.8 for Estrela, close to their real season (2.9 at home, 2.3 away). The referee has not been found: the appointments located were last season's, so the numbers still use an average official and his record will be added once he is named. Form and the past meetings are already counted, so I stay at 5.4."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 25.4 shots",
-    "text": "The numbers say 25.4 shots, 15.3 for Santa Clara and 10.1 for Estrela, a little above Santa Clara's 13.4 a game at home this season. Their recent rise (81 shots in the last six) and Estrela allowing many (97 in six) are already counted by momentum. No concrete fact points to fewer or more shots, so I stay at 25.4."
+    "text": "The numbers say 25.4 shots, 15.3 for Santa Clara and 10.1 for Estrela, a little above Santa Clara's 13.4 a game at home this season. Their recent rise (81 shots in the last six) and Estrela allowing many (97 in six) are already counted by momentum. With no news on line-ups or a change of plan, nothing concrete points to fewer or more shots, so I stay at 25.4."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 7 shots on target",
-    "text": "The numbers say 7.0 shots on target, 4.2 for Santa Clara and 2.8 for Estrela; this season they have averaged 3.8 at home and 3.6 away, about the same in total. Estrela's quieter recent run (15 in their last six) is already in the numbers, as is Doué's absence. With no news yet I stay at 7.0."
+    "text": "The numbers say 7.0 shots on target, 4.2 for Santa Clara and 2.8 for Estrela; this season they have averaged 3.8 at home and 3.6 away, about the same in total. Estrela's quieter recent run (15 in their last six) and Doué's absence are already in the numbers. No current news was found, so I stay at 7.0."
    },
    "sources": [
     "https://matchday-numbers.github.io/#/match/401885351"
    ],
    "team_news": {
-    "checked": "2026-12-24T19:11:00Z",
+    "checked": "2026-12-25T19:20:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Searched 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found."
+    },
+    "away": {
+     "searched": "Same searches as home: 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found. Only Eddy Doué's ban (5 yellows) is known, from our own card data."
+    },
+    "referee": {
+     "searched": "Searched 'nomeações árbitros 16.ª jornada Liga Portugal Santa Clara Estrela da Amadora árbitro' (25/12/2026 ~19:15 UTC); fetched Soccerway 'As nomeações da 16.ª jornada da Liga' (a past round) and Record 'CA divulga nomeações...' (24/12/2025, last season). Conselho de Arbitragem FPF nomeações for this round not found; referee not announced or not found as of 25/12/2026 19:15 UTC."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Same searches as team news; no December 2026 preview or probable XI found."
+    }
+   },
+   "written_at": "2026-12-25T19:20:00Z"
+  },
+  "401885354": {
+   "overall": "Marítimo are 17th with 9 points from 14 games and have lost four of their last five (LLLLD); Braga are 5th with 24 points and in good form (WDWLW), so the numbers make Braga clear favourites (61% away win, 23% draw, 16% home win) and expect 3.2 goals. The striking gap is Braga's scoring away: the numbers expect 2.2 goals and 5.6 shots on target, against 0.8 goals and 3.6 on target a game in their 11 away matches this season, though their last five away games (2.4 goals, 6.2 on target) look much more like the numbers. No players are listed out for either side and the referee is not known yet. Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto, so congestion is not an issue. This is a light first pass from the brief and our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.2 goals",
+    "text": "The numbers say 3.2 goals, 1.0 for Marítimo and 2.2 for Braga. Braga have managed only 0.8 a game away this season across 11 games, but 2.4 in their last five, and Marítimo have conceded 15 in their last six; that recent form is already counted (+3% on Braga's goals). Without research I have no reason to pick the season figure over the recent one, so I stay at 3.2 until the full research."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 corners",
+    "text": "The numbers say 9.1 corners, 4.1 for Marítimo and 4.9 for Braga. Both have taken more at these venues this season (Marítimo 5.0 at home, Braga 6.1 away and 7.4 in the last five), and their recent corner counts are already in the numbers through momentum. Nothing new points either way in this light pass, so I stay at 9.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.7 cards",
+    "text": "The numbers say 4.7 cards, 2.6 for Marítimo and 2.1 for Braga, close to their season (2.5 at home, 2.0 away), although Marítimo have picked up 4.0 a game in their last five home matches. A struggling side near the bottom can get more physical, but that is a hunch, and the referee has not been appointed yet, so the numbers use an average official. I stay at 4.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.5 shots",
+    "text": "The numbers say 26.5 shots, 12.4 for Marítimo and 14.0 for Braga, in line with both sides' season at these venues (12.4 and 14.1). Marítimo's recent rise (82 shots in their last six) and Braga's (107) are already counted by momentum. No concrete fact points to fewer or more shots, so I stay at 26.5."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.2 shots on target",
+    "text": "The numbers say 9.2 shots on target, 3.6 for Marítimo and 5.6 for Braga. Braga's 5.6 is well above their 3.6 a game away this season, but their last five away games averaged 6.2, so the season figure looks dated rather than a reason to cut. Recent form is already counted, and without news I stay at 9.2."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401885354"
+   ],
+   "team_news": {
+    "checked": "2026-12-25T19:20:00Z",
     "home": null,
     "away": null,
     "referee": null
@@ -1280,7 +1415,65 @@
      "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
     }
    },
-   "written_at": "2026-12-24T19:11:00Z"
+   "written_at": "2026-12-25T19:20:00Z"
+  },
+  "401885355": {
+   "overall": "Gil Vicente (6th, 24 points from 15 games, WWLLW) host Arouca (7th, 23 points, LDLDD) in a meeting of two sides level in the table's upper half, and the numbers see an open game (38% home win, 32% draw, 30% away win) with 2.4 goals. Arouca have not won in five, while Gil Vicente have won three of their last five. The numbers expect clearly more corners (5.4) and cards (2.1) from Gil Vicente than their home season shows (3.5 corners, 1.2 cards), though their last five home games (5.2 corners, 1.8 cards) are much closer. No players are listed out for either side and the referee is not known yet; both teams then have 13 days off. This is a light first pass from the brief and our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.4 goals",
+    "text": "The numbers say 2.4 goals, 1.3 for Gil Vicente and 1.1 for Arouca, close to Gil Vicente's recent home scoring (1.4 in the last five) and a little above Arouca's 0.9 away. Arouca's quiet run (5 goals in six) and the six past meetings are already counted. Nothing new points either way in this light pass, so I stay at 2.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 corners",
+    "text": "The numbers say 9.1 corners, 5.4 for Gil Vicente and 3.7 for Arouca. Gil Vicente have averaged only 3.5 at home this season, but 5.2 in their last five, and Arouca concede plenty (36 in their last six), so the gap looks smaller than the season average suggests; momentum already counts the recent games. Without research I stay at 9.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.6 cards",
+    "text": "The numbers say 4.6 cards, 2.1 for Gil Vicente and 2.5 for Arouca. Gil Vicente have been booked only 1.2 times a game at home this season (1.8 in the last five), so the 2.1 here looks high, but the numbers rest on three seasons and the referee, still unknown, can move this more than anything. Form and the past meetings are already counted; I stay at 4.6 until the full research."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.7 shots",
+    "text": "The numbers say 25.7 shots, 15.3 for Gil Vicente and 10.4 for Arouca, close to both sides' season at these venues (14.4 and 9.9, with Arouca at 12.8 in their last five). Gil Vicente's recent rise (83 shots in six) is already counted by momentum. No concrete fact points to fewer or more shots, so I stay at 25.7."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 7.7 shots on target",
+    "text": "The numbers say 7.7 shots on target, 4.3 for Gil Vicente and 3.4 for Arouca, in line with their season (4.0 at home, 2.9 away). Arouca's slightly lower recent output and the past meetings are already in the numbers. Nothing new points either way, so I stay at 7.7."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/#/match/401885355"
+   ],
+   "team_news": {
+    "checked": "2026-12-25T19:20:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "away": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "referee": {
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "light mode (72-48 h): no search by design; full research due at 48 h"
+    }
+   },
+   "written_at": "2026-12-25T19:20:00Z"
   }
  }
 }
