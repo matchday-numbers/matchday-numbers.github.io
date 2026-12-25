@@ -1,367 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401883300": {
-   "overall": "RC Celta Fortuna, Celta's reserve side, are 20th with 16 points from 18 games (3 wins, 7 draws, 8 defeats; LDDLD), in the relegation places, and Eldense 16th on 21 (WLWDL), so this is a bottom-half meeting at Balaídos on Monday evening, with the numbers making Celta Fortuna slight favourites (46%, 29% draw). Celta Fortuna's main scorer is A. Marín with 9 goals (LaLiga's page); a deeper search on the afternoon of 21 Dec again found no team news, press conference or probable XI for either side, so nobody is counted as out and the view rests on the numbers, form and the season figures. Gorka Etayo Herrera is listed first among the officials on LaLiga's match page (no role labels), and his record (5.0 cards a game in 26) is now in the numbers. Both teams next play on 4 January, 14 days later, so the schedule gives no reason to rotate, although a reserve side's squad can change with the first team's needs; no report of that was found.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals (Celta Fortuna 1.6, Eldense 1.1). Eldense's 1.1 is flagged at nearly twice their real away season (0.6 a game), but their last five away gave 1.4 and Celta Fortuna have conceded 31 in 18; Celta Fortuna's own home scoring has dropped to 0.8 in their last five, which momentum trims a little (-0.6%). The afternoon re-check found no injury, coach's words or style change to explain either gap, so I stay at 2.7."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 9.9 corners, 5.0 for Celta Fortuna and 4.9 for Eldense. Celta Fortuna's 5.0 is flagged well above their home season (3.3 a game), but their last five at home gave 5.2, so recent form already backs the number; Eldense's corners are up too (5.8 in the last five away) and momentum adds 5.8% for it. With no tactical news found, I stay at 9.9."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.5 cards",
-    "text": "The numbers say 5.6 cards (Celta Fortuna 2.7, Eldense 2.8), close to both sides' season figures (Celta Fortuna 2.5 at home, Eldense 3.2 away), with recent bookings in momentum (+5.1% and +2.8%). Gorka Etayo Herrera, first-listed on LaLiga's match page, averages 5.0 a game in 26 and is now counted (-4.4%), so I do not size him again; a relegation-zone meeting can get scrappy, but nothing concrete points to a tenser game than the numbers expect, so I stay at 5.6."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 26 shots",
-    "text": "The numbers say 26.3 shots (Celta Fortuna 13.0, Eldense 13.4). Eldense's 13.4 is flagged above their away season (10.2), but they have taken 17.2 a game in their last five away and momentum already adds 12.2% for it, while Celta Fortuna's 13.0 matches their home season. No line-up or game-plan news turned up, so by our shots rule I stay at 26.3."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.8 on target",
-    "text": "The numbers say 8.8 shots on target (Celta Fortuna 4.7, Eldense 4.1). Eldense's figure is flagged well above their away season (2.6) but sits below their last five away (5.8), and momentum already adds 7.1%; Celta Fortuna's 4.7 is close to their 5.2 at home. With no team news either way, I stay at 8.8."
-   },
-   "sources": [
-    "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
-   ],
-   "team_news": {
-    "checked": "2026-12-21T16:17:33Z",
-    "home": null,
-    "away": null,
-    "referee": {
-     "name": "Gorka Etayo Herrera",
-     "source": "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-hypermotion-rc-celta-fortuna-cd-eldense-19"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "21 Dec afternoon (deep): searched 'Celta Fortuna Eldense previa bajas convocatoria jornada 19 Hypermotion' and 'Eldense Celta Fortuna Balaidos lunes previa Calleja rueda de prensa'; results were older previews (jornadas 12 and 15, other fixtures) and undated rccelta.es links; fetched laliga.com match page (no absences) and fichajes.com live page (one unlabelled 'Desconocido' entry for Waldo Rubio, team and reason not stated, single aggregator: not used). Morning searches found nothing either. No current Celta Fortuna team news."
-    },
-    "away": {
-     "searched": "21 Dec afternoon: same searches and pages; nothing on Eldense absences; alicanteplaza.es results were about older fixtures; no press conference found."
-    },
-    "referee": {
-     "searched": "laliga.com match page (stored copy 21 Dec 06:41 UTC) lists Gorka Etayo Herrera first of six officials without role labels; no RFEF designation page or outlet report found."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "21 Dec: laliga.com line-ups tab empty, no probable XI in either search; official XIs to be checked at the 20:07 run."
-    }
-   },
-   "written_at": "2026-12-21T16:17:33Z"
-  },
-  "401879202": {
-   "overall": "Chelsea (23 points, 9th in our table and 8th on the club's own match-week page, three points off 4th, unbeaten in three league games) host Aston Villa (22 points, 11th, unbeaten in 11 league games after a 6-0 win at Coventry) on Monday night; neither coach has said anything about priorities, so this is a plain mid-table game between two in-form sides. The numbers make Chelsea slight favourites (41% win, 26% draw, 33% Villa) and expect an open game of about 3.3 goals and 6.1 cards. Chelsea lose Emmanuel Emegha for a few weeks (hamstring, confirmed by Xabi Alonso on the club site) and the numbers now count him; Joao Pedro is back in training but still a doubt, Caicedo is fine, and Colwill and Pedro Neto are both one booking from a ban, with Alonso wanting them to play without fear. For Villa, Squawka's list of absences (Onana, Goretzka, Lindelof out, Mings and Ruggeri doubts) is still the only source and the Villa fan site's preview names none of them, so they are shown as doubts and not counted. John Brooks referees (confirmed on Chelsea's key-facts page, with James Bell on VAR) and his record is in the cards number; Villa play again in five days and Chelsea in six, with no rotation hint for this game. Confirmed XIs (official team sheet via The False 9 and 101 Great Goals, 19:04 GMT): Cole Palmer and Joao Pedro both start on the bench for Chelsea, with Danny Welbeck leading the line in a 4-2-3-1 (Estevao, Rogers, Neto behind him); Colwill and Neto start. Villa start Jackson up front with Mings on the bench and Onana, Goretzka and Lindelof not in the squad. That takes Chelsea's two most productive attackers this season (Palmer 4 goals and 40 shots, Joao Pedro 5 goals in 6 games) out of the first hour or so, which the numbers do not know, so I trim goals and shots on target a little.",
-   "goals": {
-    "lean": "lower",
-    "adjust_pct": -6,
-    "call": "About 3.1 goals",
-    "text": "The numbers expect 3.3 goals (Chelsea 1.8, Villa 1.5), with Emegha's absence already taking about 8% off Chelsea. The confirmed XIs bench Cole Palmer and Joao Pedro, who between them have about 9 of Chelsea's 30 league goals, with Welbeck starting up front; both can come on, so I take about a tenth off Chelsea's share, -6% on the total, to about 3.1."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers expect 10.2 corners, 5.8 for Chelsea and 4.4 for Villa. Villa have won 8.2 a game in their last five away against 4.0 over the season, a short run that includes the 6-0 at Coventry and that form adds only a little to; Chelsea's 6.1 at home is close to their number. Both are expected in a 4-2-3-1 with nothing new on style, so I stay at 10.2. Confirmed XIs: both sides in 4-2-3-1 as expected, with Chelsea's wide players (Estevao, Neto) starting, so nothing changes here."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 6 cards",
-    "text": "The numbers expect 6.1 cards (Chelsea 3.0, Villa 3.1), now including John Brooks's record (4.4 a game in 41, about +10%) and busy recent runs for both sides (+6% Chelsea, +11% Villa). Chelsea's 3.0 is flagged against 0.8 a game at home, but that is from five games and their last five average 2.2, and I found no reason it holds here. Colwill and Neto are one yellow from a ban and Alonso says he will 'have a word', which could make them a little more careful, but that alone is not enough to size, so I stay at 6.1. Confirmed XIs: Colwill and Neto, one booking from a ban, both start; nothing in the team sheets changes the cards picture."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 26.8 shots",
-    "text": "The numbers expect 27.9 shots (Chelsea 16.3, Villa 11.6), with Villa's form adding about 5%. Palmer is Chelsea's main shooter (40 shots in 15 league games) and he and Joao Pedro both start on the bench, a concrete line-up fact the numbers can't see, so I take 4% off, to about 26.8; Villa's side, with Jackson starting, stays as the numbers have it."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -5,
-    "call": "About 9.1 shots on target",
-    "text": "The numbers expect 9.6 shots on target (Chelsea 5.3, Villa 4.4). With Palmer and Joao Pedro, Chelsea's most accurate finishers, starting on the bench and Welbeck up front, I take 5% off, to about 9.1, mostly from Chelsea's side."
-   },
-   "sources": [
-    "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
-    "https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-team-news-line-ups-where-to-watch-tv-channel-online-stream/",
-    "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa",
-    "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/",
-    "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"
-   ],
-   "team_news": {
-    "checked": "2026-12-21T16:18:05Z",
-    "home": {
-     "out": [
-      {
-       "name": "Emmanuel Emegha",
-       "reason": "hamstring injury, out a few weeks (Alonso)",
-       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Joao Pedro",
-       "reason": "thigh injury, back in training, to be assessed before the game (Alonso)",
-       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-aston-villa"
-      },
-      {
-       "name": "Anselmino",
-       "reason": "listed out by one preview, no reason given",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "James",
-       "reason": "listed out by one preview, no reason given",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "Hato",
-       "reason": "listed out by one preview, no reason given",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Onana",
-       "reason": "listed out by one preview, no reason given; not in Read Aston Villa's preview",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "Goretzka",
-       "reason": "listed out by one preview, no reason given; not in Read Aston Villa's preview",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "Lindelof",
-       "reason": "listed out by one preview, no reason given; not in Read Aston Villa's preview",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "Mings",
-       "reason": "doubt (one preview)",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      },
-      {
-       "name": "Ruggeri",
-       "reason": "doubt (one preview)",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-chelsea-vs-aston-villa-21-12-26-premier-league/"
-      }
-     ]
-    },
-    "referee": {
-     "name": "John Brooks",
-     "source": "https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-key-facts-and-statistics"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Chelsea official team-news page (Alonso, c. 17 Dec), Sports Mole and Irish News (17 Dec), Chelsea key-facts page (match week); no newer Alonso press conference found on 21 Dec"
-    },
-    "away": {
-     "searched": "21 Dec: 'Unai Emery Aston Villa Chelsea Monday press conference team news December 2026' and 'Aston Villa Emery press conference Chelsea Stamford Bridge injury news Mings Lindelof' (only 2023-2025 results); Read Aston Villa preview (18 Dec) lists no absences; Chelsea key-facts page has no Villa news. Squawka (18 Dec) doubts stay single-source."
-    },
-    "referee": {
-     "searched": "Chelsea official key-facts page: referee John Brooks, VAR James Bell (read 21 Dec); also Soccergraph's reprint of the matchweek 16 list (16 Dec)"
-    },
-    "lineups": {
-     "status": "confirmed",
-     "source": "https://thefalse9.com/2026/12/chelsea-vs-aston-villa-confirmed-lineups-21-december.html",
-     "searched": "Confirmed line-ups searched at 19:15 UTC; The False 9 (official team sheet, 19:04 GMT) and 101 Great Goals agree"
-    }
-   },
-   "written_at": "2026-12-21T19:16:48Z"
-  },
-  "401882765": {
-   "overall": "Athletic Club (6th, 27 points from 17, LWDWD) under Edin Terzic, in his first season, host Real Betis (4th, 31 points from 16, WDLWD) under Manuel Pellegrini on Monday night, two sides chasing the European places in the last La Liga game before the winter break; both play next on 3-4 January, so there is no rotation from the schedule and the probable XIs look like first-choice sides. The numbers make Athletic favourites (47% home win, 28% draw) with about 2.8 goals, and they count Betis's four absences (Ceballos, Valentín Gómez, Antony, Lo Celso); Pablo Fornals has a muscle contracture and one outlet calls him practically ruled out, with Betis said to prefer him fit after the break, but no second source confirms it, so he stays a doubt. Athletic are without Gorka Guruzeta for the season (Terzic, reported 27 Nov), added to the team news now, and Yeray is a one-report doubt; Terzic spoke on Sunday but no quotes were found. Jesús Gil Manzano referees (LaLiga's match page) and his record is now in the cards number. Betis have been far more productive away this season than the numbers expect here (1.9 goals and 15.7 shots a game over 11 away games), so I keep a modest lean towards that, small because Athletic are hard to shoot against at San Mamés, Betis lose several creators and they have won once there since 2013. Confirmed XIs (Bilbao Hiria 19:55 and El Pespunte 20:03 Madrid): Athletic start in a 4-2-3-1 with Unai Simon; Rincon, Vivian, Laporte, Yuri; Gerenabarrena, Ruiz de Galarreta; Robert Navarro, Sancet, Nico Williams; Inaki Williams (Berenguer on the bench, Yeray out with a soleus injury, Djalo left out). Betis start Valles; Bellerin, Bartra, Natan, Junior Firpo; Deossa, Marc Roca; Ruibal, Isco, Abde; Cucho Hernandez, and Pablo Fornals is confirmed out. Losing Fornals as well trims a little more from Betis's attack, so I shave the small leans on goals, shots and shots on target by a point each.",
-   "goals": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Under 4.5 goals, about 2.9",
-    "text": "The numbers say 2.8 goals (Athletic 1.6, Betis 1.1), with past meetings (+4.2% and +2.0%), Athletic's form and the four Betis absences (about -9% on Betis) in; Guruzeta's season-long absence will come in through the team news, small because Athletic have scored 2.2 a game at home lately without him. Betis score 1.9 a game away this season (flagged) and 1.8 in the last five, a gap that has held across 11 away games, but they are short of creators and Athletic concede little at home (7 in their last six). I move only a small part of the gap. Confirmed XIs: Fornals is out too (not counted by the numbers) while Isco and Cucho start for Betis, and Athletic field their usual attack with Robert Navarro for Berenguer, so I trim the lean to +3%, about 2.9."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Over 6.5 corners, about 10",
-    "text": "The numbers say 10.3 corners (Athletic 6.4, Betis 3.9), close to Athletic's 6.1 at home (7.4 in the last five) and a little below Betis's 4.5 away (5.8 in the last five), not flagged; Athletic's momentum (+1.7%) is in. Both probable XIs are the usual wide sides (Berenguer and the Williams brothers; Abde and Riquelme for Betis) and nothing new points either way, so I stay at 10.3. Confirmed XIs: Athletic go wide with Nico Williams and Robert Navarro (Berenguer on the bench), Betis with Abde and Ruibal; nothing that changes the corners picture."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Under 6.5 cards, about 4.5",
-    "text": "The numbers now say 4.5 cards (Athletic 2.5, Betis 2.1), up from 4.2 because Jesús Gil Manzano's record (5.1 a game in 58, about +9%) is in; that is close to Athletic's 2.5 at home (3.0 in the last five) and a little above Betis's 1.6 away (2.2 in the last five). A game between European-place rivals gives no other concrete reason to move, so I stay at 4.5. Confirmed XIs hold no surprise for cards: Gil Manzano referees, both sides as expected."
-   },
-   "shots": {
-    "lean": "higher",
-    "adjust_pct": 4,
-    "call": "Over 20.5 shots, about 28",
-    "text": "The numbers say 26.9 shots (Athletic 17.2, Betis 9.6), with Athletic's strong recent run already adding 13.5%. Betis take 15.7 shots a game away this season (flagged) and 15.6 in the last five, a gap that has held across 11 games, while their momentum (-3.5%) has not moved towards it. Athletic allow only about 11.5 shots a game lately, so the opponent explains much of the gap; Confirmed XIs bring Fornals's absence on top of the counted ones, so I trim to 4%, about 28.0, well short of half the gap."
-   },
-   "shots_on_target": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "Over 5.5 on target, about 9.4",
-    "text": "The numbers say 9.1 shots on target (Athletic 5.4, Betis 3.7); Betis put 5.7 on target a game away this season (flagged) and 5.2 in the last five, while their momentum (-4.5%) pulls the other way. With Antony and Lo Celso out and Fornals now confirmed out in the team sheets, Betis are a little less dangerous than in some of those games, so I add only 3%, to about 9.4."
-   },
-   "sources": [
-    "https://bilbaohiria.com/deportes/alineacion-athletic-betis-san-mames-navarro-laporte-sancet",
-    "https://www.elpespunte.es/deportes/asi-sale-betis-san-mames-once-confirmado-pellegrini-athletic-club/20261221200320170128.html",
-    "https://www.comuniate.com/noticias/39380/terzic-sobre-vivian-maroan-guruzeta-yeray-y-berenguer",
-    "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga",
-    "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/",
-    "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
-   ],
-   "team_news": {
-    "checked": "2026-12-21T16:18:05Z",
-    "home": {
-     "out": [
-      {
-       "name": "Gorka Guruzeta",
-       "reason": "injured, out for the rest of the season (Terzic)",
-       "source": "https://www.comuniate.com/noticias/39380/terzic-sobre-vivian-maroan-guruzeta-yeray-y-berenguer"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Yeray",
-       "reason": "muscle injury (one report)",
-       "source": "https://www.comuniate.com/noticias/39745/athletic-club-betis-previa-alineaciones-probables-y-consejos-fantasy-jornada-17-de-laliga"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Dani Ceballos",
-       "reason": "injured",
-       "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
-      },
-      {
-       "name": "Valentín Gómez",
-       "reason": "injured",
-       "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
-      },
-      {
-       "name": "Antony",
-       "reason": "injured",
-       "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
-      },
-      {
-       "name": "Giovani Lo Celso",
-       "reason": "injured",
-       "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Pablo Fornals",
-       "reason": "muscle contracture, missed training on 18 Dec; one outlet says practically ruled out, not confirmed by the club or a second outlet",
-       "source": "https://www.elgoldigital.com/futbol/real-betis-balompie/fornals-baja-athletic-betis-san-mames-once/"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Jesús Gil Manzano",
-     "source": "https://www.laliga.com/partido/temporada-2026-2027-laliga-ea-sports-athletic-club-real-betis-17"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "21 Dec: Terzic's pre-match press conference (20 Dec) found only as live announcements on athletic-club.eus and athleticclubinfo.com, no quotes; Comuniate (27 Nov, Terzic on Guruzeta out for the season; 18 Dec preview, Yeray doubt, Vivian back); El Gol Digital (18 Dec) lists no Athletic absences."
-    },
-    "away": {
-     "searched": "El Gol Digital (18 Dec, re-read 21 Dec) and Comuniate (18 Dec) both list Ceballos, Valentín Gómez, Antony and Lo Celso out; Fornals one outlet only; 'Pellegrini rueda de prensa Athletic Betis Fornals convocatoria' searched 21 Dec, only older pieces."
-    },
-    "referee": {
-     "searched": "laliga.com match page lists Jesús Gil Manzano first among the officials (stored copy 20 Dec); 21 Dec search 'Athletic Real Betis convocatoria bajas Fornals Yeray arbitro Gil Manzano' found no outlet reprint."
-    },
-    "lineups": {
-     "status": "confirmed",
-     "source": "https://bilbaohiria.com/deportes/alineacion-athletic-betis-san-mames-navarro-laporte-sancet",
-     "searched": "Confirmed line-ups searched at 19:15 UTC; Bilbao Hiria (Athletic XI, 19:55 Madrid) and El Pespunte (Betis XI, 20:03 Madrid)"
-    }
-   },
-   "written_at": "2026-12-21T19:16:48Z"
-  },
-  "401885362": {
-   "overall": "Leaders FC Porto (1st, 40 points from 14 games, WWWDW) visit Famalicão (10th, 17 points, LWLWD) on Monday night; the numbers make Porto clear favourites (51%, 29% draw, 20% Famalicão) with about 2.5 goals. Porto score 2.1 a game away this season and have 12 goals in their last six, while Famalicão have scored 10 in their last six; both play again a week later (Famalicão at Casa Pia on 29 Dec, Porto at home to Nacional on 28 Dec), so the schedule gives no reason to rotate, and no rotation hint was found. A second, deeper search on the afternoon of 21 Dec again found no current preview, press conference, probable XI or team news for this match (every result was from last season), so nobody is counted as out, news is thin and the view rests on the numbers, form and the season figures. Miguel Nogueira referees (A Bola's round-15 appointments, 16 Dec), and his low card record (3.9 a game in seven) is already in the numbers; the official line-ups will be checked about an hour before kick-off. Porto's confirmed XI (Bola na Rede, 19:38 UTC) is a first-choice side: Diogo Costa; Alberto, Kiwior, Bednarek, Zaidu; Pablo Rosario, Froholdt, Gabri Veiga; Pepê, Samu, Borja Sainz, so there is no rotation to size. Famalicão's XI was not yet on that page when checked and no other confirmed line-up page could be opened (O Jogo and Flashscore failed), so nothing changes.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.5 goals (Famalicão 0.9, Porto 1.6), with form and six past meetings adding small amounts. Porto score 2.1 a game away this season and Famalicão 1.2 at home, both a bit above the numbers, but Porto concede little (6 in their last six) and Famalicão face a much stronger side than most visitors. The afternoon re-check found no injury, ban or line-up hint on either side, so I stay at 2.5. Confirmed XIs: Porto start their usual attack (Samu, Pepê, Borja Sainz, Gabri Veiga); Famalicão's XI not found at 19:50 UTC, so I stay with the numbers."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 corners",
-    "text": "The numbers say 9.6 corners (Famalicão 4.5, Porto 5.1). Famalicão's 4.5 is flagged well below their home season (6.0 a game), but they have won only 4.6 in their last five, and against the leaders they should have less of the ball than usual, so the opponent explains the gap; no change of coach or style turned up to say otherwise. Porto's 5.6 away is close to their number, so I stay at 9.6. Confirmed XIs: Porto start their usual attack (Samu, Pepê, Borja Sainz, Gabri Veiga); Famalicão's XI not found at 19:50 UTC, so I stay with the numbers."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.2 cards",
-    "text": "The numbers say 5.2 cards (Famalicão 2.4, Porto 2.7), with Porto's form (+5.5%, 21 cards in their last six) and past meetings (+4-6% each) in, and Miguel Nogueira's record (3.9 a game in seven, -4.7%) taking a little off. Famalicão are booked 2.0 a game at home this season, close to their number. Nothing the numbers can't see points to a tense game (no stakes beyond Porto's lead at the top, no reported bad blood), so I stay at 5.2. Confirmed XIs: Porto start their usual attack (Samu, Pepê, Borja Sainz, Gabri Veiga); Famalicão's XI not found at 19:50 UTC, so I stay with the numbers."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 23.5 shots",
-    "text": "The numbers say 23.4 shots (Famalicão 10.6, Porto 12.8), with Porto's recent volume (87 shots in six, +6.8%) already counted. Porto take 12.9 away this season (15.0 lately) and Famalicão 11.2 at home (9.4 lately); with no line-up or game-plan news found in the re-check, the shots lesson keeps me at 23.4. Confirmed XIs: Porto start their usual attack (Samu, Pepê, Borja Sainz, Gabri Veiga); Famalicão's XI not found at 19:50 UTC, so I stay with the numbers."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 7.7 shots on target",
-    "text": "The numbers say 7.7 shots on target (Famalicão 3.3, Porto 4.3), close to both real seasons (Famalicão 3.5 at home, Porto 4.6 away), with small form and head-to-head moves in. No team news turned up in either search, so I stay at 7.7. Confirmed XIs: Porto start their usual attack (Samu, Pepê, Borja Sainz, Gabri Veiga); Famalicão's XI not found at 19:50 UTC, so I stay with the numbers."
-   },
-   "sources": [
-    "https://bolanarede.pt/nacional/primeira-liga/primeira-liga-eis-os-onzes-iniciais-do-famalicao-x-fc-porto/",
-    "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
-   ],
-   "team_news": {
-    "checked": "2026-12-21T16:17:33Z",
-    "home": null,
-    "away": null,
-    "referee": {
-     "name": "Miguel Nogueira",
-     "source": "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "21 Dec afternoon (deep): searched 'Famalicão FC Porto convocados ausências Farioli conferência de imprensa jornada 15' and 'FC Porto Famalicão dezembro 2026 onze provável lesionados antevisão 15.ª jornada Liga Portugal'; every result was from 2025-26 (Taça Dec 2025, league 9 Nov 2025, other fixtures); the soccerway PT preview opened was the 9 Nov 2025 match, discarded. Morning searches (09:20 UTC) found the same. No current Famalicão team news or press conference."
-    },
-    "away": {
-     "searched": "21 Dec afternoon: same two searches and page; no current FC Porto injury or suspension news, no press conference found; our card data has no Porto ban."
-    },
-    "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026): Miguel Nogueira."
-    },
-    "lineups": {
-     "status": "confirmed",
-     "source": "https://bolanarede.pt/nacional/primeira-liga/primeira-liga-eis-os-onzes-iniciais-do-famalicao-x-fc-porto/",
-     "searched": "19:50 UTC: 'Famalicão FC Porto onzes oficiais'; Bola na Rede has Porto's official XI (19:38 UTC), Famalicão's not yet; O Jogo (client error) and Flashscore (old article) gave nothing"
-    }
-   },
-   "written_at": "2026-12-21T19:46:13Z"
-  },
   "401885363": {
    "overall": "Braga (7th) and Académico de Viseu (8th) are level on 21 points from 14 games, three points off 5th; Braga have won five of six home games since Franclim Carvalho arrived in October but lost 3-2 at Benfica last time, while promoted Viseu have not won in four league games (last: 1-1 with Arouca) and lost four of their last five away. Braga's medical list (A Bola, 21 Dec) has Niakaté (Achilles, long term), Lagerbielke (muscle injury), Barisic (taken off against Benfica, missed the Egnatia game), Tommy Marqués and striker Jonas Wind; all are in the numbers already, so I do not size them again. For Viseu, Sports Mole (20 Dec) confirms Luís Silva's five-yellow ban (already counted) and says Miguel Brau may miss a fourth game with a November injury; one report only, so he is shown as doubtful. Carvalho does not like to rotate and Braga's next game is six days away, so a near full-strength XI is expected (probable: Milosevic up front, Horta and Victor behind). João Gonçalves referees and his card record is in the numbers. Nothing the numbers can't see points either way, so every stat stays at the numbers.",
    "goals": {
@@ -793,7 +432,7 @@
      "searched": "Goal.com (Le Bris quote), dave.sport and Last Word on Sports previews, 24/12"
     },
     "referee": {
-     "searched": "premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); Tony Harrington named only by Last Word on Sports (24/12), not by dave.sport, readeverton, the clubs or the Premier League: not counted as appointed"
+     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); Tony Harrington named only by Last Word on Sports (24/12), not by dave.sport, readeverton, the clubs or the Premier League: not counted as appointed"
     },
     "lineups": {
      "status": "probable",
@@ -801,7 +440,7 @@
      "searched": "readeverton (Armstrong for Garner, 22/12); Last Word predicted XIs unreliable (list the banned Garner); no Sunderland XI found"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401878734": {
    "overall": "Fulham, 17th with 13 points and one point above the bottom three, without a league win in eight (0-3 at Leeds last time), host Brighton, 3rd with 30 points after two straight wins including 4-0 against Ipswich; the numbers give Fulham 28%, the draw 31% and Brighton 41%, with about 2.4 goals. Fulham miss Antonee Robinson (red card) and Shea Charles (fifth yellow), both already counted, plus Oscar Bobb, Josh King, Ryan Sessegnon and keeper Benjamin Lecomte through injury, which will be counted once this team news is merged; Álvaro Arbeloa expects Emile Smith Rowe and Hugo Larsson to be available. Brighton are without Lewis Dunk (hip flexor, his eighth game out) and probably Kaoru Mitoma (back in training after surgery, not expected to play). Arbeloa is under pressure but has the board's backing; Brighton go to Tottenham three days later and Fulham host Arsenal on 30 Dec, with no rotation hints from either coach. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
@@ -937,7 +576,7 @@
      "searched": "Brighton and Hove News (PA, Hurzeler injury update, 23/12), LiveScore Brighton daily (24/12), Khel Now preview"
     },
     "referee": {
-     "searched": "premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); also searched 'referee Fulham v Brighton Craven Cottage appointed' and '... VAR officials 26 December 2026'; Sky Sports, Khel Now, dave.sport, Sports Mole, Brighton and Hove News and LiveScore name no referee as of 24/12 evening"
+     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); also searched 'referee Fulham v Brighton Craven Cottage appointed' and '... VAR officials 26 December 2026'; Sky Sports, Khel Now, dave.sport, Sports Mole, Brighton and Hove News and LiveScore name no referee as of 24/12 evening"
     },
     "lineups": {
      "status": "probable",
@@ -945,7 +584,7 @@
      "searched": "Khel Now predicted XIs, 24/12"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401879196": {
    "overall": "Ipswich Town, 19th with 12 points, ten games without a win and 35 league games without a clean sheet, sacked Gary O'Neil on 20-21 Dec after the 0-4 at Brighton; PA reports England assistant Anthony Barry as the leading candidate, but no appointment had been confirmed by 23 Dec, so who picks the team on Boxing Day is not known. Brentford, 6th with 25 points, lost 1-4 at home to Newcastle last time and play with stand-in keeper Valdimarsson because Caoimhín Kelleher is banned, which the numbers already count (about +6% on Ipswich's goals). Two preview sites list Ipswich's Darnell Furlong and Exequiel Palacios as injured and Brentford's Callum Wilson, Aaron Hickey, Jannik Schuster and Rico Henry likewise, with Nathan Collins a doubt; with no club or major outlet behind them they stay doubtful and are not counted. The numbers make Brentford clear favourites (57%, draw 23%, Ipswich 20%) and expect about 3.4 goals. Both play again on 30 Dec and no referee has been announced. The one thing I move is corners: the numbers expect far more from Ipswich than their pragmatic, deep set-up has produced this season.",
@@ -1064,7 +703,7 @@
      "searched": "Statszone and FootballDream previews (21-23/12); brentfordfc.com team-news page blocked to fetch; no Andrews press-conference page found"
     },
     "referee": {
-     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Craig Pawson only in a historical stats box). Not published as of 24/12 ~17:00 UTC"
+     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Craig Pawson only in a historical stats box). Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
      "status": "probable",
@@ -1072,7 +711,7 @@
      "searched": "Statszone (3-4-3) and FootballDream (5-4-1) predicted XIs, 21-23/12; they disagree on shape and names"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401878731": {
    "overall": "Tottenham, 12th with 20 points and without a league win in four (0-2 at Hull, 1-2 at Liverpool), host Bournemouth, 11th with 23 points and winless in six (1-1 with Coventry last time); the numbers give Spurs 38%, the draw 29% and Bournemouth 33%, with about 2.7 goals. Roberto De Zerbi has Tosin Adarabioyo (calf, 10-15 days), Mykhailo Mudryk, Savio (hamstring, out for five league games already), Wilson Odobert and Xavi Simons (both ACL) out and says everyone else is available, including Luca Williams-Barnett; these will be counted once this team news is merged. Bournemouth's Alex Scott is a doubt after a head knock against Coventry, though Marco Rose did not think it serious; one preview also lists Juanlu Sánchez and Alex Tóth as injured, a single source that is not counted. Spurs host Brighton three days later and Bournemouth go to Crystal Palace on 30 Dec, with no rotation hints. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
@@ -1162,14 +801,14 @@
      "searched": "LiveScore/The Boy Hotspur (Rose on Scott, c. 20-24/12) and one preview list (24/12, a betting-affiliate site, not linked); no Bournemouth club or major-outlet team-news page found"
     },
     "referee": {
-     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee. Not published as of 24/12 ~17:00 UTC"
+     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee. Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
      "status": "not found",
      "searched": "Only one preview (a betting-affiliate site, not used) gave predicted XIs; De Zerbi said all other players are available (Sports Mole 22-23/12)"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401878733": {
    "overall": "Hull City, 9th with 24 points after a six-game unbeaten run ended at Manchester City (wins over Spurs and Bournemouth before that), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss Ronald Araujo (fifth yellow, already counted) and, by Andoni Iraola's words, Ryan Gravenberch (heel), which will be counted once this team news is merged; one report also has Hugo Ekitike and Conor Bradley out until the new year, Giovanni Leoni and Wataru Endo are listed injured, and Virgil van Dijk is a doubt after missing four games. Two preview sites list six Hull players as injured, including in-form striker Oli McBurnie, but with no club or major outlet behind them they stay doubtful and uncounted. Sergej Jakirovic gave his players Christmas Day off; Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec. No referee has been announced. I trim goals slightly because both sides' main strikers look likely to miss out and the numbers count neither.",
@@ -1307,7 +946,7 @@
      "searched": "Brit Brief (Iraola quotes, 22/12), Empire of the Kop (Araujo ban, 19/12), Statszone preview (23/12)"
     },
     "referee": {
-     "searched": "premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Darren England only for an August game). Not published as of 24/12 ~17:00 UTC"
+     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Darren England only for an August game). Not published as of 24/12 ~17:00 UTC"
     },
     "lineups": {
      "status": "probable",
@@ -1315,65 +954,101 @@
      "searched": "Brit Brief and Statszone predicted XIs (22-23/12); Liverpool 4-2-3-1 with Szoboszlai at right-back, Hull 5-3-2"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401878732": {
-   "overall": "Newcastle United, 8th with 25 points from 16 games (WWLWW), host Manchester City, 2nd with 31 points (DWDDW), on Boxing Day evening at St. James' Park; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Yoane Wissa misses out for Newcastle with a ban for five yellow cards, already taken off Newcastle's goals in the numbers (about -3.6%). Both sides play again within four days (City at Everton on 29 Dec, Newcastle home to Nottingham Forest on 30 Dec), so some rotation is possible, but nothing is known yet. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known to us yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
+   "overall": "Newcastle, 8th with 25 points from 16 games and winners of four of their last six league games (4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind leaders Arsenal, on Boxing Day evening; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Newcastle miss Yoane Wissa (ban for five yellows, already counted) and have a back line full of doubts: captain Dan Burn (ankle; Matthias Jaissle called it 'a big question mark'), and Sven Botman (knock). City are without Mateo Kovacic, who Enzo Maresca says is not training yet and will miss the festive run; Maresca also said Erling Haaland will get a rest at some point, but not when, and City have been winless in four away games. Both sides play again within four days (City at Everton on 29 Dec, Newcastle v Forest on 30 Dec), but no rotation is confirmed, Stuart Attwell referees (named by Newcastle), and with the doubts pulling both ways I stay at the numbers on every stat.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Newcastle 1.3, City 1.7), already trimming Newcastle about 3.6% for Wissa's ban; Newcastle have scored 12 in their last six and City 11, and momentum counts both. City average 1.9 away this season, close to the 1.7 here. With no team news yet I stay at 3.0."
+    "text": "The numbers say 3.0 goals (Newcastle 1.3, City 1.7), already trimming Newcastle about 3.6% for Wissa's ban, and Kovacic's absence will be counted for City from the next run. Newcastle's defensive doubts (Burn, Botman) could open them up against Doku and Haaland, but Maresca's hint that Haaland will be rested at some point cuts the other way and none of it is confirmed, so I stay at 3.0."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.5 corners",
-    "text": "The numbers say 10.6 corners (Newcastle 5.5, City 5.1). Newcastle have won 43 corners in their last six (7.4 a game lately), which momentum already lifts by about 7%, while they have given away only 17 in that run, which already trims City's side. Nothing else is known yet, so I stay at 10.6."
+    "text": "The numbers say 10.6 corners (Newcastle 5.5, City 5.1). Newcastle look for space behind City's full-backs with Barnes and Murphy and have won 43 corners in their last six, which momentum already lifts by about 7%, while they gave away only 17 in that run, which already trims City. Nothing in the team news changes the wide play, so I stay at 10.6."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards (Newcastle 2.2, City 2.4). Newcastle's 2.2 is flagged as low next to their season at home (3.3 a game, 3.2 in the last five), though their 19 cards in the last six already add about 6%; City have picked up only 1.2 a game in their last five away. The referee is not known to us yet, so the numbers use an average one; I stay at 4.5 until he is named and the research says whether the gap is real here."
+    "text": "The numbers say 4.5 cards (Newcastle 2.2, City 2.4). Newcastle's 2.2 is flagged as low next to their home season (3.3 a game, 3.2 in the last five), but their 19 cards in the last six already add about 6% and the research found no reason in style or discipline for a bigger gap; City have been booked only 1.2 a game in their last five away. Stuart Attwell is now named, and his card record goes into the numbers from the next run, so I stay at 4.5 rather than count him twice."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 27.4 shots (Newcastle 11.8, City 15.6), with City's 91 shots in their last six already adding about 3.5%. Newcastle take 13.8 a game at home this season, a little above the numbers; with no team news yet and the shots lesson asking for concrete facts, I stay at 27.4."
+    "text": "The numbers say 27.4 shots (Newcastle 11.8, City 15.6), with City's 91 shots in their last six already adding about 3.5%. Newcastle take 13.8 a game at home and have hit seven goals in two games, City create through Cherki and Doku; a possible Haaland rest is not confirmed, and the shots lesson asks for a concrete fact before moving, so I stay at 27.4."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 on target",
-    "text": "The numbers say 9.0 on target (Newcastle 4.1, City 5.0); City's side is trimmed about 2.5% because Newcastle have allowed only 23 on target in their last six. City manage 5.9 a game away this season and Newcastle 3.2 at home (4.8 in the last five); nothing new points either way yet, so I stay at 9.0."
+    "text": "The numbers say 9.0 on target (Newcastle 4.1, City 5.0); City's side is already trimmed about 2.5% because Newcastle have allowed only 23 on target in their last six. Newcastle's shaky back line could give City cleaner chances, but Burn and Botman may yet play and Haaland's rest is unspecified, so nothing points clearly either way and I stay at 9.0."
    },
    "sources": [
-    "https://matchday-numbers.github.io/#/match/401878732"
+    "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283",
+    "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026",
+    "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
+    "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash",
+    "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
    ],
    "team_news": {
-    "checked": "2026-12-24T09:15:00Z",
-    "home": null,
-    "away": null,
-    "referee": null
+    "checked": "2026-12-25T08:00:00Z",
+    "home": {
+     "out": [
+      {
+       "name": "Yoane Wissa",
+       "reason": "suspended, 5th yellow",
+       "source": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Dan Burn",
+       "reason": "ankle, Jaissle: 'a big question mark'",
+       "source": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit"
+      },
+      {
+       "name": "Sven Botman",
+       "reason": "back/knock from the Brentford game",
+       "source": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Mateo Kovacic",
+       "reason": "injury, not training, out until January (Maresca)",
+       "source": "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
+      }
+     ],
+     "doubtful": []
+    },
+    "referee": {
+     "name": "Stuart Attwell",
+     "source": "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Light stage, about 59 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "newcastleunited.com Jaissle team news (~23/12), Opta Analyst preview (23/12)"
     },
     "away": {
-     "searched": "Light stage, about 59 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "mancity.com Maresca injury update (23/12) and match preview (20/12), Opta Analyst (23/12)"
     },
     "referee": {
-     "searched": "Light stage, about 59 h before kick-off: no research in this pass; team news, referee and probable line-ups are researched two days before kick-off."
+     "searched": "newcastleunited.com 'Match officials revealed for Boxing Day clash' (retrieved 25/12)"
     },
     "lineups": {
      "status": "not found",
-     "searched": "Light stage, about 59 h before kick-off: no research in this pass; probable line-ups come with the full research two days before kick-off."
+     "searched": "Club previews (newcastleunited.com, mancity.com) and Opta Analyst give no predicted XI; the only predicted XI found (22/12) was on a fantasy/betting-adjacent site and not used."
     }
    },
-   "written_at": "2026-12-24T09:15:00Z"
+   "written_at": "2026-12-25T09:15:00Z"
   },
   "401878736": {
    "overall": "Coventry City, 15th with 16 points (LWLLD), host Chelsea, 10th with 23 points (LWWDL); the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect a lively game of about 3.5 goals. Chelsea miss Levi Colwill with a fifth-yellow ban, which the numbers already count (about -4% on Chelsea's goals, +6% on Coventry's). Both play again on Wednesday 30 Dec (Coventry host Brentford, Chelsea go to Ipswich), so some rotation is possible but nothing is known yet. Several stats are flagged as far from this season's real figures, mostly Chelsea's away numbers; without research I cannot say whether those gaps hold here. This is a first, light view from the numbers and our own data only: no team news has been checked and no referee is known yet. Full research (team news, referee, line-ups, what both coaches say) comes two days before kick-off, so for now I stay at the numbers on every stat.",
