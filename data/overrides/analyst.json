@@ -787,64 +787,71 @@
    "written_at": "2026-12-26T16:20:00Z"
   },
   "401878732": {
-   "overall": "Newcastle, 8th with 25 points from 16 games and winners of four of their last six league games (4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind leaders Arsenal, on Boxing Day evening; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Newcastle miss Yoane Wissa (ban for five yellows, already counted) and have a back line full of doubts: captain Dan Burn (ankle; Matthias Jaissle called it 'a big question mark'), and Sven Botman (knock). City are without Mateo Kovacic, who Enzo Maresca says is not training yet and will miss the festive run; Maresca also said Erling Haaland will get a rest at some point, but not when, and City have been winless in four away games. Both sides play again within four days (City at Everton on 29 Dec, Newcastle v Forest on 30 Dec), but no rotation is confirmed, Stuart Attwell referees (named by Newcastle), and with the doubts pulling both ways I stay at the numbers on every stat.",
+   "overall": "Newcastle, 8th with 25 points and the best side in the division over the last five rounds (four wins, 4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind Arsenal but without a win in four league away games; the numbers give Newcastle 29%, the draw 27% and City 44%, with about 3.0 goals. Newcastle miss Yoane Wissa (fifth yellow, counted) and now also Tino Livramento (hamstring, out over Christmas per two outlets), which goes into the numbers with this update; captain Dan Burn (ankle, late fitness test) and Amar Dedic (hamstring, 'race against time') are doubts the numbers do not count, so Lewis Miley may play at right-back, while Sven Botman is reported to have passed fit. City are without only Mateo Kovacic (counted); Antoine Semenyo is back and Erling Haaland, who has scored in five league games running, is expected to start, with Enzo Maresca saying he will be rested at some point but not when. Both sides play again three to four days later (City at Everton, Newcastle v Forest), Matthias Jaissle wants his side to take control from the start, and Stuart Attwell referees (counted); I add a little to goals for Newcastle's patched back line and stay at the numbers elsewhere, with the confirmed line-ups checked at 20:07.",
    "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Newcastle 1.3, City 1.7), already trimming Newcastle about 3.6% for Wissa's ban, and Kovacic's absence will be counted for City from the next run. Newcastle's defensive doubts (Burn, Botman) could open them up against Doku and Haaland, but Maresca's hint that Haaland will be rested at some point cuts the other way and none of it is confirmed, so I stay at 3.0."
+    "lean": "higher",
+    "adjust_pct": 3,
+    "call": "Around 3.1 goals",
+    "text": "The numbers say 3.0 goals (Newcastle 1.3, City 1.7), already trimming Newcastle for Wissa's ban; Livramento's absence goes into the numbers with this update as a missing defender. What they cannot see is that Burn and Dedic are also doubts, leaving a probable back four with Miley as a makeshift right-back against Doku and Haaland, who has scored in five straight league games. I add about 3%, to roughly 3.1, and will undo it if Burn and Dedic start."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.5 corners",
-    "text": "The numbers say 10.6 corners (Newcastle 5.5, City 5.1). Newcastle look for space behind City's full-backs with Barnes and Murphy and have won 43 corners in their last six, which momentum already lifts by about 7%, while they gave away only 17 in that run, which already trims City. Nothing in the team news changes the wide play, so I stay at 10.6."
+    "text": "The numbers say 10.6 corners (Newcastle 5.5, City 5.1). Newcastle's wide play through Barnes and Murphy has won them 43 corners in their last six, which momentum already lifts by about 7%, and they gave away only 17 in that run, which already trims City. The full-back changes do not clearly push corners either way, so I stay at 10.6."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards (Newcastle 2.2, City 2.4). Newcastle's 2.2 is flagged as low next to their home season (3.3 a game, 3.2 in the last five), but their 19 cards in the last six already add about 6% and the research found no reason in style or discipline for a bigger gap; City have been booked only 1.2 a game in their last five away. Stuart Attwell is now named, and his card record goes into the numbers from the next run, so I stay at 4.5 rather than count him twice."
+    "call": "Around 5 cards",
+    "text": "The numbers say 5.1 cards (Newcastle 2.5, City 2.6), now including Stuart Attwell's 4.5 a game and Newcastle's 19 bookings in their last six. Newcastle's 2.5 is flagged low next to their 3.3 a game at home, but the research found no reason in discipline or style for a bigger gap, and City have been booked only 1.2 a game in their last five away, so I stay at 5.1."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 27.4 shots (Newcastle 11.8, City 15.6), with City's 91 shots in their last six already adding about 3.5%. Newcastle take 13.8 a game at home and have hit seven goals in two games, City create through Cherki and Doku; a possible Haaland rest is not confirmed, and the shots lesson asks for a concrete fact before moving, so I stay at 27.4."
+    "text": "The numbers say 27.3 shots (Newcastle 11.8, City 15.6), with City's 91 shots in their last six already adding about 3%. Newcastle take 13.8 a game at home and Jaissle wants them on the front foot, while City create through Cherki and Doku with Haaland expected to start; nothing concrete points to fewer or many more shots, so I stay at 27.3."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9 on target",
-    "text": "The numbers say 9.0 on target (Newcastle 4.1, City 5.0); City's side is already trimmed about 2.5% because Newcastle have allowed only 23 on target in their last six. Newcastle's shaky back line could give City cleaner chances, but Burn and Botman may yet play and Haaland's rest is unspecified, so nothing points clearly either way and I stay at 9.0."
+    "text": "The numbers say 9.0 on target (Newcastle 4.1, City 5.0), with City's side trimmed about 2.5% because Newcastle allowed only 23 on target in their last six. A patched Newcastle right side could give City cleaner chances, but that is already the small lean on goals and Burn may yet play, so I stay at 9.0."
    },
    "sources": [
-    "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283",
-    "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026",
+    "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
     "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
-    "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash",
-    "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
+    "https://www.soccernews.com/man-city-out-to-end-away-day-blues-on-boxing-day/410598/",
+    "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
+    "https://sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
+    "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620",
+    "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash"
    ],
    "team_news": {
-    "checked": "2026-12-25T08:00:00Z",
+    "checked": "2026-12-26T16:15:00Z",
     "home": {
      "out": [
       {
        "name": "Yoane Wissa",
        "reason": "suspended, 5th yellow",
-       "source": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+       "source": "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html"
+      },
+      {
+       "name": "Tino Livramento",
+       "reason": "hamstring injury",
+       "source": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html"
       }
      ],
      "doubtful": [
       {
        "name": "Dan Burn",
-       "reason": "ankle, Jaissle: 'a big question mark'",
+       "reason": "ankle, late fitness test (Jaissle: 'a big question mark')",
        "source": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit"
       },
       {
-       "name": "Sven Botman",
-       "reason": "back/knock from the Brentford game",
-       "source": "https://theanalyst.com/articles/newcastle-vs-man-city-prediction-premier-league-preview-12-2026"
+       "name": "Amar Dedic",
+       "reason": "hamstring, race against time",
+       "source": "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html"
       }
      ]
     },
@@ -852,7 +859,7 @@
      "out": [
       {
        "name": "Mateo Kovacic",
-       "reason": "injury, not training, out until January (Maresca)",
+       "reason": "injury, out until January (Maresca)",
        "source": "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
       }
      ],
@@ -865,20 +872,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "newcastleunited.com Jaissle team news (~23/12), Opta Analyst preview (23/12)"
+     "searched": "26/12 ~16:00 UTC: newcastleunited.com Jaissle update (~23/12), Sports Mole preview (upd. 25/12), Brit Brief injury latest (21/12), SoccerNews (24/12); nothing newer on Burn/Dedic"
     },
     "away": {
-     "searched": "mancity.com Maresca injury update (23/12) and match preview (20/12), Opta Analyst (23/12)"
+     "searched": "Sports Mole preview and Haaland line-up piece (24/12), SoccerNews (24/12), livescore Maresca quotes (undated); Maresca's own pre-match presser not found"
     },
     "referee": {
-     "searched": "newcastleunited.com 'Match officials revealed for Boxing Day clash' (retrieved 25/12)"
+     "searched": "newcastleunited.com 'Match officials revealed for Boxing Day clash'"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Club previews (newcastleunited.com, mancity.com) and Opta Analyst give no predicted XI; the only predicted XI found (22/12) was on a fantasy/betting-adjacent site and not used."
+     "status": "probable",
+     "source": "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
+     "searched": "Sports Mole predicted XIs (25/12): Newcastle with Miley at right-back and no Burn; City with Haaland, Semenyo, Cherki, Doku. Confirmed XIs checked at 20:07."
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T16:20:00Z"
   },
   "401878736": {
    "overall": "Coventry, 15th with 16 points and one win in five (they drew 1-1 at Bournemouth on 19 Dec), host Chelsea, 10th with 23 points after a 2-0 home defeat to Aston Villa; the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect about 3.5 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban, already counted), plus Reece James and Jorrel Hato (Alonso expects them back in 2027), and two outlets have Emmanuel Emegha and Aaron Anselmino out; Joao Pedro is back from a thigh injury (30 minutes against Villa, Alonso decides on Saturday whether he starts) and Cole Palmer is expected to return after a cold. Coventry are without Taiwo Awoniyi and Josh Eccles (two outlets), while Haji Wright, Luke Woolfenden and Jack Rudoni (shoulder) are doubts; the players listed as out will be counted by the numbers after this update. Both play again on Wednesday 30 Dec and no coach has talked about rotation. Coventry's thinner attack and Chelsea's returning forwards pull in opposite directions, so I stay at the numbers on every stat. Final check on 26 Dec: Farai Hallam referees (VAR Michael Salisbury), now counted by the numbers; no late team news changed the sizes.",
