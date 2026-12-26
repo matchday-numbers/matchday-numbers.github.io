@@ -631,88 +631,94 @@
    "written_at": "2026-12-26T09:40:00Z"
   },
   "401878733": {
-   "overall": "Hull City, 9th with 24 points after a six-game unbeaten run ended at Manchester City (wins over Spurs and Bournemouth before that), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss Ronald Araujo (fifth yellow, already counted) and, by Andoni Iraola's words, Ryan Gravenberch (heel), which will be counted once this team news is merged; one report also has Hugo Ekitike and Conor Bradley out until the new year, Giovanni Leoni and Wataru Endo are listed injured, and Virgil van Dijk is a doubt after missing four games. Two preview sites list six Hull players as injured, including in-form striker Oli McBurnie, but with no club or major outlet behind them they stay doubtful and uncounted. Sergej Jakirovic gave his players Christmas Day off; Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec. I trim goals slightly because both sides' main strikers look likely to miss out and the numbers count neither. Final check on 26 Dec: Darren England referees (VAR Andrew Kitchen), now counted by the numbers; no late team news changed the sizes.",
+   "overall": "Hull City, 9th with 24 points and still unbeaten at home this season (three wins, five draws), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 30%, with about 2.6 goals. Sergej Jakirovic has confirmed top scorer Oli McBurnie is out for at least three more weeks, with Elliot Stroud, Matt Targett, Hidemasa Morita, Tim Iroegbunam and Eliot Matazo also out and captain Lewie Coyle (concussion protocol, one report; another hopes he plays) and Ryan Giles (calf) doubtful, so Hull's full-backs are stretched. Liverpool miss Ronald Araujo (fifth yellow) and Ryan Gravenberch, and Andoni Iraola's updates plus the club's own preview also leave out Hugo Ekitike, Conor Bradley and Wataru Endo; Virgil van Dijk (knee) is a doubt and Giovanni Leoni may get his first minutes. These absences now go into the numbers on goals, so the deep check drops the earlier small trim on goals; only shots and shots on target, which the missing-player rule does not touch, come down a little for Hull's lost striker. Darren England referees (counted), and both sides play again three to four days later (Hull v Leeds, Liverpool at Villa), with no rotation announced.",
    "goals": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.6 goals (Hull 1.4, Liverpool 1.2), with Araujo's ban adding about 6% to Hull. Liverpool's 1.2 is flagged as low next to their 2.2 a game away, but they have scored 6 in their last six (momentum -2.9%), and one report has Ekitike out; Hull look set to be without McBurnie, their focal point, per two previews. Neither striker is counted, while Liverpool's patched back line (Van Dijk a doubt, Szoboszlai at right-back) pulls the other way. I take about 3% off, to roughly 2.5."
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.6 goals",
+    "text": "The numbers say 2.6 goals (Hull 1.4, Liverpool 1.2), with Araujo's ban adding about 6% to Hull. The morning view trimmed 3% because McBurnie and Ekitike were not counted; both are now confirmed out (Jakirovic; Iraola and the club preview) and go into the numbers' missing-player rule with this update, along with Bradley and Endo, so I drop the trim rather than count them twice. Liverpool's 1.2 is flagged low next to their 2.2 a game away, but they have scored only 6 in their last six and are without Ekitike, so I stay with the numbers at about 2.6."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 11 corners",
-    "text": "The numbers say 10.9 corners (Hull 3.9, Liverpool 7.0), with Liverpool's 46 corners in their last six adding about 5%. Hull are expected in a 5-3-2 and win 4.8 a game at home, a little above the 3.9 here, which the deep shape against Liverpool explains. I stay at 10.9."
+    "text": "The numbers say 10.9 corners (Hull 3.9, Liverpool 7.0), with Liverpool's 46 corners in their last six adding about 5%. Hull win 4.8 a game at home, but against Liverpool they are expected to sit in a 5-3-2 and break in transition, which explains the lower figure here. With Hull's full-backs stretched, Liverpool's wide play is if anything helped, but that is a hunch, so I stay at 10.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 3.5 cards",
-    "text": "The numbers say 3.7 cards (Hull 2.3, Liverpool 1.4). Hull have been booked 3.4 a game at home lately and 20 times in their last six, which momentum counts, and Liverpool's Araujo picked up his ban for dissent. I stay at 3.7. Update 26 Dec: Darren England has been appointed referee (VAR Andrew Kitchen); his card record goes into the numbers with this update, so I add nothing for him on top."
+    "call": "Around 4 cards",
+    "text": "The numbers say 3.9 cards (Hull 2.4, Liverpool 1.5), with Darren England's 4.3 a game and Hull's 20 bookings in their last six already counted. Makeshift full-backs against Liverpool's wingers could draw fouls, but nothing concrete points to a bigger number than the referee and form already give, so I stay at 3.9."
    },
    "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 32 shots",
-    "text": "The numbers say 32.3 shots (Hull 12.1, Liverpool 20.2), already up for both sides' recent form (Hull +13%, Liverpool +8%). That is high for the Premier League, but the likely absences of McBurnie and Ekitike rest on preview sites and one report, not confirmation, and the shots lesson asks for a firm fact, so I stay at 32.3."
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 31 shots",
+    "text": "The numbers say 32.2 shots (Hull 12.1, Liverpool 20.2), already lifted by both sides' recent form. The shots lesson asks for a concrete fact before leaning lower, and there is one now: Jakirovic has confirmed his top scorer McBurnie is out for weeks, and the missing-player rule moves only goals, not shots. Liverpool still field Isak, Wirtz and Gakpo, so I take only about 3% off, to roughly 31.2."
    },
    "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
+    "lean": "lower",
+    "adjust_pct": -3,
     "call": "Around 10 on target",
-    "text": "The numbers say 10.1 on target (Hull 4.3, Liverpool 5.8); Hull's 29 on target in their last six already add about 9%. Liverpool's front four of Barcola, Wirtz, Gakpo and Isak is expected to start, so I keep the small lean on goals only and stay at 10.1."
+    "text": "The numbers say 10.1 on target (Hull 4.3, Liverpool 5.8), with Hull's 29 on target in their last six adding about 9%. Losing McBurnie, their focal point and main finisher, should cost Hull some of those efforts on goal, which the numbers do not see outside goals; Liverpool's attack is little changed. I take about 3% off, to roughly 9.8."
    },
    "sources": [
-    "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html",
-    "https://www.empireofthekop.com/2026/12/19/liverpool-suspension-blow-hull-araujo/",
-    "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392",
-    "https://www.livescore.com/en/news/football/premier-league/you-cannot-train-on-christmas-day-hull-city-boss-sergej-jakirovic-hands-players-festive-break-ahead-of-blockbuster-liverpool-clash-goal/",
+    "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+    "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026",
+    "https://irishnews.com/sport/soccer/andoni-iraola-hopeful-virgil-van-dijk-will-return-for-liverpools-game-at-hull-JT2EZLXYG5GMRJGE452F3KECWY",
+    "https://www.cbssports.com/soccer/news/virgil-van-dijk-doubtful-as-liverpool-visits-hull-on-boxing-day/",
     "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
-    "checked": "2026-12-24T17:00:00Z",
+    "checked": "2026-12-26T16:20:00Z",
     "home": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
-       "name": "Timothy Iroegbunam",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
-      },
-      {
-       "name": "Eliot Matazo",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+       "name": "Oliver McBurnie",
+       "reason": "injury, out at least three more weeks (Jakirovic)",
+       "source": "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day"
       },
       {
        "name": "Elliot Stroud",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
-      },
-      {
-       "name": "Oliver McBurnie",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
-      },
-      {
-       "name": "Hidemasa Morita",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
       },
       {
        "name": "Matt Targett",
-       "reason": "listed injured by two preview sites, no club confirmation",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+       "name": "Hidemasa Morita",
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+       "name": "Timothy Iroegbunam",
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+       "name": "Eliot Matazo",
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Lewie Coyle",
+       "reason": "concussion protocol (one report); another hopes he is available",
+       "source": "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day"
       },
       {
        "name": "Ryan Giles",
-       "reason": "injury, sources disagree",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+       "reason": "calf, training alone; sources disagree",
+       "source": "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day"
       },
       {
-       "name": "Coyle",
-       "reason": "fitness doubt (one preview)",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
+       "name": "Brooke Norton-Cuffy",
+       "reason": "knock from the Man City game",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
       }
      ]
     },
@@ -721,39 +727,39 @@
       {
        "name": "Ronald Araujo",
        "reason": "suspended, 5th yellow",
-       "source": "https://www.empireofthekop.com/2026/12/19/liverpool-suspension-blow-hull-araujo/"
+       "source": "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day"
       },
       {
        "name": "Ryan Gravenberch",
-       "reason": "heel fracture (Iraola)",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+       "reason": "heel injury (Iraola)",
+       "source": "https://liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day"
+      },
+      {
+       "name": "Hugo Ekitike",
+       "reason": "injury, not back in team training (Iraola)",
+       "source": "https://irishnews.com/sport/soccer/andoni-iraola-hopeful-virgil-van-dijk-will-return-for-liverpools-game-at-hull-JT2EZLXYG5GMRJGE452F3KECWY"
+      },
+      {
+       "name": "Conor Bradley",
+       "reason": "knee, recovery slower than expected",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
+      },
+      {
+       "name": "Wataru Endo",
+       "reason": "injury",
+       "source": "https://theanalyst.com/articles/hull-city-liverpool-prediction-premier-league-preview-12-2026"
       }
      ],
      "doubtful": [
       {
-       "name": "Hugo Ekitike",
-       "reason": "injured until the new year (one report)",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
-      },
-      {
-       "name": "Conor Bradley",
-       "reason": "injured until the new year (one report)",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+       "name": "Virgil van Dijk",
+       "reason": "knee, missed four games",
+       "source": "https://irishnews.com/sport/soccer/andoni-iraola-hopeful-virgil-van-dijk-will-return-for-liverpools-game-at-hull-JT2EZLXYG5GMRJGE452F3KECWY"
       },
       {
        "name": "Giovanni Leoni",
-       "reason": "injury, close to a return",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
-      },
-      {
-       "name": "Wataru Endo",
-       "reason": "injury (preview lists)",
-       "source": "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392"
-      },
-      {
-       "name": "Virgil van Dijk",
-       "reason": "minor knee injury, missed four games",
-       "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html"
+       "reason": "back from long injury, first minutes possible",
+       "source": "https://irishnews.com/sport/soccer/andoni-iraola-hopeful-virgil-van-dijk-will-return-for-liverpools-game-at-hull-JT2EZLXYG5GMRJGE452F3KECWY"
       }
      ]
     },
@@ -764,21 +770,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "Statszone preview (21/12, upd 23/12) and a second preview list (23/12); Jakirovic quotes via LiveScore/Goal (c. 22/12); no club or major-outlet team-news page found"
+     "searched": "26/12 ~16:15 UTC: search 'Hull City v Liverpool team news Boxing Day'; liverpoolfc.com team news (Jakirovic quotes on McBurnie, Coyle, Giles, full-backs) and Opta Analyst preview (23/12)"
     },
     "away": {
-     "searched": "Brit Brief (Iraola quotes, 22/12), Empire of the Kop (Araujo ban, 19/12), Statszone preview (23/12)"
+     "searched": "liverpoolfc.com team news, Irish News/PA Iraola quotes (23/12), CBS Sports (23/12), Opta Analyst (23/12)"
     },
     "referee": {
-     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
+     "searched": "The Ref's Verdict Matchweek 17 appointments (24/12), already found this morning"
     },
     "lineups": {
      "status": "probable",
-     "source": "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html",
-     "searched": "Brit Brief and Statszone predicted XIs (22-23/12); Liverpool 4-2-3-1 with Szoboszlai at right-back, Hull 5-3-2"
+     "source": "https://irishnews.com/sport/soccer/andoni-iraola-hopeful-virgil-van-dijk-will-return-for-liverpools-game-at-hull-JT2EZLXYG5GMRJGE452F3KECWY",
+     "searched": "searched 'Hull vs Liverpool confirmed line-ups'; not out yet at 16:15 UTC; PA: Gomez to partner Jacquet, Frimpong or Szoboszlai at right-back; Hull expected in a 5-3-2 without McBurnie"
     }
    },
-   "written_at": "2026-12-26T09:40:00Z"
+   "written_at": "2026-12-26T16:20:00Z"
   },
   "401878732": {
    "overall": "Newcastle, 8th with 25 points from 16 games and winners of four of their last six league games (4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind leaders Arsenal, on Boxing Day evening; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Newcastle miss Yoane Wissa (ban for five yellows, already counted) and have a back line full of doubts: captain Dan Burn (ankle; Matthias Jaissle called it 'a big question mark'), and Sven Botman (knock). City are without Mateo Kovacic, who Enzo Maresca says is not training yet and will miss the festive run; Maresca also said Erling Haaland will get a rest at some point, but not when, and City have been winless in four away games. Both sides play again within four days (City at Everton on 29 Dec, Newcastle v Forest on 30 Dec), but no rotation is confirmed, Stuart Attwell referees (named by Newcastle), and with the doubts pulling both ways I stay at the numbers on every stat.",
