@@ -1,105 +1,15 @@
 {
- "written_at": "2026-12-26T02:56:31+00:00",
+ "written_at": "2026-12-26T09:13:47+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "latest": "success",
-  "latest_at": "2026-12-26T01:18:37Z",
-  "failed": [],
-  "runs": [
-   {
-    "id": 51876514846,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-26T01:18:37Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51876514846",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 51834990440,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T19:15:40Z",
-    "title": "Analyst views: 6 matches (PL 27 Dec, Primeira Liga)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51834990440",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 51831814688,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T18:49:21Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51831814688",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   },
-   {
-    "id": 51772804179,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T10:46:50Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51772804179",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   },
-   {
-    "id": 51761097734,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T09:13:19Z",
-    "title": "Analyst views 25/12 10:07: 6 PL Boxing Day views (Newcastle-City full\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51761097734",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   },
-   {
-    "id": 51713666994,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T03:01:18Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51713666994",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   },
-   {
-    "id": 51701568066,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T01:25:54Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51701568066",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   },
-   {
-    "id": 51652287190,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-24T19:23:56Z",
-    "title": "Analyst views: 10 Boxing Day-weekend matches (6 full, 4 light)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51652287190",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
-   }
-  ]
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "tests": {
   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-26T01:19:02.618775+00:00",
-  "live_meta_updated_at": "2026-12-26T01:19:02.618775+00:00",
+  "repo_meta_updated_at": "2026-12-26T02:56:31.888240+00:00",
+  "live_meta_updated_at": "2026-12-26T02:56:31.888240+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
