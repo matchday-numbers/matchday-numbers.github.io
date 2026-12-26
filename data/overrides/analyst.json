@@ -1,98 +1,8 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401885358": {
-   "overall": "Sporting CP, 3rd with 30 points (WWLWW), host bottom side Estoril, 18th with 6 points from 13 games (LLLDW), and the numbers make Sporting heavy favourites (75%, 16% draw, 8% Estoril) with about 3.6 goals, most of them Sporting's. Confirmed XIs as expected (Record and A Bola, 19:38-19:41 Lisbon): Paulo Fonseca's Sporting start Kaique; Blopa, Felicíssimo, Inácio, Fresneda; Altimira, Silas Andersen, Zalazar; Luís Guilherme, Flávio Gonçalves and Luis Suárez. A Bola calls it eight changes, but that is against the previous game; against the league XI of 12 Dec it is three (Blopa for the banned Maxi Araújo, already counted, plus Zalazar and Luís Guilherme, both regulars, for Simões and Catamo), so this is close to Sporting's usual side, not a rested one before the Benfica derby on 29 Dec. Debast is on the bench, so the one report of a ban was wrong; Nuno Santos (one report says he announced his retirement on 21 Dec) and Alexandropoulos are not in the squad, neither counted. Estoril start their usual back three with Turk, Ferro, Andreou, Holsgrove, João Carvalho, Guitane and Begraoui. David Silva referees and his record is in the cards number. With nothing in the XIs the numbers can't see, every stat stays at the numbers.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.6 goals",
-    "text": "The numbers say 3.6 goals (Sporting 2.7, Estoril 0.9), with Maxi Araújo's ban already taking about 7% off Sporting and adding about 6% to Estoril. Debast is on the bench and Nuno Santos is not in the squad (neither counted); Estoril, bottom, have conceded 13 in their last six, which explains the gap to Sporting's 2.2 a game at home. Confirmed XIs as expected: Suárez leads Sporting's attack with Zalazar, Luís Guilherme and Flávio Gonçalves, and Estoril field their usual side, so I stay at 3.6."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 corners",
-    "text": "The numbers say 9.6 corners (Sporting 6.2, Estoril 3.4), with Sporting's form adding 2.9% and past meetings 1.9%. Sporting win 5.9 a game at home and Estoril 2.8 away (4.8 lately). Confirmed XIs as expected: Sporting's usual wide players start (Fresneda, Luís Guilherme, Flávio Gonçalves) and Estoril keep their back three, so I stay at 9.6."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4.6 cards",
-    "text": "The numbers say 4.6 cards (Sporting 2.0, Estoril 2.6), now with David Silva's record (7.0 a game in four games) counted (+5.3%). Estoril's 2.6 is flagged far above their season away (0.8 in only four games, 1.6 in the last five), but a bottom side chasing a favourite usually picks up more bookings, so the small sample and the opponent explain much of it. Confirmed XIs as expected, with Blopa in the back four in place of Araújo; nothing there changes the card picture, so I stay at 4.6."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 29 shots",
-    "text": "The numbers say 28.8 shots (Sporting 19.7, Estoril 9.1), with Sporting's form adding 13.0% after Estoril conceded 104 shots in their last six. Sporting's 19.7 is flagged above their home season (15.4), but Estoril allow far more shots than most visitors and by our shots rule nothing points lower. Confirmed XIs as expected: close to Sporting's usual league side with Suárez up front, no sign of rotation before the derby, so I stay at 28.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.6 shots on target",
-    "text": "The numbers say 9.6 shots on target (Sporting 6.8, Estoril 2.9). Sporting's 6.8 is flagged above their home season (5.0, but 5.8 in the last five), and Estoril have conceded 33 on target in their last six, so the weak opponent explains part of the gap. Confirmed XIs as expected, Sporting's regular attackers start, so I stay at 9.6."
-   },
-   "sources": [
-    "https://worldofsports.io/a/primeira-liga/sporting-recebe-o-estoril-em-alvalade-no-fecho-da-15-jornada-4680-21542-1797912750",
-    "https://starting11.com/fixtures/sporting-cp-vs-estoril",
-    "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217",
-    "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261222-193802-o-onze-do-sporting-para-o-jogo-com-o-estoril",
-    "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001",
-    "https://leonino.pt/onze-provavel-sporting-estoril-paulo-fonseca-obrigado-a-mexer-antes-do-derbi"
-   ],
-   "team_news": {
-    "checked": "2026-12-22T20:05:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Maxi Araújo",
-       "reason": "suspended, 5th yellow",
-       "source": "https://worldofsports.io/a/primeira-liga/sporting-recebe-o-estoril-em-alvalade-no-fecho-da-15-jornada-4680-21542-1797912750"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Nuno Santos",
-       "reason": "not in the matchday squad; one report says he announced his retirement on 21 Dec",
-       "source": "https://leonino.pt/onze-provavel-sporting-estoril-paulo-fonseca-obrigado-a-mexer-antes-do-derbi"
-      },
-      {
-       "name": "Sotiris Alexandropoulos",
-       "reason": "not in the matchday squad, no reason given",
-       "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261222-193802-o-onze-do-sporting-para-o-jogo-com-o-estoril"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "David Silva",
-     "source": "https://www.abola.pt/noticias/ja-sao-conhecidos-os-arbitros-da-15a-jornada-2026121619143938217"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "22 Dec ~09:30 UTC: worldofsports.io preview (22 Dec 04:12) lists Araújo and Debast suspended, Nuno Santos unfit, Alexandropoulos doubtful; it names a different coach than expected, so only Araújo (also in our card data) is counted. zerozero preview fetch failed; sapo.pt copy blocked (robots). 22 Dec 20:00 UTC: official squad (Record 19:38, A Bola 19:41): Araújo absent (ban), Debast on the bench, Nuno Santos and Alexandropoulos not in the squad."
-    },
-    "away": {
-     "searched": "22 Dec 20:00 UTC: official Estoril squad on Record (19:38 Lisbon): usual starters all play (Turk, Ferro, Andreou, Amissah, Holsgrove, João Carvalho, Tsoungui, Camblan, Ricard, Guitane, Begraoui); no absence reported by any outlet found (16:10 UTC deep run searched 'Estoril Sporting antevisão treinador baixas convocados' and starting11; worldofsports.io had none). Lacximicant, a starter in October, is not in the squad, reason not found."
-    },
-    "referee": {
-     "searched": "A Bola 'Já são conhecidos os árbitros da 15.ª jornada' (16 Dec 2026 19:14), read by the main session on 21 Dec: David Silva (assistants Carlos Campos, Nélson Cunha; VAR Cláudia Ribeiro)."
-    },
-    "lineups": {
-     "status": "confirmed",
-     "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261222-193802-o-onze-do-sporting-para-o-jogo-com-o-estoril",
-     "searched": "Search 'Sporting Estoril onze oficial ...' at 19:55 UTC; Record (19:38 Lisbon, both XIs and benches) and A Bola (19:41, Sporting XI) agree."
-    }
-   },
-   "written_at": "2026-12-22T20:05:00Z"
-  },
   "401878737": {
-   "overall": "Aston Villa, 7th with 25 points and unbeaten in 12 league games (three wins in the last four, 2-0 at Chelsea on Monday), host Leeds United, 5th with 27 points, on Boxing Day; the numbers give Villa 40%, the draw 30% and Leeds 29%, with about 2.6 goals. Villa miss João Gomes (red card at Chelsea) and, in Emery's own words, Amadou Onana, Victor Lindelöf and Leon Goretzka; Leeds miss Ethan Ampadu (fifth yellow, which Farke called perhaps his most important player) and Brenden Aaronson, with Anton Stach and Gabriel Gudmundsson extremely doubtful and Jean-Matteo Bahoya doubtful. The bans are already in the numbers and the other confirmed absences will be counted once this team news is merged; the doubts are not. Robert Jones referees (announced by Leeds), and his record will be counted too. Both play again within four days (Villa host Liverpool on 30 Dec, Leeds go to Hull on 29 Dec), but neither coach hinted at rotation. I lean a little higher on goals for Villa's scoring run and Leeds' weakened midfield; everything else stays at the numbers.",
+   "overall": "Aston Villa, 7th with 25 points and unbeaten in 12 league games (three wins in the last four, 2-0 at Chelsea on Monday), host Leeds United, 5th with 27 points, on Boxing Day; the numbers give Villa 40%, the draw 30% and Leeds 29%, with about 2.6 goals. Villa miss João Gomes (red card at Chelsea) and, in Emery's own words, Amadou Onana, Victor Lindelöf and Leon Goretzka; Leeds miss Ethan Ampadu (fifth yellow, which Farke called perhaps his most important player) and Brenden Aaronson, with Anton Stach and Gabriel Gudmundsson extremely doubtful and Jean-Matteo Bahoya doubtful. The bans are already in the numbers and the other confirmed absences will be counted once this team news is merged; the doubts are not. Robert Jones referees (announced by Leeds), and his record will be counted too. Both play again within four days (Villa host Liverpool on 30 Dec, Leeds go to Hull on 29 Dec), but neither coach hinted at rotation. I lean a little higher on goals for Villa's scoring run and Leeds' weakened midfield; everything else stays at the numbers. Final check on 26 Dec: Sky Sports (24 Dec) confirms Gomes' ban and adds nothing new for either side; The Ref's Verdict confirms Rob Jones (VAR Paul Tierney). No late news, so the sizes stay.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 5,
@@ -128,7 +38,8 @@
     "https://dave.sport/news/aston-villa-vs-leeds-preview-boxing-day/",
     "https://dave.sport/news/aston-villa-vs-leeds-injury-news/",
     "https://dave.sport/news/aston-villa-news-today-24-december-2026/",
-    "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip"
+    "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip",
+    "https://www.skysports.com/football/news/11671/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points"
    ],
    "team_news": {
     "checked": "2026-12-24T19:00:00Z",
@@ -209,10 +120,10 @@
      "searched": "The False 9 predicted XIs, 24/12 15:45 GMT (author's prediction)"
     }
    },
-   "written_at": "2026-12-24T19:23:09Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401879197": {
-   "overall": "Everton, 14th with 18 points and winless in six or seven league games (three straight defeats), host Sunderland, 16th with 14 points; the numbers give Everton 40%, the draw 32% and Sunderland 28%, with about 2.3 goals. Everton miss James Garner (fifth yellow, already counted) and Christian Nørgaard (Achilles, out until April), and Moyes says the squad is thin; Hayden Hackney carries a knock. Sunderland are much harder hit: Le Bris ruled out Granit Xhaka and Brian Brobbey, and one report lists Enzo Le Fée, Chris Rigg, Chemsdine Talbi, Omar Alderete and Alan Browne as unavailable too, with Goal counting ten first-team players sidelined. Xhaka, Brobbey and Nørgaard will be counted once this team news is merged; the rest will not. Everton host Manchester City three days later and Sunderland go to Manchester United on 30 Dec. The referee is not confirmed (one outlet names Tony Harrington), so the numbers use an average one. I lean slightly lower on goals for Sunderland's depleted attack and stay at the numbers elsewhere.",
+   "overall": "Everton, 14th with 18 points and winless in six or seven league games (three straight defeats), host Sunderland, 16th with 14 points; the numbers give Everton 40%, the draw 32% and Sunderland 28%, with about 2.3 goals. Everton miss James Garner (fifth yellow, already counted) and Christian Nørgaard (Achilles, out until April), and Moyes says the squad is thin; Hayden Hackney carries a knock. Sunderland are much harder hit: Le Bris ruled out Granit Xhaka and Brian Brobbey, and one report lists Enzo Le Fée, Chris Rigg, Chemsdine Talbi, Omar Alderete and Alan Browne as unavailable too, with Goal counting ten first-team players sidelined. Xhaka, Brobbey and Nørgaard will be counted once this team news is merged; the rest will not. Everton host Manchester City three days later and Sunderland go to Manchester United on 30 Dec. I lean slightly lower on goals for Sunderland's depleted attack and stay at the numbers elsewhere. Final check on 26 Dec: Tony Harrington referees (VAR Paul Howard), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
@@ -229,7 +140,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 3.8 cards (Everton 1.8, Sunderland 1.9). Two bottom-half sides with Everton booked 2.4 a game at home lately; only one outlet names Tony Harrington as referee and no official list was found, so the numbers keep an average referee and I stay at 3.8."
+    "text": "The numbers say 3.8 cards (Everton 1.8, Sunderland 1.9). Two bottom-half sides, with Everton booked 2.4 a game at home lately. Tony Harrington is now confirmed as referee (VAR Paul Howard; reported by The Ref's Verdict with the full round's appointments, after Last Word on Sports first named him); his card record goes into the numbers with this update, so I add nothing on top and stay at the numbers."
    },
    "shots": {
     "lean": "same",
@@ -248,7 +159,8 @@
     "https://dave.sport/news/everton-injury-update-norgaard-garner/",
     "https://readeverton.com/everton-without-james-garner-for-sunderland-as-suspension-forces-moyes-into-a/",
     "https://www.sportsjoe.ie/football/david-moyes-everton-sunderland-367991",
-    "https://www.goal.com/en-gb/news/sunderland-injury-blow-granit-xhaka-brian-brobbey-ruled-out/blt7267fff8dddc67e1"
+    "https://www.goal.com/en-gb/news/sunderland-injury-blow-granit-xhaka-brian-brobbey-ruled-out/blt7267fff8dddc67e1",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-24T19:00:00Z",
@@ -314,7 +226,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Tony Harrington",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -324,7 +239,7 @@
      "searched": "Goal.com (Le Bris quote), dave.sport and Last Word on Sports previews, 24/12"
     },
     "referee": {
-     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); Tony Harrington named only by Last Word on Sports (24/12), not by dave.sport, readeverton, the clubs or the Premier League: not counted as appointed"
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -332,10 +247,10 @@
      "searched": "readeverton (Armstrong for Garner, 22/12); Last Word predicted XIs unreliable (list the banned Garner); no Sunderland XI found"
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401878734": {
-   "overall": "Fulham, 17th with 13 points and one point above the bottom three, without a league win in eight (0-3 at Leeds last time), host Brighton, 3rd with 30 points after two straight wins including 4-0 against Ipswich; the numbers give Fulham 28%, the draw 31% and Brighton 41%, with about 2.4 goals. Fulham miss Antonee Robinson (red card) and Shea Charles (fifth yellow), both already counted, plus Oscar Bobb, Josh King, Ryan Sessegnon and keeper Benjamin Lecomte through injury, which will be counted once this team news is merged; Álvaro Arbeloa expects Emile Smith Rowe and Hugo Larsson to be available. Brighton are without Lewis Dunk (hip flexor, his eighth game out) and probably Kaoru Mitoma (back in training after surgery, not expected to play). Arbeloa is under pressure but has the board's backing; Brighton go to Tottenham three days later and Fulham host Arsenal on 30 Dec, with no rotation hints from either coach. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
+   "overall": "Fulham, 17th with 13 points and one point above the bottom three, without a league win in eight (0-3 at Leeds last time), host Brighton, 3rd with 30 points after two straight wins including 4-0 against Ipswich; the numbers give Fulham 28%, the draw 31% and Brighton 41%, with about 2.4 goals. Fulham miss Antonee Robinson (red card) and Shea Charles (fifth yellow), both already counted, plus Oscar Bobb, Josh King, Ryan Sessegnon and keeper Benjamin Lecomte through injury, which will be counted once this team news is merged; Álvaro Arbeloa expects Emile Smith Rowe and Hugo Larsson to be available. Brighton are without Lewis Dunk (hip flexor, his eighth game out) and probably Kaoru Mitoma (back in training after surgery, not expected to play). Arbeloa is under pressure but has the board's backing; Brighton go to Tottenham three days later and Fulham host Arsenal on 30 Dec, with no rotation hints from either coach. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat. Final check on 26 Dec: Tom Kirk referees (VAR Andy Madley), now counted by the numbers; no late team news changed the sizes. Sports Mole (24 Dec) repeats the same absences: Robinson and Charles banned, King, Bobb, Sessegnon and Lecomte injured, Smith Rowe and Larsson doubts; for Brighton Dunk out and Mitoma, Ferguson, Tzimas, Yohanna and Yalcouye injured (kept as doubts unless a second outlet confirms).",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -352,7 +267,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards, split evenly. Fulham are booked 2.2 a game at home and have had a red and a fifth yellow in the last round; Arbeloa's comments about referees after Leeds drew attention, but that is no reason by itself. No referee has been announced, so the numbers use an average one and I stay at 3.6."
+    "text": "The numbers say 3.6 cards, split evenly. Fulham are booked 2.2 a game at home and have had a red and a fifth yellow in the last round; Arbeloa's comments about referees after Leeds drew attention, but that is no reason by itself. I stay at 3.6. Update 26 Dec: Tom Kirk has been appointed referee (VAR Andy Madley); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "same",
@@ -372,7 +287,9 @@
     "https://khelnow.com/football/fulham-vs-brighton-preview-premier-league-202612",
     "https://www.brightonandhovenews.org/2026/12/23/brighton-and-hove-albion-boss-gives-key-injury-updates/",
     "https://www.livescore.com/en/news/football/team/brighton/daily/thursday-brighton-daily-news-20261224/",
-    "https://thefalse9.com/2026/12/antonee-robinson-red-card-ban-brighton-arbeloa-referees-20-december.html"
+    "https://thefalse9.com/2026/12/antonee-robinson-red-card-ban-brighton-arbeloa-referees-20-december.html",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up",
+    "https://www.sportsmole.co.uk/football/fulham/relegation-battle/preview/fulham-vs-brighton-prediction-team-news-lineups_611716.html"
    ],
    "team_news": {
     "checked": "2026-12-24T19:00:00Z",
@@ -458,7 +375,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Tom Kirk",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -468,7 +388,7 @@
      "searched": "Brighton and Hove News (PA, Hurzeler injury update, 23/12), LiveScore Brighton daily (24/12), Khel Now preview"
     },
     "referee": {
-     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com/en/referees (no Boxing Day appointments listed, copy of 21/12) and the Boxing Day fixtures news page (kick-offs only); searched 'Premier League referee appointments Matchweek 17/18 officials' twice on 24/12: the matchweek officials page for this round was not in the results (only older rounds); also searched 'referee Fulham v Brighton Craven Cottage appointed' and '... VAR officials 26 December 2026'; Sky Sports, Khel Now, dave.sport, Sports Mole, Brighton and Hove News and LiveScore name no referee as of 24/12 evening"
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -476,10 +396,10 @@
      "searched": "Khel Now predicted XIs, 24/12"
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401879196": {
-   "overall": "Ipswich Town, 19th with 12 points, ten games without a win and 35 league games without a clean sheet, sacked Gary O'Neil on 20-21 Dec after the 0-4 at Brighton; PA reports England assistant Anthony Barry as the leading candidate, but no appointment had been confirmed by 23 Dec, so who picks the team on Boxing Day is not known. Brentford, 6th with 25 points, lost 1-4 at home to Newcastle last time and play with stand-in keeper Valdimarsson because Caoimhín Kelleher is banned, which the numbers already count (about +6% on Ipswich's goals). Two preview sites list Ipswich's Darnell Furlong and Exequiel Palacios as injured and Brentford's Callum Wilson, Aaron Hickey, Jannik Schuster and Rico Henry likewise, with Nathan Collins a doubt; with no club or major outlet behind them they stay doubtful and are not counted. The numbers make Brentford clear favourites (57%, draw 23%, Ipswich 20%) and expect about 3.4 goals. Both play again on 30 Dec and no referee has been announced. The one thing I move is corners: the numbers expect far more from Ipswich than their pragmatic, deep set-up has produced this season.",
+   "overall": "Ipswich Town, 19th with 12 points, ten games without a win and 35 league games without a clean sheet, sacked Gary O'Neil on 20-21 Dec after the 0-4 at Brighton; PA reports England assistant Anthony Barry as the leading candidate, but no appointment had been confirmed by 23 Dec, so who picks the team on Boxing Day is not known. Brentford, 6th with 25 points, lost 1-4 at home to Newcastle last time and play with stand-in keeper Valdimarsson because Caoimhín Kelleher is banned, which the numbers already count (about +6% on Ipswich's goals). Two preview sites list Ipswich's Darnell Furlong and Exequiel Palacios as injured and Brentford's Callum Wilson, Aaron Hickey, Jannik Schuster and Rico Henry likewise, with Nathan Collins a doubt; with no club or major outlet behind them they stay doubtful and are not counted. The numbers make Brentford clear favourites (57%, draw 23%, Ipswich 20%) and expect about 3.4 goals. Both play again on 30 Dec. The one thing I move is corners: the numbers expect far more from Ipswich than their pragmatic, deep set-up has produced this season. Final check on 26 Dec: John Brooks referees (VAR Matt Donohue), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -496,7 +416,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.0 cards, split evenly. Ipswich have been booked 2.6 a game at home lately (momentum adds about 3.5%) and Brentford only 5 times in their last six (about -3%). No referee has been announced, so the numbers use an average one; a new man in the dugout is no clear reason either way, so I stay at 4.0."
+    "text": "The numbers say 4.0 cards, split evenly. Ipswich have been booked 2.6 a game at home lately (momentum adds about 3.5%) and Brentford only 5 times in their last six (about -3%). A new man in the dugout is no clear reason either way, so I stay at 4.0. Update 26 Dec: John Brooks has been appointed referee (VAR Matt Donohue); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "same",
@@ -515,7 +435,8 @@
     "https://www.irishexaminer.com/sport/soccer/arid-41953957.html",
     "https://www.brentfordfc.com/en/news/analysis-stuart-watson-east-anglian-daily-times-ipswich-town-gary-oneil-premier-league",
     "https://www.thestatszone.com/ipswich-vs-brentford-preview-team-news-prediction-254155",
-    "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27"
+    "https://www.footballdream.in/blog/ipswich-town-vs-brentford-gw17-premier-league-2026-27",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-24T17:00:00Z",
@@ -585,7 +506,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "John Brooks",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -595,7 +519,7 @@
      "searched": "Statszone and FootballDream previews (21-23/12); brentfordfc.com team-news page blocked to fetch; no Andrews press-conference page found"
     },
     "referee": {
-     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Craig Pawson only in a historical stats box). Not published as of 24/12 ~17:00 UTC"
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -603,10 +527,10 @@
      "searched": "Statszone (3-4-3) and FootballDream (5-4-1) predicted XIs, 21-23/12; they disagree on shape and names"
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401878731": {
-   "overall": "Tottenham, 12th with 20 points and without a league win in four (0-2 at Hull, 1-2 at Liverpool), host Bournemouth, 11th with 23 points and winless in six (1-1 with Coventry last time); the numbers give Spurs 38%, the draw 29% and Bournemouth 33%, with about 2.7 goals. Roberto De Zerbi has Tosin Adarabioyo (calf, 10-15 days), Mykhailo Mudryk, Savio (hamstring, out for five league games already), Wilson Odobert and Xavi Simons (both ACL) out and says everyone else is available, including Luca Williams-Barnett; these will be counted once this team news is merged. Bournemouth's Alex Scott is a doubt after a head knock against Coventry, though Marco Rose did not think it serious; one preview also lists Juanlu Sánchez and Alex Tóth as injured, a single source that is not counted. Spurs host Brighton three days later and Bournemouth go to Crystal Palace on 30 Dec, with no rotation hints. No referee has been announced. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat.",
+   "overall": "Tottenham, 12th with 20 points and without a league win in four (0-2 at Hull, 1-2 at Liverpool), host Bournemouth, 11th with 23 points and winless in six (1-1 with Coventry last time); the numbers give Spurs 38%, the draw 29% and Bournemouth 33%, with about 2.7 goals. Roberto De Zerbi has Tosin Adarabioyo (calf, 10-15 days), Mykhailo Mudryk, Savio (hamstring, out for five league games already), Wilson Odobert and Xavi Simons (both ACL) out and says everyone else is available, including Luca Williams-Barnett; these will be counted once this team news is merged. Bournemouth's Alex Scott is a doubt after a head knock against Coventry, though Marco Rose did not think it serious; one preview also lists Juanlu Sánchez and Alex Tóth as injured, a single source that is not counted. Spurs host Brighton three days later and Bournemouth go to Crystal Palace on 30 Dec, with no rotation hints. Nothing the numbers cannot see points clearly either way, so I stay at the numbers on every stat. Final check on 26 Dec: Sam Barrott referees (VAR James Bell), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -623,7 +547,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.6 cards (Spurs 2.1, Bournemouth 2.6). Spurs are booked 1.4 a game at home this season but 2.2 in their last five, and Bournemouth only 1.0 away lately. No referee has been announced, so the numbers use an average one and I stay at 4.6."
+    "text": "The numbers say 4.6 cards (Spurs 2.1, Bournemouth 2.6). Spurs are booked 1.4 a game at home this season but 2.2 in their last five, and Bournemouth only 1.0 away lately. I stay at 4.6. Update 26 Dec: Sam Barrott has been appointed referee (VAR James Bell); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "same",
@@ -639,7 +563,8 @@
    },
    "sources": [
     "https://sportsmole.co.uk/football/spurs/injury-news/news/de-zerbi-reveals-spurs-fitness-boost-in-four-man-injury-update_611652.html",
-    "https://www.livescore.com/en/news/football/premier-league/bournemouth-head-to-spurs-winless-in-six-after-coventrys-late-header-and-a-scott-injury-the-boy-hotspur/"
+    "https://www.livescore.com/en/news/football/premier-league/bournemouth-head-to-spurs-winless-in-six-after-coventrys-late-header-and-a-scott-injury-the-boy-hotspur/",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-24T17:00:00Z",
@@ -683,7 +608,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Sam Barrott",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -693,17 +621,17 @@
      "searched": "LiveScore/The Boy Hotspur (Rose on Scott, c. 20-24/12) and one preview list (24/12, a betting-affiliate site, not linked); no Bournemouth club or major-outlet team-news page found"
     },
     "referee": {
-     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee. Not published as of 24/12 ~17:00 UTC"
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "not found",
      "searched": "Only one preview (a betting-affiliate site, not used) gave predicted XIs; De Zerbi said all other players are available (Sports Mole 22-23/12)"
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401878733": {
-   "overall": "Hull City, 9th with 24 points after a six-game unbeaten run ended at Manchester City (wins over Spurs and Bournemouth before that), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss Ronald Araujo (fifth yellow, already counted) and, by Andoni Iraola's words, Ryan Gravenberch (heel), which will be counted once this team news is merged; one report also has Hugo Ekitike and Conor Bradley out until the new year, Giovanni Leoni and Wataru Endo are listed injured, and Virgil van Dijk is a doubt after missing four games. Two preview sites list six Hull players as injured, including in-form striker Oli McBurnie, but with no club or major outlet behind them they stay doubtful and uncounted. Sergej Jakirovic gave his players Christmas Day off; Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec. No referee has been announced. I trim goals slightly because both sides' main strikers look likely to miss out and the numbers count neither.",
+   "overall": "Hull City, 9th with 24 points after a six-game unbeaten run ended at Manchester City (wins over Spurs and Bournemouth before that), host Liverpool, 4th with 29 points; the numbers give Hull 40%, the draw 30% and Liverpool 31%, with about 2.6 goals. Liverpool miss Ronald Araujo (fifth yellow, already counted) and, by Andoni Iraola's words, Ryan Gravenberch (heel), which will be counted once this team news is merged; one report also has Hugo Ekitike and Conor Bradley out until the new year, Giovanni Leoni and Wataru Endo are listed injured, and Virgil van Dijk is a doubt after missing four games. Two preview sites list six Hull players as injured, including in-form striker Oli McBurnie, but with no club or major outlet behind them they stay doubtful and uncounted. Sergej Jakirovic gave his players Christmas Day off; Hull host Leeds three days later and Liverpool go to Aston Villa on 30 Dec. I trim goals slightly because both sides' main strikers look likely to miss out and the numbers count neither. Final check on 26 Dec: Darren England referees (VAR Andrew Kitchen), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
@@ -720,7 +648,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.7 cards (Hull 2.3, Liverpool 1.4). Hull have been booked 3.4 a game at home lately and 20 times in their last six, which momentum counts, and Liverpool's Araujo picked up his ban for dissent. No referee has been announced, so the numbers use an average one and I stay at 3.7."
+    "text": "The numbers say 3.7 cards (Hull 2.3, Liverpool 1.4). Hull have been booked 3.4 a game at home lately and 20 times in their last six, which momentum counts, and Liverpool's Araujo picked up his ban for dissent. I stay at 3.7. Update 26 Dec: Darren England has been appointed referee (VAR Andrew Kitchen); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "same",
@@ -738,7 +666,8 @@
     "https://britbrief.co.uk/sports/football/liverpool-vs-hull-van-dijk-fitness-latest-and-predicted-xi.html",
     "https://www.empireofthekop.com/2026/12/19/liverpool-suspension-blow-hull-araujo/",
     "https://www.thestatszone.com/hull-vs-liverpool-preview-team-news-prediction-254392",
-    "https://www.livescore.com/en/news/football/premier-league/you-cannot-train-on-christmas-day-hull-city-boss-sergej-jakirovic-hands-players-festive-break-ahead-of-blockbuster-liverpool-clash-goal/"
+    "https://www.livescore.com/en/news/football/premier-league/you-cannot-train-on-christmas-day-hull-city-boss-sergej-jakirovic-hands-players-festive-break-ahead-of-blockbuster-liverpool-clash-goal/",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-24T17:00:00Z",
@@ -828,7 +757,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Darren England",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -838,7 +770,7 @@
      "searched": "Brit Brief (Iraola quotes, 22/12), Empire of the Kop (Araujo ban, 19/12), Statszone preview (23/12)"
     },
     "referee": {
-     "searched": "Gaps refresh 25/12/2026: searched 'Premier League referee appointments Boxing Day 26 December 2026 Everton Sunderland Fulham Brighton Tottenham Bournemouth Hull Liverpool' and 'Premier League referee appointments Matchweek 18 officials Everton Sunderland Hull Liverpool referee': no 2026-27 appointments page for the Boxing Day round in the results (only MW16 on soccergraph.com, a premierleague.com 'Matchweek 13 officials' page and older seasons); fetched soccergraph.com MW16 referee appointments (covers 19-21/12 only). Not found as of 25/12 ~09:00 UTC. Earlier pass (24/12): premierleague.com 'referee appointments: Matchweek 13 officials' (23/11, the latest found; no Matchweek 17 page in results); searched 'Premier League Boxing Day match officials referees appointed' and 'Premier League referee appointments Matchweek 17 officials Boxing Day' on 24/12; previews name no referee (Statszone mentions Darren England only for an August game). Not published as of 24/12 ~17:00 UTC"
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -846,7 +778,7 @@
      "searched": "Brit Brief and Statszone predicted XIs (22-23/12); Liverpool 4-2-3-1 with Szoboszlai at right-back, Hull 5-3-2"
     }
    },
-   "written_at": "2026-12-25T09:15:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401878732": {
    "overall": "Newcastle, 8th with 25 points from 16 games and winners of four of their last six league games (4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind leaders Arsenal, on Boxing Day evening; the numbers give Newcastle 28%, the draw 27% and City 45%, with about 3.0 goals. Newcastle miss Yoane Wissa (ban for five yellows, already counted) and have a back line full of doubts: captain Dan Burn (ankle; Matthias Jaissle called it 'a big question mark'), and Sven Botman (knock). City are without Mateo Kovacic, who Enzo Maresca says is not training yet and will miss the festive run; Maresca also said Erling Haaland will get a rest at some point, but not when, and City have been winless in four away games. Both sides play again within four days (City at Everton on 29 Dec, Newcastle v Forest on 30 Dec), but no rotation is confirmed, Stuart Attwell referees (named by Newcastle), and with the doubts pulling both ways I stay at the numbers on every stat.",
@@ -943,7 +875,7 @@
    "written_at": "2026-12-25T09:15:00Z"
   },
   "401878736": {
-   "overall": "Coventry, 15th with 16 points and one win in five (they drew 1-1 at Bournemouth on 19 Dec), host Chelsea, 10th with 23 points after a 2-0 home defeat to Aston Villa; the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect about 3.5 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban, already counted), plus Reece James and Jorrel Hato (Alonso expects them back in 2027), and two outlets have Emmanuel Emegha and Aaron Anselmino out; Joao Pedro is back from a thigh injury (30 minutes against Villa, Alonso decides on Saturday whether he starts) and Cole Palmer is expected to return after a cold. Coventry are without Taiwo Awoniyi and Josh Eccles (two outlets), while Haji Wright, Luke Woolfenden and Jack Rudoni (shoulder) are doubts; the players listed as out will be counted by the numbers after this update. Both play again on Wednesday 30 Dec and no coach has talked about rotation; the referee is not officially named yet. Coventry's thinner attack and Chelsea's returning forwards pull in opposite directions, so I stay at the numbers on every stat.",
+   "overall": "Coventry, 15th with 16 points and one win in five (they drew 1-1 at Bournemouth on 19 Dec), host Chelsea, 10th with 23 points after a 2-0 home defeat to Aston Villa; the numbers make Chelsea favourites (50%, draw 24%, Coventry 26%) and expect about 3.5 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban, already counted), plus Reece James and Jorrel Hato (Alonso expects them back in 2027), and two outlets have Emmanuel Emegha and Aaron Anselmino out; Joao Pedro is back from a thigh injury (30 minutes against Villa, Alonso decides on Saturday whether he starts) and Cole Palmer is expected to return after a cold. Coventry are without Taiwo Awoniyi and Josh Eccles (two outlets), while Haji Wright, Luke Woolfenden and Jack Rudoni (shoulder) are doubts; the players listed as out will be counted by the numbers after this update. Both play again on Wednesday 30 Dec and no coach has talked about rotation. Coventry's thinner attack and Chelsea's returning forwards pull in opposite directions, so I stay at the numbers on every stat. Final check on 26 Dec: Farai Hallam referees (VAR Michael Salisbury), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -960,7 +892,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.7 cards (Coventry 1.8, Chelsea 1.9). Coventry are booked only 0.9 a game at home this season and Chelsea 3.1 away, so the two flagged gaps cancel in the total; Chelsea lose Colwill to a fifth-yellow ban and Pedro Neto is one booking from one, which may make him careful. One preview names a referee but the league has not published its list yet, so the numbers use an average referee for now; I stay at 3.7."
+    "text": "The numbers say 3.7 cards (Coventry 1.8, Chelsea 1.9). Coventry are booked only 0.9 a game at home this season and Chelsea 3.1 away, so the two flagged gaps cancel in the total; Chelsea lose Colwill to a fifth-yellow ban and Pedro Neto is one booking from one, which may make him careful. I stay at 3.7. Update 26 Dec: Farai Hallam has been appointed referee (VAR Michael Salisbury); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "same",
@@ -980,7 +912,8 @@
     "https://www.livescore.com/en/news/football/premier-league/colwill-suspended-for-coventry-trip-as-alonso-reshuffles-a-defence-that-has-conceded-29-chelsea-news/",
     "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/",
     "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
-    "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
+    "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-25T19:30:00Z",
@@ -1051,7 +984,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Farai Hallam",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -1061,7 +997,7 @@
      "searched": "chelseafc.com Alonso team news + Sports Mole (23/12) + LiveScore on Colwill's ban + thestatszone + footballdream."
     },
     "referee": {
-     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC. One preview (thestatszone) names Farai Hallam, but no official list or second outlet confirms it, so it is not used."
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -1069,10 +1005,10 @@
      "searched": "thestatszone and footballdream predicted XIs (Coventry 3-4-3/5-4-1, Chelsea 4-2-3-1 with Palmer and Joao Pedro), Sports Mole on Lacroix for Colwill."
     }
    },
-   "written_at": "2026-12-25T19:20:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401879195": {
-   "overall": "Manchester United are bottom with 11 points, seven behind 13th-placed Forest, and spent Christmas last for the first time since 1936 after a 3-2 defeat at Arsenal (Bruno Fernandes scored twice); Forest are unbeaten in five after a 2-1 home win over Everton. The numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Team news comes from one outlet only, so nothing is counted as out yet: one report says United are without Leny Yoro, Benjamin Sesko, Carlos Baleba and Manuel Ugarte, with Matthijs de Ligt and Lisandro Martinez doubts and Matheus Cunha back, and that Forest miss Chris Wood and James McAtee (both hamstring). Both play again on Wednesday 30 Dec and no coach has spoken about rotation; no referee is named yet. My only move is a few more shots: Forest are the league's fourth-highest shooters and the numbers have them well below their away season.",
+   "overall": "Manchester United are bottom with 11 points, seven behind 13th-placed Forest, and spent Christmas last for the first time since 1936 after a 3-2 defeat at Arsenal (Bruno Fernandes scored twice); Forest are unbeaten in five after a 2-1 home win over Everton. The numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Team news comes from one outlet only, so nothing is counted as out yet: one report says United are without Leny Yoro, Benjamin Sesko, Carlos Baleba and Manuel Ugarte, with Matthijs de Ligt and Lisandro Martinez doubts and Matheus Cunha back, and that Forest miss Chris Wood and James McAtee (both hamstring). Both play again on Wednesday 30 Dec and no coach has spoken about rotation. My only move is a few more shots: Forest are the league's fourth-highest shooters and the numbers have them well below their away season. Final check on 26 Dec: Andy Madley referees (VAR Paul Howard), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1089,7 +1025,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4 cards",
-    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with recent bookings adding about 3% on each side and past meetings a little more. A bottom side under pressure at home can make it scrappy, but that is a hunch; the referee is not named yet and the numbers use an average one, so I stay at 4.2."
+    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with recent bookings adding about 3% on each side and past meetings a little more. A bottom side under pressure at home can make it scrappy, but that is a hunch; I stay at 4.2. Update 26 Dec: Andy Madley has been appointed referee (VAR Paul Howard); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "higher",
@@ -1107,7 +1043,8 @@
     "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
     "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026",
     "https://www.caughtoffside.com/2026/12/18/man-united-injury-news-for-arsenal-clash/?noamp=mobile",
-    "https://sportsmole.co.uk/football/man-utd/relegation-battle/how-to-watch/how-to-watch-man-united-vs-forest-date-time-live-stream-and-tv-channel_611686.html"
+    "https://sportsmole.co.uk/football/man-utd/relegation-battle/how-to-watch/how-to-watch-man-united-vs-forest-date-time-live-stream-and-tv-channel_611686.html",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-25T19:30:00Z",
@@ -1161,7 +1098,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Andy Madley",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -1171,7 +1111,7 @@
      "searched": "RotoWire preview (23/12); search 'Nottingham Forest team news Glasner press conference' found no club page or second outlet, so Wood and McAtee are doubtful."
     },
     "referee": {
-     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC."
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -1179,10 +1119,10 @@
      "searched": "RotoWire predicted XIs (United 4-2-3-1 with Cunha up front; Forest 3-4-2-1 with Delap)."
     }
    },
-   "written_at": "2026-12-25T19:20:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401878735": {
-   "overall": "Crystal Palace, 18th with 12 points and the league's leakiest defence (38 conceded) but unbeaten in three after a 2-2 at Sunderland, host leaders Arsenal, six points clear of Manchester City after beating United 3-2; the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) with about 3.0 goals. Thomas Frank has confirmed Jean-Philippe Mateta (hamstring, a number of weeks) and Ben Chilwell (calf) are out, with Ismaila Sarr, Quinten Timber and Honest Ahanor still missing; these will be counted by the numbers after this update. Jorgen Strand Larsen (ankle) and Tyrick Mitchell are doubts, so Palace may have no fit first- or second-choice striker; for Arsenal one outlet has Bukayo Saka as a thigh doubt, more likely on the bench. Both play again on Wednesday 30 Dec, no coach has spoken about rotation and the referee is not named yet. I lean slightly lower on goals, shots and shots on target, all from Palace's side.",
+   "overall": "Crystal Palace, 18th with 12 points and the league's leakiest defence (38 conceded) but unbeaten in three after a 2-2 at Sunderland, host leaders Arsenal, six points clear of Manchester City after beating United 3-2; the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) with about 3.0 goals. Thomas Frank has confirmed Jean-Philippe Mateta (hamstring, a number of weeks) and Ben Chilwell (calf) are out, with Ismaila Sarr, Quinten Timber and Honest Ahanor still missing; these will be counted by the numbers after this update. Jorgen Strand Larsen (ankle) and Tyrick Mitchell are doubts, so Palace may have no fit first- or second-choice striker; for Arsenal one outlet has Bukayo Saka as a thigh doubt, more likely on the bench. Both play again on Wednesday 30 Dec and no coach has spoken about rotation. I lean slightly lower on goals, shots and shots on target, all from Palace's side. Final check on 26 Dec: Paul Tierney referees (VAR John Brooks), now counted by the numbers; no late team news changed the sizes.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
@@ -1199,7 +1139,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. The referee is not named yet and the numbers use an average one, so I stay at 3.6."
+    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. I stay at 3.6. Update 26 Dec: Paul Tierney has been appointed referee (VAR John Brooks); his card record goes into the numbers with this update, so I add nothing for him on top."
    },
    "shots": {
     "lean": "lower",
@@ -1216,7 +1156,8 @@
    "sources": [
     "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/",
     "https://www.livescore.com/en/news/football/premier-league/crystal-palace-dealt-major-injury-blow-ahead-of-arsenal-clash-hayters/",
-    "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+    "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
    ],
    "team_news": {
     "checked": "2026-12-25T19:30:00Z",
@@ -1281,7 +1222,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Paul Tierney",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    }
    },
    "inputs": {
     "home": {
@@ -1291,7 +1235,7 @@
      "searched": "footballdream (23/12, FPL-based) only; searched 'Mateta injury Palace Arsenal Saka Arteta team news Selhurst' and 'Palace v Arsenal Arteta press conference', no Arsenal club page or second outlet found, so Saka is doubtful and nobody is out."
     },
     "referee": {
-     "searched": "premierleague.com referee appointments: the newest page found was Matchweek 13 (23/11/2026, https://www.premierleague.com/en/news/4770067/premier-league-referee-appointments-matchweek-13-officials), no list for the 27/12 round; searched 'Premier League referee appointments Matchweek 17 officials premierleague.com 2026/27' and 'referee appointed Coventry v Chelsea ... Man Utd v Forest ... 27 December'. Official appointments for 27/12 not published yet as of 25/12 19:15 UTC."
+     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
     },
     "lineups": {
      "status": "probable",
@@ -1299,10 +1243,10 @@
      "searched": "footballdream predicted XIs (written before Mateta's injury news, so Palace's attack will differ); Arsenal with Havertz up front and Saka on the bench."
     }
    },
-   "written_at": "2026-12-25T19:20:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401885351": {
-   "overall": "Santa Clara are 4th with 26 points from 15 games but have won only one of their last five (LWDLD); Estrela are 14th with 15 points and a similar LDWLD run, so this is a top-four side at home to a team nearer the bottom than the top. The numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win) and already take off Estrela's Eddy Doué, banned after five yellows (worked out from our card data; no outlet confirmed it). News was thin: the full research two days out found no current preview, injury list, press conference or referee appointment for this match (searches returned only last season's pages), so team news and the referee stay unknown and every stat stays at the numbers. The one thing that stands out is Estrela's scoring away from home, 1.7 goals a game in 7 away matches against the 0.8 expected here, but nothing found explains whether that gap is real for this game. Santa Clara visit Sporting six days later and Estrela have a 15-day break, with no word yet on rotation.",
+   "overall": "Santa Clara are 4th with 26 points from 15 games but have won only one of their last five (LWDLD); Estrela are 14th with 15 points and a similar LDWLD run, so this is a top-four side at home to a team nearer the bottom than the top. The numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win) and already take off Estrela's Eddy Doué, banned after five yellows (worked out from our card data; no outlet confirmed it). News was thin: the full research two days out found no current preview, injury list, press conference or referee appointment for this match (searches returned only last season's pages), so team news and the referee stay unknown and every stat stays at the numbers. The one thing that stands out is Estrela's scoring away from home, 1.7 goals a game in 7 away matches against the 0.8 expected here, but nothing found explains whether that gap is real for this game. Santa Clara visit Sporting six days later and Estrela have a 15-day break, with no word yet on rotation. A second search on 26 Dec again found no current team news or referee for this match, so the numbers keep an average referee and every stat stays where it was.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1337,27 +1281,27 @@
     "https://matchday-numbers.github.io/#/match/401885351"
    ],
    "team_news": {
-    "checked": "2026-12-25T19:20:00Z",
+    "checked": "2026-12-26T09:30:00Z",
     "home": null,
     "away": null,
     "referee": null
    },
    "inputs": {
     "home": {
-     "searched": "Searched 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found."
+     "searched": "Searched 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found. Gaps refresh 26/12/2026 ~09:30 UTC: searched 'árbitros nomeados 16.ª jornada Liga Portugal Betclic Santa Clara Estrela dezembro 2026' and 'Santa Clara Estrela Amadora antevisão convocados lesionados Vasco Matos'; fetched vsports.pt and flashscore.pt '16.ª jornada' referee lists, both from past seasons (Estrela-Vizela / Famalicão-Estrela, not this match); every preview found was from 2024-25 or 2025-26."
     },
     "away": {
-     "searched": "Same searches as home: 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found. Only Eddy Doué's ban (5 yellows) is known, from our own card data."
+     "searched": "Same searches as home: 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found. Only Eddy Doué's ban (5 yellows) is known, from our own card data. Gaps refresh 26/12/2026 ~09:30 UTC: searched 'árbitros nomeados 16.ª jornada Liga Portugal Betclic Santa Clara Estrela dezembro 2026' and 'Santa Clara Estrela Amadora antevisão convocados lesionados Vasco Matos'; fetched vsports.pt and flashscore.pt '16.ª jornada' referee lists, both from past seasons (Estrela-Vizela / Famalicão-Estrela, not this match); every preview found was from 2024-25 or 2025-26."
     },
     "referee": {
-     "searched": "Searched 'nomeações árbitros 16.ª jornada Liga Portugal Santa Clara Estrela da Amadora árbitro' (25/12/2026 ~19:15 UTC); fetched Soccerway 'As nomeações da 16.ª jornada da Liga' (a past round) and Record 'CA divulga nomeações...' (24/12/2025, last season). Conselho de Arbitragem FPF nomeações for this round not found; referee not announced or not found as of 25/12/2026 19:15 UTC."
+     "searched": "Searched 'nomeações árbitros 16.ª jornada Liga Portugal Santa Clara Estrela da Amadora árbitro' (25/12/2026 ~19:15 UTC); fetched Soccerway 'As nomeações da 16.ª jornada da Liga' (a past round) and Record 'CA divulga nomeações...' (24/12/2025, last season). Conselho de Arbitragem FPF nomeações for this round not found; referee not announced or not found as of 25/12/2026 19:15 UTC. Gaps refresh 26/12/2026 ~09:30 UTC: searched 'árbitros nomeados 16.ª jornada Liga Portugal Betclic Santa Clara Estrela dezembro 2026' and 'Santa Clara Estrela Amadora antevisão convocados lesionados Vasco Matos'; fetched vsports.pt and flashscore.pt '16.ª jornada' referee lists, both from past seasons (Estrela-Vizela / Famalicão-Estrela, not this match); every preview found was from 2024-25 or 2025-26."
     },
     "lineups": {
      "status": "not found",
      "searched": "Same searches as team news; no December 2026 preview or probable XI found."
     }
    },
-   "written_at": "2026-12-25T19:20:00Z"
+   "written_at": "2026-12-26T09:40:00Z"
   },
   "401885354": {
    "overall": "Marítimo are 17th with 9 points from 14 games and have lost four of their last five (LLLLD); Braga are 5th with 24 points and in good form (WDWLW), so the numbers make Braga clear favourites (61% away win, 23% draw, 16% home win) and expect 3.2 goals. The striking gap is Braga's scoring away: the numbers expect 2.2 goals and 5.6 shots on target, against 0.8 goals and 3.6 on target a game in their 11 away matches this season, though their last five away games (2.4 goals, 6.2 on target) look much more like the numbers. No players are listed out for either side and the referee is not known yet. Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto, so congestion is not an issue. This is a light first pass from the brief and our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
@@ -1474,6 +1418,64 @@
     }
    },
    "written_at": "2026-12-25T19:20:00Z"
+  },
+  "401885352": {
+   "overall": "FC Porto lead the Primeira Liga with 43 points from 15 games and are in strong form (WWDWW); Nacional are 11th with 17 points but have won three of their last five (WWLWD). The numbers make Porto clear favourites at the Dragão (71% home win, 20% draw, 8% away win) and expect about 2.8 goals, most of them Porto's. No players are listed out for either side and the referee is not known yet. Both teams then have 13 days off before their next league game (Porto at Braga, Nacional at home to Gil Vicente), so rotation looks unlikely. This is a light first pass from the brief and our own data only (no news searched); full research on team news, the referee and probable line-ups comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals, 2.1 for Porto and 0.6 for Nacional, close to Porto's 2.2 a game at home this season (2.6 in their last five) and a little below Nacional's 1.0 away. Porto's recent scoring (14 in their last six) and the four past meetings are already counted. Nothing new points either way in this light pass, so I stay at 2.8."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.6 corners",
+    "text": "The numbers say 10.6 corners, 7.2 for Porto and 3.4 for Nacional. Porto have averaged 5.8 at home this season but 7.2 in their last five, matching the numbers, and that recent rise is already counted by momentum (+6% on their side). Nacional's 3.4 matches their 3.3 away. I stay at 10.6 until the full research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.5 cards",
+    "text": "The numbers say 5.5 cards, 2.4 for Porto and 3.1 for Nacional, flagged high against their season (Porto 1.4 at home, Nacional 1.7 away), but both have been booked far more in their last five (3.8 and 3.2), close to the numbers, and momentum already counts part of that. The referee has not been appointed yet, so the numbers use an average official; I stay at 5.5 until he is named."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.3 shots",
+    "text": "The numbers say 26.3 shots, 17.8 for Porto and 8.6 for Nacional, in line with Porto's 17.4 a game at home and between Nacional's 7.3 away this season and 12.2 in their last five. Porto's recent rise (90 shots in their last six) is already counted. No concrete fact points to fewer or more shots, so I stay at 26.3."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.2 shots on target",
+    "text": "The numbers say 9.2 shots on target, 6.4 for Porto and 2.7 for Nacional, close to their season at these venues (6.7 at home and 2.6 away). Porto's sharper recent finishing (33 on target in six) is already counted by momentum. I stay at 9.2 until the full research."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-26T09:45:00Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass 26/12/2026 (kick-off in ~60 h): no searches by design; team news is researched from 48 h before kick-off."
+    },
+    "away": {
+     "searched": "Light pass 26/12/2026 (kick-off in ~60 h): no searches by design; team news is researched from 48 h before kick-off."
+    },
+    "referee": {
+     "searched": "Light pass 26/12/2026 (kick-off in ~60 h): no searches by design; Conselho de Arbitragem FPF nomeações are checked in the full pass from 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass, no searches by design; probable XIs come with the full research."
+    }
+   },
+   "written_at": "2026-12-26T09:45:00Z"
   }
  }
 }
