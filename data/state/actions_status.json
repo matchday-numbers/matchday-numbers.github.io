@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-26T15:35:29+00:00",
+ "written_at": "2026-12-26T16:14:09+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-26T14:25:02Z",
+  "latest_at": "2026-12-26T15:35:01Z",
   "failed": [],
   "runs": [
+   {
+    "id": 51969009297,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T15:35:01Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51969009297",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 51960854157,
     "event": "workflow_dispatch",
@@ -83,32 +96,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 51831814688,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T18:49:21Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51831814688",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 51772804179,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-25T10:46:50Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51772804179",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +155,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-26T14:25:41.491780+00:00",
-  "live_meta_updated_at": "2026-12-26T14:25:41.491780+00:00",
+  "repo_meta_updated_at": "2026-12-26T15:35:29.927498+00:00",
+  "live_meta_updated_at": "2026-12-26T15:35:29.927498+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
