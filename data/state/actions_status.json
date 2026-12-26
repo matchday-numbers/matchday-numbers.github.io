@@ -1,15 +1,175 @@
 {
- "written_at": "2026-12-26T14:25:41+00:00",
+ "written_at": "2026-12-26T15:35:29+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-26T14:25:02Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 51960854157,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T14:25:02Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51960854157",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51933487440,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T10:17:00Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51933487440",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51926636595,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T09:13:21Z",
+    "title": "Analyst views 26 Dec 10:07: PL Boxing Day referees, final checks, Por\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51926636595",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51886959343,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T02:55:55Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51886959343",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51876514846,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-26T01:18:37Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51876514846",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51834990440,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-25T19:15:40Z",
+    "title": "Analyst views: 6 matches (PL 27 Dec, Primeira Liga)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51834990440",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51831814688,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-25T18:49:21Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51831814688",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
+   {
+    "id": 51772804179,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-25T10:46:50Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/51772804179",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   }
+  ]
  },
  "tests": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-10T20:00:29Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 48634825130,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-10T20:00:29Z",
+    "title": "Analyst view: confirmed line-up check at the 20:07 run, balanced by a\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48634825130",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48427766585,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T23:10:08Z",
+    "title": "Final-whistle watcher: score matches minutes after they end (owner, 1\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48427766585",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48348427455,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:23:33Z",
+    "title": "Analyst task: 17:07 run = deep research on today's matches only (owne\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48348427455",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 48343719832,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-09T16:01:31Z",
+    "title": "Analyst research: qualification status, next game and season check in\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48343719832",
+    "jobs": {
+     "test": "success"
+    }
+   }
+  ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-26T10:17:23.860804+00:00",
-  "live_meta_updated_at": "2026-12-26T10:17:23.860804+00:00",
+  "repo_meta_updated_at": "2026-12-26T14:25:41.491780+00:00",
+  "live_meta_updated_at": "2026-12-26T14:25:41.491780+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
