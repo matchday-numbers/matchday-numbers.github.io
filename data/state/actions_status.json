@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-27T19:52:04+00:00",
+ "written_at": "2026-12-27T20:55:30+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-27T19:35:02Z",
+  "latest_at": "2026-12-27T19:51:42Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52162566933,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-27T19:51:42Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52162566933",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52160590903,
     "event": "workflow_dispatch",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52135507632,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-27T16:10:49Z",
-    "title": "Analyst view: Man United v Forest deep check (team news confirmed)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52135507632",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -168,8 +168,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-27T19:35:24.593562+00:00",
-  "live_meta_updated_at": "2026-12-27T19:35:24.593562+00:00",
+  "repo_meta_updated_at": "2026-12-27T19:52:04.754340+00:00",
+  "live_meta_updated_at": "2026-12-27T19:52:04.754340+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
