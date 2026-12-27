@@ -1156,51 +1156,60 @@
    "written_at": "2026-12-27T16:15:00Z"
   },
   "401878735": {
-   "overall": "Crystal Palace, 18th with 12 points and the league's leakiest defence (38 conceded) but unbeaten in three after a 2-2 at Sunderland, host leaders Arsenal, six points clear of Manchester City after beating United 3-2; the numbers make Arsenal clear favourites (60%, draw 24%, Palace 16%) with about 3.0 goals. Thomas Frank has confirmed Jean-Philippe Mateta (hamstring, a number of weeks) and Ben Chilwell (calf) are out, with Ismaila Sarr, Quinten Timber and Honest Ahanor still missing; these will be counted by the numbers after this update. Jorgen Strand Larsen (ankle) and Tyrick Mitchell are doubts, so Palace may have no fit first- or second-choice striker; for Arsenal one outlet has Bukayo Saka as a thigh doubt, more likely on the bench. Both play again on Wednesday 30 Dec and no coach has spoken about rotation. I lean slightly lower on goals, shots and shots on target, all from Palace's side. Final check on 26 Dec: Paul Tierney referees (VAR John Brooks), now counted by the numbers; no late team news changed the sizes.",
+   "overall": "Crystal Palace, 18th-19th with 12 points and the league's leakiest defence (38 conceded, 13 of them in the last 15 minutes), host leaders Arsenal, six points clear after beating United 3-2 but without a league clean sheet in six and with three straight away draws before that. Palace have no fit senior striker: Thomas Frank confirmed Jean-Philippe Mateta (hamstring, some weeks) out and said Jorgen Strand Larsen (ankle) is definitely out, so Eddie Nketiah is expected to lead a 3-4-2-1; Chilwell, Sarr, Timber, Ahanor, Doucoure and Riad are also out and Mitchell, Benitez and Canvot face late tests. Arsenal miss Bukayo Saka (Arteta: 'we're not going to rush him back'), while Zubimendi is back in contention and Saliba may return at centre-back. These absences go into the numbers with this update. Both sides play again on Wednesday 30 Dec and neither coach has spoken about rotation. Paul Tierney referees (counted by the numbers). Deep check on 27 Dec: Strand Larsen moved from doubt to out, so I drop the small goals cut (the numbers now count him) and keep the cuts on Palace's shots, which the missing-player adjustment does not touch.",
    "goals": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "About 2.9 goals",
-    "text": "The numbers say 3.0 goals (Palace 1.0, Arsenal 2.0). Palace's 1.8 a game at home this season is flagged, but Arsenal are a far stronger opponent and Mateta's absence will be taken off by the numbers; what they cannot see is that Strand Larsen, the next striker, is also a doubt, and that Saka may only come off the bench. Palace's weak defence keeps Arsenal's 2.0 credible, so I move only a little: -3%, about 2.9."
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals (Palace 0.8, Arsenal 2.0), already taking Mateta and the others off Palace. Palace's 1.8 a game at home is flagged, but Arsenal are far stronger than their usual opponents and now Strand Larsen is out too, which the numbers will also count, so the -3% I had for his doubt would count him twice. Palace's weak defence (no Arsenal clean sheet in six, though) keeps Arsenal's 2.0 credible even without Saka, so I stay at 2.8."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum -8%) and conceded 49, which explains why Arsenal's 5.6 sits above their 4.0 a game away; losing Chilwell and maybe Mitchell, their wing-backs, cuts Palace's wide play further, but the numbers already have them very low, so I stay at 9.4."
+    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum -8%) and conceded 49, which explains why Arsenal's 5.6 sits above their 4.0 a game away; losing Chilwell and maybe Mitchell, their wing-backs, cuts Palace's wide play further, but the numbers already have them very low, so I stay at 9.4. Update 27 Dec: Chilwell is out and Mitchell faces a late test (one outlet says out); nothing changes the size."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. I stay at 3.6. Update 26 Dec: Paul Tierney has been appointed referee (VAR John Brooks); his card record goes into the numbers with this update, so I add nothing for him on top."
+    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. I stay at 3.6. Paul Tierney (3.6 a game) referees and is already in the numbers, so I add nothing for him."
    },
    "shots": {
     "lean": "lower",
     "adjust_pct": -4,
     "call": "About 24 shots",
-    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). The club confirms Mateta out for weeks with Sarr still missing, and Strand Larsen is doubtful, so Palace's attack is weakened in a way the shots numbers do not count (missing players only move goals); Palace already took just 7.8 a game at home in their last five. Taking about a tenth off Palace's side gives -4%, about 24.0; Arsenal's side stays, since Saka is only a doubt."
+    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). Frank has confirmed both Mateta and Strand Larsen out, so Nketiah leads a weakened attack, with Sarr also missing; the missing-player adjustment only moves goals, not shots, and Palace took just 7.8 a game at home in their last five. Taking about a tenth off Palace's side gives -4%, about 24.0; Arsenal's side stays, since Saka has been out for weeks and is already in their recent shot numbers."
    },
    "shots_on_target": {
     "lean": "lower",
     "adjust_pct": -4,
     "call": "About 8.3 on target",
-    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged against 4.6 at home this season, but it matches their last five, and without Mateta (out, club-confirmed) and possibly Strand Larsen they lose their main finishers. I take about a tenth off Palace's side: -4%, about 8.3."
+    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged against 4.6 at home this season, but it matches their last five, and with Mateta and Strand Larsen both confirmed out they lose their two main finishers. I take about a tenth off Palace's side: -4%, about 8.3."
    },
    "sources": [
     "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/",
     "https://www.livescore.com/en/news/football/premier-league/crystal-palace-dealt-major-injury-blow-ahead-of-arsenal-clash-hayters/",
     "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
-    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up",
+    "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
+    "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/",
+    "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
+    "https://sportsmole.co.uk/football/arsenal/injury-news/news/the-price-of-rushing-arteta-warns-on-saka-gamble_611710.html"
    ],
    "team_news": {
-    "checked": "2026-12-25T19:30:00Z",
+    "checked": "2026-12-27T16:16:00Z",
     "home": {
      "out": [
       {
        "name": "Jean-Philippe Mateta",
        "reason": "hamstring injury",
        "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Jorgen Strand Larsen",
+       "reason": "ankle injury, Frank says definitely out",
+       "source": "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/"
       },
       {
        "name": "Ben Chilwell",
@@ -1221,40 +1230,45 @@
        "name": "Honest Ahanor",
        "reason": "hamstring injury",
        "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+      },
+      {
+       "name": "Cheick Doucoure",
+       "reason": "injury",
+       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
+      },
+      {
+       "name": "Chadi Riad",
+       "reason": "injury",
+       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
       }
      ],
      "doubtful": [
       {
-       "name": "Jorgen Strand Larsen",
-       "reason": "ankle knock",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
        "name": "Tyrick Mitchell",
-       "reason": "returning from injury",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
+       "reason": "late fitness test (one outlet says out)",
+       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
       },
       {
-       "name": "Chadi Riad",
-       "reason": "knee injury (one outlet)",
-       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+       "name": "Walter Benitez",
+       "reason": "late fitness test",
+       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
       },
       {
        "name": "Jaydee Canvot",
-       "reason": "flu",
-       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+       "reason": "late fitness test",
+       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
       }
      ]
     },
     "away": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
        "name": "Bukayo Saka",
-       "reason": "thigh injury (one outlet)",
-       "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27"
+       "reason": "quad/thigh injury, Arteta 'not going to rush him back'",
+       "source": "https://sportsmole.co.uk/football/arsenal/injury-news/news/the-price-of-rushing-arteta-warns-on-saka-gamble_611710.html"
       }
-     ]
+     ],
+     "doubtful": []
     },
     "referee": {
      "name": "Paul Tierney",
@@ -1263,21 +1277,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "cpfc.co.uk Frank team news (23/12) + LiveScore + footballdream (23/12)."
+     "searched": "cpfc.co.uk Frank team news (23/12), Sports Mole preview (updated 26/12), LiveScore (Frank via Standard: Strand Larsen definitely out), Squawka preview (26/12)."
     },
     "away": {
-     "searched": "footballdream (23/12, FPL-based) only; searched 'Mateta injury Palace Arsenal Saka Arteta team news Selhurst' and 'Palace v Arsenal Arteta press conference', no Arsenal club page or second outlet found, so Saka is doubtful and nobody is out."
+     "searched": "Sports Mole preview (26/12) and Saka article (24/12, Arteta quote via BBC), Squawka preview (26/12); search 'Arteta Crystal Palace press conference Saka Saliba injury update December 2026'."
     },
     "referee": {
-     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
+     "searched": "The Ref's Verdict Boxing Day preview (24/12/2026) lists Matchweek 17 appointments: Paul Tierney, VAR John Brooks."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
-     "searched": "footballdream predicted XIs (written before Mateta's injury news, so Palace's attack will differ); Arsenal with Havertz up front and Saka on the bench."
+     "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
+     "searched": "Sports Mole predicted XIs (26/12): Palace 3-4-2-1 with Nketiah; Arsenal 4-2-3-1 with Havertz, Madueke, Odegaard, Tzolis. Squawka's XI still has Mateta, so outdated."
     }
    },
-   "written_at": "2026-12-26T09:40:00Z"
+   "written_at": "2026-12-27T16:16:00Z"
   },
   "401885351": {
    "corners": {
