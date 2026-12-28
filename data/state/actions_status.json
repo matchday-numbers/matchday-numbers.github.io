@@ -1,13 +1,26 @@
 {
- "written_at": "2026-12-28T16:15:05+00:00",
+ "written_at": "2026-12-28T19:55:23+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "latest": "cancelled",
-  "latest_at": "2026-12-28T16:13:23Z",
+  "latest": "success",
+  "latest_at": "2026-12-28T16:13:56Z",
   "failed": [
    52334221376
   ],
   "runs": [
+   {
+    "id": 52334324938,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-28T16:13:56Z",
+    "title": "Analyst views: Braga team news for Mar\u00edtimo-Braga",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52334324938",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52334221376,
     "event": "push",
@@ -95,19 +108,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52162566933,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-27T19:51:42Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52162566933",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -167,8 +167,8 @@
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-28T16:13:20.331801+00:00",
-  "live_meta_updated_at": "2026-12-28T16:13:20.331801+00:00",
+  "repo_meta_updated_at": "2026-12-28T16:15:05.156916+00:00",
+  "live_meta_updated_at": "2026-12-28T16:15:05.156916+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
