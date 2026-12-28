@@ -1365,12 +1365,12 @@
    "written_at": "2026-12-27T09:12:25Z"
   },
   "401885354": {
-   "overall": "Marítimo are 17th with 9 points from 14 games and are in the relegation fight; Braga are 5th with 24 points (WDWLW) and the numbers make them clear favourites (61% away win, 23% draw, 16% home win) with about 3.2 goals. Marítimo now have a new coach, João Pereira, who called himself a newcomer to Madeira at Sunday's press conference (Dia de Jogo, 27 Dec), said the team prepared the week to win and that its best version has not been seen yet; Marítimo come in unbeaten in two (Rio Ave, Estrela da Amadora), and that recent form is already in the numbers. Neither his press conference nor any other dated page found today named absences for either side, so both teams' news stays unknown. The referee is Miguel Fonseca, from the federation's round 16 appointments (A Bola), and his short record (3.5 cards a game in 2 games) is already counted. Congestion is no issue: Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto.",
+   "overall": "Marítimo are 17th with 9 points from 14 games and are in the relegation fight; Braga are 5th with 24 points (WDWLW) and the numbers make them clear favourites (61% away win, 23% draw, 16% home win) with about 3.2 goals. Marítimo now have a new coach, João Pereira, who called himself a newcomer to Madeira at Sunday's press conference (Dia de Jogo, 27 Dec), said the team prepared the week to win and that its best version has not been seen yet; Marítimo come in unbeaten in two (Rio Ave, Estrela da Amadora), and that recent form is already in the numbers. Braga coach Franclim Carvalho (in charge since late October) said on Sunday that Braga's away record is 'painful' and must change now, and named four injured: Sikou Niakaté, Tommy Marqués, striker Jonas Wind and Adrian Barisic, with Lagerbielke back (A Bola, 27 Dec); those absences go into the numbers with the next data run. No dated page named absences for Marítimo, so their news stays unknown. The referee is Miguel Fonseca, from the federation's round 16 appointments (A Bola), and his short record (3.5 cards a game in 2 games) is already counted. Congestion is no issue: Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.2 goals",
-    "text": "The numbers say 3.2 goals, 1.0 for Marítimo and 2.2 for Braga. Braga have scored only 0.8 a game away across 11 games this season but 2.4 in their last five, and Marítimo have let in 15 in their last six; recent form is already counted (+3% on Braga, +1% on Marítimo). The new coach João Pereira wants a team that 'wins games', but one press conference does not say whether he will open up or tighten the side, so I stay at the numbers."
+    "text": "The numbers say 3.2 goals, 1.0 for Marítimo and 2.2 for Braga. Braga have scored only 0.8 a game away across 11 games this season but 2.4 in their last five, and Marítimo have let in 15 in their last six; recent form is already counted (+3% on Braga, +1% on Marítimo). The new coach João Pereira wants a team that 'wins games', but one press conference does not say whether he will open up or tighten the side, so I stay at the numbers. Jonas Wind's absence goes into the numbers through the team news, so I do not size it again."
    },
    "corners": {
     "lean": "same",
@@ -1398,12 +1398,37 @@
    },
    "sources": [
     "https://diadejogo.pt/noticias/joao-pereira-quer-toda-uma-ilha-frente-ao-braga-2026-12-27",
-    "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
+    "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938",
+    "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063"
    ],
    "team_news": {
-    "checked": "2026-12-28T16:25:00Z",
+    "checked": "2026-12-28T16:45:00Z",
     "home": null,
-    "away": null,
+    "away": {
+     "out": [
+      {
+       "name": "Sikou Niakaté",
+       "reason": "injured (coach Franclim Carvalho's press conference)",
+       "source": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063"
+      },
+      {
+       "name": "Tommy Marqués",
+       "reason": "injured (coach Franclim Carvalho's press conference)",
+       "source": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063"
+      },
+      {
+       "name": "Jonas Wind",
+       "reason": "injured (coach Franclim Carvalho's press conference)",
+       "source": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063"
+      },
+      {
+       "name": "Adrian Barisic",
+       "reason": "injured (coach Franclim Carvalho's press conference)",
+       "source": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063"
+      }
+     ],
+     "doubtful": []
+    },
     "referee": {
      "name": "Miguel Fonseca",
      "source": "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
@@ -1411,10 +1436,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "Deep pass 28/12/2026 ~16:15 UTC: searched 'Marítimo Braga Vicens conferência de imprensa baixas dezembro 2026' (only older seasons) and 'abola Marítimo Braga Funchal jornada 16 2026 antevisão'; zerozero 'Marítimo x SC Braga: antevisão, ausências e onzes prováveis' and O Jogo's Marítimo preview could not be fetched (site error); read Dia de Jogo 27/12/2026 (João Pereira press conference): no absences or doubts named for Marítimo (its linked items of 15/12 and 18/12 on Guzzo and four midfielders are before the last two games, not current). So Marítimo stay unknown. Earlier: 26/12/2026: searched 'Marítimo Braga Liga Portugal jornada 16 antevisão convocados lesionados' and read the Soccerway preview (pt.soccerway.com, undated, season unverified); no dated absences or doubts found for Marítimo, so unknown; gaps refresh 27/12/2026 ~09:00 UTC: searched 'Marítimo Braga antev"
+     "searched": "Deep pass 28/12/2026 ~16:15 UTC: searched 'Marítimo Braga Vicens conferência de imprensa baixas dezembro 2026' (only older seasons) and 'abola Marítimo Braga Funchal jornada 16 2026 antevisão'; zerozero 'Marítimo x SC Braga: antevisão, ausências e onzes prováveis' and O Jogo's Marítimo preview could not be fetched (site error); read Dia de Jogo 27/12/2026 (João Pereira press conference): no absences or doubts named for Marítimo (its linked items of 15/12 and 18/12 on Guzzo and four midfielders are before the last two games, not current). Third search 16:40 UTC ('Marítimo SC Braga convocados lesionados João Pereira Franclim 28 dezembro'): zerozero match page failed to load again, A Bola 27/12 Braga piece has no Marítimo absences. So Marítimo stay unknown. Earlier: 26/12/2026: searched 'Marítimo Braga Liga Portugal jornada 16 antevisão convocados lesionados' and read the Soccerway preview (pt.soccerway.com, undated, season unverified); no dated absences or doubts found for Marítimo, so unknown; gaps refresh 27/12/2026 ~09:00 UTC: searched 'Marítimo Braga antev"
     },
     "away": {
-     "searched": "Deep pass 28/12/2026 ~16:15 UTC: same two searches; the zerozero preview with absences failed to load; Dia de Jogo 27/12 has no Braga news; no dated Braga absence list found, so unknown."
+     "searched": "Deep pass 28/12/2026 ~16:40 UTC: searched 'Marítimo SC Braga convocados lesionados João Pereira Franclim 28 dezembro'; read A Bola 27/12/2026 (Franclim Carvalho press conference): Niakaté, Tommy Marqués, Jonas Wind and Barisic injured, Lagerbielke back."
     },
     "referee": {
      "searched": "Conselho de Arbitragem FPF round 16 appointments (23/12/2026) as reported by A Bola: Miguel Fonseca."
@@ -1424,7 +1449,7 @@
      "searched": "zerozero 'onzes prováveis' page for this match failed to load (28/12 16:15 UTC); Dia de Jogo 27/12 has no XI."
     }
    },
-   "written_at": "2026-12-28T16:25:00Z"
+   "written_at": "2026-12-28T16:45:00Z"
   },
   "401885355": {
    "overall": "Gil Vicente (6th, 24 points from 15 games, WWLLW) host Arouca (7th, 23 points, LDLDD), two sides level in the upper half, and the numbers see an open game (39% home win, 32% draw, 29% away win) with about 2.3 goals. Both coaches spoke on Sunday (27 Dec): Luís Pinto said Gil Vicente must pick the moments to press an Arouca side that 'wants the ball and never gives up its game', and Vítor Severino expects a match 'very disputed tactically' and said Arouca come to win despite five games without a victory. Team news is now known from those press conferences: Gil Vicente are without Espigares (long absence) and Arthur Tchaptchet (back in the coming weeks), while Elimbi has recovered; Arouca are without Pedro Santos and Puche, and keeper Arruabarrena starts his 100th game. These four absences go into the numbers with the next data run. The referee is João Gonçalves (A Bola, round 16 appointments), already counted; both teams then have 13 days off, so there is no rotation pressure.",
