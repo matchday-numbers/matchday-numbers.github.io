@@ -1007,7 +1007,7 @@
    "written_at": "2026-12-28T20:02:00Z"
   },
   "401885357": {
-   "overall": "Casa Pia are 16th with 11 points from 15 games and have drawn four of their last five (DDDLD), so they are in the relegation fight; Famalicão are 10th with 17 points (WLWDL) and come in as the stronger side. Team news is unchanged at the last check before kick-off and still rests on one outlet: Sports Mole's preview of 27 December reports no absences for Casa Pia (André Geraldes plays on one yellow from a ban, Patrick Sequeira expected in goal), while Famalicão's Leny Meyer (muscle problem) is probably still out and Finn van Breemen (ankle) is a doubt; with no club word or second outlet they stay doubts and are not counted. Casa Pia's scoring at home is the striking figure, 0.3 a game in seven home matches, but nothing found explains it beyond form, and their last five games averaged 1.0. The referee is Luís Godinho, from the federation's round-16 appointments as reported by A Bola on 23 December (not re-verified today); his low card record is counted. Both teams then get 12-13 days off, so rotation is no issue, and every stat stays at the numbers.",
+   "overall": "Casa Pia are 16th with 11 points from 15 games and have drawn four of their last five (DDDLD), so they are in the relegation fight; Famalicão are 10th with 17 points (WLWDL) and come in as the stronger side. Team news is unchanged at the last check before kick-off and still rests on one outlet: Sports Mole's preview of 27 December reports no absences for Casa Pia (André Geraldes plays on one yellow from a ban, Patrick Sequeira expected in goal), while Famalicão's Leny Meyer (muscle problem) is probably still out and Finn van Breemen (ankle) is a doubt; with no club word or second outlet they stay doubts and are not counted. Casa Pia's scoring at home is the striking figure, 0.3 a game in seven home matches, but nothing found explains it beyond form, and their last five games averaged 1.0. The referee is Luís Godinho, from the federation's round-16 appointments as reported by A Bola on 23 December and confirmed by Starting11's match page (updated 27 December); his low card record is counted. A last check at 16:10 UTC found no press conference from this week and no new injury news for either side. Both teams then get 12-13 days off, so rotation is no issue, and every stat stays at the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1040,10 +1040,11 @@
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html",
+    "https://starting11.com/fixtures/casa-pia-vs-famalicao",
     "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
    ],
    "team_news": {
-    "checked": "2026-12-29T15:25:00Z",
+    "checked": "2026-12-29T16:10:53Z",
     "home": {
      "out": [],
      "doubtful": []
@@ -1070,13 +1071,13 @@
    },
    "inputs": {
     "home": {
-     "searched": "29/12/2026 ~09:00 UTC: Sports Mole preview 27/12/2026 (no Casa Pia absences); searches 'Casa Pia Famalicão antevisão baixas convocados Rio Maior', 'Famalicão Casa Pia Rio Maior Hugo Oliveira antevisão baixas Leny Meyer van Breemen' found no press conference or second outlet; Record 'Famalicão regressa ao trabalho com três baixas' fetch errored. Re-checked 29/12/2026 ~15:20 UTC (final mode): search 'Casa Pia Famalicão onze provável baixas Hugo Oliveira Rio Maior' returned only old pages (RTP 22/02/2026 preview of a different fixture, opened, useless) and the Sports Mole preview already used; nothing newer."
+     "searched": "29/12/2026 ~09:00 UTC: Sports Mole preview 27/12/2026 (no Casa Pia absences); searches 'Casa Pia Famalicão antevisão baixas convocados Rio Maior', 'Famalicão Casa Pia Rio Maior Hugo Oliveira antevisão baixas Leny Meyer van Breemen' found no press conference or second outlet; Record 'Famalicão regressa ao trabalho com três baixas' fetch errored. Re-checked 29/12/2026 ~15:20 UTC (final mode): search 'Casa Pia Famalicão onze provável baixas Hugo Oliveira Rio Maior' returned only old pages (RTP 22/02/2026 preview of a different fixture, opened, useless) and the Sports Mole preview already used; nothing newer. Deep re-check 29/12/2026 ~16:10 UTC: searches 'Casa Pia Famalicão antevisão conferência de imprensa João Pereira Hugo Oliveira', 'Casa Pia vs Famalicão 29 December 2026 preview team news', 'Famalicão Hugo Oliveira Casa Pia conferência Rio Maior baixas Meyer van Breemen'; opened Starting11 match page (27/12, no team news), a Soccerway/Flashscore press-conference article and RTP 22/02/2026 preview (both from earlier seasons' fixtures, useless). No press conference from this week, no club confirmation, no new absences."
     },
     "away": {
-     "searched": "29/12/2026 ~09:00 UTC: Sports Mole preview 27/12/2026 (Meyer probably out, van Breemen doubt); same two searches, no club confirmation or second outlet; Record 'três baixas' page fetch errored. Re-checked 29/12/2026 ~15:20 UTC with the same search: no club confirmation, no second outlet, no new absences."
+     "searched": "29/12/2026 ~09:00 UTC: Sports Mole preview 27/12/2026 (Meyer probably out, van Breemen doubt); same two searches, no club confirmation or second outlet; Record 'três baixas' page fetch errored. Re-checked 29/12/2026 ~15:20 UTC with the same search: no club confirmation, no second outlet, no new absences. Deep re-check 29/12/2026 ~16:10 UTC: searches 'Casa Pia Famalicão antevisão conferência de imprensa João Pereira Hugo Oliveira', 'Casa Pia vs Famalicão 29 December 2026 preview team news', 'Famalicão Hugo Oliveira Casa Pia conferência Rio Maior baixas Meyer van Breemen'; opened Starting11 match page (27/12, no team news), a Soccerway/Flashscore press-conference article and RTP 22/02/2026 preview (both from earlier seasons' fixtures, useless). No press conference from this week, no club confirmation, no new absences."
     },
     "referee": {
-     "searched": "FPF Conselho de Arbitragem round 16 nomeações (23/12/2026) as reported by A Bola on 23/12/2026: Luís Godinho. The stored source is A Bola's round-16 appointments article, headlined on the Benfica-Sporting referee; the same article is the referee source for every round-16 match in our views, so it reads as the whole round's list, but it could not be re-opened on 29/12 (A Bola blocked) and the ~15:20 UTC re-check had no budget for it, so Godinho for this match rests on that one article, not re-verified today."
+     "searched": "FPF Conselho de Arbitragem round 16 nomeações (23/12/2026) as reported by A Bola on 23/12/2026: Luís Godinho. The stored source is A Bola's round-16 appointments article, headlined on the Benfica-Sporting referee; the same article is the referee source for every round-16 match in our views, so it reads as the whole round's list, but it could not be re-opened on 29/12 (A Bola blocked) and the ~15:20 UTC re-check had no budget for it, so Godinho for this match rests on that one article, not re-verified today. Re-verified 29/12/2026 ~16:10 UTC: Starting11 match page (updated 27/12/2026) names Luis Miguel Branco Godinho, a second outlet for the appointment."
     },
     "lineups": {
      "status": "probable",
@@ -1084,7 +1085,7 @@
      "searched": "Sports Mole predicted XIs 27/12/2026 (not official); no newer probable or confirmed XI found at ~15:20 UTC 29/12/2026."
     }
    },
-   "written_at": "2026-12-29T15:25:00Z"
+   "written_at": "2026-12-29T16:10:53Z"
   },
   "401879190": {
    "overall": "Hull City, 9th with 25 points, host Leeds United, 6th with 27, two points apart in the top half; Hull drew 1-1 with Liverpool on Boxing Day and Leeds lost 2-0 at Aston Villa. Hull are badly stretched: McBurnie, their main scorer, plus Morita, Targett, Stroud, Matazo, Iroegbunam and Coyle are injured and Gourna-Douath and Norton-Cuffy are banned (all in the numbers now), so Sports Mole expects a back three with Thomas and Belloumi as makeshift wing-backs, with Giles and Mendy still doubts. Leeds have Ampadu back from his ban, miss Aaronson and Joseph long-term (counted) and have Stach and Gudmundsson as doubts. Leeds host Everton on 1 Jan and Hull go to Sunderland on 2 Jan with no rotation hints found; the final check this afternoon found no late news, confirmed XIs are not out yet and the referee is still not tied to this fixture.",
