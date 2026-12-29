@@ -15,8 +15,9 @@ missing one is never a gap (no rejection, no re-run, no alert); `soft_missing` o
 A gap is allowed only with `inputs.<input>.searched` saying what was searched (checked by analyst_merge.py), and it
 stays a gap: analyst_briefs.py makes the view due again at every run, the coverage line counts it, and
 `python tools/view_inputs.py --alert` lists matches about to kick off with gaps (the run then notifies the owner): those
-within ALERT_HOURS, and from 17:00 to 19:59 Madrid (the 17:07 run) every match left that day (owner, 29 Dec 2026: the
-20:30 kick-offs were 3.3 h away, so nobody was told that three of them had no referee).
+within ALERT_HOURS, and further when the next run would come too late for them (owner, 29 Dec 2026: the 20:30 kick-offs
+were 3.3 h away, so nobody was told that three of them had no referee): from 10:00 to 16:59 Madrid (the 10:07 run) every
+kick-off up to 17:45, from 17:00 to 19:59 (the 17:07 run) every match left that day.
 `python tools/view_inputs.py --history 7` counts the matches that kicked off with gaps (weekly review).
 
   python tools/view_inputs.py [--within H]     gaps of posted matches kicking off within H hours (default 72)
@@ -37,7 +38,9 @@ NEEDED_FROM = {"home": 48, "away": 48, "referee": 48}  # hard inputs: hours befo
 SOFT_FROM = {"lineups": 48}  # researched, never a gap (owner, 6 Dec 2026)
 COUNTS_FOR = {"home": STATS, "away": STATS, "referee": ["cards"], "lineups": STATS}
 ALERT_HOURS = 3            # the end-of-run alert covers kick-offs this close...
-EVENING_RUN = (17, 20)     # ...and from 17:00 to 19:59 Madrid (the 17:07 run) every kick-off left that day
+DAY_RUN = (10, 17)         # ...from 10:00 to 16:59 Madrid (the 10:07 run) every kick-off up to DAY_UNTIL, which the
+DAY_UNTIL = (17, 45)       # 17:07 run may not fix in time...
+EVENING_RUN = (17, 20)     # ...and from 17:00 to 19:59 (the 17:07 run) every kick-off left that day
 MADRID = ZoneInfo("Europe/Madrid")
 LINEUP_OK = ("confirmed", "expected", "probable")
 
@@ -79,6 +82,9 @@ def unexplained(view, hours):
 def alert_hours(now):
     """How many hours ahead the end-of-run alert looks at this moment."""
     m = now.astimezone(MADRID)
+    if DAY_RUN[0] <= m.hour < DAY_RUN[1]:
+        until = m.replace(hour=DAY_UNTIL[0], minute=DAY_UNTIL[1], second=0, microsecond=0)
+        return max(ALERT_HOURS, (until - m).total_seconds() / 3600)
     if EVENING_RUN[0] <= m.hour < EVENING_RUN[1]:
         midnight = (m + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
         return (midnight - m).total_seconds() / 3600

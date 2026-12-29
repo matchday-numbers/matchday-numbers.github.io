@@ -34,13 +34,14 @@ def test_the_view_rules_say_what_the_code_does():
 
 
 def test_the_referee_search_and_the_alert_are_the_ones_the_owner_chose():
-    """29 Dec 2026: a deeper search when the quick one finds no referee, and an evening alert for every match left."""
+    """29 Dec 2026: a deeper search when the quick one finds no referee, and an alert that reaches as far as the next run cannot."""
     rules, agent = " ".join(read("tools", "analyst_rules.md").split()), read(".claude", "agents", "matchday-researcher.md")
     assert 'ONE more search per competition per run with WebSearch `mode: "extended"`' in rules and '`mode: "extended"`' in agent
     assert "view_inputs.py --alert`" in rules and "--alert 3" not in rules
     assert f"kicking off within {vi.ALERT_HOURS} hours" in rules
     assert f"from {vi.EVENING_RUN[0]}:00 to {vi.EVENING_RUN[1] - 1}:59 Madrid" in rules
     assert all(vi.EVENING_RUN[0] <= h < vi.EVENING_RUN[1] for h in ab.DEEP_HOURS)
+    assert f"from {vi.DAY_RUN[0]}:00 to {vi.DAY_RUN[1] - 1}:59 Madrid) every kick-off up to {vi.DAY_UNTIL[0]}:{vi.DAY_UNTIL[1]}" in rules
 
 
 def test_every_tool_and_section_the_tasks_are_sent_to_exists():

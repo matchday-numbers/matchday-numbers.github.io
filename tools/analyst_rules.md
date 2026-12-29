@@ -292,12 +292,12 @@ the batches yourself with the same rules, nearest kick-offs first.
 ## End of every run: input check and alert (owner, 6 Dec 2026)
 
 After the merge and push, run `python tools/view_inputs.py --alert` (no number: it picks the window from the clock). It
-lists every match kicking off within 3 hours that still misses an input (or has no view), with the stats it affects; in
-the 17:07 run (any time from 17:00 to 19:59 Madrid) it lists every match left that day, because the 20:07 run's own alert
-comes too late for the 20:15-20:45 kick-offs (owner, 29 Dec 2026). If it lists any, first try once more to find
+lists every match kicking off within 3 hours that still misses an input (or has no view), with the stats it affects, and
+looks further ahead when the next run would come too late (owner, 29 Dec 2026): in the 10:07 run (any time from 10:00 to
+16:59 Madrid) every kick-off up to 17:45, in the 17:07 run (from 17:00 to 19:59 Madrid) every match left that day. If it lists any, first try once more to find
 them yourself (search, with the deeper referee search if this run has not done it for that competition; update the view,
 merge, push), run it again, and if anything is still listed send the owner one
-push notification: "Matchday Numbers: <n> match(es) kick off <within 3 h | tonight> without <inputs>: <match> (<what was
+push notification: "Matchday Numbers: <n> match(es) kick off <within 3 h | this afternoon | tonight> without <inputs>: <match> (<what was
 searched>)". Add the coverage line (it now ends with "missing inputs: ...") to the run's final line.
 
 ## Team news and referee (since 2 Dec 2026: FotMob's feed is closed)
