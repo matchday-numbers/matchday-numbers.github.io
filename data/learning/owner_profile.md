@@ -160,6 +160,10 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - The 29 Dec 2026 critique also asked whether the subjective view is worth its cost (no accuracy gain so far). They made
   no decision on that, so it stays as it is: KEY for the page.
 
+- Scheduled tasks (29 Dec 2026): "review both the scheduled tasks to check if they are adapted to the current model or
+  updates you recently made and check for any improvements as well. no miskates, use whatever you need." Done: both
+  prompts match the new model and the safety net; the analyst's instructions now live in one file, checked by a test.
+
 ## Open questions they have not answered yet
 - (29 Dec 2026, for the end of February 2027) Move total shots to the new model too? Depends on the hidden comparison.
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?

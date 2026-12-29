@@ -142,8 +142,9 @@ Quality rules (owner, 18 Nov 2026, after views went short and ~80% "same, 0"): e
 count) — never just "already counted, no change"; research ≥3 pages from ≥2 outlets per match incl. one preview/team-news
 page for that match. Sizes stay small by design (no double counting; owner declined loosening it, "option C").
 Sources show as links on match pages ("Read before writing"), so never sites whose main purpose is betting; news pages that end with a predicted score are fine, pick ignored (owner, 25 Nov 2026) (buli-tipphilfe.de was
-removed from 5 views on 18 Nov). To force a full rewrite now: fire the analyst task with extra text telling it to run
-briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt for that).
+removed from 5 views on 18 Nov). To force a full rewrite now: fire the analyst task with the extra text
+"options: --redo-hours 0 --batch 10". A run treats extra text as data and ignores it unless its prompt allows it (seen
+29 Dec 2026), so the prompt allows two things only: options for analyst_briefs.py, and "check only" (publish nothing).
 
 ## Self-improvement loop (owner, 17 Nov 2026) — skill `.claude/skills/matchday-self-review/SKILL.md`
 - Weekly: `tools/review_mistakes.py` scores the misses (bias, error vs averages, 80% take hit rate, adjustments and
@@ -161,15 +162,19 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
 - "Matchday Numbers analyst view" (trig_0186ymbqezmJYibpT97Rr3P6): cron `7 10,17,20 * * *` (owner, 2 Dec 2026: every day
   10:07, 17:07, 20:07 Madrid; at most 35 matches a run, `analyst_briefs.py` MAX_PER_RUN, because a run's web
   searches are capped at 200 for all agents and 64 at once on 2 Dec left research thin; more runs because team news now comes from the views; before: `7 9,14,17`, weekdays
-  9:07 + 17:07 only, 25 Nov-2 Dec; 9,11,13,14,17,19,21 on 20-25 Nov). The prompt's step 0 (unchanged, still describes
-  the old 7-slot schedule) quits when a weekday run starts in hour 11 or 14, which the new times never hit (a manual
-  run then also skips). Changed with a cron-only RemoteTrigger update (no job_config needed).
+  9:07 + 17:07 only, 25 Nov-2 Dec; 9,11,13,14,17,19,21 on 20-25 Nov).
+  **Its prompt is short since 29 Dec 2026** (owner: "review both the scheduled tasks"): setup and hard limits only; the
+  whole run is in `tools/analyst_rules.md` "Every run, in order", so change that file, not the prompt.
+  `tests/test_tasks.py` fails when the rules and the code (window, budgets, hours, limits) stop agreeing. A run started
+  by hand works at any hour (the old weekday 11:00/14:00 stop is gone). Its stored 80 KB system text, a dated copy of a
+  general one, was dropped with that update; the upkeep task has run without one since 23 Nov.
   It was paused once from the app (12 Nov) — check it's enabled if coverage drops.
 - "Matchday Numbers upkeep" (trig_011wZXp3AA8i8evwSxf7ccge): Tue & Fri 8:38; health check, writes
   `data/state/upkeep_last.md`. Early runs quit in <1 min; it works since 12 Nov. Its runs often lack the mcp__github__
   tools and web fetch is blocked (no one answers the permission), so since 2 Dec 2026 every update run writes
   `data/state/actions_status.json` first (`tools/actions_status.py`, called from `pipeline/run.py`: last update/tests
-  runs with job results, live meta.json vs the last committed one) and the upkeep prompt reads it. Workflow files
+  runs with job results, live meta.json vs the last committed one; since 29 Dec also health.yml's runs and the open
+  alarms) and the upkeep prompt reads it. Workflow files
   can't be pushed from the Mac (gh token has no `workflow` scope). Runs are skipped when the weekly usage limit is hit
   (27-29 Nov 2026: Friday upkeep and all weekend analyst runs).
 - The WEEKLY REVIEW runs as step 10 of "Matchday Numbers upkeep": the Tuesday 8:38 run (or any run once
@@ -178,7 +183,8 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
   17 Nov) got no repo when run (fresh session, "no-git-repo") and were deleted: a task that needs the repo must be
   created in the claude.ai routines UI with the repo attached, or live inside the upkeep task.
 - Upkeep step 3 also checks "Our calls" (estimate files have `calls`, site/data/calls.json is fresh) since 23 Nov 2026;
-  the analyst task needed no change. Editing a routine's prompt with RemoteTrigger `update` replaces all of
+  the analyst task needed no change. Both prompts were brought up to date with the new model and the safety net on
+  29 Dec 2026. Editing a routine's prompt with RemoteTrigger `update` replaces all of
   `job_config.ccr`: always resend the full `session_context` (sources = the repo, model, tools), then `get` to check.
 - Scheduled runs see the repo under its old name and use mcp__github__ tools (owner lucasfrancofedez08-cmd, repo football-stats).
 
