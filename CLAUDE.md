@@ -27,7 +27,10 @@ a match is final, again at KO+3h05; hands over to a fresh watcher after 5.5 h. `
 run.py now fetches the ESPN box score at the final whistle (marked `early`, fetched again once 3 h past kick-off;
 was: not before 3 h). Backup cron 23:10 UTC. No Claude usage. Workflow files were added through the GitHub website
 (Chrome, account lucasfrancofedez08-cmd); the Mac's gh token still lacks `workflow` scope.
-**Safety net** (owner, 29 Dec 2026): `tools/code_check.py` runs the tests before the data run whenever code changed; if
+**Safety net** (owner, 29 Dec 2026). **NOT SWITCHED ON YET**: the code is in the repo, but the new `update.yml` and
+`health.yml` still have to be uploaded through GitHub's website (Chrome was signed out on 29 Dec; both files are ready in
+`workflows-pending/` in the owner's local folder; delete this sentence and that folder once uploaded). Then:
+`tools/code_check.py` runs the tests before the data run whenever code changed; if
 they fail, the run uses the last version that passed (`data/state/code_ok.json`) and the owner gets an alarm. After the
 data run `tests/test_site.py` opens every kind of page in Chrome; if one fails nothing is published. Alarms are GitHub
 issues that mention the owner and close by themselves (`tools/alarm.py`). `health.yml` (4 times a day) checks the live
