@@ -17,7 +17,7 @@ The scheduled task (every day at 10:07, 17:07 and 20:07 Madrid) only starts the 
 hand works the same way.
 1. Read this whole file and `data/learning/lessons.md`, section "For the subjective view".
 2. `rm -rf /tmp/briefs /tmp/research /tmp/views`, then `python tools/analyst_briefs.py /tmp/briefs --max 80 --batch 20`.
-   It picks the matches and gives each its `mode` and `budget` from the Madrid hour (17:xx = `deep`, 20:xx = `lineups`
+   It picks the matches (never more than 35 a run, whatever `--max` says) and gives each its `mode` and `budget` from the Madrid hour (17:xx = `deep`, 20:xx = `lineups`
    first), the stages below and the usage pace. Nothing briefed: run `python tools/analyst_merge.py --prune`, commit and
    push `data/overrides/analyst.json` if it changed, and go to step 6.
 3. The urgent ones first, each pushed as soon as it is ready: every match kicking off within 3 h ("Matches about to
@@ -31,6 +31,9 @@ hand works the same way.
 6. The input check and alert ("End of every run"), then one final line: how many views were written or refreshed, and
    the coverage line.
 
+Every time you write (`written_at`, `checked`, "searched at", the time in a subagent's task) comes from `date -u` run at
+that moment, never an estimate (29 Dec 2026: a view was stamped 20 minutes in the future).
+
 ## Views follow the news, in stages (owner, 8 Dec 2026: cut usage, keep the numbers accurate)
 
 A run's usage is mostly web research, and the weekly usage limit ran out before the reset. So each match is researched
@@ -42,7 +45,7 @@ properly once, two days out, and checked once more just before kick-off. Each br
 | `light` | 72-48 h, once | the view from the brief, `current_team_news` and pages already read this run. NO new searches or fetches, no researcher. Say in `overall` that full research comes two days before kick-off. | 0 / 0 |
 | `full` | 48-6 h, once | the full research below (team news both sides, referee, probable line-ups, the questions list) | 3 / 4; Champions League and the top-5 leagues 5 / 6 (owner, 9 Dec 2026) |
 | `final` | last 6 h, once | changes only: referee if missing, probable or confirmed line-ups, late injuries. Start from `current_view`; change sizes only where the news changed. | 2 / 2 |
-| `deep` | the 17:07 run, every match kicking off later that day | full research again on top of `current_view`: team news both sides, referee, probable line-ups (not for matches with `lineup_check_at_2007`) and the whole questions list, digging further than the earlier pass (press conferences, rotation hints, tactics, season flags); change sizes only where the news supports it | as `full` (5 / 6 CL and top-5 leagues, 3 / 4 elsewhere) |
+| `deep` | the 17:07 run, every match kicking off later that day | full research again on top of `current_view`: team news both sides, referee, probable line-ups (not for matches with `lineup_check_at_2007`) and the whole questions list, digging further than the earlier pass (press conferences, rotation hints, tactics, season flags); change sizes only where the news supports it | as `full` (5 / 6 CL and top-5 leagues, 3 / 4 elsewhere), one search and one fetch less with `lineup_check_at_2007`; the brief's `budget` already says so |
 | `lineups` | the 20:07 run, every match kicking off within 1.6 h whose view has no confirmed XI | the official XIs (out about 1 h before kick-off) compared with what the view assumed; see "Confirmed line-ups at 20:07" below | 1 / 2 (one page with both XIs covers the match; one line-ups roundup can cover several) |
 | `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
 
@@ -101,7 +104,8 @@ at least 2 different outlets**, and at least one of them a preview or team-news 
 league-wide roundup), within the brief's `budget`. A page that covers both teams (a match preview)
 counts for both. Look at both teams. If fewer than 3 useful pages turn up within the budget (small leagues), list
 what you read and say in `overall` that news was thin; do not keep searching. Never search for something the brief
-already has (`already_counted`, `current_team_news` checked in the last 24 h) unless it is the point of the refresh.
+already has (`already_counted`, `current_team_news` checked in the last 24 h): in a `final`, `deep` or `gaps` brief search for
+what is NEWER than that (a late injury, a player back, the XI), not for the same list again.
 
 ### The questions list (owner, 9 Dec 2026: research was finding injuries and stopping)
 
@@ -161,7 +165,7 @@ expected before ... find a way to make a balance between the 17:07 and those hou
   nothing). Until then do this run's other briefs, never wait idle; if the first look finds nothing, look once more about
   35 minutes before kick-off. The main session splits them into groups of at most 6 and starts one Sonnet researcher per
   group (in parallel; this overrides "do matches within 3 h yourself", there are too many for one session in
-  the time). Researchers find both official XIs (the competition's or clubs' match page, BBC/Sky/national outlets'
+  the time). Researchers find both official XIs (from pages their searches return: the competition's or clubs' match page, BBC/Sky/national outlets'
   "confirmed line-ups", live blogs; ESPN is blocked to fetch) and note, per team: the XI, the bench, who from the view's
   probable XI or `team_news` doubts is missing or benched, the formation if given, and the URL + time. No views.
 - **The main session writes the views itself** (Opus, no separate writer: kick-off is near) from `current_view`, and
@@ -303,7 +307,7 @@ exactly as it did with FotMob. So this is data, not opinion:
   appointment list, the club, or a major outlet quoting the appointment); the name as the official page writes
   it. Otherwise `null` ("not announced yet").
 - `checked`: when you did this research (ISO time). Team news older than 3 days is ignored by the numbers, so
-  refreshed views must re-check it.
+  refreshed views must re-check it. Move it only when this run really searched for that match.
 - Use the brief's `current_team_news` as the starting point when refreshing and check every name again.
 - No double counting: the players you put in `out` and the referee WILL be in the numbers after the merge (goals and
   cards; the next brief lists them in `already_counted`). Size the view as if they are already counted; only what the
@@ -360,7 +364,8 @@ appointment with its URL, so the writer can fill `team_news`.
   20% of his team's goals cost it about 7% of its shots on target and 4% of its shots, half of that on the match total,
   and nothing clear on corners or cards (measured 29 Dec 2026). So one absence alone earns no size on those stats.
   Your own number is the numbers' expected total x
-  (1 + adjust_pct / 100); write it in `call` or `text` so it matches (e.g. 28.2 shots and -12 -> about 24.8).
+  (1 + adjust_pct / 100), e.g. 28.2 shots and -12 -> 24.8. Write it once, in `call`, as "Around 24.8 shots" (the
+  wording the site keeps current, see below), not in `text`.
 - `call`: your judgement call in a few words (a line or a rough number). No percentages or probabilities.
 - `text`: two or three plain sentences. Start with exactly "The numbers say X <stat>" (X = the brief's `expected`),
   then give the reasons for your
@@ -368,7 +373,7 @@ appointment with its URL, so the writer can fill `team_news`.
   even when the size is 0** (owner, 18 Nov 2026): say what is going on that matters for this stat (who is out
   and what that means for it, the referee and his card record, form, style, motivation) and which of it the
   numbers already count, e.g. "Without Budimir, Osasuna's main scorer, they rarely score at home; the numbers
-  already take his absence off, about -0.2 goals, so I stay at 2.8". Never just "already counted, no change" or
+  already take his absence off, so I stay at 2.8". Never just "already counted, no change" or
   "I found no news the numbers can't see".
   **Quote our own numbers as little as possible** (29 Dec 2026): they are worked out again every few hours while your
   text stays, and about 1 page in 6 ended up showing two different totals. The site keeps three wordings current by

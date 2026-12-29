@@ -143,8 +143,9 @@ count) — never just "already counted, no change"; research ≥3 pages from ≥
 page for that match. Sizes stay small by design (no double counting; owner declined loosening it, "option C").
 Sources show as links on match pages ("Read before writing"), so never sites whose main purpose is betting; news pages that end with a predicted score are fine, pick ignored (owner, 25 Nov 2026) (buli-tipphilfe.de was
 removed from 5 views on 18 Nov). To force a full rewrite now: fire the analyst task with the extra text
-"options: --redo-hours 0 --batch 10". A run treats extra text as data and ignores it unless its prompt allows it (seen
-29 Dec 2026), so the prompt allows two things only: options for analyst_briefs.py, and "check only" (publish nothing).
+"options: --redo-hours 0 --batch 10". A manual run always does its normal work first and reads the extra text after it,
+as a second message (seen 29 Dec 2026), so nothing sent with it can make a run "check only"; its prompt lets that text do
+one thing, set options for a second pass of analyst_briefs.py.
 
 ## Self-improvement loop (owner, 17 Nov 2026) — skill `.claude/skills/matchday-self-review/SKILL.md`
 - Weekly: `tools/review_mistakes.py` scores the misses (bias, error vs averages, 80% take hit rate, adjustments and
