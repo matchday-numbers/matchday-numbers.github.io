@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-29T09:24:24+00:00",
+ "written_at": "2026-12-29T14:54:24+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-29T07:22:40Z",
+  "latest_at": "2026-12-29T09:24:00Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52490565888,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T09:24:00Z",
+    "title": "Analyst views 29 Dec 10:07: 13 matches refreshed (PL, Primeira Liga)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52490565888",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52472229143,
     "event": "schedule",
@@ -96,27 +109,26 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52381986531,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-28T20:45:02Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52381986531",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
  "tests": {
   "latest": "success",
-  "latest_at": "2026-12-10T20:00:29Z",
+  "latest_at": "2026-12-29T14:51:10Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52545602603,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T14:51:10Z",
+    "title": "tests",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52545602603",
+    "jobs": {
+     "test": "success"
+    }
+   },
    {
     "id": 48634825130,
     "event": "push",
@@ -152,24 +164,12 @@
     "jobs": {
      "test": "success"
     }
-   },
-   {
-    "id": 48343719832,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-09T16:01:31Z",
-    "title": "Analyst research: qualification status, next game and season check in\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/48343719832",
-    "jobs": {
-     "test": "success"
-    }
    }
   ]
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T07:23:01.148292+00:00",
-  "live_meta_updated_at": "2026-12-29T07:23:01.148292+00:00",
+  "repo_meta_updated_at": "2026-12-29T09:24:24.182494+00:00",
+  "live_meta_updated_at": "2026-12-29T09:24:24.182494+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
