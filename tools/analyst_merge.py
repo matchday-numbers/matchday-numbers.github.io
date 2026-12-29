@@ -28,6 +28,7 @@ BETTING_SITE = re.compile(r"(bet365|betexplorer|oddschecker|oddsportal|williamhi
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import view_inputs  # noqa: E402  what every stat needs before kick-off (owner, 6 Dec 2026)
+from analyst_briefs import plan  # noqa: E402  which stage of the view is due (owner, 8 Dec 2026)
 
 
 def ts(s):
@@ -144,13 +145,20 @@ def kickoffs():
     return out
 
 
+def due(view, ko, now):
+    """True when the stages (tools/analyst_briefs.py plan) ask for this view to be done again now."""
+    if not view.get("written_at"):
+        return True
+    hours, age = (ts(ko) - now).total_seconds() / 3600, (now - ts(view["written_at"])).total_seconds() / 3600
+    return plan(hours, view, age, hours + age, view_inputs.gaps(view, hours)) is not None
+
+
 def coverage(views):
     now = datetime.now(timezone.utc)
     ps = {i: ko for i, ko in posted().items() if now < ts(ko) <= now + timedelta(hours=JUDGE_HOURS)}
     missing = [i for i in ps if i not in views]
     unsized = [i for i in ps if i in views and not all(isinstance((views[i].get(s) or {}).get("adjust_pct"), (int, float)) for s in STATS)]
-    stale = [i for i, ko in ps.items() if i in views and ts(ko) - now <= timedelta(hours=24)
-             and now - ts(views[i].get("written_at") or "2000-01-01T00:00:00+00:00") >= timedelta(hours=6 - 0.75)]  # briefs tier: within 24 h, refresh when 6 h old
+    stale = [i for i, ko in ps.items() if i in views and due(views[i], ko, now)]
     gap = {}
     for i, ko in ps.items():
         if i in views:
@@ -158,7 +166,7 @@ def coverage(views):
                 gap[n] = gap.get(n, 0) + 1
     gap_txt = ", ".join(f"{n} {c}" for n, c in sorted(gap.items())) or "none"
     print(f"coverage: {len(ps) - len(missing)} of {len(ps)} posted matches kicking off within {JUDGE_HOURS} h have a subjective view; "
-          f"{len(missing)} missing, {len(unsized)} without sizes, {len(stale)} due a match-day refresh (kick-off within 24 h, view 6+ h old); "
+          f"{len(missing)} missing, {len(unsized)} without sizes, {len(stale)} due their next check (full research, last 6 h, or a missing input); "
           f"missing inputs: {gap_txt} (python tools/view_inputs.py lists them)")
     return missing, stale
 

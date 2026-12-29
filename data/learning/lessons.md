@@ -75,6 +75,10 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   Working as intended; no change needed.
 
 ## Watching (not acted on yet)
+- 2026-12-29 (interactive session): missing players only move goals and win chances in the numbers. Measured on this
+  season's line-ups (977 matches, on top of the new model): a team without players worth 20% of its goals scored about
+  13% fewer (z = 3.2), took 4% fewer shots (z = 2.4) and 7% fewer on target (z = 1.8); corners (z = 1.0) and cards
+  (z = 1.1) unclear. One season only, so no change to the model: test it again when a second season of line-ups exists.
 - 2026-12-29: WATCH: [views] shots lean right 66 of 156 (42%, z = −1.92, down from SIGNAL; the 8 Dec line's target,
   kept); [take] shots on target −0.05 vs the numbers (n = 143, z = −1.5); [take] cards +0.05 better (n = 53, z = 1.88);
   derby on cards hurt 0.44 (n = 16); [error] cards 0.05 worse than league averages (n = 578, z = −1.72, was NOISE);

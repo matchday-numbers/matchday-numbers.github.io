@@ -2,8 +2,7 @@
 
 The subjective view is human-style judgement on top of the statistical numbers. It is written ONLY for
 matches the site posts that kick off within the next 3 days (72 hours) (`model/judgement.py` JUDGE_HOURS; owner,
-8 Dec 2026, was 96 h); matches further away get no view. Where this file and the scheduled task's prompt differ
-(the prompt still says 4 days / 96 h and asks every subagent to search), this file wins.
+8 Dec 2026, was 96 h); matches further away get no view.
 For each stat it gives a lean and a size (`adjust_pct`), and the site moves the
 numbers by that size to show **our take**: the expected number, the likely range and every line percentage
 are worked out again from the moved number. So the size matters: it changes what the site shows.
@@ -11,6 +10,26 @@ are worked out again from the moved number. So the size matters: it changes what
 It is shown at the top of the match page, and in each stat's "Our take" line and "Why" box (next to the
 reasoning, the base, the adjustments and the numbers alone). The numbers alone are kept and scored in the
 track record; our take is scored separately against them.
+
+## Every run, in order
+
+The scheduled task (every day at 10:07, 17:07 and 20:07 Madrid) only starts the run and points here; a run started by
+hand works the same way.
+1. Read this whole file and `data/learning/lessons.md`, section "For the subjective view".
+2. `rm -rf /tmp/briefs /tmp/research /tmp/views`, then `python tools/analyst_briefs.py /tmp/briefs --max 80 --batch 20`.
+   It picks the matches and gives each its `mode` and `budget` from the Madrid hour (17:xx = `deep`, 20:xx = `lineups`
+   first), the stages below and the usage pace. Nothing briefed: run `python tools/analyst_merge.py --prune`, commit and
+   push `data/overrides/analyst.json` if it changed, and go to step 6.
+3. The urgent ones first, each pushed as soon as it is ready: every match kicking off within 3 h ("Matches about to
+   kick off come first"); in the 20:07 run the `lineups` briefs, looked up at the times "Confirmed line-ups at 20:07"
+   gives, with this run's other briefs filling any wait.
+4. The rest: Sonnet researchers, then Opus writers ("Who does what").
+5. `python tools/analyst_merge.py <the new files in /tmp/views>`: it validates, merges, drops views outside the 72 h
+   window and prints the coverage line. Fix what it rejects. Commit only `data/overrides/analyst.json` and push to main
+   (if rejected: `git pull --rebase -X theirs origin main`, push again). The push starts a data run, which works out
+   "our take" and its highlighted lines again from the new views.
+6. The input check and alert ("End of every run"), then one final line: how many views were written or refreshed, and
+   the coverage line.
 
 ## Views follow the news, in stages (owner, 8 Dec 2026: cut usage, keep the numbers accurate)
 
@@ -64,10 +83,12 @@ Look for what the numbers can't see, published recently (the last few days; team
 - the referee's style and recent card counts, when known (the numbers already count his record: only move for
   something they can't see); weather when it matters
 
-Good sources: ESPN, Sky Sports, BBC Sport, The Athletic, the clubs' and competitions' own sites, AS, Marca,
-Relevo, Mundo Deportivo, Kicker, L'Equipe, Gazzetta dello Sport, Record, A Bola, Fanatik, Hurriyet,
-MLSsoccer.com, SoccerNews, Statz.ai. Judge a source by the site as a whole: never use a site whose main purpose is betting (bookmakers, odds
-pages, tipster or tipping-game sites such as buli-tipphilfe.de, pages with bookmaker links or offers). A news or
+Good sources: Sky Sports, BBC Sport, The Athletic, Sports Mole, the clubs' and competitions' own sites, AS, Marca,
+Relevo, Mundo Deportivo, Kicker, L'Equipe, Gazzetta dello Sport, Record, A Bola, SoccerNews, Statz.ai. Pages that did
+not open for our runs: ESPN, and on 28-29 Dec 2026 zerozero.pt, ojogo.pt and sapo.pt; pick another result.
+Judge a source by the site as a whole: never use a site whose main purpose is betting (bookmakers, odds
+pages, tipster or tipping-game sites such as buli-tipphilfe.de, pages with bookmaker links or offers; Squawka's match
+previews were reported to carry them on 29 Dec 2026, so don't spend a fetch there). A news or
 preview page that is mostly team news and line-ups is fine even if it ends with a predicted score or a pick
 (e.g. Sports Mole, starting11): use its news, ignore its pick, never repeat the pick in the view.
 The sources are shown as links on the site.
@@ -77,7 +98,7 @@ on form and context and lean "same" where nothing points either way.
 
 Research a `full` match properly (owner, 18 Nov 2026; budget 8 Dec 2026): read **at least 3 pages per match, from
 at least 2 different outlets**, and at least one of them a preview or team-news page for THIS match (not only a
-league-wide roundup), within its budget (3 searches, 4 fetches). A page that covers both teams (a match preview)
+league-wide roundup), within the brief's `budget`. A page that covers both teams (a match preview)
 counts for both. Look at both teams. If fewer than 3 useful pages turn up within the budget (small leagues), list
 what you read and say in `overall` that news was thin; do not keep searching. Never search for something the brief
 already has (`already_counted`, `current_team_news` checked in the last 24 h) unless it is the point of the refresh.
@@ -99,8 +120,10 @@ with what was tried). Spend the budget on the questions first, injury lists seco
    season this year): look for a reason it should or should not hold here (a decline, a new coach, much stronger or
    weaker opponents than usual, a style change). Write what you found; no sizes.
 
-**Fetch only links you were given:** a URL from a search result, a link on a page you fetched, or a URL in the brief.
-Never type or edit a URL yourself (on 9 Dec many fetches were blocked for that reason). Search first, then fetch.
+**Fetch only URLs that a web search in this run returned.** Any other address (typed or edited by hand, a link inside
+a page you fetched, a URL from the brief or an old view) can wait for a permission nobody answers: about 5 minutes lost
+and no page (it happened three times on 28-29 Dec 2026, and often on 9 Dec). If you need such a page, search for its
+title first; if the search doesn't return it, do without it. Never try a blocked URL again.
 
 ## Context the numbers can't see (owner, 9 Dec 2026)
 
@@ -132,9 +155,12 @@ How the writer uses it (the sizing guide still applies; never count anything twi
 
 Owner: "I want the 20:07 runs to check for line-ups, which are fully available, and make changes depending on what you
 expected before ... find a way to make a balance between the 17:07 and those hours." So:
-- **20:07 = `lineups` mode, first in the run.** Every match kicking off within 1.6 h (the 20:30-21:45 kick-offs) whose
-  view has no confirmed XI. The main session splits them into groups of at most 6 and starts one Sonnet researcher per
-  group at once (in parallel; this overrides "do matches within 3 h yourself", there are too many for one session in
+- **20:07 = `lineups` mode, the first job of the run.** Every match kicking off within 1.6 h (the 20:30-21:45 kick-offs) whose
+  view has no confirmed XI. When to look: 50 minutes before kick-off or later (at once for kick-offs up to 21:00). Earlier
+  searches only find previews and old matches (on 28 Dec 2026 the run waited, searched 59 and 51 minutes before and found
+  nothing). Until then do this run's other briefs, never wait idle; if the first look finds nothing, look once more about
+  35 minutes before kick-off. The main session splits them into groups of at most 6 and starts one Sonnet researcher per
+  group (in parallel; this overrides "do matches within 3 h yourself", there are too many for one session in
   the time). Researchers find both official XIs (the competition's or clubs' match page, BBC/Sky/national outlets'
   "confirmed line-ups", live blogs; ESPN is blocked to fetch) and note, per team: the XI, the bench, who from the view's
   probable XI or `team_news` doubts is missing or benched, the formation if given, and the URL + time. No views.
@@ -155,7 +181,7 @@ expected before ... find a way to make a balance between the 17:07 and those hou
 - **Balance with 17:07:** the 17:07 `deep` run still researches every match of the day, but a match the 20:07 check will
   cover (brief `lineup_check_at_2007`: true) gets one search and one fetch less, and the deep research does not chase
   probable XIs for it (one line from a preview it reads anyway is enough; line-ups stay SOFT). That roughly pays for the
-  20:07 check. After 20:07 the other normal work of that run (new views, gaps) follows as usual.
+  20:07 check. The other normal work of that run (new views, gaps) fills the wait or follows after it.
 
 ## Inputs every stat needs (owner, 6 Dec 2026: "for every statistic ... make sure it won't happen in a future")
 
@@ -181,9 +207,10 @@ Every view also carries `inputs`, one entry per input, saying what was done:
   with an unexplained missing input.
 - A missing input stays a gap even when explained: `analyst_briefs.py` makes the view due again in `gaps` mode at
   most every 12 h, and in `final` mode in the last 6 h (`input_gaps` lists what to find); the coverage line counts it.
-- Referee (8 Dec 2026): ONE fetch per competition per run of the official appointment page below (or the outlet
-  that reprints it), shared by every match of that competition; search for it only if that page has no list yet.
-  Not published yet is a normal answer at 48 h: write what was fetched and when.
+- Referee (8 Dec 2026): ONE search and ONE fetch per competition per run for the official appointments below (or an
+  outlet that reprints them), shared by every match of that competition. If the list comes without the names of the
+  matches (premierleague.com, 29 Dec 2026), use a page that names this match's referee: a club's site or an outlet
+  quoting the appointment. Not published yet is a normal answer at 48 h: write what was fetched and when.
 - Where to look for referees: La Liga / Segunda: RFEF/LaLiga "designaciones arbitrales" (published 1-3 days before,
   reported by AS, Marca, Mundo Deportivo, DAZN, club sites); Serie A: AIA "designazioni" (2 days before; Gazzetta,
   TuttoMercatoWeb); Ligue 1: LFP "désignations" (L'Equipe, Foot Mercato); Premier League: premierleague.com
@@ -212,14 +239,15 @@ A match that has already kicked off is left as it is (estimates freeze at kick-o
 
 ## Who does what: Sonnet 5.5 researches, Opus 5.5 writes (owner, 26 Nov and 6 Dec 2026)
 
-This section overrides the scheduled task's step 3 on how subagents are used (it is there to cut usage). Models
+This split is there to cut usage. Models
 (owner, 6 Dec 2026: "use the 5.5 of each for every run"): researchers Sonnet 5.5 (`claude-sonnet-5-5`), writers Opus
 5.5 (`claude-opus-5-5`). Start them with the Agent tool's `subagent_type: "matchday-researcher"` /
 `"matchday-writer"` (`.claude/agents/`, pinned to those exact models). If those types are not available, use
 `subagent_type: "general-purpose"` with `model: "sonnet"` / `model: "opus"`. Every subagent's reply starts with
 "model: <id>": if any reports a model other than `claude-sonnet-5-5` (researchers) or `claude-opus-5-5` (writers),
 redo its work yourself, say so in the final line and send the owner a push notification "Matchday Numbers: analyst
-subagent ran on <id>, not 5.5".
+subagent ran on <id>, not 5.5". WebSearch and WebFetch may need loading with ToolSearch first. Without an Agent tool, do
+the batches yourself with the same rules, nearest kick-offs first.
 
 1. **Research = Sonnet 5.5.** Split each batch file into groups of at most 5 matches, one researcher per group (in
    parallel). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
@@ -242,7 +270,7 @@ subagent ran on <id>, not 5.5".
    do NOT search or fetch (8 Dec 2026: they repeated the researchers' searches on Opus): an input the notes did not
    find is written as missing, with the researcher's `searched` text. All judgement (no double counting, sizes,
    wording) is the writer's job. `light` briefs need no researcher: give them straight to a writer.
-3. Then step 4 (merge) as usual. If a researcher fails or returns empty notes for a match, start ONE new researcher
+3. Then merge and push (step 5 of "Every run, in order"). If a researcher fails or returns empty notes for a match, start ONE new researcher
    for those matches (same budget) before the writer starts; never skip a match.
 
 ## End of every run: input check and alert (owner, 6 Dec 2026)
@@ -259,8 +287,9 @@ FotMob's public feed, which gave the numbers their injuries, suspensions and ref
 requests since 1-2 Dec 2026 (it now wants a token only its own web page can make; we do not get around that).
 The numbers now take team news and the referee from the view: for every match whose brief does not say
 `"team_news_source": "FotMob"`, the view MUST carry `team_news` (format below). The next data run (minutes after the
-merge) counts the players in `out` in the numbers (missing players: their share of the team's goals + half its
-assists) and uses the referee's card record, exactly as it did with FotMob. So this is data, not opinion:
+merge) counts the players in `out` in the goals and win chances (their share of the team's goals + half its
+assists; a missing regular defender or goalkeeper adds a little to the other side) and uses the referee's card record,
+exactly as it did with FotMob. So this is data, not opinion:
 - `out`: players confirmed unavailable for THIS match: injured, ill, suspended (red card, accumulated yellows, a
   ban), not registered or cup-tied, away on international duty. Count a player as out only when the club, the
   competition or the coach says so, or two different outlets report it (one of them published in the last 48 h).
@@ -276,8 +305,8 @@ assists) and uses the referee's card record, exactly as it did with FotMob. So t
 - `checked`: when you did this research (ISO time). Team news older than 3 days is ignored by the numbers, so
   refreshed views must re-check it.
 - Use the brief's `current_team_news` as the starting point when refreshing and check every name again.
-- No double counting: the players you put in `out` and the referee WILL be in the numbers after the merge (the
-  next brief lists them in `already_counted`). Size the view as if they are already counted; only what the
+- No double counting: the players you put in `out` and the referee WILL be in the numbers after the merge (goals and
+  cards; the next brief lists them in `already_counted`). Size the view as if they are already counted; only what the
   numbers still can't see (a confirmed lineup, rotation, a doubtful star, tactics...) earns a size.
 Research subagents must report, per team, every absence and doubt with its URL and date, and the referee
 appointment with its URL, so the writer can fill `team_news`.
@@ -287,7 +316,7 @@ appointment with its URL, so the writer can fill `team_news`.
 ```json
 {"matches": {
   "<espn match id>": {
-    "overall": "Two or three sentences with the main context of the match.",
+    "overall": "Three to five sentences with the main context of the match.",
     "goals": {"lean": "lower", "adjust_pct": -8, "call": "Around 2.2 goals", "text": "The numbers say 2.4 goals. I lean lower: ..."},
     "corners": {"lean": "same", "adjust_pct": 0, "call": "Around 10 corners", "text": "..."},
     "cards": {"lean": "higher", "adjust_pct": 10, "call": "Over 4.5 cards", "text": "..."},
@@ -326,6 +355,10 @@ appointment with its URL, so the writer can fill `team_news`.
   a manager change, motivation, weather, tactics. A player in `missing` or the referee can only justify a size if
   the news differs from what the numbers assumed (e.g. the banned player's appeal won, the absence is longer or
   the referee was changed); then say so. If nothing new turns up, lean "same" with 0.
+  **Absences only move goals and win chances in the numbers.** For the other stats never write that a missing player is
+  "already counted"; say what his absence means there and that it is small: over 977 matches this season a scorer with
+  20% of his team's goals cost it about 7% of its shots on target and 4% of its shots, half of that on the match total,
+  and nothing clear on corners or cards (measured 29 Dec 2026). So one absence alone earns no size on those stats.
   Your own number is the numbers' expected total x
   (1 + adjust_pct / 100); write it in `call` or `text` so it matches (e.g. 28.2 shots and -12 -> about 24.8).
 - `call`: your judgement call in a few words (a line or a rough number). No percentages or probabilities.

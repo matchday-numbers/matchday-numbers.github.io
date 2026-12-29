@@ -4,7 +4,8 @@ have no GitHub API tools and cannot web-fetch the site).
 
 Run it before `python -m pipeline.run`: site/data/meta.json is then still the last committed (= last deployed) one,
 so the live site's updated_at should match it if the previous publish worked.
-Needs GITHUB_TOKEN (actions: read) and GITHUB_REPOSITORY. Never fails the workflow.
+Also the live-site check (health.yml) and the alarms still open (tools/alarm.py), since 29 Dec 2026.
+Needs GITHUB_TOKEN (actions: read, issues: read) and GITHUB_REPOSITORY. Never fails the workflow.
 """
 import json
 import os
@@ -40,17 +41,28 @@ def runs(workflow, n):
     return out
 
 
+def alarms():
+    """Problems the owner has been emailed about and that are not solved yet: they close by themselves once fixed."""
+    return [{"number": i["number"], "title": i["title"], "opened_at": i["created_at"], "url": i["html_url"]}
+            for i in get(f"{API}/repos/{REPO}/issues?state=open&per_page=50")
+            if i["title"].startswith("Alarm:") and "pull_request" not in i]
+
+
 def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     st = {"written_at": now, "note": "Written by the update workflow (tools/actions_status.py) before each run; "
                                      "the current run is not in the list."}
-    for name, wf, n in (("update", "update.yml", 8), ("tests", "tests.yml", 4)):
+    for name, wf, n in (("update", "update.yml", 8), ("tests", "tests.yml", 4), ("health", "health.yml", 4)):
         try:
             rs = [r for r in runs(wf, n + 1) if r["status"] == "completed"][:n]
             st[name] = {"latest": rs[0]["conclusion"] if rs else None, "latest_at": rs[0]["created_at"] if rs else None,
                         "failed": [r["id"] for r in rs if r["conclusion"] not in ("success", "skipped")], "runs": rs}
         except Exception as e:  # noqa: BLE001
             st[name] = {"error": f"{type(e).__name__}: {e}"[:300]}
+    try:
+        st["alarms"] = {"open": alarms()}
+    except Exception as e:  # noqa: BLE001
+        st["alarms"] = {"error": f"{type(e).__name__}: {e}"[:300]}
     try:
         repo_meta = json.load(open("site/data/meta.json")).get("updated_at")
     except (OSError, ValueError):
@@ -66,7 +78,7 @@ def main():
     st["live_site"] = live
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(st, open(OUT, "w"), indent=1)
-    print(json.dumps({k: (v if k != "update" and k != "tests" else
+    print(json.dumps({k: (v if k not in ("update", "tests", "health") else
                           {"failed": len(v.get("failed", [])), "error": v.get("error")}) for k, v in st.items()}))
 
 
