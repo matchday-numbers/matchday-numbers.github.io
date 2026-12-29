@@ -23,11 +23,13 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Publish the track record including misses (CLAUDE.md).
 
 ## Decisions on the model (do not undo without asking)
-- 45% base + 55% adjustments; adjustments amplified about 2x (owner adj_strength 2.05) (15 Nov 2026).
+- 45% base + 55% adjustments; adjustments amplified about 2x (owner adj_strength 2.05) (15 Nov 2026). (replaced
+  29 Dec 2026 for goals, win/draw/loss, corners, cards and shots on target, see below; still true for total shots)
 - Subjective view is KEY; written only within 48 h (window replaced 18 Nov 2026, see below); it moves the numbers into "our take", max ±25% (15 Nov 2026).
 - Süper Lig and MLS removed; never re-add (15 Nov 2026).
 - The highlighted take is an over or under line with an 80%+ chance; when none of the 5 bars reaches 80%, go
-  further out and add an extra row (they chose "go further out", 17 Nov 2026).
+  further out and add an extra row (they chose "go further out", 17 Nov 2026). Since 29 Dec 2026 it must also be
+  likelier than in a usual game (point 3 of the five corrections, see below); otherwise nothing is highlighted.
 - They accepted the critique's honesty fixes without pushback: card bans only for the next match, no double
   counting in views, "The numbers" label without a view (17 Nov 2026).
 
@@ -43,7 +45,8 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Said no to both open questions ("Don't add any of the open questions", 18 Nov 2026):
   - No "how often our 80% takes came true" on the track record page. (replaced 23 Nov 2026, see "Our calls" below)
   - Keep the 2x amplification for cards and shots too (owner adj_strength 2.05 for every stat). Don't propose
-    dropping it again unless a weekly review has new, held evidence against it.
+    dropping it again unless a weekly review has new, held evidence against it. (replaced 29 Dec 2026 for every
+    stat except total shots: the new model uses measured sizes)
 - Subjective view window: 4 days (96 h) before kick-off instead of 48 h ("instead of developing a subjective view
   48 hours before a match, I want you to make it 4 days before any match starts. Change the scheduled task and
   everything related to it", 18 Nov 2026). Views refresh when 48 h old and are redone on match day. (refresh rule replaced 20 Nov 2026, see below)
@@ -146,7 +149,19 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   matches' budget by 1 search + 1 fetch and skips the probable-XI hunt. Also: "don't run again" mid-run on 10 Dec
   (stopped), "run normally tomorrow at 10:07".
 
+- New model and five corrections (29 Dec 2026). They asked for an honest critique, then "evaluate the model to predict
+  stats and look for changes in it that make it a better model in predicting, run backtests as well for comprobation.
+  Moreover, still keep reminding me the same five points that matter most to fix. No mistakes." On the results they said
+  "switch it on and this other five corrections you just mention if they enhance a more efficent and effective web/app."
+  Done the same day: the new model is live for goals, win/draw/loss, corners, cards and shots on target; total shots stay
+  on the old model and the new shots run hidden until the end of February 2027; the old model runs hidden for comparison.
+  The five corrections: wrong facts, pages during and after a match, calls compared with ordinary matches, the AI views
+  labelled and kept in step with the numbers, and safe unattended running (tests first, alarms, smaller repo, new season).
+- The 29 Dec 2026 critique also asked whether the subjective view is worth its cost (no accuracy gain so far). They made
+  no decision on that, so it stays as it is: KEY for the page.
+
 ## Open questions they have not answered yet
+- (29 Dec 2026, for the end of February 2027) Move total shots to the new model too? Depends on the hidden comparison.
 - (answered 2 Dec 2026: build A, no take) Build scope A of player stats?
 - (answered 23 Nov 2026: keep Opus) Whether to run the analyst task's research subagents on Sonnet 5.5 instead of Opus to save usage: they chose to
   wait 2-3 days of real usage under the new schedule first ("wait 2-3 to find out how much it does consume and then

@@ -13,6 +13,10 @@ evidence: finding kind/key, n, z and the review date. Newest first in each secti
   game or "both sides cautious" is not enough. Explain the circumstances in the text as always.
 
 ## Held lessons, no change possible yet
+- 2026-12-29 (after the review): the live model changed for every stat except total shots, so the findings below about
+  goals, corners, cards and shots on target (bias, adjust, take80) describe the EARLIER model. `tools/review_mistakes.py`
+  now judges the numbers only on estimates made by the model that is live for each stat, so these start again from zero.
+  The new model has no "queued" league-level fixes: its weights were fitted on all three past seasons.
 - 2026-12-29: still held, no change this week (same picture as 22 Dec). Largest |z| held: [bias] europa-league shots on
   target +1.41 (n = 53, z = 3.31) — one joint European fit, Champions League shots on target run the other way (−1.43,
   n = 36, z = −2.69, held), so no joint setting can fix both. [adjust] cards (−0.05, n = 543, z = −3.23), momentum on

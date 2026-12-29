@@ -14,11 +14,14 @@ impossible to know what helped. "No change this week" is a good outcome when not
 Runs weekly as step 10 of the "Matchday Numbers upkeep" scheduled task (the Tuesday run, or any run once the last
 review is 6+ days old), or when the owner asks.
 
-**Model 2 vs model 3.** Model 2 = settings frozen on 17 Nov 2026 (`data/learning/champion/model2.json`); model 3 =
-the live model with this loop's changes. The pipeline computes model 2 in the shadow for every estimate (prediction
-key `shadow`), so `tools/compare_models.py` scores both on the same real matches. Model 3 must beat model 2 there,
-not only in the backtest. Every change this loop makes must live in `model/tuned_recipe.json` "rating"/"tuning"
-(code changes behind a "tuning" switch whose default keeps model 2's behaviour), or the shadow cannot test it.
+**Live model vs the hidden ones (owner, 29 Dec 2026).** Live = "model 4": `model/combined.py` for goals, win/draw/loss,
+corners, cards and shots on target (settings `model/tuned_combined.json`), and the older recipe (`model/recipe.py`,
+`model/tuned_recipe.json`) for total shots. Two hidden models are computed for every estimate and scored on the same
+real matches by `tools/compare_models.py`:
+- `shadow` = "model 3", what was live until 29 Dec 2026 (settings frozen in `data/learning/champion/model3.json`);
+- `trial` = the new model's total shots, not live because they failed the backtest in one competition.
+A stat where model 3 beats the live model goes back: take it out of `"stats"` in `model/tuned_combined.json` (the recipe
+then makes it live). The model 2 vs model 3 comparison is closed (model 3 won on cards); its result stays in the report.
 
 ## Files (data/learning/)
 | File | What it is | Who writes it |
@@ -28,7 +31,7 @@ not only in the backtest. Every change this loop makes must live in `model/tuned
 | changelog.md | every change made from a lesson, its test result and its check date | this skill |
 | owner_profile.md | the owner's preferences and decisions, from their own words | interactive sessions only |
 | review_report.md | this week's plain-language report for the owner | this skill |
-| model_compare.md / .json, champion/model2.json | model 2 vs model 3 on live matches; the frozen model 2 settings | `tools/compare_models.py`; snapshot never edited |
+| model_compare.md / .json, champion/model3.json (and model2.json, closed) | live model vs model 3, and the hidden shots trial, on real matches; the frozen settings | `tools/compare_models.py`; snapshots never edited |
 
 ## Weekly review (the steps, in order)
 1. `python tools/review_mistakes.py`, then read review_last.md, lessons.md, changelog.md, owner_profile.md.
@@ -36,10 +39,11 @@ not only in the backtest. Every change this loop makes must live in `model/tuned
    without a referee or team news. Put that line in review_report.md every week; if any match within the last 7
    days lacks one, list them and check in the analyst task's runs why (no search, nothing published, wrong spelling).
    This is a process check, not a model lesson: it needs no held finding and does not use the one-change budget.
-2. **Model 2 vs model 3:** `python tools/compare_models.py` → data/learning/model_compare.md. If the overall
-   verdict is "model 2 better", revert "rating"/"tuning" in `model/tuned_recipe.json` to the snapshot's values
-   (owner settings untouched), mark every changelog entry "reverted (model 2 better live)", and make no new
-   change this week. "too early" / "identical" / "model 3 better": carry on.
+2. **Live model vs model 3:** `python tools/compare_models.py` → data/learning/model_compare.md. For any stat whose
+   verdict is "model 3 better", take that stat out of `"stats"` in `model/tuned_combined.json`, run the tests, note it
+   in changelog.md, and make no other change this week. "too early" / "same estimates" / "model 4 better": carry
+   on. **Shots trial:** from the end of February 2027, propose to the owner (review_report.md + notification) moving
+   total shots to the new model if the trial is better there, or closing it if not. Never switch it on without a yes.
 3. **Check last changes first.** For each changelog entry "on trial", look at its target finding now: better →
    mark it "kept"; worse or unchanged after 2 reviews → revert it (same gate, step 6) and mark "reverted".
 4. **Sort this week's findings:**
@@ -53,26 +57,28 @@ not only in the backtest. Every change this loop makes must live in `model/tuned
 
 | Lesson about | Route | Gate |
 |---|---|---|
-| numbers: bias, error, take80 calibration, an adjustment kind hurting | a setting in `model/tuned_recipe.json` "tuning"/"rating", or model code | backtest (step 6) |
+| numbers: bias, error, take80 calibration, an adjustment kind hurting | `model/combined.py` / `tuned_combined.json` (total shots: `tuned_recipe.json` "tuning"/"rating") | backtest (step 6) |
 | subjective view: leans on a stat wrong, or the take worse than the numbers | a line in lessons.md "For the subjective view" (the analyst task reads it) | the held finding itself, n ≥ 30 |
-| anything the owner decided (owner_profile.md "Decisions", `tuned_recipe.json` "owner", the 80% take rule, the 45/55 split, the competitions) | **no change**: write a proposal with the evidence in review_report.md and send a push notification | owner says yes |
+| anything the owner decided (owner_profile.md "Decisions", which stats use the new model, `tuned_recipe.json` "owner", the call rule (80% and likelier than usual), the competitions) | **no change**: write a proposal with the evidence in review_report.md and send a push notification | owner says yes |
 
-6. **Backtest gate** (numbers route). Make the change, then `RECIPE_TEST_ONLY=1 python -m backtest.recipe`
-   (or a full re-tune, `RECIPE_BASE_GRID='[[300,0.04]]' python -m backtest.recipe`, ~15 min, when the fix is a
-   setting the tuner fits). Compare `backtest/results_recipe.json` with the committed version (`git diff`):
-   keep only if the target metric improves AND win/draw/loss and goals do not get worse in any competition.
-   Otherwise `git checkout` the files and record "rejected" in lessons.md. Every value you commit came out of a
-   run; never type in a value no run produced. Run `python -m pytest -q` before pushing.
+6. **Backtest gate** (numbers route). Make the change, then `COMBINED_TEST_ONLY=1 python -m backtest.combined` (about a
+   minute; without the variable it also fits the weights again on the earlier seasons, which is what to do when the fix
+   changes a signal). For total shots: `RECIPE_TEST_ONLY=1 python -m backtest.recipe`. Compare
+   `backtest/results_combined.json` (or `results_recipe.json`) with the committed version (`git diff`): keep only if the
+   target metric improves AND win/draw/loss and goals do not get worse in any competition. Otherwise `git checkout` the
+   files and record "rejected" in lessons.md. Every value you commit came out of a run; never type in a value no run
+   produced. Run `python -m pytest -q` before pushing: update.yml refuses code that fails its tests (tools/code_check.py)
+   and keeps the last version that passed.
 7. **Record** in changelog.md: date; the finding (kind/key, n, z); the change (file, old → new); the backtest
    numbers before/after; status "on trial"; the check: "target finding at the next 2 reviews".
-8. **Report**: write review_report.md for the owner: the model 2 vs model 3 table, what was checked, what held, what changed and why, what is
+8. **Report**: write review_report.md for the owner: the live vs model 3 table and the shots trial, what was checked, what held, what changed and why, what is
    being watched, any proposal waiting for them. Plain words, the honest hit rates. Commit everything
    (data/learning, any changed files) and push (CLAUDE.md commit rules), message "Weekly review <date>: ...".
 9. **Weekly summary to the owner (always, every week, also when nothing changed)** — a push notification in exactly
    this shape, plain words, under 300 characters:
-   `📊 Matchday Numbers · Weekly review (scheduled) · <date> — Model 2 vs 3: <verdict>. Held: <… or nothing>.
+   `📊 Matchday Numbers · Weekly review (scheduled) · <date> — New vs old model: <verdict>. Held: <… or nothing>.
    Changed: <… or nothing>. Watching: <1-2 items>.` Add ` ⚠️ Needs your decision: <proposal>` when a proposal
-   waits, and ` 🏁 First verdict!` the first time model_compare says "model 2 better" or "model 3 better".
+   waits, and ` 🏁 First verdict!` the first time model_compare gives a clear verdict on the live model.
    (Owner's choice, 17 Nov 2026: they want the summary every week and to recognise it as the scheduled task.)
 
 ## Owner profile
@@ -94,6 +100,7 @@ asked for something, add it.
 | "Add a CI guard / CLAUDE.md rule too" | Not a learning step. Record the lesson in lessons.md; the handoff points there. |
 
 ## Common mistakes
-- Comparing backtest results to memory instead of `git diff backtest/results_recipe.json`.
+- Comparing backtest results to memory instead of `git diff backtest/results_combined.json`.
+- Judging the live model on estimates the earlier one made: `review_mistakes.py` already leaves those out per stat.
 - Forgetting steps 2-3, so a change that did not help stays forever.
 - Writing a lesson without its numbers (kind/key, n, z, date). Every lesson needs them to be checked later.

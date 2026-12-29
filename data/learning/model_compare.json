@@ -1,89 +1,72 @@
 {
- "matches": 521,
- "same": 199,
- "differ": 322,
- "stats": {
-  "goals": {
-   "miss": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
+ "live": {
+  "old": "model 3",
+  "new": "model 4",
+  "matches": 0,
+  "stats": {
+   "goals": {
+    "verdict": "no matches yet"
    },
-   "1x2": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
+   "corners": {
+    "verdict": "no matches yet"
    },
-   "lines": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
+   "cards": {
+    "verdict": "no matches yet"
    },
-   "take80_model2": 0.817,
-   "take80_model3": 0.817,
-   "verdict": "too early"
+   "shots": {
+    "verdict": "no matches yet"
+   },
+   "shots_on_target": {
+    "verdict": "no matches yet"
+   }
   },
-  "corners": {
-   "miss": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
-   },
-   "lines": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
-   },
-   "take80_model2": 0.866,
-   "take80_model3": 0.866,
-   "verdict": "too early"
-  },
-  "cards": {
-   "miss": {
-    "model3_gain": 0.0198,
-    "z": 2.28,
-    "n": 300
-   },
-   "lines": {
-    "model3_gain": 0.0024,
-    "z": 2.17,
-    "n": 300
-   },
-   "take80_model2": 0.827,
-   "take80_model3": 0.85,
-   "verdict": "model 3 better"
-  },
-  "shots": {
-   "miss": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
-   },
-   "lines": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 322
-   },
-   "take80_model2": 0.829,
-   "take80_model3": 0.829,
-   "verdict": "too early"
-  },
-  "shots_on_target": {
-   "miss": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 321
-   },
-   "lines": {
-    "model3_gain": 0.0,
-    "z": 0.0,
-    "n": 321
-   },
-   "take80_model2": 0.829,
-   "take80_model3": 0.829,
-   "verdict": "too early"
-  }
+  "overall": "no matches yet"
  },
- "overall": "model 3 better",
- "made_at": "2026-12-29 07:40 UTC"
+ "trial": {
+  "old": "live recipe",
+  "new": "new shots",
+  "matches": 0,
+  "stats": {
+   "shots": {
+    "verdict": "no matches yet"
+   }
+  },
+  "overall": "no matches yet"
+ },
+ "closed": {
+  "old": "model 2",
+  "new": "model 3",
+  "matches": 322,
+  "stats": {
+   "goals": {
+    "verdict": "same estimates"
+   },
+   "corners": {
+    "verdict": "same estimates"
+   },
+   "cards": {
+    "miss": {
+     "gain": 0.0198,
+     "z": 2.28,
+     "n": 300
+    },
+    "lines": {
+     "gain": 0.0024,
+     "z": 2.17,
+     "n": 300
+    },
+    "take_old": 0.827,
+    "take_new": 0.85,
+    "verdict": "model 3 better"
+   },
+   "shots": {
+    "verdict": "same estimates"
+   },
+   "shots_on_target": {
+    "verdict": "same estimates"
+   }
+  },
+  "overall": "model 3 better"
+ },
+ "made_at": "2026-12-29 14:51 UTC"
 }

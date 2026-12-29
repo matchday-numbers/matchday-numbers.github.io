@@ -27,6 +27,15 @@ a match is final, again at KO+3h05; hands over to a fresh watcher after 5.5 h. `
 run.py now fetches the ESPN box score at the final whistle (marked `early`, fetched again once 3 h past kick-off;
 was: not before 3 h). Backup cron 23:10 UTC. No Claude usage. Workflow files were added through the GitHub website
 (Chrome, account lucasfrancofedez08-cmd); the Mac's gh token still lacks `workflow` scope.
+**Safety net** (owner, 29 Dec 2026): `tools/code_check.py` runs the tests before the data run whenever code changed; if
+they fail, the run uses the last version that passed (`data/state/code_ok.json`) and the owner gets an alarm. After the
+data run `tests/test_site.py` opens every kind of page in Chrome; if one fails nothing is published. Alarms are GitHub
+issues that mention the owner and close by themselves (`tools/alarm.py`). `health.yml` (4 times a day) checks the live
+site: starts an update when the data is 8+ h old, alarm at 16 h, 3+ late results, no upcoming matches or repo > 800 MB.
+The site shows its own warning in the same cases. `site/data/match/` is NOT in the repo since 29 Dec (rebuilt by every
+run; it was 73% of the repo's growth): to see match pages locally, take them from the live site.
+Matches being played, waiting for their result or postponed keep their page and estimate (`site_data.match_state`).
+In July the new season starts without emptying the site (last season's tables and pages stay until new ones exist).
 11 competitions (`pipeline/sources.py`: LEAGUES, DOMESTIC, EUROPE, PREDICTED, FOTMOB_STATS, JOINT_SKIP):
 Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Segunda División,
 Champions/Europa/Conference League. **Süper Lig and MLS were removed on 15 Nov 2026 at the owner's request** (code, data,
@@ -47,20 +56,30 @@ Each league match is cross-checked stat by stat (fd vs ESPN); disagreeing stats 
 excluded from the model. State per season in `data/state/<YYZZ>/` (season Jul–Jun, current "2627"); history CSVs in
 `data/history/` (5 seasons; referees `referees_*.json`). Placeholder knockout teams ("TBD Home/Away") are skipped.
 
-## Model (owner's recipe) — `model/recipe.py` via `pipeline/engine.py`
-- Shown as **45% base + 55% adjusted** (owner asked base −15 pts, adjustments +15 pts in influence).
-- Base: `model/ratings.py` penalised time-weighted Poisson ratings per stat (half-life 300 d, 3-year window), home team's
-  home vs away team's away, opponent-adjusted vs league average; per-league fits; one joint fit (excl. Segunda) for
-  European games. Per-stat team spread `tau_by_stat`.
-- Adjustments (each shown with its size): momentum (last 6 games) + head-to-head (20% of it), missing players (share of
-  goals+½ assists), referee (cards; record blended with 30 avg games), congestion, derby (+~18% cards), stakes/playoff.
-  Sizes measured on 2024-25; `model/tuned_recipe.json` "owner": {"adj_strength": 2.05} amplifies them ~2x — keep it.
+## Model — `model/combined.py` + `model/recipe.py` via `pipeline/engine.py`
+- **New model since 29 Dec 2026** (owner: "switch it on"), "model 4": goals, win/draw/loss, corners, cards and shots on
+  target. Base = the ratings below, pulled towards the average; signals = the teams' other stats, form over 6 and 12
+  games, missing players at measured size (goals), and for cards how even the match is, the referee and derbies.
+  Weights from a Poisson regression on 2023-24 to 2025-26 (`python -m backtest.combined`, ~1 min;
+  `COMBINED_TEST_ONLY=1` = only the test on 2025-26 with weights from earlier seasons) → `model/tuned_combined.json`,
+  `backtest/results_combined.json`. Its `"stats"` list says which stats are live; take one out and it goes back to the recipe.
+- **Total shots stay on the recipe** (the new shots failed the test in the Conference League). They run hidden as
+  `prediction.trial`; decide with the owner at the end of February 2027.
+- **Hidden comparison**: the model live until 29 Dec ("model 3", frozen in `data/learning/champion/model3.json`) is
+  computed for every estimate as `shadow`; `tools/compare_models.py` scores live, shadow and trial on real matches.
+- Ratings (both models): `model/ratings.py` penalised time-weighted Poisson ratings per stat (half-life 300 d, 3-year
+  window), home team's home vs away team's away, opponent-adjusted vs league average; per-league fits; one joint fit
+  (excl. Segunda) for European games. Per-stat team spread `tau_by_stat`.
+- The recipe (now only total shots, and every estimate frozen before 29 Dec): **45% base + 55% adjusted**, adjustments
+  momentum (last 6 games) + head-to-head (20% of it), missing players, referee, congestion, derby, stakes;
+  `model/tuned_recipe.json` "owner": {"adj_strength": 2.05} amplifies them ~2x — keep it.
 - Probabilities: Dixon-Coles goals, negative binomial for counts.
 - **Our take** (owner, 15 Nov 2026) — `model/judgement.py`, applied in `engine.make`: each stat's numbers × (1 + view's
   `adjust_pct`/100) (max ±25%; old views with a lean but no size get ±5%), probabilities recomputed; stored as
   `prediction.take` beside the unchanged `prediction.stats`. The site shows the take everywhere (Expected numbers, lines,
   strip, fixture cards via `site_data.pred_summary`); each stat shows 5 bars centred on its expected total (`core.show_lines`, `over_show`; scoring keeps the fixed
-  `LINES` in `over`) and ONE highlighted line, the take (owner, 17 Nov 2026): an over or under line with ≥80% chance
+  `LINES` in `over`) and AT MOST ONE highlighted line, the take (owner, 17 Nov 2026; since 29 Dec 2026 also ≥1 point
+  likelier than in a usual game, `model/usual.py` MIN_EDGE, else nothing is highlighted): an over or under line with ≥80% chance
   (`model/core.py` TAKE_P, `take_line`: per side the tightest line ≥80% from the full distribution, shown lines first,
   else beyond the bars → extra highlighted row in line order; `model/usual.py` `pick_take`, mirrored by app.js `takeLine`:
   shown first, then the side where the match beats a usual game by more, ties → over). Each line also shows a tick +
@@ -76,9 +95,12 @@ excluded from the model. State per season in `data/state/<YYZZ>/` (season Jul–
   section of Track record (`accuracy.json` "calls" = `calls_record`: hit rate vs chance given, all-right matches,
   last 7 days, by stat/comp/view), page `#/calls` (`site/data/calls.json`, filters), "Our calls: X of N" box on
   finished match pages, X/N badge in results lists.
-- Backtest `python -m backtest.recipe` (tune 2024-25, test 2025-26; `RECIPE_TEST_ONLY=1` re-tests). Results in
-  `backtest/results_recipe.json` (re-tested 15 Nov 2026 on the 11 comps, 3,357 matches). All beat the plain average on
-  1X2 and goals (Segunda only ~1.6%); corners ≈ average. Rule: a comp stays in PREDICTED only if it beats the average on 1X2 and goals.
+- Backtest of the live model on 2025-26 (3,357 matches, `backtest/results_combined.json`): win/draw/loss better than the
+  old model and than plain averages in all 11 comps (7-17%; Segunda ~3%); corners ~1% better than average, cards ~3%.
+  The recipe's own test: `python -m backtest.recipe` (`RECIPE_TEST_ONLY=1`), `backtest/results_recipe.json`. Rule: a comp stays in PREDICTED only if it beats the average on 1X2 and goals.
+- **View texts are kept in step** (29 Dec 2026): the numbers are worked out again every run, so `judgement.refreshed`
+  updates the totals and win chances a view quotes ("The numbers say X", "stay at X") in the estimate, and the page says
+  how they moved. The stored view in analyst.json is never touched. Pages say an AI (Claude) writes the views, unchecked.
 - Old model (`model/predict.py`, `views.py`, `europe.py` predictor) kept only for estimates frozen before 6 Nov 2026.
 
 ## Player shooting (owner, 2 Dec 2026: "option A", no take for now) — `pipeline/shooting.py`
@@ -130,10 +152,8 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
   lessons; at most ONE change per review, through the backtest gate; owner decisions are only proposed.
 - `data/learning/lessons.md` (the analyst view task applies its "For the subjective view" section),
   `changelog.md` (changes on trial / kept / reverted), `review_report.md` (weekly report for the owner).
-- Model 2 vs model 3 (owner, 17 Nov 2026): model 2 = settings frozen 17 Nov (`data/learning/champion/model2.json`,
-  never edit); the pipeline computes it in the shadow for every estimate (`shadow` key; "same" while settings are
-  equal; `engine.shadow_recipe`), and `tools/compare_models.py` scores both live → `data/learning/model_compare.md`.
-  If model 2 wins, the review reverts its changes. Loop changes must be settings in tuned_recipe.json for this to work.
+- Live model vs model 3 (hidden), and the hidden shots trial (owner, 29 Dec 2026; see Model): `tools/compare_models.py`
+  → `data/learning/model_compare.md`. A stat where model 3 wins goes back to the recipe. Model 2 vs 3 is closed.
 - **`data/learning/owner_profile.md`: read it at the start of every session. In interactive sessions, add the
   owner's new preferences and decisions (date + their words); scheduled runs only read it.**
 
@@ -163,11 +183,11 @@ briefs with `--redo-hours 0 --batch 10` (one-off; don't edit the saved prompt fo
 - Scheduled runs see the repo under its old name and use mcp__github__ tools (owner lucasfrancofedez08-cmd, repo football-stats).
 
 ## Other workflows / tools
-watch.yml (final-whistle watcher, above), tests.yml (pytest + headless-browser smoke test of every page), tool.yml (run any `tools/*.py` on GitHub's servers:
+watch.yml (final-whistle watcher, above), health.yml (live-site check, above), tests.yml (pytest + headless-browser smoke test of every page), tool.yml (run any `tools/*.py` on GitHub's servers:
 inputs script, args), collect-europe.yml, pages-tool.yml (Pages status/cancel/build).
 
 ## Known open items
 - (Fixed 17 Nov 2026) Suspensions worked out from cards now count only for the team's next match in that competition
-  (`players.next_fixtures`, used in run.py). Leagues other than PL/La Liga/UEFA still use La Liga's "every 5th yellow"
-  rule as an approximation.
+  (`players.next_fixtures`, used in run.py). Leagues other than PL/La Liga/UEFA (UEFA: 4, 6, 8 yellows since 29 Dec
+  2026) still use La Liga's "every 5th yellow" rule as an approximation.
 - Retro "model checks" exist for finished matches without frozen estimates (`data/retro/`).
