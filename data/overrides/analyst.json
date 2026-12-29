@@ -2174,6 +2174,64 @@
     }
    },
    "written_at": "2026-12-29T09:20:00Z"
+  },
+  "401879182": {
+   "overall": "Leeds are 6th with 27 points from 17 games (last five LWDWL) and host Everton, who are 14th on 18 points and have lost four of their last five (LDLLL). Leeds have scored 1.9 a game at Elland Road this season but only 1.0 over their last five home games, while Everton have managed 0.8 a game away. Both play again within days, Everton at home to Aston Villa four days later and Leeds at home to Manchester City five days later, so some rotation is possible but nothing has been said about it yet. This is an early view written 72 hours out from the numbers and their recent form alone: no team news or referee has been looked up, and full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.5 goals, with Leeds the more likely scorers. Leeds have scored 1.9 a game at home this season but only 1.0 in their last five there, and Everton score 0.8 a game away; the numbers already weigh both sides' recent goals and what their other stats say. With no team news read yet at this stage, I stay at 2.5 until the full research two days out."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.8 corners",
+    "text": "The numbers say 9.8 corners. Leeds have taken fewer at home this season (4.9 a game) than the numbers give them, while Everton have taken more away (5.0, and 7.4 over their last five), so the real season points to about the same total from a different split; recent corners are already in the numbers. Nothing the numbers can't see points either way yet, so I stay at 9.8."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.8 cards",
+    "text": "The numbers say 3.8 cards, with Everton expected to collect more of them, in line with their 2.2 a game away this season (2.6 over the last five). The referee is not known yet, so the numbers use an average one for now; his record will count once he is appointed and the full research finds him. Without that or any other news, I stay at 3.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.3 shots",
+    "text": "The numbers say 26.3 shots. Leeds have averaged 14.4 shots at home this season but 11.0 over their last five, while Everton have taken 14.6 a game over their last five away, more than usual; recent shots are already in the numbers. There is no confirmed fact yet, such as a weakened attack or a stated deep plan, that points away from the numbers, so I stay at 26.3."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.3 shots on target",
+    "text": "The numbers say 8.3 shots on target. Leeds have put 4.4 a game on target at home this season and 3.2 over their last five, Everton 4.0 away; the numbers already weigh recent form and what the teams' other stats say. With no team news read yet, I stay at 8.3 until the full research two days before kick-off."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-29T20:09:23Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 72 h before kick-off, no research by design; team news is needed from 48 h and comes with the full research then. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 72 h before kick-off, no research by design; team news is needed from 48 h and comes with the full research then. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 72 h before kick-off; the referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 72 h before kick-off; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-29T20:09:23Z"
   }
  }
 }
