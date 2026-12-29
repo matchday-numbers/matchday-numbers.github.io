@@ -156,8 +156,7 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   Done the same day: the new model is live for goals, win/draw/loss, corners, cards and shots on target; total shots stay
   on the old model and the new shots run hidden until the end of February 2027; the old model runs hidden for comparison.
   The five corrections: wrong facts, pages during and after a match, calls compared with ordinary matches, the AI views
-  labelled and kept in step with the numbers, and safe unattended running (tests first, alarms, smaller repo, new season;
-  the tests-first and alarm parts wait for two workflow files to be uploaded, see CLAUDE.md "Safety net").
+  labelled and kept in step with the numbers, and safe unattended running (tests first, alarms, smaller repo, new season).
 - The 29 Dec 2026 critique also asked whether the subjective view is worth its cost (no accuracy gain so far). They made
   no decision on that, so it stays as it is: KEY for the page.
 
