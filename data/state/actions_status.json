@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-29T22:50:42+00:00",
+ "written_at": "2026-12-29T23:20:26+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-29T22:35:01Z",
+  "latest_at": "2026-12-29T22:50:04Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52630983831,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T22:50:04Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52630983831",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52628626537,
     "event": "workflow_dispatch",
@@ -96,31 +109,101 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52574077132,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T17:23:20Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52574077132",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
    }
   ]
  },
  "tests": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-29T16:47:42Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 52567479891,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T16:47:42Z",
+    "title": "Analyst runs: the 10:07 alert covers every kick-off up to 17:45 (owne\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52567479891",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 52566373429,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T16:41:44Z",
+    "title": "Analyst runs: one deeper search for a missing referee, and the 17:07 \u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52566373429",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 52555606961,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T15:44:28Z",
+    "title": "Our take for every stat again: the best 80% line, likelier than usual\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52555606961",
+    "jobs": {
+     "test": "success"
+    }
+   },
+   {
+    "id": 52551112335,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T15:20:35Z",
+    "title": "Scheduled tasks kept in step with the new model: view rules, status f\u2026",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52551112335",
+    "jobs": {
+     "test": "success"
+    }
+   }
+  ]
  },
  "health": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "latest": "success",
+  "latest_at": "2026-12-29T21:55:41Z",
+  "failed": [],
+  "runs": [
+   {
+    "id": 52622186256,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T21:55:41Z",
+    "title": "health",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52622186256",
+    "jobs": {
+     "health": "success"
+    }
+   },
+   {
+    "id": 52548253351,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T15:05:30Z",
+    "title": "health",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52548253351",
+    "jobs": {
+     "health": "success"
+    }
+   }
+  ]
  },
  "alarms": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T22:35:30.228030+00:00",
-  "live_meta_updated_at": "2026-12-29T22:35:30.228030+00:00",
+  "repo_meta_updated_at": "2026-12-29T22:50:42.952991+00:00",
+  "live_meta_updated_at": "2026-12-29T22:50:42.952991+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
