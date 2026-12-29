@@ -6,7 +6,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from model.judgement import merged
 from pipeline import shooting
@@ -37,8 +37,52 @@ def in_league_phase(m, season):
     return not m.get("round") and m["date"] < f"20{season[2:]}-02-05"
 
 
-def write(root, season, now, matches, events, summaries, fd, team_map, espn_teams, squad, pdir, scored, log, reports, retro=None):
+LIVE_FOR = timedelta(hours=4)  # kicked off longer ago than this with no result: the result is late, not the match on
+
+
+def match_state(e, now):
+    """upcoming / live / late / finished / postponed for one ESPN event. "live" goes by the clock too: ESPN's list is
+    only refreshed with each data run, so a match that has just kicked off can still be marked "pre"."""
+    if e.get("completed"):
+        return "finished"
+    if e.get("status") == "post":
+        return "postponed"  # postponed, cancelled or abandoned: ESPN closes it without a result
+    ko = datetime.fromisoformat(e["kickoff"].replace("Z", "+00:00"))
+    if ko > now:
+        return "upcoming"
+    return "live" if now - ko <= LIVE_FOR else "late"
+
+
+def with_last_season(season, last, matches, events, summaries, team_map, espn_teams, squad):
+    """Between seasons a competition keeps last season's final table, results and clubs until its first new result.
+    Returns the inputs with those filled in, plus {competition: season shown}."""
+    shown = {lg: season for lg in LEAGUES}
+    if not last:
+        return matches, events, summaries, team_map, espn_teams, squad, shown
+    matches, events, summaries, team_map, squad = dict(matches), dict(events), dict(summaries), dict(team_map), dict(squad)
+    old = {}
+    for lg in LEAGUES:
+        for e in last["events"][lg].values():
+            for side in ("home", "away"):
+                if e[side].get("espn_id"):
+                    old[e[side]["espn_id"]] = {k: v for k, v in e[side].items() if v}
+        if matches[lg] or not last["matches"][lg]:
+            continue
+        shown[lg] = last["season"]
+        matches[lg], squad[lg] = last["matches"][lg], last["squad"][lg]
+        events[lg] = {**last["events"][lg], **events[lg]}
+        summaries[lg] = {**last["summaries"][lg], **summaries[lg]}
+        if lg in DOMESTIC:
+            team_map[lg] = {**last["team_map"].get(lg, {}), **team_map[lg]}
+    return matches, events, summaries, team_map, {**old, **espn_teams}, squad, shown
+
+
+def write(root, season, now, matches, events, summaries, fd, team_map, espn_teams, squad, pdir, scored, log, reports,
+          retro=None, last=None):
+    """last: last season's finished matches (run.last_season), see with_last_season."""
     retro = retro or {}
+    matches, events, summaries, team_map, espn_teams, squad, shown = with_last_season(
+        season, last, matches, events, summaries, team_map, espn_teams, squad)
     out = os.path.join(root, "site", "data")
     for sub in ("team", "match"):
         for f in glob.glob(os.path.join(out, sub, "*.json")):
@@ -139,7 +183,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
         t = {}
         ms = matches[lg]
         for m in ms:
-            if lg in EUROPE and not in_league_phase(m, season):
+            if lg in EUROPE and not in_league_phase(m, shown[lg]):
                 continue  # knockout rounds are not part of the league phase table
             for side, gf, ga in (("home", m["hg"], m["ag"]), ("away", m["ag"], m["hg"])):
                 me = tid(lg, m[side])
@@ -164,7 +208,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
 
     # ---------------------------------------------------------------- predictions on disk
     preds = {}
-    for path in glob.glob(os.path.join(pdir, "*", "*.json")):
+    for path in glob.glob(os.path.join(pdir, "*", "*.json")) + (glob.glob(os.path.join(last["pdir"], "*", "*.json")) if last else []):
         with open(path) as f:
             p = json.load(f)
         preds[p["id"]] = p
@@ -260,22 +304,30 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
     adds_up = safe(shooting.adds_up, {})
 
     # ---------------------------------------------------------------- league files
-    upcoming_all = []
+    upcoming_all, playing_all, postponed_all = [], [], []
     for lg in LEAGUES:
         evs = sorted(events[lg].values(), key=lambda e: e["kickoff"])
         key_of = (lambda e, side, lg=lg: next((n for n, t in team_map[lg].items() if t["espn_id"] == e[side]["espn_id"]), None)) \
             if lg in DOMESTIC else (lambda e, side: e[side]["espn_id"])
-        upcoming = []
+        # every match keeps a page: not started, being played (with its frozen estimate), result late, postponed
+        upcoming, playing, postponed = [], [], []
         for e in evs:
-            if e.get("status") == "pre" and e["kickoff"] >= now.isoformat()[:16] and len(upcoming) < 150:
-                hk, ak = key_of(e, "home"), key_of(e, "away")
-                if hk is None or ak is None:
-                    continue
-                u = {"id": e["espn_id"], "kickoff": e["kickoff"], "comp": lg, "home": tid(lg, hk), "away": tid(lg, ak),
-                     "venue": e.get("venue"), "round": e.get("round"), "prediction": pred_summary(preds.get(e["espn_id"]))}
-                upcoming.append(u)
-                write_match_upcoming(out, u, preds.get(e["espn_id"]), lg, match_shooting(e, preds.get(e["espn_id"])))
+            state = match_state(e, now)
+            if state == "finished" or (state == "upcoming" and len(upcoming) >= 150):
+                continue
+            hk, ak = key_of(e, "home"), key_of(e, "away")
+            if hk is None or ak is None:
+                continue
+            p = preds.get(e["espn_id"])
+            u = {"id": e["espn_id"], "kickoff": e["kickoff"], "comp": lg, "home": tid(lg, hk), "away": tid(lg, ak),
+                 "venue": e.get("venue"), "round": e.get("round"), "prediction": pred_summary(p)}
+            if state != "upcoming":
+                u["state"] = state
+            {"upcoming": upcoming, "postponed": postponed}.get(state, playing).append(u)
+            write_match_upcoming(out, u, p, lg, match_shooting(e, p), state)
         upcoming_all += upcoming
+        playing_all += playing
+        postponed_all += postponed
         recent = []
         for m in sorted(matches[lg], key=lambda m: (m["date"], m.get("kickoff") or ""), reverse=True)[:40]:
             recent.append({"id": m.get("espn_id"), "date": m["date"], "kickoff": m.get("kickoff"), "comp": lg,
@@ -284,8 +336,9 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
                            "has_prediction": m.get("espn_id") in preds, "calls": calls_tally(preds.get(m.get("espn_id")))})
         rep = reports.get(lg, {})
         dump(os.path.join(out, f"league-{lg}.json"), {
-            "key": lg, "name": LEAGUES[lg]["name"], "season": season, "table": table(lg),
-            "upcoming": upcoming, "recent": recent, "matches_played": len(matches[lg]),
+            "key": lg, "name": LEAGUES[lg]["name"], "season": shown[lg], "table": table(lg),
+            **({"last_season": f"20{shown[lg][:2]}-{shown[lg][2:]}"} if shown[lg] != season else {}),
+            "upcoming": upcoming, "playing": playing, "postponed": postponed, "recent": recent, "matches_played": len(matches[lg]),
             "cross_check": {k: rep.get(k) for k in ("verified", "single", "conflict")} if rep else None,
             "predictions_available": lg in PREDICTED,
             "scorers": league_scorers(lg),
@@ -305,7 +358,9 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
     pos = {(lg["key"], r["team"]["slug"]): r["pos"] for lg in leaders for r in table(lg["key"])}
     for u in week:
         u["rank"] = [pos.get((u["comp"], u["home"]["slug"])), pos.get((u["comp"], u["away"]["slug"]))]
-    dump(os.path.join(out, "home.json"), {"week": sorted(week, key=lambda u: u["kickoff"]), "leaders": leaders,
+    dump(os.path.join(out, "home.json"), {"week": sorted(week, key=lambda u: u["kickoff"]),
+                                          "playing": sorted((u for u in playing_all if u["state"] == "live"), key=lambda u: u["kickoff"]),
+                                          "leaders": leaders,
                                           "scorers": scorers_all[:8]})
 
     # ---------------------------------------------------------------- search index
@@ -315,40 +370,54 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
             if m.get("espn_id"):
                 idx.append({"id": m["espn_id"], "k": m.get("kickoff") or m["date"], "c": lg,
                             "h": tid(lg, m["home"])["slug"], "a": tid(lg, m["away"])["slug"], "s": [m["hg"], m["ag"]]})
-    for u in upcoming_all:
+    for u in upcoming_all + playing_all + postponed_all:
         p = u.get("prediction")
         idx.append({"id": u["id"], "k": u["kickoff"], "c": u["comp"], "h": u["home"]["slug"], "a": u["away"]["slug"],
-                    "p": [p["home_win"], p["draw"], p["away_win"]] if p else None})
+                    "p": [p["home_win"], p["draw"], p["away_win"]] if p else None,
+                    **({"st": u["state"]} if u.get("state") else {})})
     idx.sort(key=lambda x: x["k"])
     dump(os.path.join(out, "search.json"), idx)
 
-    # ---------------------------------------------------------------- match files
-    for lg, ms in matches.items():
-        summ = summaries.get(lg, {})
-        for m in ms:
-            if not m.get("espn_id"):
-                continue
-            s = summ.get(m["espn_id"]) or {}
-            st = {}
-            for stat, hk, ak in STATS:
-                st[stat] = [m.get(hk), m.get(ak)]
-            st["yellow"] = [m.get("hy"), m.get("ay")]
-            st["red"] = [m.get("hr"), m.get("ar")]
-            st["fouls"] = [(s.get("teams", {}).get("home") or {}).get("fouls"), (s.get("teams", {}).get("away") or {}).get("fouls")]
-            st["possession"] = [(s.get("teams", {}).get("home") or {}).get("possession"),
-                                (s.get("teams", {}).get("away") or {}).get("possession")]
-            if m.get("hxg") is not None:
-                st["xg"] = [m.get("hxg"), m.get("axg")]
-            p = preds.get(m["espn_id"])
-            dump(os.path.join(out, "match", f"{m['espn_id']}.json"), {
-                "id": m["espn_id"], "comp": lg, "date": m["date"], "kickoff": m.get("kickoff"), "status": "finished",
-                "round": m.get("round"), "venue": m.get("venue"), "referee": m.get("referee"),
-                "home": tid(lg, m["home"]), "away": tid(lg, m["away"]), "score": [m["hg"], m["ag"]],
-                "stats": st, "checks": m.get("checks"), "conflict_values": m.get("conflict_values"),
-                "sources": m.get("sources"), "lineups": s.get("lineups"), "goals": s.get("goals"), "cards": s.get("cards"),
-                "shots_check": adds_up(s.get("lineups"), s.get("teams")),
-                "prediction": p, "retro": None if p else retro.get(m["espn_id"]),
-            })
+    # ---------------------------------------------------------------- match files (last season's pages are kept)
+    def pages():
+        done = set()
+        for ms_of, summ_of in [(matches, summaries)] + ([(last["matches"], last["summaries"])] if last else []):
+            for lg, ms in ms_of.items():
+                for m in ms:
+                    if m.get("espn_id") and m["espn_id"] not in done:
+                        done.add(m["espn_id"])
+                        yield lg, m, summ_of.get(lg, {})
+
+    if last:  # clubs that left the league still need their name and badge on last season's pages
+        for lg in LEAGUES:
+            keys = {m[side] for m in last["matches"][lg] for side in ("home", "away")}
+            for k in keys:
+                if (lg, k) not in ident:
+                    eid = (last["team_map"].get(lg, {}).get(k) or {}).get("espn_id") if lg in DOMESTIC else k
+                    ident[(lg, k)] = make_ident(eid, str(k))
+
+    for lg, m, summ in pages():
+        s = summ.get(m["espn_id"]) or {}
+        st = {}
+        for stat, hk, ak in STATS:
+            st[stat] = [m.get(hk), m.get(ak)]
+        st["yellow"] = [m.get("hy"), m.get("ay")]
+        st["red"] = [m.get("hr"), m.get("ar")]
+        st["fouls"] = [(s.get("teams", {}).get("home") or {}).get("fouls"), (s.get("teams", {}).get("away") or {}).get("fouls")]
+        st["possession"] = [(s.get("teams", {}).get("home") or {}).get("possession"),
+                            (s.get("teams", {}).get("away") or {}).get("possession")]
+        if m.get("hxg") is not None:
+            st["xg"] = [m.get("hxg"), m.get("axg")]
+        p = preds.get(m["espn_id"])
+        dump(os.path.join(out, "match", f"{m['espn_id']}.json"), {
+            "id": m["espn_id"], "comp": lg, "date": m["date"], "kickoff": m.get("kickoff"), "status": "finished",
+            "round": m.get("round"), "venue": m.get("venue"), "referee": m.get("referee"),
+            "home": tid(lg, m["home"]), "away": tid(lg, m["away"]), "score": [m["hg"], m["ag"]],
+            "stats": st, "checks": m.get("checks"), "conflict_values": m.get("conflict_values"),
+            "sources": m.get("sources"), "lineups": s.get("lineups"), "goals": s.get("goals"), "cards": s.get("cards"),
+            "shots_check": adds_up(s.get("lineups"), s.get("teams")),
+            "prediction": p, "retro": None if p else retro.get(m["espn_id"]) or (last or {}).get("retro", {}).get(m["espn_id"]),
+        })
 
     # ---------------------------------------------------------------- team files
     teams_index = []
@@ -481,16 +550,16 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
     })
 
 
-def write_match_upcoming(out, u, pred, lg, shooting_form=None):
+def write_match_upcoming(out, u, pred, lg, shooting_form=None, state="upcoming"):
     note = None
-    if lg in EUROPE:
-        note = (f"No estimate: {LEAGUES[lg]['name']} teams come from different leagues, and their numbers "
-                "can't be compared reliably yet. Full stats appear here after the match.")
-    elif lg not in PREDICTED:
-        note = "Estimates for this league are switched off: they didn't pass the test on last season."
+    if state == "postponed":
+        note = "This match was postponed or called off and has no new date yet." + \
+               (" The estimate below was made for the first date; a new one replaces it once the match has a new date." if pred else "")
+    elif not pred and lg not in PREDICTED:
+        note = "Estimates for this competition are switched off: they didn't pass the test on last season."
     elif not pred:
-        note = "The estimate appears up to a month before kick-off."
+        note = "The estimate appears up to a month before kick-off." if state == "upcoming" else "There is no estimate for this match."
     dump(os.path.join(out, "match", f"{u['id']}.json"), {
-        "id": u["id"], "comp": lg, "kickoff": u["kickoff"], "status": "upcoming", "round": u.get("round"),
+        "id": u["id"], "comp": lg, "kickoff": u["kickoff"], "status": state, "round": u.get("round"),
         "venue": u.get("venue"), "home": u["home"], "away": u["away"], "prediction": pred, "note": note,
         "shooting": shooting_form})

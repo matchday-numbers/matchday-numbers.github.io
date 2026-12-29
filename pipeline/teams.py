@@ -76,5 +76,24 @@ def learn(league, fd_matches, espn_events, previous):
     return mapping
 
 
+def add_known(league, mapping, espn_events, known):
+    """Adds the clubs in this season's fixtures that `mapping` still lacks, from last season's names (`known`: ESPN id ->
+    football-data.co.uk name, any league) or the KNOWN list. Without it a club was unknown until its first result, so
+    August had no estimates for it. Results still decide: learn() overrides a name once two of them agree."""
+    have = {t["espn_id"] for t in mapping.values()}
+    by_espn_name = {v: k for k, v in KNOWN.get(league, {}).items()}
+    for e in espn_events:
+        for side in ("home", "away"):
+            t = e[side]
+            tid = t.get("espn_id")
+            if not tid or tid in have:
+                continue
+            name = known.get(tid) or by_espn_name.get(t.get("name"))
+            if name and name not in mapping:
+                mapping[name] = dict(t)
+                have.add(tid)
+    return mapping
+
+
 def espn_to_fd(mapping):
     return {t["espn_id"]: name for name, t in mapping.items()}

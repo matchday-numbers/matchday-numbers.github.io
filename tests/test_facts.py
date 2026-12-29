@@ -96,3 +96,24 @@ def test_league_phase_is_read_from_the_round_name():
 def test_europe_records_carry_the_phase():
     e = event("5", "2027-01-27T20:00Z", team(1, "A"), team(2, "B"), 1, 0, season_slug="league-phase")
     assert merge.europe_records("champions-league", [e], {}, "2627")[0]["phase"] == "league-phase"
+
+
+# --- 4.1 a broken answer from the feed is skipped and logged
+def test_broken_feed_answers_do_not_crash(monkeypatch):
+    from pipeline import sources
+    good = {"id": "1", "date": "2027-01-01T15:00Z", "status": {"type": {"state": "pre"}},
+            "competitions": [{"competitors": [{"homeAway": "home", "team": {"id": "1"}}, {"homeAway": "away", "team": {"id": "2"}}]}]}
+    bad = {**good, "id": "2", "competitions": [{"competitors": [{"homeAway": "home", "team": {"id": "1"}}]}]}
+    answers = {"html": b"<html>maintenance</html>", "list": b"[]", "mixed": json.dumps({"events": [good, bad]}).encode()}
+    for kind, want in (("html", None), ("list", None), ("mixed", ["1"])):
+        monkeypatch.setattr(sources, "fetch", lambda url, k, _a=answers[kind], **kw: _a)
+        got = sources.espn_scoreboard("la-liga", "202701")
+        assert (got if got is None else [e["espn_id"] for e in got]) == want
+        assert sources.espn_summary("la-liga", "9") is None and not sources.espn_team_last_match("1", "2027")
+
+
+# --- 3.10 near the end of a month the next month was skipped (29 Jan + 31 days = 1 March)
+def test_next_month_is_never_skipped():
+    from datetime import date
+    have = {"1": {"kickoff": "2026-08-20T18:30Z", "completed": True}}
+    assert "202702" in run.months_to_fetch("la-liga", have, "2627", date(2027, 1, 30))

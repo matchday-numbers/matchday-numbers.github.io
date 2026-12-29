@@ -104,6 +104,63 @@ def roll_history(season, sdir):
         jsave(os.path.join(HISTORY, f"europe_clubs_{prev}.json"), clubs)
 
 
+def prev_season(season):
+    y = int(season[:2])
+    return f"{y - 1:02d}{y:02d}"
+
+
+def roll_referees(season):
+    """Keep last season's referee appointments (data/state/<prev>/referees_live.json) as history, once."""
+    prev = prev_season(season)
+    pdir, dst = os.path.join(DATA, "state", prev), os.path.join(HISTORY, f"referees_{prev}_live.json")
+    refs = jload(os.path.join(pdir, "referees_live.json"), {})
+    if not refs or os.path.exists(dst):
+        return
+    events = {lg: jload(os.path.join(pdir, f"espn_events_{lg}.json"), {}) for lg in LEAGUES}
+    jsave(dst, referee_rows(refs, events))
+
+
+def referee_rows(live_refs, events):
+    """Referee appointments joined to their finished matches, in pipeline/referees.py's row format."""
+    rows = []
+    for lg, evs in events.items():
+        for eid, e in evs.items():
+            if eid in live_refs and e.get("completed"):
+                rows.append({"league": lg, "kickoff": e["kickoff"], "home": e["home"]["name"], "away": e["away"]["name"],
+                             "hg": e.get("hg"), "ag": e.get("ag"), "referee": live_refs[eid]["referee"]})
+    return rows
+
+
+def club_names(season):
+    """{ESPN id: football-data.co.uk name} of every club known last season, in any league."""
+    last = jload(os.path.join(DATA, "state", prev_season(season), "teams.json"), {})
+    return {t["espn_id"]: n for lg in last for n, t in last[lg].items() if t.get("espn_id")}
+
+
+def last_season(season):
+    """Last season's finished matches, rebuilt from its saved source files: their pages stay on the site, and a
+    competition shows its final table until the new season's first result. None when there is nothing saved."""
+    prev = prev_season(season)
+    sdir = os.path.join(DATA, "state", prev)
+    team_map = jload(os.path.join(sdir, "teams.json"), {})
+    if not team_map:
+        return None
+    out = {"season": prev, "team_map": team_map, "matches": {}, "events": {}, "summaries": {}, "squad": {},
+           "pdir": os.path.join(DATA, "predictions", prev), "retro": jload(os.path.join(DATA, "retro", f"{prev}.json"), {})}
+    for lg in LEAGUES:
+        ev = {k: e for k, e in jload(os.path.join(sdir, f"espn_events_{lg}.json"), {}).items() if e.get("completed")}
+        summ = jload(os.path.join(sdir, f"espn_summaries_{lg}.json"), {})
+        if lg in DOMESTIC:
+            path = os.path.join(sdir, f"fd_{lg}.csv")
+            fd = load_file(path, lg, prev) if os.path.exists(path) else []
+            ms, _ = merge.merge_league(lg, prev, fd, list(ev.values()), summ, teams.espn_to_fd(team_map.get(lg, {})))
+        else:
+            ms = merge.europe_records(lg, list(ev.values()), summ, prev)
+        out["matches"][lg], out["events"][lg], out["summaries"][lg] = ms, ev, summ
+        out["squad"][lg] = players.season_players(ms, summ, lambda m, side: m[side])
+    return out
+
+
 def _month(d):
     return d.strftime("%Y%m")
 
@@ -120,7 +177,7 @@ def months_to_fetch(league, events, season, today):
         if _month(end) not in out:
             out.append(_month(end))
         return out
-    months = {_month(today - timedelta(days=4)), _month(today), _month(today + timedelta(days=UPCOMING_DAYS))}
+    months = {_month(today + timedelta(days=d)) for d in (-4, 0, UPCOMING_DAYS // 2, UPCOMING_DAYS)}  # 29 Jan + 31 d skips February
     for e in events.values():
         d = date.fromisoformat(e["kickoff"][:10])
         if not e.get("completed") and today - timedelta(days=60) <= d < today:
@@ -307,6 +364,7 @@ def main():
     log = {"started": now.isoformat(), "season": season, "errors": [], "leagues": {}}
     record_actions_status()
     roll_history(season, sdir)
+    roll_referees(season)
 
     # ------------------------------------------------------------ 1. ESPN fixtures & results
     events, summaries = {}, {}
@@ -399,8 +457,10 @@ def main():
     # ------------------------------------------------------------ 4. teams
     tpath = os.path.join(sdir, "teams.json")
     team_map = jload(tpath, {})
+    known = club_names(season)
     for lg in DOMESTIC:
         team_map[lg] = teams.learn(lg, fd[lg], list(events[lg].values()), team_map.get(lg))
+        teams.add_known(lg, team_map[lg], list(events[lg].values()), known)
         names = {m["home"] for m in fd[lg]} | {m["away"] for m in fd[lg]}
         missing = sorted(names - set(team_map[lg]))
         if missing:
@@ -449,14 +509,8 @@ def main():
         log["errors"].append(f"estimate engine unavailable: {_ENGINE_IMPORT_ERROR}")
     else:
         try:
-            ref_rows = []
-            for eid, r in live_refs.items():
-                lg = league_of.get(eid)
-                e = events.get(lg, {}).get(eid) if lg else None
-                if e and e.get("completed"):
-                    ref_rows.append({"league": lg, "kickoff": e["kickoff"], "home": e["home"]["name"], "away": e["away"]["name"],
-                                     "hg": e.get("hg"), "ag": e.get("ag"), "referee": r["referee"]})
-            rec = engine.build(season, now, fd, matches, events, team_map, sdir, log, jload, jsave, ref_rows)
+            rec = engine.build(season, now, fd, matches, events, team_map, sdir, log, jload, jsave,
+                               referee_rows(live_refs, events))
         except Exception as ex:  # nothing new is published, frozen estimates stay as they are
             log["errors"].append(f"estimate engine: {ex!r}")
             traceback.print_exc()
@@ -612,8 +666,13 @@ def main():
     log["team_news_linked"] = len(fm_ids)
     log["errors"] += sources.CALLS["errors"][-40:]
     log["finished"] = sources.now_utc().isoformat()
+    try:
+        last = last_season(season)
+    except Exception as ex:  # noqa: BLE001 - last season's pages must never stop this season's
+        last = None
+        log["errors"].append(f"last season's pages: {ex!r}")
     site_data.write(ROOT, season, now, matches, events, summaries, fd, team_map, espn_teams, squad,
-                    pdir, scored, log, reports, retro_est)
+                    pdir, scored, log, reports, retro_est, last)
     jsave(os.path.join(DATA, "state", "last_run.json"), log)
     print(json.dumps({k: v for k, v in log.items() if k != "errors"}, indent=1))
     if log["errors"]:

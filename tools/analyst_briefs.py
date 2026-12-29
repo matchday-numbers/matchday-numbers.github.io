@@ -83,6 +83,8 @@ def our_call(stat, s, usual_comp=None, comp_name="the competition"):
                     cands[side] = {"line": line, "p": q, "shown": True}
     tl = pick_take(cands, h)
     if not tl:
+        if any(cands.values()):
+            return f"none: no line at {round(TAKE_P * 100)}% or more is likelier here than in a usual {comp_name} game"
         return f"no line at {round(TAKE_P * 100)}% or more"
     out = f"{tl['side']} {tl['line']} {lab} ({round(tl['p'] * 100)}%"
     if h:

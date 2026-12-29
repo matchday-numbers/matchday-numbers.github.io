@@ -49,23 +49,31 @@ def rate(h, line):
     return sum(c for t, c in h["hist"].items() if int(t) > float(line)) / n if n else None
 
 
+MIN_EDGE = 0.01  # a call must be at least this much more likely than in a usual game of the competition
+
+
+def usual_of(c, h):
+    """How often a usual game in the competition does what the call says (None without usual rates)."""
+    r = rate(h, c["line"]) if h else None
+    return None if r is None else r if c["side"] == "over" else 1 - r
+
+
 def pick_take(cands, h=None):
-    """The take from model/core.py take_line candidates: shown lines first; then the side where this match beats
-    a usual game in the competition by more (h = usual histogram; so an 80% under line that is LESS likely than
-    usual never wins over an over line well above usual); without usual rates, the tightest; ties go to the over.
-    Returns {"side", "line", "p", "shown"} or None. app.js takeLine mirrors this."""
+    """The call from model/core.py take_line candidates (an over or under line with 80%+ chance). Only lines this
+    match makes MORE likely than a usual game in the competition count (h = usual histogram): an 80% line that
+    happens 85% of the time anyway says nothing, so it is never highlighted (critique of 29 Dec 2026; until then
+    shown lines came first and about 1 call in 8 was less likely than usual). Among those, shown lines first, then
+    the side that beats usual by more; ties go to the over. None = nothing unusual about this stat. Without usual
+    rates: shown lines first, then the tightest. Returns {"side", "line", "p", "shown"}. app.js takeLine mirrors it."""
     c = [{"side": side, **v} for side, v in (cands or {}).items() if v]
-    if not c:
-        return None
-    if any(x["shown"] for x in c):
-        c = [x for x in c if x["shown"]]
 
     def edge(x):
-        if not h:
-            return -x["p"]
-        r = rate(h, x["line"])
-        return x["p"] - (r if x["side"] == "over" else 1 - r)
-    return max(c, key=lambda x: (round(edge(x), 9), x["side"] == "over"))
+        return x["p"] - usual_of(x, h) if h else -x["p"]
+    if h:
+        c = [x for x in c if edge(x) >= MIN_EDGE - 1e-9]
+    if any(x["shown"] for x in c):
+        c = [x for x in c if x["shown"]]
+    return max(c, key=lambda x: (round(edge(x), 9), x["side"] == "over")) if c else None
 
 
 def candidates(s):
@@ -82,13 +90,17 @@ def candidates(s):
 
 
 def calls(stats, comp_usual=None):
-    """The highlighted call of every stat in one match (what the site shows): {stat: {"side", "line", "p", "shown"}}.
+    """The highlighted call of every stat in one match (what the site shows): {stat: {"side", "line", "p", "shown",
+    "usual"}}; usual = how often the same line comes true in the competition. A stat with nothing unusual has none.
     stats = our take (numbers moved by the view) when there is one, else the numbers; comp_usual = usual.json[comp]."""
     out = {}
     for st, s in (stats or {}).items():
         if st not in STATS or not isinstance(s, dict):
             continue
-        c = pick_take(candidates(s), (comp_usual or {}).get(st))
+        h = (comp_usual or {}).get(st)
+        c = pick_take(candidates(s), h)
         if c:
             out[st] = {k: c[k] for k in ("side", "line", "p", "shown") if k in c}
+            if h:
+                out[st]["usual"] = usual_of(c, h)
     return out

@@ -80,6 +80,19 @@ def fetch(url, kind, retries=3, timeout=30):
     return None
 
 
+def fetch_json(url, kind):
+    """The answer as JSON, or None (logged) when it can't be read: an error page instead of data must not stop the run."""
+    data = fetch(url, kind)
+    if not data:
+        return None
+    try:
+        out = json.loads(data)
+    except ValueError as ex:
+        CALLS["errors"].append(f"{kind}: unreadable answer from {url} ({ex!r})"[:300])
+        return None
+    return out if isinstance(out, dict) else None
+
+
 # ---------------------------------------------------------------- football-data.co.uk
 def season_code(d: datetime):
     y = d.year if d.month >= 7 else d.year - 1
@@ -100,10 +113,16 @@ def fd_fixtures_csv():
 # ---------------------------------------------------------------- ESPN
 def espn_scoreboard(league, when):
     """All events of one day (YYYYMMDD) or one month (YYYYMM) for a league."""
-    data = fetch(f"{ESPN}/{LEAGUES[league]['espn']}/scoreboard?dates={when}&limit=500", "espn")
-    if not data:
+    data = fetch_json(f"{ESPN}/{LEAGUES[league]['espn']}/scoreboard?dates={when}&limit=500", "espn")
+    if data is None:
         return None
-    return [parse_event(e) for e in json.loads(data).get("events", [])]
+    out = []
+    for e in data.get("events") or []:
+        try:
+            out.append(parse_event(e))
+        except Exception as ex:  # noqa: BLE001 - one broken match must not lose the others
+            CALLS["errors"].append(f"ESPN {league} {when}: match {e.get('id') if isinstance(e, dict) else '?'} skipped ({ex!r})"[:200])
+    return out
 
 
 def _team(c):
@@ -144,10 +163,14 @@ def _minute(clock):
 
 
 def espn_summary(league, event_id):
-    data = fetch(f"{ESPN}/{LEAGUES[league]['espn']}/summary?event={event_id}", "espn")
-    if not data:
+    data = fetch_json(f"{ESPN}/{LEAGUES[league]['espn']}/summary?event={event_id}", "espn")
+    if data is None:
         return None
-    return parse_summary(json.loads(data))
+    try:
+        return parse_summary(data)
+    except Exception as ex:  # noqa: BLE001 - tried again at the next run
+        CALLS["errors"].append(f"ESPN {league} match {event_id}: unreadable box score ({ex!r})"[:200])
+        return None
 
 
 STAT_MAP = {"wonCorners": "corners", "yellowCards": "yellow", "redCards": "red", "totalShots": "shots",
@@ -230,11 +253,11 @@ def parse_summary(s):
 
 def espn_team_last_match(team_espn_id, before_iso):
     """Most recent finished match in ANY competition before a time (for rest days)."""
-    data = fetch(f"{ESPN}/all/teams/{team_espn_id}/schedule", "espn")
+    data = fetch_json(f"{ESPN}/all/teams/{team_espn_id}/schedule", "espn")
     if not data:
         return None
     best = None
-    for e in json.loads(data).get("events", []):
+    for e in data.get("events", []):
         if e["date"] < before_iso and (best is None or e["date"] > best[0]):
             league = (e.get("league") or {}).get("name") or ""
             best = (e["date"], league)
@@ -244,12 +267,12 @@ def espn_team_last_match(team_espn_id, before_iso):
 # ---------------------------------------------------------------- FotMob (team news only)
 def fotmob_day(day):
     """League matches on a day (YYYYMMDD): [{fotmob_id, league, home, away, kickoff}]."""
-    data = fetch(f"{FOTMOB}/matches?date={day}", "fotmob")
+    data = fetch_json(f"{FOTMOB}/matches?date={day}", "fotmob")
     if not data:
         return None
     out = []
     ids = {v: k for k, v in FOTMOB_LEAGUE.items()}
-    for L in json.loads(data).get("leagues", []):
+    for L in data.get("leagues", []):
         lg = ids.get(L.get("primaryId"))
         if not lg:
             continue
@@ -261,10 +284,10 @@ def fotmob_day(day):
 
 def fotmob_unavailable(match_id):
     """{'home': [...], 'away': [...], 'referee': str|None} from FotMob's match page data."""
-    data = fetch(f"{FOTMOB}/matchDetails?matchId={match_id}", "fotmob")
+    data = fetch_json(f"{FOTMOB}/matchDetails?matchId={match_id}", "fotmob")
     if not data:
         return None
-    d = json.loads(data)
+    d = data
     lu = (d.get("content") or {}).get("lineup") or {}
     info = ((d.get("content") or {}).get("matchFacts") or {}).get("infoBox") or {}
     out = {"referee": (info.get("Referee") or {}).get("text")}
@@ -281,11 +304,11 @@ def fotmob_unavailable(match_id):
 
 def espn_team_schedule(team_id, season_year):
     """Every match of a club in one season (all competitions), results only."""
-    data = fetch(f"{ESPN}/all/teams/{team_id}/schedule?season={season_year}", "espn")
+    data = fetch_json(f"{ESPN}/all/teams/{team_id}/schedule?season={season_year}", "espn")
     if not data:
         return None
     out = []
-    for e in json.loads(data).get("events", []):
+    for e in data.get("events", []):
         comp = e["competitions"][0]
         st = (comp.get("status") or e.get("status") or {}).get("type", {})
         cs = {c.get("homeAway"): c for c in comp.get("competitors", [])}

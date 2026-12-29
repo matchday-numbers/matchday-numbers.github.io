@@ -157,7 +157,7 @@ def score_calls(pred, match, comp_usual=None, previous=None):
     if frozen:
         picks, view, recon = frozen.get("stats") or {}, frozen.get("view", False), False
     elif previous and previous.get("reconstructed"):
-        picks = {k: {kk: v[kk] for kk in ("side", "line", "p") if kk in v} for k, v in (previous.get("stats") or {}).items()}
+        picks = {k: {kk: v[kk] for kk in ("side", "line", "p", "usual") if kk in v} for k, v in (previous.get("stats") or {}).items()}
         view, recon = previous.get("view", False), True
     else:
         mc = match_calls(pred, comp_usual)
@@ -168,6 +168,13 @@ def score_calls(pred, match, comp_usual=None, previous=None):
         if not c:
             continue
         row = {"side": c["side"], "line": c["line"], "p": c["p"]}
+        # how often the line comes true in a usual game: frozen with the call; for calls made before it was kept
+        # (29 Dec 2026), worked out once and then left alone
+        u = c.get("usual", ((previous or {}).get("stats") or {}).get(st, {}).get("usual"))
+        if u is None:
+            u = usual.usual_of(c, (comp_usual or {}).get(st))
+        if u is not None:
+            row["usual"] = u
         if match.get(hk) is None or match.get(ak) is None:
             row["void"] = True
         else:
@@ -184,10 +191,10 @@ def score_calls(pred, match, comp_usual=None, previous=None):
 
 
 def calls_record(scored, now_iso=None, days=7):
-    """Our calls, match by match, summed up: how many came true, how often every call in a match came true, and the
-    same split by stat, competition and whether a subjective view moved the numbers. Also the last `days` days."""
+    """Our calls, match by match, summed up: how many came true (and how often the same lines come true in ordinary
+    games of the competition, "usual"), how often every call in a match came true, and the same split by stat, competition and whether a subjective view moved the numbers. Also the last `days` days."""
     def blank():
-        return {"matches": 0, "calls": 0, "hits": 0, "p_sum": 0.0, "all_right": 0}
+        return {"matches": 0, "calls": 0, "hits": 0, "p_sum": 0.0, "all_right": 0, "u_sum": 0.0, "u_n": 0}
 
     tot, recent, by_stat, by_comp, by_view, dist = blank(), blank(), {}, {}, {"view": blank(), "numbers": blank()}, {}
     cutoff = None
@@ -200,6 +207,9 @@ def calls_record(scored, now_iso=None, days=7):
         a["calls"] += rc["n"]
         a["hits"] += rc["hits"]
         a["p_sum"] += sum(v["p"] for v in rc["stats"].values() if not v.get("void"))
+        us = [v["usual"] for v in rc["stats"].values() if not v.get("void") and v.get("usual") is not None]
+        a["u_sum"] += sum(us)
+        a["u_n"] += len(us)
         a["all_right"] += int(rc["hits"] == rc["n"])
 
     for pred in scored:
@@ -216,15 +226,19 @@ def calls_record(scored, now_iso=None, days=7):
         for st, v in rc["stats"].items():
             if v.get("void"):
                 continue
-            b = by_stat.setdefault(st, {"calls": 0, "hits": 0, "p_sum": 0.0})
+            b = by_stat.setdefault(st, {"calls": 0, "hits": 0, "p_sum": 0.0, "u_sum": 0.0, "u_n": 0})
             b["calls"] += 1
             b["hits"] += int(v["hit"])
             b["p_sum"] += v["p"]
+            if v.get("usual") is not None:
+                b["u_sum"] += v["usual"]
+                b["u_n"] += 1
 
     def fin(a):
         c = a.pop("calls") if "calls" in a else 0
         out = {**a, "calls": c}
-        ps = out.pop("p_sum")
+        ps, us, un = out.pop("p_sum"), out.pop("u_sum"), out.pop("u_n")
+        out["usual"] = us / un if un else None  # how often the same lines come true in ordinary games
         out["hit_rate"] = out["hits"] / c if c else None
         out["claimed"] = ps / c if c else None
         if "matches" in out:
