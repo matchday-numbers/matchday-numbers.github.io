@@ -42,17 +42,19 @@ def test_count_probabilities_monotone_and_range():
 
 
 def test_no_future_data_used():
-    """A prediction must not change when later matches are added to the season."""
-    lg = seasons("la-liga")
-    pred = Predictor("la-liga", lg[:4])
-    season = lg[4]
-    m = season[200]
-    before = [x for x in season if x["date"] < m["date"]]
-    p1 = pred.predict(before, m["home"], m["away"], fast=True)
-    p2 = pred.predict(before + [x for x in season if x["date"] > m["date"]][:0], m["home"], m["away"], fast=True)
-    assert p1 == p2
-    p3 = pred.predict(season, m["home"], m["away"], fast=True)  # leaking the future changes it
-    assert p3 != p1
+    """The live model's estimate must not change when later matches (and their referees) are in the data."""
+    from model.predict import load_tuned
+    from pipeline import engine
+    matches, groups, _ = _recipe_data()
+    day = "2026-01-19"
+    m = next(x for x in matches if x["ctx"] == "la-liga" and x["date"] >= day)
+    refs = {(x["date"], x["home"], x["away"]): f"Referee {i % 9}" for i, x in enumerate(matches)}
+    est = []
+    for data in ([x for x in matches if x["date"] < day], matches):
+        rec = engine.make_model(load_tuned()[0], data, groups, day, refs, {})
+        p = rec.predict(m["home"], m["away"], "la-liga", {"referee": "Referee 1", "derby": True})
+        est.append((p, rec.trial(m["home"], m["away"], "la-liga")))
+    assert est[0] == est[1]
 
 
 def _logloss_1x2(preds):
@@ -441,48 +443,114 @@ def test_review_mistakes_verdicts():
     assert t["n"] == 1 and t["hit_rate"] == 0.0 and t["verdict"] == "NOISE"
 
 
-def test_compare_models_paired_verdict():
+def _tool(name):
     import importlib.util
-    spec = importlib.util.spec_from_file_location("cm", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools", "compare_models.py"))
-    cm = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(cm)
+    spec = importlib.util.spec_from_file_location(name, os.path.join(ROOT, "tools", f"{name}.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_review_judges_the_live_model_only():
+    """Mistakes of the model that was replaced must not count against the one that replaced it."""
+    rm = _tool("review_mistakes")
+    def est(method, total):
+        st = {s: {"home": total / 2, "away": total / 2, "total": total, "base_home": 1.0, "base_away": 1.0} for s in rm.STATS}
+        return {"league": "x", "kickoff": "2027-01-01T20:00Z", "result": {s: {"actual_total": 3} for s in rm.STATS},
+                "prediction": {"stats": st, "adjustments": [], "recipe": {"by_stat": {s: {"factor": [1, 1], "method": method} for s in rm.STATS}}}}
+    R = rm.review([est("recipe", 9.0), est("combined", 3.0)], {"goals": "combined"})
+    bias = {f["key"]: f for f in R["findings"] if f["kind"] == "bias"}
+    assert bias["x/goals"]["n"] == 1 and bias["x/goals"]["mean"] == 0
+    assert bias["x/shots"]["mean"] == -6.0                                      # shots: still the recipe's
+    gain = {f["key"]: f["gain"] for f in R["findings"] if f["kind"] == "adjust"}
+    assert gain["goals"] == 1.0                                                  # base 2, estimate 3, actual 3
+    assert set(rm.live_methods().values()) == {"combined", "recipe"}
+
+
+def test_compare_models_paired_verdict():
+    cm = _tool("compare_models")
     preds = []
-    for i in range(60):  # model 3 expects 2.6 goals, model 2 expects 1.6; actual 2 or 3 -> model 3 misses by less
+    for i in range(60):  # the live model expects 2.6 goals, the hidden one 1.6; actual 2 or 3 -> the live one misses by less
         a = 2 + i % 2
-        s3 = {"total": 2.6, "home_win": 0.5, "draw": 0.3, "away_win": 0.2, "over": {"2.5": 0.5}}
-        s2 = {"total": 1.6, "home_win": 0.4, "draw": 0.3, "away_win": 0.3, "over": {"2.5": 0.3}}
-        preds.append({"prediction": {"stats": {"goals": s3}}, "shadow": {"stats": {"goals": s2}},
-                      "result": {"goals": {"actual_total": a, "actual": [a, 0]}}})
+        new = {"total": 2.6, "home_win": 0.5, "draw": 0.3, "away_win": 0.2, "over": {"2.5": 0.5}}
+        old = {"total": 1.6, "home_win": 0.4, "draw": 0.3, "away_win": 0.3, "over": {"2.5": 0.3}}
+        same = {"total": 20.0, "over": {"20.5": 0.5}}
+        preds.append({"prediction": {"stats": {"goals": new, "shots": same}}, "shadow": {"model": "model 3", "stats": {"goals": old, "shots": same}},
+                      "trial": {"shots": {"total": 22.0, "over": {"20.5": 0.6}}},
+                      "result": {"goals": {"actual_total": a, "actual": [a, 0]}, "shots": {"actual_total": 22 + i % 2}}})
     preds.append({"prediction": {"stats": {}}, "shadow": "same", "result": {}})
-    R = cm.compare(preds)
-    assert R["differ"] == 60 and R["same"] == 1
-    g = R["stats"]["goals"]
-    assert g["miss"]["model3_gain"] > 0 and g["1x2"]["z"] > 2 and g["verdict"] == "model 3 better"
-    assert R["overall"] == "model 3 better"
-    assert cm.compare([{"shadow": "same"}])["overall"] == "identical (no change yet)"
+    R = cm.report(preds)
+    g = R["live"]["stats"]["goals"]
+    assert g["miss"]["gain"] > 0 and g["1x2"]["z"] > 2 and g["verdict"] == "model 4 better"
+    assert R["live"]["overall"] == "model 4 better" and R["live"]["stats"]["shots"]["verdict"] == "same estimates"
+    assert R["trial"]["stats"]["shots"]["verdict"] == "new shots better"
+    assert R["closed"]["overall"] == "no matches yet"                            # model 2 only in estimates made before 29 Dec
+    assert "model 4" in cm.markdown({**R, "made_at": "x"})
 
 
-def test_engine_stores_model2_shadow():
+def _live_model(day="2026-01-19"):
+    from model.predict import load_tuned
     from pipeline import engine
+    matches, groups, _ = _recipe_data()
+    m = next(x for x in matches if x["ctx"] == "premier-league" and x["date"] >= day)
+    refs = {(x["date"], x["home"], x["away"]): f"Referee {i % 9}" for i, x in enumerate(matches)}
+    return engine.make_model(load_tuned()[0], [x for x in matches if x["date"] < day], groups, day, refs, {}), m
 
-    class FakeRec:
-        params = type("P", (), {"dc_rho": -0.05, "nb_alpha": {}})()
-        t = {}
 
-        def __init__(self, total, shadow=None):
-            self.total, self.shadow = total, shadow
+def test_new_model_adjustments_add_up_and_shots_stay_on_the_recipe():
+    """Base x every adjustment shown = the published number, and each stat comes from the model that should make it."""
+    from model.combined import signal_names
+    rec, m = _live_model()
+    assert set(rec.live) == {"goals", "corners", "cards", "shots_on_target"}
+    for st in rec.live:
+        assert set(rec.w[st]) == set(signal_names(st))
+    info = {"derby": True, "referee": "Referee 3", "home_missing": [{"name": "A", "share": 0.3}, {"name": "B", "share": 0.1, "regular_defender": True}],
+            "away_missing": [{"name": "C", "share": 0.0, "regular_defender": True}]}
+    p = rec.predict(m["home"], m["away"], "premier-league", info)
+    for st in rec.live:
+        s = p["stats"][st]
+        for side in ("home", "away"):
+            f = 1.0
+            for a in p["adjustments"]:
+                if a["stat"] == st and a["side"] in (side, "both"):
+                    f *= a["factor"]
+            assert abs(s[f"base_{side}"] * f / s[side] - 1) < 0.003, (st, side)
+        assert abs(s["total"] - s["home"] - s["away"]) < 1e-9 and s["reasoning"] and s["why"]
+    old = rec.old.predict(m["home"], m["away"], "premier-league", info)
+    assert p["stats"]["shots"] == old["stats"]["shots"]
+    assert {a["kind"] for a in p["adjustments"] if a["stat"] == "cards"} >= {"referee", "derby"}
+    # a player with 30% and one with 10% of the goals: 0.7 x 0.9 = 63% left, 40% of the gap is lost = -14.8%
+    miss = [a["factor"] for a in p["adjustments"] if a["kind"] == "missing" and a["side"] == "home" and "goal involvement" in a["detail"]]
+    assert abs(math.prod(miss) - (1 - 0.4 * (1 - 0.63))) < 0.001
+    none = rec.predict(m["home"], m["away"], "premier-league", {})
+    assert abs(p["stats"]["goals"]["away"] / none["stats"]["goals"]["away"] - 1.03) < 1e-6   # one home defender out
+    assert rec.predict(m["home"], m["away"], "premier-league", info, fast=True)["stats"]["goals"]["home"] == p["stats"]["goals"]["home"]
 
-        def predict(self, hk, ak, ctx, info, labels):
-            st = {s: {"home": self.total / 2, "away": self.total / 2, "total": self.total, "over": {"2.5": 0.5}, "reasoning": "x"}
-                  for s in ("goals", "corners", "cards", "shots", "shots_on_target")}
-            return {"stats": st, "adjustments": []}
 
-    engine.baseline = lambda rec, ctx: None
-    fx = {"espn_id": "1", "kickoff": "2026-11-20T20:00Z", "home": {"espn_id": "10"}, "away": {"espn_id": "20"}}
-    out = engine.make(FakeRec(3.0, shadow=FakeRec(2.0)), "la-liga", fx, "A", "B", {}, {}, "now", "v")
-    assert out["shadow"]["stats"]["goals"]["total"] == 2.0 and "reasoning" not in out["shadow"]["stats"]["goals"]
-    assert out["prediction"]["stats"]["goals"]["total"] == 3.0
-    assert engine.make(FakeRec(3.0, shadow="same"), "la-liga", fx, "A", "B", {}, {}, "now", "v")["shadow"] == "same"
+def test_new_model_beats_the_old_one_where_it_is_live():
+    """The stored test (2025-26, weights from the seasons before it): win/draw/loss better in every competition, every
+    live stat better overall and better than plain averages. Settings are the ones that run wrote."""
+    r = json.load(open(os.path.join(ROOT, "backtest", "results_combined.json")))
+    cfg = json.load(open(os.path.join(ROOT, "model", "tuned_combined.json")))
+    assert r["season"] not in r["trained_on"] and r["stats"] == cfg["stats"]
+    for c, v in r["by_comp"].items():
+        assert v["brier_1x2"] < v["prev_brier_1x2"] and v["brier_1x2"] < v["baseline_brier_1x2"], c
+    for st in cfg["stats"]:
+        assert r["test"][st]["objective"] < min(r["previous"][st]["objective"], r["baseline"][st]["objective"]), st
+
+
+def test_engine_stores_the_hidden_models():
+    from pipeline import engine
+    rec, m = _live_model()
+    fx = {"espn_id": "1", "kickoff": "2026-01-24T15:00Z", "home": {"espn_id": m["home"]}, "away": {"espn_id": m["away"]}}
+    out = engine.make(rec, "premier-league", fx, "A", "B", {"analyst_view": {"goals": {"lean": "higher", "adjust_pct": 10}}}, {}, "now", "v")
+    P, sh = out["prediction"]["stats"], out["shadow"]
+    assert out["model"] == "combined" and sh["model"] == "model 3" and set(sh["stats"]) == set(STATS)
+    assert sh["stats"]["shots"]["total"] == P["shots"]["total"] and sh["stats"]["goals"]["total"] != P["goals"]["total"]
+    assert set(out["trial"]) == {"shots"} and out["trial"]["shots"]["take_line"] and "reasoning" not in sh["stats"]["goals"]
+    assert abs(out["prediction"]["take"]["goals"]["total"] - 1.1 * P["goals"]["total"]) < 0.002
+    g = goal_probabilities(1.1 * P["goals"]["home"], 1.1 * P["goals"]["away"], rec.cfg["dc_rho"])
+    assert abs(out["prediction"]["take"]["goals"]["home_win"] - g["home_win"]) < 0.002
 
 
 def test_team_news_from_view_replaces_fotmob():

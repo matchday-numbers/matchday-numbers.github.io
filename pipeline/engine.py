@@ -1,4 +1,10 @@
-"""Live side of the 60/40 recipe (model/recipe.py): one engine for every competition."""
+"""Makes the estimates: one engine for every competition.
+
+Goals (and win/draw/loss), corners, cards and shots on target come from model/combined.py, shots from
+model/recipe.py (owner, 29 Dec 2026). Hidden with every estimate, frozen and scored like it:
+  shadow  the recipe for every stat ("model 3": the live model until 29 Dec 2026)
+  trial   the new model's shots
+"""
 from __future__ import annotations
 
 import glob
@@ -11,6 +17,7 @@ from model.core import STATS, Params, count_probabilities, goal_probabilities
 from model.data import load_file
 from model.europe import EUROPE_CTX, assemble
 from model import judgement
+from model.combined import Combined
 from model.predict import load_tuned
 from model.ratings import Ratings, league_groups
 from model.recipe import Recipe
@@ -22,8 +29,10 @@ from pipeline.sources import DOMESTIC, EUROPE, FOTMOB_STATS, JOINT_SKIP
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HISTORY = os.path.join(ROOT, "data", "history")
 TUNED = os.path.join(ROOT, "model", "tuned_recipe.json")
-# model 2: the settings frozen on 17 Nov 2026, run in the shadow to test the self-review's changes (model 3) live
-CHAMPION = os.path.join(ROOT, "data", "learning", "champion", "model2.json")
+COMBINED = os.path.join(ROOT, "model", "tuned_combined.json")
+# model 3: the live settings until 29 Dec 2026, frozen, run hidden to check the new model on real matches
+CHAMPION = os.path.join(ROOT, "data", "learning", "champion", "model3.json")
+SHADOW_NAME = "model 3"
 
 
 def load_recipe_tuning():
@@ -42,24 +51,43 @@ def rating_args(cfg, joint=False, stat=None):
     return a
 
 
-def fit(allm, groups, asof, cfg=None):
-    """Per-league fits (league games only) and one joint fit over all competitions, as of `asof`."""
-    cfg = cfg or load_recipe_tuning()["rating"]
+def fit(allm, groups, asof, cfg, reuse=None):
+    """Per-league fits (league games only) and one joint fit over all competitions, as of `asof`.
+    reuse: (cfg, league fits, joint fits) of the same matches and day; fits with equal settings are taken from it."""
     start = f"{int(asof[:4]) - 3}{asof[4:]}"
     window = [m for m in allm if start <= m["date"] < asof]
+    same = {j: {s for s in STATS if reuse and rating_args(reuse[0], joint=j, stat=s) == rating_args(cfg, joint=j, stat=s)} for j in (False, True)}
     lf = {}
     for lg in DOMESTIC:
         lm = [m for m in window if m["ctx"] == lg]
         if lm:
             g = league_groups(lm, start)
-            lf[lg] = {s: Ratings(**rating_args(cfg, stat=s)).fit(lm, g, s, asof) for s in STATS}
+            lf[lg] = {s: reuse[1][lg][s] if s in same[False] else Ratings(**rating_args(cfg, stat=s)).fit(lm, g, s, asof) for s in STATS}
     jw = [m for m in window if m["ctx"] not in JOINT_SKIP]  # leagues with no clubs in Europe add nothing there
-    jf = {s: Ratings(**rating_args(cfg, joint=True, stat=s)).fit(jw, groups, s, asof) for s in STATS}
+    jf = {s: reuse[2][s] if s in same[True] else Ratings(**rating_args(cfg, joint=True, stat=s)).fit(jw, groups, s, asof) for s in STATS}
     return lf, jf
 
 
-def build(season, now, fd, matches, events, team_map, sdir, log, jload, jsave, live_ref_rows):
+def make_model(params, allm, groups, asof, refs, log=None):
+    """The live model as of `asof`, with its hidden companions attached (shadow)."""
     t = load_recipe_tuning()
+    with open(COMBINED) as f:
+        cfg = json.load(f)
+    owner = {k: v for k, v in t.get("owner", {}).items() if not k.startswith("_")}  # owner's choices on top
+    lf, jf = fit(allm, groups, asof, t["rating"])
+    old = Recipe(Params(**{**params.__dict__}), {**t["tuning"], **owner}).attach(allm, asof, lf, jf, refs)
+    lf2, jf2 = fit(allm, groups, asof, cfg["rating"], (t["rating"], lf, jf))
+    rec = Combined(Params(**{**params.__dict__}), cfg, old).attach(allm, asof, lf2, jf2, refs)
+    rec.shadow = None
+    if log is not None:
+        try:
+            rec.shadow = shadow_recipe(params, old, t, owner, allm, groups, asof, refs)
+        except Exception as ex:  # the comparison must never stop the estimates
+            log.setdefault("errors", []).append(f"{SHADOW_NAME} shadow: {ex!r}")
+    return rec
+
+
+def build(season, now, fd, matches, events, team_map, sdir, log, jload, jsave, live_ref_rows):
     params, _ = load_tuned()
     y = 2000 + int(season[:2])
     hist_fd = {}
@@ -88,32 +116,24 @@ def build(season, now, fd, matches, events, team_map, sdir, log, jload, jsave, l
         if m["ctx"] in FOTMOB_STATS and m.get("referee"):
             refs.setdefault((m["date"], m["home"], m["away"]), m["referee"])
     asof = (now + timedelta(days=1)).date().isoformat()
-    lf, jf = fit(allm, groups, asof)
-    owner = {k: v for k, v in t.get("owner", {}).items() if not k.startswith("_")}  # owner's choices on top
-    rec = Recipe(Params(**{**params.__dict__}), {**t["tuning"], **owner}).attach(allm, asof, lf, jf, refs)
+    rec = make_model(params, allm, groups, asof, refs, log)
     rec.all_matches, rec.groups, rec.names = allm, groups, names
-    try:
-        rec.shadow = shadow_recipe(params, owner, allm, groups, asof, lf, jf, refs)
-    except Exception as ex:  # the comparison must never stop the estimates
-        rec.shadow = None
-        log.setdefault("errors", []).append(f"model 2 shadow: {ex!r}")
     log["model"] = {"matches": len([m for m in allm if m["date"] >= f"{int(asof[:4]) - 3}{asof[4:]}"]),
-                    "teams": len(jf["goals"].att), "referees_linked": len(refs)}
+                    "teams": len(rec.jf["goals"].att), "referees_linked": len(refs), "stats": list(rec.live)}
     return rec
 
 
-def shadow_recipe(params, owner, allm, groups, asof, lf, jf, refs):
-    """Model 2 for the live comparison: the frozen rating/tuning (data/learning/champion/model2.json) with the
-    owner's current settings. "same" when they equal the live settings (nothing extra is computed), None
-    without a snapshot. Fits are reused unless the rating settings differ."""
+def shadow_recipe(params, old, t, owner, allm, groups, asof, refs):
+    """Model 3 for the live comparison: the frozen settings (data/learning/champion/model3.json). The recipe that
+    makes the live shots is reused while its settings are still the same. None without a snapshot."""
     if not os.path.exists(CHAMPION):
         return None
-    snap = json.load(open(CHAMPION))
-    cur = load_recipe_tuning()
-    if snap["rating"] == cur["rating"] and snap["tuning"] == cur["tuning"]:
-        return "same"
-    lf2, jf2 = (lf, jf) if snap["rating"] == cur["rating"] else fit(allm, groups, asof, snap["rating"])
-    return Recipe(Params(**{**params.__dict__}), {**snap["tuning"], **owner}).attach(allm, asof, lf2, jf2, refs)
+    with open(CHAMPION) as f:
+        snap = json.load(f)
+    if snap["rating"] == t["rating"] and snap["tuning"] == t["tuning"] and snap["owner"] == owner:
+        return old
+    lf, jf = (old.lf, old.jf) if snap["rating"] == t["rating"] else fit(allm, groups, asof, snap["rating"], (t["rating"], old.lf, old.jf))
+    return Recipe(Params(**{**params.__dict__}), {**snap["tuning"], **snap["owner"]}).attach(allm, asof, lf, jf, refs)
 
 
 SHADOW_KEYS = ("home", "away", "total", "over", "take_line", "home_win", "draw", "away_win")
@@ -125,12 +145,11 @@ def baseline(rec, ctx_key):
     for stat in STATS:
         mh, ma = rec.fit_for(ctx_key, stat).venue(ctx_key)
         if stat == "goals":
-            g = goal_probabilities(mh, ma, rec.params.dc_rho)
+            g = goal_probabilities(mh, ma, rec.rho())
             out[stat] = {"total": mh + ma, "home_win": g["home_win"], "draw": g["draw"], "away_win": g["away_win"],
                          "over": g["over"], "btts": g["btts"]}
         else:
-            alpha = rec.t.get("nb_alpha", {}).get(stat, rec.params.nb_alpha.get(stat, 0.03))
-            out[stat] = {"total": mh + ma, **count_probabilities(stat, mh, ma, alpha)}
+            out[stat] = {"total": mh + ma, **count_probabilities(stat, mh, ma, rec.alpha(stat))}
     return out
 
 
@@ -185,33 +204,32 @@ def league_table(ms):
 def make(rec, league, fixture, home_file_key, away_file_key, info, labels, made_at, version):
     ctx_key = league if league in DOMESTIC else EUROPE_CTX
     hk, ak = fixture["home"]["espn_id"], fixture["away"]["espn_id"]
-    p = rec.predict(hk, ak, ctx_key, info, labels)
+    slim = lambda st: {k: st[k] for k in SHADOW_KEYS if k in st}  # noqa: E731
+    sh, shadow, trial = getattr(rec, "shadow", None), None, None
+    old = rec.old.predict(hk, ak, ctx_key, info, labels) if getattr(rec, "old", None) is not None else None
+    p = rec.predict(hk, ak, ctx_key, info, labels, old=old)
     p["league"] = league
-    sh = getattr(rec, "shadow", None)
-    if sh == "same":
-        shadow = "same"
-    elif sh is not None:
-        p2 = sh.predict(hk, ak, ctx_key, info, labels)
-        shadow = {"stats": {st: {k: v[k] for k in SHADOW_KEYS if k in v} for st, v in p2["stats"].items()}}
-    else:
-        shadow = None
+    if sh is not None:
+        p3 = old if sh is rec.old else sh.predict(hk, ak, ctx_key, info, labels)
+        shadow = {"model": SHADOW_NAME, "stats": {st: slim(v) for st, v in p3["stats"].items()}}
+        trial = {st: slim(v) for st, v in rec.trial(hk, ak, ctx_key, info).items()} or None
     # our take: the numbers moved by the subjective view (only matches within judgement.JUDGE_HOURS have one)
-    p["take"] = judgement.apply(p["stats"], info.get("analyst_view"), rec.params.dc_rho,
-                                lambda st: rec.t.get("nb_alpha", {}).get(st, rec.params.nb_alpha.get(st, 0.03)))
+    p["take"] = judgement.apply(p["stats"], info.get("analyst_view"), rec.rho(), rec.alpha)
     return rnd({
         "id": fixture["espn_id"], "league": league, "kickoff": fixture["kickoff"],
-        "home": home_file_key, "away": away_file_key, "made_at": made_at, "model_version": version, "model": "recipe",
+        "home": home_file_key, "away": away_file_key, "made_at": made_at, "model_version": version, "model": "combined",
         "prediction": p, "baseline": baseline(rec, ctx_key),
         "missing": {"home": info.get("home_missing") or [], "away": info.get("away_missing") or []},
         "doubtful": {"home": info.get("home_doubtful") or [], "away": info.get("away_doubtful") or []},
         "team_news": bool(info.get("injuries_known")), "team_news_source": info.get("team_news_source"),
         "referee": info.get("referee"),
-        "shadow": shadow,  # model 2 (frozen 17 Nov 2026) for tools/compare_models.py; "same" = identical to this
+        # hidden, for tools/compare_models.py: the model that was live until 29 Dec 2026, and the new shots on trial
+        "shadow": shadow, "trial": trial,
     })
 
 
 def retro(rec_factory, done, existing):
-    """'Model check' for finished matches that have no frozen estimate: the recipe run as of the Monday
+    """'Model check' for finished matches that have no frozen estimate: the model run as of the Monday
     before each match, from games played before it. Returns {match id: compact estimate}."""
     out = dict(existing)
     todo = [x for x in done if x["id"] not in out]

@@ -1,20 +1,22 @@
-"""Model 2 vs model 3, live: which is more accurate on real matches?
+"""Which model is more accurate on real matches? Live model vs the hidden ones stored with every estimate.
 
   python tools/compare_models.py [--season 2627] [--out data/learning]
 
-Model 2 = the settings frozen on 17 Nov 2026 (data/learning/champion/model2.json), before any self-review change.
-Model 3 = the live model (whatever the weekly self-review has changed since). For every estimate the pipeline also
-computes model 2 in the shadow (prediction file key "shadow"; "same" while the settings are identical), frozen at
-kick-off like the live one, so both are scored on the same matches with the same team news.
+  model 4  the live model since 29 Dec 2026: model/combined.py (goals, win/draw/loss, corners, cards, shots on target)
+           and the old recipe for shots
+  model 3  the live model until 29 Dec 2026, frozen (data/learning/champion/model3.json), hidden: key "shadow"
+  shots on trial   the new model's shots, hidden: key "trial" (decision with the owner at the end of February 2027)
+  model 2  frozen 17 Nov 2026; its comparison with model 3 is closed (estimates made before 29 Dec, "shadow" without
+           a model name)
 
-Per stat (numbers alone; the subjective view moves both alike):
+All are frozen at kick-off and use the same team news, so they are scored on the same matches. Per stat (numbers
+alone; the subjective view moves them alike):
   miss      |actual - expected total|            (lower is better)
   1x2       Brier score on win/draw/loss (goals)  (lower is better)
   lines     Brier on the fixed lines (LINES)       (lower is better)
   take80    how often the 80% take came true vs the chance given
 Paired over the matches where the two differ; z = mean difference / its standard error.
-Verdict: "model 3 better" / "model 2 better" when 50+ differing matches and |z| >= 2 (on 1x2 for goals, else miss);
-otherwise "too early". While nothing has changed every match is "same", so the two are equal by construction.
+Verdict: "<name> better" when 50+ differing matches and |z| >= 2 (on 1x2 for goals, else miss); otherwise "too early".
 """
 from __future__ import annotations
 
@@ -65,31 +67,46 @@ def take_hit(s, actual):
     return (actual > float(t["line"]) if t["side"] == "over" else actual < float(t["line"])), t["p"]
 
 
-def compare(preds):
-    out = {"matches": len(preds), "same": 0, "differ": 0, "stats": {}}
-    acc = {st: {"miss": [], "1x2": [], "lines": [], "t2": [0, 0], "t3": [0, 0]} for st in STATS}
-    for d in preds:
+def shadow_of(name):
+    """Stats of the hidden model called `name` (None = the unnamed shadow of estimates made before 29 Dec 2026)."""
+    def get(d):
         sh = d.get("shadow")
-        if sh == "same":
-            out["same"] += 1
+        return sh["stats"] if isinstance(sh, dict) and sh.get("model") == name else None
+    return get
+
+
+def live_of(d):
+    return d["prediction"]["stats"]
+
+
+def trial_of(d):
+    return d.get("trial")
+
+
+def compare(preds, old_of, new_of, old_name, new_name, stats=STATS):
+    """Scores two sets of estimates on the same finished matches."""
+    out = {"old": old_name, "new": new_name, "matches": 0, "stats": {}}
+    acc = {st: {"miss": [], "1x2": [], "lines": [], "take_old": [0, 0], "take_new": [0, 0]} for st in stats}
+    for d in preds:
+        old, new, res = old_of(d), new_of(d), d.get("result")
+        if not old or not new or not res:
             continue
-        if not isinstance(sh, dict):
-            continue
-        out["differ"] += 1
-        live, two, res = d["prediction"]["stats"], sh["stats"], d["result"]
-        for st in STATS:
-            r, s3, s2 = res.get(st), live.get(st), two.get(st)
-            if not r or not s3 or not s2 or r.get("excluded") or r.get("actual_total") is None:
+        out["matches"] += 1
+        for st in stats:
+            r, b, a_ = res.get(st), new.get(st), old.get(st)
+            if not r or not b or not a_ or r.get("excluded") or r.get("actual_total") is None:
                 continue
+            if all(a_.get(k) == b.get(k) for k in ("home", "away", "over")):
+                continue  # the two make the same estimate: says nothing about which is better
             a, A = r["actual_total"], acc[st]
-            A["miss"].append(abs(a - s2["total"]) - abs(a - s3["total"]))      # > 0: model 3 missed by less
+            A["miss"].append(abs(a - a_["total"]) - abs(a - b["total"]))      # > 0: the new one missed by less
             if st == "goals" and r.get("actual"):
                 hg, ag = r["actual"]
-                A["1x2"].append(brier_1x2(s2, hg, ag) - brier_1x2(s3, hg, ag))
-            b2, b3 = lines_brier(s2, a), lines_brier(s3, a)
-            if b2 is not None and b3 is not None:
-                A["lines"].append(b2 - b3)
-            for key, s in (("t2", s2), ("t3", s3)):
+                A["1x2"].append(brier_1x2(a_, hg, ag) - brier_1x2(b, hg, ag))
+            x, y = lines_brier(a_, a), lines_brier(b, a)
+            if x is not None and y is not None:
+                A["lines"].append(x - y)
+            for key, s in (("take_old", a_), ("take_new", b)):
                 th = take_hit(s, a)
                 if th:
                     A[key][0] += th[0]
@@ -99,41 +116,50 @@ def compare(preds):
         for k in ("miss", "1x2", "lines"):
             if A[k]:
                 m, z, n = paired(A[k])
-                row[k] = {"model3_gain": round(m, 4), "z": round(z, 2), "n": n}
-        for k, lab in (("t2", "take80_model2"), ("t3", "take80_model3")):
+                row[k] = {"gain": round(m, 4), "z": round(z, 2), "n": n}
+        for k in ("take_old", "take_new"):
             if A[k][1]:
-                row[lab] = round(A[k][0] / A[k][1], 3)
+                row[k] = round(A[k][0] / A[k][1], 3)
         key = row.get("1x2" if st == "goals" else "miss")
-        if not key or key["n"] < MIN_N or abs(key["z"]) < MIN_Z:
-            row["verdict"] = "too early" if out["differ"] else "identical (no change yet)"
+        if not key:
+            row["verdict"] = "same estimates" if out["matches"] else "no matches yet"
+        elif key["n"] < MIN_N or abs(key["z"]) < MIN_Z:
+            row["verdict"] = "too early"
         else:
-            row["verdict"] = "model 3 better" if key["z"] > 0 else "model 2 better"
+            row["verdict"] = f"{new_name if key['z'] > 0 else old_name} better"
         out["stats"][st] = row
     v = {st: r["verdict"] for st, r in out["stats"].items()}
-    m2, m3 = list(v.values()).count("model 2 better"), list(v.values()).count("model 3 better")
-    if not out["differ"]:
-        out["overall"] = "identical (no change yet)"
-    elif v.get("goals") == "model 2 better" or m2 > m3:   # win/draw/loss and goals come first
-        out["overall"] = "model 2 better"
-    elif m3 > m2:
-        out["overall"] = "model 3 better"
+    o, n = (list(v.values()).count(f"{x} better") for x in (old_name, new_name))
+    if not out["matches"]:
+        out["overall"] = "no matches yet"
+    elif v.get("goals") == f"{old_name} better" or o > n:   # win/draw/loss and goals come first
+        out["overall"] = f"{old_name} better"
+    elif n > o:
+        out["overall"] = f"{new_name} better"
     else:
         out["overall"] = "too early"
     return out
 
 
-def markdown(R):
-    L = [f"# Model 2 vs model 3 (live), {R['made_at']}", "",
-         f"{R['matches']} scored matches with a shadow: {R['differ']} where the models differ, {R['same']} identical.",
-         f"**Overall: {R['overall']}.** (Verdict needs {MIN_N}+ differing matches and |z| >= {MIN_Z:g}; goals are judged on win/draw/loss.)", "",
-         "| Stat | Verdict | Miss: model 3 gain (z, n) | Win/draw/loss gain (z) | 80% take came true: model 2 / model 3 |",
-         "|---|---|---|---|---|"]
+def table(R):
     def cell(x, digits):
-        return f"{x['model3_gain']:+.{digits}f} (z {x['z']}, n {x['n']})" if x else "-"
+        return f"{x['gain']:+.{digits}f} (z {x['z']}, n {x['n']})" if x else "-"
+    L = [f"{R['matches']} scored matches. **Overall: {R['overall']}.**", "",
+         f"| Stat | Verdict | Miss: {R['new']} gain (z, n) | Win/draw/loss gain (z, n) | Lines gain (z, n) | 80% take came true: {R['old']} / {R['new']} |",
+         "|---|---|---|---|---|---|"]
     for st, r in R["stats"].items():
-        L.append(f"| {st} | {r['verdict']} | {cell(r.get('miss'), 3)} | {cell(r.get('1x2'), 4)} | "
-                 f"{r.get('take80_model2', '-')} / {r.get('take80_model3', '-')} |")
-    return "\n".join(L) + "\n"
+        L.append(f"| {st} | {r['verdict']} | {cell(r.get('miss'), 3)} | {cell(r.get('1x2'), 4)} | {cell(r.get('lines'), 4)} | "
+                 f"{r.get('take_old', '-')} / {r.get('take_new', '-')} |")
+    return "\n".join(L)
+
+
+def markdown(R):
+    return "\n".join([
+        f"# Model comparison on real matches, {R['made_at']}", "",
+        f"A verdict needs {MIN_N}+ matches where the two differ and |z| >= {MIN_Z:g}; goals are judged on win/draw/loss, the rest on the miss.", "",
+        "## Model 4 (live since 29 Dec 2026) vs model 3 (hidden)", "", table(R["live"]), "",
+        "## Shots: the new model on trial (hidden) vs the live recipe", "", table(R["trial"]), "",
+        "## Closed: model 3 vs model 2 (17 Nov to 29 Dec 2026)", "", table(R["closed"]), ""])
 
 
 def load(season):
@@ -143,9 +169,15 @@ def load(season):
             d = json.load(open(f))
         except (OSError, ValueError):
             continue
-        if d.get("result") and "shadow" in d and isinstance(d.get("prediction"), dict) and "stats" in d["prediction"]:
+        if d.get("result") and isinstance(d.get("prediction"), dict) and "stats" in d["prediction"]:
             out.append(d)
     return out
+
+
+def report(preds):
+    return {"live": compare(preds, shadow_of("model 3"), live_of, "model 3", "model 4"),
+            "trial": compare(preds, live_of, trial_of, "live recipe", "new shots", ["shots"]),
+            "closed": compare(preds, shadow_of(None), live_of, "model 2", "model 3")}
 
 
 def main():
@@ -154,8 +186,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "learning"))
     a = ap.parse_args()
     season = a.season or sorted(os.listdir(os.path.join(ROOT, "data", "predictions")))[-1]
-    R = compare(load(season))
-    R["made_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    R = {**report(load(season)), "made_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")}
     os.makedirs(a.out, exist_ok=True)
     json.dump(R, open(os.path.join(a.out, "model_compare.json"), "w"), indent=1)
     md = markdown(R)

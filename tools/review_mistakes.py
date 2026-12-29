@@ -83,6 +83,13 @@ def take_of(s):
     return min(c, key=lambda x: (round(x["p"], 9), x["side"] != "over"))
 
 
+def live_methods():
+    """{stat: "combined" or "recipe"}: which model makes each stat now (model/tuned_combined.json)."""
+    with open(os.path.join(ROOT, "model", "tuned_combined.json")) as f:
+        live = json.load(f)["stats"]
+    return {st: "combined" if st in live else "recipe" for st in STATS}
+
+
 def load(season):
     out = []
     for f in glob.glob(os.path.join(ROOT, "data", "predictions", season, "*", "*.json")):
@@ -95,7 +102,10 @@ def load(season):
     return sorted(out, key=lambda d: d.get("kickoff", ""))
 
 
-def review(preds):
+def review(preds, methods=None):
+    """methods: {stat: model that makes it now}. The numbers are judged only on matches estimated by that model, so
+    the live model is never tuned on the mistakes of the one it replaced (29 Dec 2026)."""
+    methods = methods or {}
     R = {"matches": len(preds), "from": preds[0]["kickoff"][:10] if preds else None,
          "to": preds[-1]["kickoff"][:10] if preds else None, "findings": []}
     F = R["findings"]
@@ -113,27 +123,27 @@ def review(preds):
     for d in preds:
         P, res, lg = d["prediction"], d["result"], d["league"]
         by = (P.get("recipe") or {}).get("by_stat") or {}
-        bw, aw = (P.get("recipe") or {}).get("base_weight", 0.45), (P.get("recipe") or {}).get("adj_weight", 0.55)
         view = P.get("analyst_view") if isinstance(P.get("analyst_view"), dict) else {}
         for st in STATS:
             r, s = res.get(st), P["stats"].get(st)
             if not r or not s or r.get("excluded") or r.get("actual_total") is None:
                 continue
             a, e = r["actual_total"], s["total"]
-            bias[(lg, st)].append(a - e)
-            err[st][0].append(abs(a - e))
-            if r.get("baseline_error") is not None:
-                err[st][1].append(abs(r["baseline_error"]))
-            t = take_of(s)
+            ours = (by.get(st) or {}).get("method", "recipe") == methods.get(st, "recipe")
+            if ours:
+                bias[(lg, st)].append(a - e)
+                err[st][0].append(abs(a - e))
+                if r.get("baseline_error") is not None:
+                    err[st][1].append(abs(r["baseline_error"]))
+            t = take_of(s) if ours else None
             if t:
                 hit = a > float(t["line"]) if t["side"] == "over" else a < float(t["line"])
                 k = take80[st]
                 k[0] += hit
                 k[1] += 1
                 k[2] += t["p"]
-            f = (by.get(st) or {}).get("factor")
-            if f and len(f) == 2:
-                base = s["home"] / (bw + aw * f[0]) + s["away"] / (bw + aw * f[1])
+            if ours and by.get(st) and s.get("base_home") is not None and s.get("base_away") is not None:
+                base = s["base_home"] + s["base_away"]
                 gain = abs(a - base) - abs(a - e)                     # > 0: adjustments helped
                 adj[st].append(gain)
                 for kd in {x["kind"] for x in P.get("adjustments", []) if x.get("stat") == st and abs(x.get("effect_pct") or 0) >= 2}:
@@ -203,7 +213,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "learning"))
     a = ap.parse_args()
     season = a.season or sorted(os.listdir(os.path.join(ROOT, "data", "predictions")))[-1]
-    R = review(load(season))
+    R = review(load(season), live_methods())
     prev_path = os.path.join(a.out, "review_last.json")
     # compare with the newest archived review at least 5 days old, so re-running in the same week never
     # compares a week with itself (which would mark every SIGNAL as held)

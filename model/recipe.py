@@ -1,4 +1,6 @@
-"""The estimate recipe used for every match (league and European alike).
+"""The 45/55 recipe. Since 29 Dec 2026 it makes the shots estimate only; goals, corners, cards and shots on
+target come from model/combined.py. It also runs hidden for every stat ("model 3"), so both are scored on the
+same real matches (tools/compare_models.py).
 
   final = 45% base + 55% adjusted   (owner's choice, 6 Nov 2026; first version was 60/40)
 
@@ -43,9 +45,13 @@ class Adj:
         self.kind, self.stat, self.side, self.factor, self.detail, self.status = kind, stat, side, factor, detail, status
         self.strength = 1.0
 
+    def effect(self):
+        """What this adjustment does to the number, in per cent."""
+        return ((1 + CAL_W * (self.factor - 1)) ** self.strength - 1) * 100
+
     def to_dict(self):
         return {"kind": self.kind, "stat": self.stat, "side": self.side, "factor": round(self.factor, 4),
-                "effect_pct": round(((1 + CAL_W * (self.factor - 1)) ** self.strength - 1) * 100, 1),
+                "effect_pct": round(self.effect(), 1),
                 "measured_pct": round(CAL_W * (self.factor - 1) * 100, 1), "detail": self.detail, "status": self.status}
 
 
@@ -74,6 +80,18 @@ class Recipe:
         return self
 
     # ------------------------------------------------------------ helpers
+    def rho(self):
+        """Dixon-Coles setting for goals."""
+        return self.params.dc_rho
+
+    def alpha(self, stat):
+        """Negative binomial spread for a count."""
+        return self.t.get("nb_alpha", {}).get(stat, self.params.nb_alpha.get(stat, 0.03))
+
+    def parts(self, fit, stat, team, ctx, side):
+        """Multipliers vs the competition's average team (attack, conceding) as they count in the base."""
+        return fit.parts(team, ctx, side)
+
     def fit_for(self, ctx, stat):
         lf = self.lf.get(ctx)
         return lf[stat] if lf and stat in lf else self.jf[stat]
@@ -203,10 +221,9 @@ class Recipe:
             for a in adjs:
                 a.strength = self.S
             if stat == "goals":
-                probs = goal_probabilities(lh, la, self.params.dc_rho)
+                probs = goal_probabilities(lh, la, self.rho())
             else:
-                alpha = self.t.get("nb_alpha", {}).get(stat, self.params.nb_alpha.get(stat, 0.03))
-                probs = count_probabilities(stat, lh, la, alpha)
+                probs = count_probabilities(stat, lh, la, self.alpha(stat))
             stats[stat] = {"home": lh, "away": la, "total": lh + la, "base_home": bh, "base_away": ba,
                            "adj_home": bh * (mh - BASE_W) / ADJ_W, "adj_away": ba * (ma_ - BASE_W) / ADJ_W, **probs}
             recipe[stat] = {"factor": [fh, fa], "form_games": [nh, na], "h2h_meetings": len(meet)}
@@ -244,8 +261,8 @@ class Recipe:
                 return "more often" if x > 1 else "less often"
             return "more" if x > 1 else ("less" if stat == "goals" else "fewer")
 
-        ha, hd = fit.parts(home, ctx, "home")
-        aa, ad = fit.parts(away, ctx, "away")
+        ha, hd = self.parts(fit, stat, home, ctx, "home")
+        aa, ad = self.parts(fit, stat, away, ctx, "away")
         own = {"goals": "{t} score {mo} than the average {v} side", "corners": "{t} win {mo} corners than the average {v} side",
                "cards": "{t} are booked {mo} than the average {v} side", "shots": "{t} take {mo} shots than the average {v} side",
                "shots_on_target": "{t} put {mo} shots on target than the average {v} side"}[stat]
@@ -272,9 +289,12 @@ class Recipe:
                 return a.detail.split(" (regular")[0].split(" out")[0] + " missing"
             if a.kind == "congestion":
                 return f"{name[a.side]}'s short rest"
-            return {"referee": "the referee's record", "derby": "a derby", "stakes": "the stakes"}.get(a.kind, a.kind)
+            if a.kind == "other":
+                return f"what the other stats say about {name[a.side]}"
+            return {"referee": "the referee's record", "derby": "a derby", "stakes": "the stakes",
+                    "balance": "how even the match looks"}.get(a.kind, a.kind)
 
-        eff = [(((1 + CAL_W * (a.factor - 1)) ** self.S - 1) * 100, a) for a in adjs if a.stat == stat]
+        eff = [(a.effect(), a) for a in adjs if a.stat == stat]
         used = sorted(((e, a) for e, a in eff if abs(e) >= 0.5), key=lambda x: -abs(x[0]))
         net = (final / base - 1) * 100 if base else 0.0
         parts = " and ".join(f"{label(a)} ({e:+.1f}%)" for e, a in used[:2])
@@ -287,15 +307,15 @@ class Recipe:
         else:
             out.append(f"Adjustments: only small ones ({parts}), so the final number stays close to the base.")
         if stat == "cards" and any(a.kind == "referee" and a.status == "info" and "not announced" in a.detail for _, a in eff):
-            out.append("The referee isn't announced yet; his record is added once he is.")
+            out.append("The referee isn't announced yet; their record is added once they are.")
         out.append(f"Bottom line: {final:.1f} {lab}, {vs_avg(final)}.")
         return out
 
     def why(self, stat, fit, home, away, ctx, hn, an):
         lab = LABEL[stat]
         vh, va = fit.venue(ctx)
-        ha, hd = fit.parts(home, ctx, "home")
-        aa, ad = fit.parts(away, ctx, "away")
+        ha, hd = self.parts(fit, stat, home, ctx, "home")
+        aa, ad = self.parts(fit, stat, away, ctx, "away")
         gh, ga = fit.games.get(home, [0, 0]), fit.games.get(away, [0, 0])
         items = [(abs(math.log(ha)), f"{hn} at home: {ha:.2f}x the average home side's {lab} (opponent-adjusted, {gh[0]} home games)"),
                  (abs(math.log(hd)), f"{hn} at home concede {hd:.2f}x the usual {lab}"),

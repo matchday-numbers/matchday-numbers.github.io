@@ -492,7 +492,7 @@ def main():
     for lg in LEAGUES:
         squad[lg] = players.season_players(matches[lg], summaries[lg], lambda m, side: m[side])
 
-    # ------------------------------------------------------------ 7. estimates: one 45/55 recipe for every competition
+    # ------------------------------------------------------------ 7. estimates: one model for every competition
     version = model_version()
     pdir = os.path.join(DATA, "predictions", season)
     overrides = jload(os.path.join(DATA, "overrides", "injuries.json"), {})
@@ -628,9 +628,7 @@ def main():
                                      "away_key": e["away"]["espn_id"], "ctx": lg if lg in DOMESTIC else "europe"})
 
             def factory(wk):
-                lf, jf = engine.fit(rec.all_matches, rec.groups, wk)
-                from model.recipe import Recipe
-                return Recipe(rec.params, rec.t).attach(rec.all_matches, wk, lf, jf, {})
+                return engine.make_model(rec.params, rec.all_matches, rec.groups, wk, {})
             retro_est = engine.retro(factory, done, retro_est)
             jsave(retro_path, retro_est)
         except Exception as ex:
