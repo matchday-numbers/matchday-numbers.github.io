@@ -1,0 +1,32 @@
+name: health
+# Looks at the live site a few times a day: starts an update when one is overdue, and opens an issue (GitHub emails it
+# to the owner) when the data is old, results are missing or the repo gets too big. tools/alarm.py, no Claude usage.
+on:
+  schedule:
+    - cron: "43 5,10,15,20 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test alarm and close it again"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: write
+  issues: write
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - run: python3 tools/alarm.py health
+      - if: inputs.test
+        run: |
+          python3 tools/alarm.py raise test "This is only a test of the alarm. Nothing is wrong."
+          sleep 20
+          python3 tools/alarm.py clear test

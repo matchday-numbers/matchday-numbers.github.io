@@ -13,6 +13,7 @@ concurrency:
 permissions:
   contents: write
   actions: write   # start the final-whistle watcher (watch.yml)
+  issues: write    # tell the owner when something breaks (tools/alarm.py)
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -25,7 +26,17 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt pytest playwright
+      - name: Test new code
+        # tools/code_check.py: code that fails its tests is not used; the run goes on with the last version that passed
+        id: code
+        run: python tools/code_check.py
+      - name: Tell the owner the new code failed
+        if: steps.code.outputs.fallback == '1'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/alarm.py raise tests "New code failed its tests, so the site keeps running on the last version that passed."
       - name: Fetch, cross-check, predict, score
         run: python -m pipeline.run
       - name: Save data
@@ -35,13 +46,17 @@ jobs:
           git add data site/data
           git commit -q -m "Data update $(date -u +%Y-%m-%dT%H:%MZ)" || echo "no changes"
           # this run's data is the newest; keep it if a concurrent commit touched the same files
-          git pull -q --rebase -X theirs origin main && git push -q
+          # (autostash: after failed tests the working copy holds the older code)
+          git pull -q --rebase --autostash -X theirs origin main && git push -q
       - name: Start the final-whistle watcher
         # tools/watch_finals.py: when an unscored match kicks off within 16 h and no watcher is running (10 Dec 2026)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: python tools/watch_finals.py --start
+      - name: Open every kind of page in a browser
+        # a page that doesn't open stops the publish: the site stays as it was (uses the Chrome already on the server)
+        run: python -m pytest -q tests/test_site.py
       - name: Cache-bust the page's script and styles
         # browsers keep app.js/styles.css for a while; a new URL per deploy makes them load the new version
         run: |
@@ -52,6 +67,18 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
+      - name: Tell the owner this run failed
+        if: failure()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/alarm.py raise update "A data update stopped half way, so the site shows the version before it."
+      - name: Close alarms that are over
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/alarm.py clear update ${{ steps.code.outputs.fallback != '1' && 'tests' || '' }}
   # Publishing is a separate job so a GitHub Pages hiccup never stops the data from being saved.
   # Needs Settings -> Pages -> Source: "GitHub Actions".
   publish:
