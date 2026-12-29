@@ -1088,12 +1088,12 @@
    "written_at": "2026-12-29T16:10:53Z"
   },
   "401879190": {
-   "overall": "Hull City, 9th with 25 points, host Leeds United, 6th with 27, two points apart in the top half; Hull drew 1-1 with Liverpool on Boxing Day and Leeds lost 2-0 at Aston Villa. Hull are badly stretched: McBurnie, their main scorer, plus Morita, Targett, Stroud, Matazo, Iroegbunam and Coyle are injured and Gourna-Douath and Norton-Cuffy are banned (all in the numbers now), so Sports Mole expects Jakirovic's 3-5-2 with Thomas and Belloumi as makeshift wing-backs, with Giles and Mendy still doubts. Leeds have Ampadu back from his ban, miss Aaronson and Joseph long-term (counted) and have Stach (rib) and Gudmundsson (adductor) as doubts in one outlet only, so they stay outside the numbers. Leeds host Everton on 1 Jan and Hull go to Sunderland on 2 Jan with no rotation hints or coach quotes found; this evening's deep check found nothing newer than the 27 Dec previews, confirmed XIs are not out yet and the referee is still not tied to this fixture.",
+   "overall": "Hull City, 9th with 25 points, host Leeds United, 6th with 27, two points apart in the top half; Hull drew 1-1 with Liverpool on Boxing Day and Leeds lost 2-0 at Aston Villa. Hull are badly stretched: McBurnie, their main scorer, plus Morita, Targett, Stroud, Matazo, Iroegbunam and Coyle are injured and Gourna-Douath and Norton-Cuffy are banned (all in the numbers now), so Sports Mole expects Jakirovic's 3-5-2 with Thomas and Belloumi as makeshift wing-backs, with Giles and Mendy still doubts. Leeds have Ampadu back from his ban, miss Aaronson and Joseph long-term (counted) and will make late calls on Stach (rib) and Gudmundsson (adductor), the club says, so those two stay outside the numbers. Leeds host Everton on 1 Jan and Hull go to Sunderland on 2 Jan with no rotation hints or coach quotes found; confirmed XIs are not out yet. The referee is Thomas Bramall, named by Leeds on 28 December, and his card record is in the numbers.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.3 goals",
-    "text": "The numbers say 2.3 goals. They expect fewer Hull goals than their 1.4 a game at home this season, which McBurnie's absence and the long injury list explain, and more Leeds goals than their 0.8 away, because Leeds' other stats are strong and Hull are without regular defender Coyle. All the injuries and bans are already counted; Stach and Gudmundsson are only doubts in one outlet and neither is a main scorer, and the deep check found nothing new, so I stay where the numbers are."
+    "text": "The numbers say 2.3 goals. They expect fewer Hull goals than their 1.4 a game at home this season, which McBurnie's absence and the long injury list explain, and more Leeds goals than their 0.8 away, because Leeds' other stats are strong and Hull are without regular defender Coyle. All the injuries and bans are already counted; Stach and Gudmundsson are late calls and neither is a main scorer, so I stay where the numbers are."
    },
    "corners": {
     "lean": "same",
@@ -1105,13 +1105,13 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.9 cards",
-    "text": "The numbers say 3.9 cards. Hull have been booked 3.2 a game at home in their last five, which recent form already counts, and they lose Gourna-Douath and Norton-Cuffy to five-yellow bans; an even match on paper also adds a little. The referee is still not tied to this fixture after the deep check, so the numbers use an average official; no reason to move."
+    "text": "The numbers say 3.9 cards. Hull have been booked 3.2 a game at home in their last five, which recent form already counts, and they lose Gourna-Douath and Norton-Cuffy to five-yellow bans; an even match on paper also adds a little. The referee is Thomas Bramall and his card record is already counted, so there is no reason to move."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26 shots",
-    "text": "The numbers say 26.0 shots. They expect Leeds to shoot more than their 11.6 a game away this season (11.0 in the last five), but Hull have allowed 112 shots in their last six, which explains much of that gap; the deep check found no other reason for it, and Ampadu's return with Calvert-Lewin up front does not point to fewer shots. Stach's possible absence is a single-outlet doubt and McBurnie's trims Hull's shots only slightly, so with no concrete fact for a cut I stay at 26.0."
+    "text": "The numbers say 26.0 shots. They expect Leeds to shoot more than their 11.6 a game away this season (11.0 in the last five), but Hull have allowed 112 shots in their last six, which explains much of that gap; the deep check found no other reason for it, and Ampadu's return with Calvert-Lewin up front does not point to fewer shots. Stach's possible absence is only a late call and McBurnie's trims Hull's shots only slightly, so with no concrete fact for a cut I stay at 26.0."
    },
    "shots_on_target": {
     "lean": "same",
@@ -1121,10 +1121,12 @@
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-    "https://starting11.com/fixtures/hull-city-vs-leeds"
+    "https://starting11.com/fixtures/hull-city-vs-leeds",
+    "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+    "https://www.leedsunited.com/en/news/officials-appointed-for-yorkshire-derby"
    ],
    "team_news": {
-    "checked": "2026-12-29T16:14:03Z",
+    "checked": "2026-12-29T16:18:28Z",
     "home": {
      "out": [
       {
@@ -1202,13 +1204,13 @@
      "doubtful": [
       {
        "name": "Gabriel Gudmundsson",
-       "reason": "adductor/groin, doubtful",
-       "source": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html"
+       "reason": "adductor/groin, late call (club)",
+       "source": "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know"
       },
       {
        "name": "Anton Stach",
-       "reason": "rib injury, may stay out",
-       "source": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html"
+       "reason": "rib injury, late call (club)",
+       "source": "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know"
       },
       {
        "name": "Bahoya",
@@ -1217,7 +1219,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Thomas Bramall",
+     "source": "https://www.leedsunited.com/en/news/officials-appointed-for-yorkshire-derby"
+    }
    },
    "inputs": {
     "home": {
@@ -1227,7 +1232,7 @@
      "searched": "Deep check 29/12, before 16:13 UTC: same Sports Mole preview (27/12): Ampadu back; Stach (rib) and Gudmundsson (adductor) doubts, one outlet only; Aaronson, Joseph out long-term. No Farke quotes found."
     },
     "referee": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Premier League referee appointments Hull City v Leeds, Tottenham v Brighton, Everton v Manchester City 29 December 2026' returned only premierleague.com appointment pages for Matchweeks 12/13 and a soccergraph.com MW16 page (old rounds, no match names; not fetched); search 'referee VAR appointed Hull City Leeds United 29 December MKM Stadium match officials': fetched leedsunited.com 'hull-city-match-officials-appointed' (Sept 2023, not this match) and inkl.com 'referee for hull city clash appointed' (David Webb at Elland Road, an older Championship game, not this match); Sports Mole previews of all three matches and the mancity.com preview (27/12) name no referee; an ESPN referee result was April 2026 (old, ESPN does not open). Earlier, 29/12 09:25 UTC: premierleague.com referee appointments matchweek 18 page (21/12/2026) lists ten referees without fixture names, so none can be tied to this match. Not found."
+     "searched": "Found 16:18 UTC 29/12/2026: leedsunited.com 'Officials appointed for Yorkshire derby' (28/12/2026) and the club's match preview (28/12/2026) both name Thomas Bramall. The 17:07 run's quick searches had missed them."
     },
     "lineups": {
      "status": "probable",
@@ -1235,15 +1240,15 @@
      "searched": "Sports Mole predicted XIs 27/12, re-read 29/12 deep check: Hull 3-5-2 Tzolakis; Egan, Ajayi, Herrington; Thomas, Crooks, Slater, Hjerto-Dahl, Belloumi; Cho, Ansah. Leeds Trafford; Justin, Muharemovic, Elvedi; Bogle, Ampadu, Tanaka, Bard; Wilson, Okafor; Calvert-Lewin. Confirmed XIs left to the 20:07 check."
     }
    },
-   "written_at": "2026-12-29T16:14:03Z"
+   "written_at": "2026-12-29T16:18:28Z"
   },
   "401879186": {
-   "overall": "Tottenham, 11th with 23 points, beat Bournemouth 1-0 on Boxing Day to end a four-game winless run; Brighton are 3rd with 33 points after two straight 4-0 wins and come as favourites. De Zerbi has said Odobert is out until the end of January and Adarabioyo misses the rest of December, so those two now go into the numbers; Sports Mole also has Simons, Savio, Mudryk and Dubravka out, Marmoush facing a late fitness test and Maddison's minutes possibly managed, and Brighton without Dunk, Mitoma, Ferguson, Yalcouye and Yohanna with Tzimas a doubt, but with one citable outlet those stay doubtful and outside the numbers, so I keep a mild cut on the goals. Neither side has a short turnaround (Spurs at Man City on 3 Jan, Brighton host Man United on 2 Jan) and no coach quotes about this game were found. This evening's deep check found nothing newer than the 27-28 Dec pages, confirmed XIs are not out yet and the referee is still not tied to this fixture.",
+   "overall": "Tottenham, 11th with 23 points, beat Bournemouth 1-0 on Boxing Day to end a four-game winless run; Brighton are 3rd with 33 points after two straight 4-0 wins and come as favourites. Both squads are short and the absences are now confirmed: Spurs' own match page and Sports Mole both list Odobert, Adarabioyo, Simons, Savio, Mudryk and Dubravka out for Spurs and Dunk, Mitoma, Ferguson, Yalcouye and Yohanna out for Brighton, so all of them go into the numbers. Marmoush faces a late fitness test, Maddison's minutes may be managed and Tzimas is a doubt; those three stay outside the numbers. Neither side has a short turnaround (Spurs at Man City on 3 Jan, Brighton host Man United on 2 Jan). The referee is Jarred Gillett, named by both clubs, and his card record is in the numbers. With the missing players counted there, I drop the small cut I had on the goals; confirmed XIs are not out yet.",
    "goals": {
-    "lean": "lower",
-    "adjust_pct": -3,
-    "call": "Around 2.5 goals",
-    "text": "The numbers say 2.6 goals. Spurs are without wide attackers Odobert (now counted, De Zerbi confirmed it) and, in one outlet only, Simons, Savio and Mudryk, and Sports Mole thinks Maddison may be benched for Bergvall; Brighton miss Mitoma and Ferguson, partly offset by Dunk missing at the back, all from that one outlet. With Odobert now in the numbers I trim the mild cut slightly for the single-outlet absences that remain."
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.6 goals",
+    "text": "The numbers say 2.6 goals. Spurs are without wide attackers Odobert, Simons, Savio and Mudryk, and Brighton without Mitoma and Ferguson, partly offset by Dunk missing at the back; both clubs' lists are now confirmed by two sources, so the numbers count every one of them. My earlier small cut was for the absences the numbers could not see yet, so I take it off rather than count them twice, and Maddison possibly starting on the bench is not certain enough to move on."
    },
    "corners": {
     "lean": "same",
@@ -1255,27 +1260,29 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards. Spurs are booked 1.4 a game at home this season but 2.2 in their last five, and Brighton 2.2 away; an even match on paper adds a little, which is already counted. The referee is still not tied to this fixture after the deep check, so the numbers use an average official; no reason to move."
+    "text": "The numbers say 4.5 cards. Spurs are booked 1.4 a game at home this season but 2.2 in their last five, and Brighton 2.2 away; an even match on paper adds a little, which is already counted. The referee is Jarred Gillett and his card record is already counted, so there is no reason to move."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27 shots",
-    "text": "The numbers say 27.1 shots. Both sides shoot more than that this season (Spurs 17.6 a game at home, Brighton 20.4 away in their last five), and recent form is already counted. Odobert's absence alone is small on shots and the other reported absences are unconfirmed and cut both ways, so with no concrete fact either way I stay at 27.1."
+    "text": "The numbers say 27.1 shots. Both sides shoot more than that this season (Spurs 17.6 a game at home, Brighton 20.4 away in their last five), and recent form is already counted. Both sides are missing attackers (Odobert, Simons, Savio and Mudryk; Mitoma and Ferguson) while Brighton also lack Dunk at the back, so the absences cut both ways and with no clear push in either direction I stay at 27.1."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.7 on target",
-    "text": "The numbers say 8.7 shots on target. They expect Spurs to land fewer than their 5.8 a game at home this season (5.2 in the last five), mostly because Brighton allow few (18 in their last six) and Spurs' other stats are weaker; Brighton manage 6.8 away in their last five. The single-outlet absences are covered by the small goals lean, so I stay where the numbers are."
+    "text": "The numbers say 8.7 shots on target. They expect Spurs to land fewer than their 5.8 a game at home this season (5.2 in the last five), mostly because Brighton allow few (18 in their last six) and Spurs' other stats are weaker; Brighton manage 6.8 away in their last five. Both sides miss attackers and Brighton miss Dunk in defence, which pull in opposite directions, so I stay where the numbers are."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
     "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
-    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
+    "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
+    "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information",
+    "https://www.brightonandhovealbion.com/media-article/stats-and-facts-ahead-of-the-visit-to-spurs-december-2026"
    ],
    "team_news": {
-    "checked": "2026-12-29T16:14:03Z",
+    "checked": "2026-12-29T16:18:28Z",
     "home": {
      "out": [
       {
@@ -1287,29 +1294,29 @@
        "name": "Tosin Adarabioyo",
        "reason": "calf injury, misses the rest of December (De Zerbi)",
        "source": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html"
-      }
-     ],
-     "doubtful": [
+      },
       {
        "name": "Xavi Simons",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Savio",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Mykhailo Mudryk",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Martin Dubravka",
-       "reason": "injured (one outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html"
-      },
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
+      }
+     ],
+     "doubtful": [
       {
        "name": "Omar Marmoush",
        "reason": "late fitness test",
@@ -1323,33 +1330,34 @@
      ]
     },
     "away": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
        "name": "Lewis Dunk",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Evan Ferguson",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Kaoru Mitoma",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Malick Yalcouye",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
       },
       {
        "name": "Zadok Yohanna",
-       "reason": "injured (one citable outlet)",
-       "source": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
-      },
+       "reason": "injured (Spurs' match page and Sports Mole)",
+       "source": "https://www.tottenhamhotspur.com/news/1272313/spurs-vs-brighton-how-to-watch-team-news-kit-colours-key-information"
+      }
+     ],
+     "doubtful": [
       {
        "name": "Stefanos Tzimas",
        "reason": "touch-and-go",
@@ -1357,17 +1365,20 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Jarred Gillett",
+     "source": "https://www.brightonandhovealbion.com/media-article/stats-and-facts-ahead-of-the-visit-to-spurs-december-2026"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Spurs v Brighton team news Maddison Marmoush'; fetched Sports Mole injury list (26/12 21:00: De Zerbi says Adarabioyo misses the rest of December and Odobert is out until end of January; Simons, Savio, Mudryk out; Marmoush late fitness test) and preview 611902 (27/12, updated 28/12 17:26: Dubravka also listed injured). Search 'De Zerbi Hurzeler press conference Spurs Brighton Tuesday' returned only April 2026 pages (old fixture, not used)."
+     "searched": "Deep check 29/12, before 16:13 UTC: search 'Spurs v Brighton team news Maddison Marmoush'; fetched Sports Mole injury list (26/12 21:00: De Zerbi says Adarabioyo misses the rest of December and Odobert is out until end of January; Simons, Savio, Mudryk out; Marmoush late fitness test) and preview 611902 (27/12, updated 28/12 17:26: Dubravka also listed injured). Search 'De Zerbi Hurzeler press conference Spurs Brighton Tuesday' returned only April 2026 pages (old fixture, not used). Checked again 16:18 UTC 29/12/2026: tottenhamhotspur.com match page lists the same absences for both teams, a second source."
     },
     "away": {
-     "searched": "Deep check 29/12, before 16:13 UTC: Sports Mole preview 611902 (27/12, updated 28/12): Yalcouye, Dunk, Ferguson, Mitoma, Yohanna out, Tzimas a doubt (no reason given); single outlet, no club source found. No Hurzeler quotes found."
+     "searched": "Deep check 29/12, before 16:13 UTC: Sports Mole preview 611902 (27/12, updated 28/12): Yalcouye, Dunk, Ferguson, Mitoma, Yohanna out, Tzimas a doubt (no reason given); single outlet, no club source found. No Hurzeler quotes found. Checked again 16:18 UTC 29/12/2026: tottenhamhotspur.com match page lists the same absences for both teams, a second source."
     },
     "referee": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Premier League referee appointments Hull City v Leeds, Tottenham v Brighton, Everton v Manchester City 29 December 2026' returned only premierleague.com appointment pages for Matchweeks 12/13 and a soccergraph.com MW16 page (old rounds, no match names; not fetched); search 'referee VAR appointed Hull City Leeds United 29 December MKM Stadium match officials': fetched leedsunited.com 'hull-city-match-officials-appointed' (Sept 2023, not this match) and inkl.com 'referee for hull city clash appointed' (David Webb at Elland Road, an older Championship game, not this match); Sports Mole previews of all three matches and the mancity.com preview (27/12) name no referee; an ESPN referee result was April 2026 (old, ESPN does not open). Earlier, 29/12 09:25 UTC: premierleague.com referee appointments matchweek 18 page (21/12/2026) lists ten referees without fixture names, so none can be tied to this match. Not found."
+     "searched": "Found 16:18 UTC 29/12/2026: brightonandhovealbion.com stats page (29/12/2026) and tottenhamhotspur.com match page both name Jarred Gillett. The 17:07 run's quick searches had missed them."
     },
     "lineups": {
      "status": "probable",
@@ -1375,10 +1386,10 @@
      "searched": "Sports Mole predicted XIs (preview 611902, updated 28/12): Spurs Kinsky; Porro, Van Hecke, Van de Ven, Udogie; Tonali, Fernandes; Kudus, Bergvall, Williams-Barnett; Solanke. Brighton Verbruggen; Kadioglu, Vuskovic, Struijk, Boscagli; Andres, Gross; Gomez, Hinshelwood, De Cuyper; Kostoulas. Confirmed XIs left to the 20:07 check."
     }
    },
-   "written_at": "2026-12-29T16:14:03Z"
+   "written_at": "2026-12-29T16:18:28Z"
   },
   "401879192": {
-   "overall": "Everton, 14th with 18 points and without a league win since early November (last five LDLLL), host Manchester City, 2nd with 34 points, in David Moyes' 600th game in charge of Everton; City come as clear favourites. Everton are without Norgaard (Achilles) and Jack Grealish, on loan from City and ineligible against his parent club, while Garner is back from his ban and Barry is available; City miss only Kovacic, and all three absences are in the numbers. Maresca hinted at rotation because of the busy schedule (club preview, 27 Dec) and Sports Mole expects Rulli to replace Donnarumma in goal after another costly error, but also says Haaland will not be rested; these are predictions, not facts, so they earn no size. Everton go to Leeds three days later while City have five days before Spurs. This evening's deep check found nothing newer than the 27-28 Dec pages, no confirmed XIs yet, and the referee is still not tied to this fixture.",
+   "overall": "Everton, 14th with 18 points and without a league win since early November (last five LDLLL), host Manchester City, 2nd with 34 points, in David Moyes' 600th game in charge of Everton; City come as clear favourites. Everton are without Norgaard (Achilles) and Jack Grealish, on loan from City and ineligible against his parent club, while Garner is back from his ban and Barry is available; City miss only Kovacic, and all three absences are in the numbers. Maresca hinted at rotation because of the busy schedule (club preview, 27 Dec) and Sports Mole expects Rulli to replace Donnarumma in goal after another costly error, but also says Haaland will not be rested; these are predictions, not facts, so they earn no size. Everton go to Leeds three days later while City have five days before Spurs. The referee is Chris Kavanagh, confirmed by the Premier League according to City Xtra on 27 December, and his card record is in the numbers; confirmed XIs are not out yet.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1395,7 +1406,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.7 cards",
-    "text": "The numbers say 3.7 cards. City were booked 2.4 a game away this season but only 1.4 in their last five, and Everton 1.9 at home, 2.6 lately; the numbers sit close to that recent form. The referee is still not tied to this fixture after the deep check, so the numbers use an average official; I do not move."
+    "text": "The numbers say 3.7 cards. City were booked 2.4 a game away this season but only 1.4 in their last five, and Everton 1.9 at home, 2.6 lately; the numbers sit close to that recent form. The referee is Chris Kavanagh and his card record is already counted, so I do not move."
    },
    "shots": {
     "lean": "same",
@@ -1412,7 +1423,8 @@
    "sources": [
     "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
     "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html",
-    "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899"
+    "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899",
+    "https://cityxtra.co.uk/match-coverage/match-officials-chris-kavanagh-to-referee-everton-vs-manchester-city-premier-league"
    ],
    "team_news": {
     "checked": "2026-12-29T16:14:03Z",
@@ -1447,7 +1459,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Chris Kavanagh",
+     "source": "https://cityxtra.co.uk/match-coverage/match-officials-chris-kavanagh-to-referee-everton-vs-manchester-city-premier-league"
+    }
    },
    "inputs": {
     "home": {
@@ -1457,7 +1472,7 @@
      "searched": "Deep check 29/12, before 16:13 UTC: search 'Maresca Donnarumma Haaland'; fetched Sports Mole predicted City XI (27/12 22:10: Rulli expected to replace Donnarumma, Haaland not rested; Kovacic the only absentee) and mancity.com preview (27/12 09:00: Maresca hinted at rotation; 28/12 press conference headline 'We're starting to gather momentum', no further text found)."
     },
     "referee": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Premier League referee appointments Hull City v Leeds, Tottenham v Brighton, Everton v Manchester City 29 December 2026' returned only premierleague.com appointment pages for Matchweeks 12/13 and a soccergraph.com MW16 page (old rounds, no match names; not fetched); search 'referee VAR appointed Hull City Leeds United 29 December MKM Stadium match officials': fetched leedsunited.com 'hull-city-match-officials-appointed' (Sept 2023, not this match) and inkl.com 'referee for hull city clash appointed' (David Webb at Elland Road, an older Championship game, not this match); Sports Mole previews of all three matches and the mancity.com preview (27/12) name no referee; an ESPN referee result was April 2026 (old, ESPN does not open). Earlier, 29/12 09:25 UTC: premierleague.com referee appointments matchweek 18 page (21/12/2026) lists ten referees without fixture names, so none can be tied to this match. Not found. An undated everton.news page naming Michael Oliver reads as last season's (2025-26) and is not used."
+     "searched": "Found 16:18 UTC 29/12/2026: City Xtra (27/12/2026, updated 28/12) quotes the Premier League's appointment: Chris Kavanagh, VAR Michael Salisbury. The 17:07 run's quick searches had missed it."
     },
     "lineups": {
      "status": "probable",
@@ -1465,7 +1480,7 @@
      "searched": "Sports Mole predicted XIs (27-28/12): Everton Pickford; Rohl, Tarkowski, Branthwaite, Mykolenko; Hackney, Garner; Dibling, Dewsbury-Hall, George; Barry. City Rulli; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson; Ndiaye, Cherki, Doku; Haaland. Confirmed XIs left to the 20:07 check."
     }
    },
-   "written_at": "2026-12-29T16:14:03Z"
+   "written_at": "2026-12-29T16:18:28Z"
   },
   "401885350": {
    "overall": "The Lisbon derby at the Luz: Benfica are 2nd with 40 points from 15 games after five straight league wins and are three behind leaders Porto, who played the day before; Sporting are 3rd with 33 points (WLWWW), seven behind Benfica, and need a win to stay in the race. Team news is unchanged: no injured or suspended players reported on either side, Sporting's Maxi Araújo is back from his ban (Lusa, 27 December), and Benfica's Leandro Barreiro, back from a long thigh injury, remains a doubt because reports differ, so the numbers count no absences. Marco Silva is expected by A Bola to pick his strongest side (Pavlidis, Schjelderup, Prestianni, Echeverri), with 12 days off before Arouca; Paulo Fonseca, in charge of Sporting since early November and in his first derby, has a back line steadied by young Eduardo Felicíssimo and hosts Santa Clara four days later, but nothing points to rotation in a derby. The referee is Fábio Veríssimo (VAR Bruno Esteves), confirmed by A Bola and Lusa; his card record and the derby's usual extra bookings are already counted. This evening's deep check found nothing newer than the 15:25 UTC view, so every stat stays at the numbers.",
