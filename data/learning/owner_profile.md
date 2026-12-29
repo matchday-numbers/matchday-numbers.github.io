@@ -169,6 +169,9 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
   mistakes, and use whatever you need to accomploish it." Undoes part of correction 3 of the same day, which left about
   1 stat in 6 without a take. Now every stat has one: a line likelier than in a usual game when there is one, else the
   one that comes closest. Never leave a stat without a take again.
+- Missing referees (29 Dec 2026), after the 17:07 run missed the referee of all three Premier League matches that night:
+  "Add both" = (1) when the quick search finds no referee, one deeper search per competition per run; (2) the 17:07
+  run's alert covers every match left that evening, not only the next 3 hours.
 
 ## Open questions they have not answered yet
 - (29 Dec 2026, for the end of February 2027) Move total shots to the new model too? Depends on the hidden comparison.

@@ -49,7 +49,8 @@ properly once, two days out, and checked once more just before kick-off. Each br
 | `lineups` | the 20:07 run, every match kicking off within 1.6 h whose view has no confirmed XI | the official XIs (out about 1 h before kick-off) compared with what the view assumed; see "Confirmed line-ups at 20:07" below | 1 / 2 (one page with both XIs covers the match; one line-ups roundup can cover several) |
 | `gaps` | 48-6 h, every 12 h at most | ONLY the inputs in `input_gaps` (e.g. the referee); keep the rest of `current_view` as it is | 2 / 2 |
 
-Budgets are a ceiling, not a target: stop when the facts are found. Re-use a page across matches (one league-wide
+Budgets are a ceiling, not a target: stop when the facts are found. Only the deeper referee search ("Inputs every stat
+needs") comes on top of them. Re-use a page across matches (one league-wide
 injury list or one referee appointments page covers every match on it). Nearest kick-offs come first; a run takes at
 most 35 matches (`MAX_PER_RUN`). The 17:07 run is the `deep` run (owner, 9 Dec 2026: "use this hour to develop further research just on the games that will be played today. I want this for all tasks at this hour."): it does ONLY the matches kicking off later that day (Madrid date), every one of them, whatever its stage. When
 `data/state/usage_mode.json` says "lean" (weekly usage ahead of pace), briefs cover only kick-offs within 24 h;
@@ -215,6 +216,16 @@ Every view also carries `inputs`, one entry per input, saying what was done:
   outlet that reprints them), shared by every match of that competition. If the list comes without the names of the
   matches (premierleague.com, 29 Dec 2026), use a page that names this match's referee: a club's site or an outlet
   quoting the appointment. Not published yet is a normal answer at 48 h: write what was fetched and when.
+- **Deeper referee search** (owner, 29 Dec 2026): when that quick search leaves any match of the competition without its
+  referee, do ONE more search per competition per run with WebSearch `mode: "extended"`: one query with the
+  competition, the round, the date and every match still missing. Skip it only when an official page read in this run
+  says the appointments are not out yet. It comes on top of the brief's `budget`, with one fetch per match it answers.
+  Its answer is a summary, not a source: write a name only after fetching a page it returned that names the referee of
+  THIS match (check the teams and the date: old seasons come up too), and give that page as the source. The clubs' own
+  match previews and officials pages often name him the day before. Still nothing: say so in
+  `inputs.referee.searched`, with the words "extended search". Every other search stays `mode: "standard"`: an extended
+  one costs several times more. Why: on 29 Dec 2026 the quick searches found only old pages for three Premier League
+  matches four hours before kick-off; extended ones found all three referees.
 - Where to look for referees: La Liga / Segunda: RFEF/LaLiga "designaciones arbitrales" (published 1-3 days before,
   reported by AS, Marca, Mundo Deportivo, DAZN, club sites); Serie A: AIA "designazioni" (2 days before; Gazzetta,
   TuttoMercatoWeb); Ligue 1: LFP "désignations" (L'Equipe, Foot Mercato); Premier League: premierleague.com
@@ -254,7 +265,8 @@ subagent ran on <id>, not 5.5". WebSearch and WebFetch may need loading with Too
 the batches yourself with the same rules, nearest kick-offs first.
 
 1. **Research = Sonnet 5.5.** Split each batch file into groups of at most 5 matches, one researcher per group (in
-   parallel). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
+   parallel). When a competition has several groups, name in the tasks the ONE group that looks up the referees for all its
+   matches (quick search and, if needed, the deeper one). Each one reads this file's "Research", "Inputs every stat needs" and "Team news and referee" sections and
    the briefs of its matches, does the research within each brief's `budget` (`full`: at least 3 pages from 2+
    outlets, one a preview/team-news page for that match, both teams, cross-check, and every item of "The questions
    list" answered or marked not found; `final` and `gaps`: only what the
@@ -279,10 +291,13 @@ the batches yourself with the same rules, nearest kick-offs first.
 
 ## End of every run: input check and alert (owner, 6 Dec 2026)
 
-After the merge and push, run `python tools/view_inputs.py --alert 3`. It lists every match kicking off within 3 hours
-that still misses an input (or has no view), with the stats it affects. If it lists any, first try once more to find
-them yourself (search, update the view, merge, push), run it again, and if anything is still listed send the owner one
-push notification: "Matchday Numbers: <n> match(es) kick off within 3 h without <inputs>: <match> (<what was
+After the merge and push, run `python tools/view_inputs.py --alert` (no number: it picks the window from the clock). It
+lists every match kicking off within 3 hours that still misses an input (or has no view), with the stats it affects; in
+the 17:07 run (any time from 17:00 to 19:59 Madrid) it lists every match left that day, because the 20:07 run's own alert
+comes too late for the 20:15-20:45 kick-offs (owner, 29 Dec 2026). If it lists any, first try once more to find
+them yourself (search, with the deeper referee search if this run has not done it for that competition; update the view,
+merge, push), run it again, and if anything is still listed send the owner one
+push notification: "Matchday Numbers: <n> match(es) kick off <within 3 h | tonight> without <inputs>: <match> (<what was
 searched>)". Add the coverage line (it now ends with "missing inputs: ...") to the run's final line.
 
 ## Team news and referee (since 2 Dec 2026: FotMob's feed is closed)

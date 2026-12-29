@@ -14,11 +14,13 @@ missing one is never a gap (no rejection, no re-run, no alert); `soft_missing` o
 
 A gap is allowed only with `inputs.<input>.searched` saying what was searched (checked by analyst_merge.py), and it
 stays a gap: analyst_briefs.py makes the view due again at every run, the coverage line counts it, and
-`python tools/view_inputs.py --alert 3` lists matches about to kick off with gaps (the run then notifies the owner).
+`python tools/view_inputs.py --alert` lists matches about to kick off with gaps (the run then notifies the owner): those
+within ALERT_HOURS, and from 17:00 to 19:59 Madrid (the 17:07 run) every match left that day (owner, 29 Dec 2026: the
+20:30 kick-offs were 3.3 h away, so nobody was told that three of them had no referee).
 `python tools/view_inputs.py --history 7` counts the matches that kicked off with gaps (weekly review).
 
   python tools/view_inputs.py [--within H]     gaps of posted matches kicking off within H hours (default 72)
-  python tools/view_inputs.py --alert H        same, exit 1 when any (for the end-of-run alert)
+  python tools/view_inputs.py --alert [H]      same, exit 1 when any (for the end-of-run alert; without H: alert_hours)
   python tools/view_inputs.py --history DAYS   matches that kicked off in the last DAYS without referee / team news
 """
 import argparse
@@ -27,12 +29,16 @@ import json
 import os
 import sys
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATS = ["goals", "corners", "cards", "shots", "shots_on_target"]
 NEEDED_FROM = {"home": 48, "away": 48, "referee": 48}  # hard inputs: hours before kick-off (team news 96 -> 48 on 8 Dec 2026: views at 72-48 h are light, no research)
 SOFT_FROM = {"lineups": 48}  # researched, never a gap (owner, 6 Dec 2026)
 COUNTS_FOR = {"home": STATS, "away": STATS, "referee": ["cards"], "lineups": STATS}
+ALERT_HOURS = 3            # the end-of-run alert covers kick-offs this close...
+EVENING_RUN = (17, 20)     # ...and from 17:00 to 19:59 Madrid (the 17:07 run) every kick-off left that day
+MADRID = ZoneInfo("Europe/Madrid")
 LINEUP_OK = ("confirmed", "expected", "probable")
 
 
@@ -68,6 +74,15 @@ def unexplained(view, hours):
     inp = (view or {}).get("inputs") or {}
     return [n for n in gaps(view, hours)
             if not (isinstance(inp.get(n), dict) and len(str(inp[n].get("searched") or "").strip()) >= 20)]
+
+
+def alert_hours(now):
+    """How many hours ahead the end-of-run alert looks at this moment."""
+    m = now.astimezone(MADRID)
+    if EVENING_RUN[0] <= m.hour < EVENING_RUN[1]:
+        midnight = (m + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+        return (midnight - m).total_seconds() / 3600
+    return ALERT_HOURS
 
 
 def stats_hit(names):
@@ -129,7 +144,7 @@ def history(days):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--within", type=float, default=72)
-    ap.add_argument("--alert", type=float)
+    ap.add_argument("--alert", type=float, nargs="?", const=-1)  # no number: alert_hours
     ap.add_argument("--history", type=int)
     a = ap.parse_args()
     if a.history:
@@ -138,12 +153,13 @@ def main():
         for x in rows:
             print("  " + x)
         return
-    within = a.alert if a.alert is not None else a.within
-    rows = report(within)
+    now = datetime.now(timezone.utc)
+    within = a.within if a.alert is None else alert_hours(now) if a.alert < 0 else a.alert
+    rows = report(within, now)
     for h, mid, name, comp, g in rows:
         hit = stats_hit([x for x in g if x != "view"]) if g != ["view"] else STATS
         print(f"{h:5.1f} h  {comp}: {name} ({mid}) missing {', '.join(g)} -> affects {', '.join(hit)}")
-    print(f"{len(rows)} matches kicking off within {within:g} h with missing inputs")
+    print(f"{len(rows)} matches kicking off within {within:.3g} h with missing inputs")
     if a.alert is not None and rows:
         sys.exit(1)
 

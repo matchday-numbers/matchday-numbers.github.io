@@ -1,5 +1,6 @@
 import os
 import sys
+from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import view_inputs  # noqa: E402
@@ -29,3 +30,23 @@ def test_unexplained_needs_searched():
 def test_stats_hit():
     assert view_inputs.stats_hit(["referee"]) == ["cards"]
     assert len(view_inputs.stats_hit(["home"])) == 5
+
+
+def test_the_evening_alert_covers_every_kick_off_left_that_day():
+    def at(*t):
+        return view_inputs.alert_hours(datetime(*t, tzinfo=timezone.utc))
+    assert at(2026, 12, 29, 9, 20) == view_inputs.ALERT_HOURS      # the 10:07 run
+    assert at(2026, 12, 29, 19, 20) == view_inputs.ALERT_HOURS     # the 20:07 run
+    ends = datetime(2026, 12, 29, 16, 14, tzinfo=timezone.utc)     # the 17:07 run of 29 Dec 2026: 20:30 and 21:45 in Madrid
+    for ko in ((19, 30), (20, 45)):
+        left = (datetime(2026, 12, 29, *ko, tzinfo=timezone.utc) - ends).total_seconds() / 3600
+        assert view_inputs.ALERT_HOURS < left < view_inputs.alert_hours(ends)
+    assert abs(at(2026, 7, 20, 15, 15) - 6.75) < 1e-9              # 17:15 in summer time: up to midnight, not beyond
+
+
+def test_the_alert_lists_a_late_kick_off_without_its_referee(monkeypatch):
+    now = datetime(2026, 12, 29, 16, 14, tzinfo=timezone.utc)
+    monkeypatch.setattr(view_inputs, "posted", lambda: {
+        "tonight": ("2026-12-29T19:30Z", "Hull v Leeds", "Premier League"), "tomorrow": ("2026-12-30T19:30Z", "Fulham v Arsenal", "Premier League")})
+    listed = [r[1] for r in view_inputs.report(view_inputs.alert_hours(now), now)]
+    assert listed == ["tonight"] and view_inputs.report(view_inputs.ALERT_HOURS, now) == []

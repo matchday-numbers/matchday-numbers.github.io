@@ -10,6 +10,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import actions_status  # noqa: E402
 import analyst_briefs as ab  # noqa: E402
 import analyst_merge as am  # noqa: E402
+import view_inputs as vi  # noqa: E402
 from model.judgement import JUDGE_HOURS, MAX_PCT  # noqa: E402
 
 NOW = datetime(2026, 12, 29, 9, tzinfo=timezone.utc)
@@ -30,6 +31,16 @@ def test_the_view_rules_say_what_the_code_does():
     assert f"most {ab.MAX_PER_RUN} matches" in rules and f"within {ab.LINEUP_WINDOW} h" in rules
     assert f"every {ab.GAP_RETRY_HOURS} h at most" in rules and f"last {ab.FINAL_FROM} h, once" in rules
     assert ab.DEEP_HOURS == {17} and ab.LINEUP_HOURS == {20}  # "17:xx = deep, 20:xx = lineups first"
+
+
+def test_the_referee_search_and_the_alert_are_the_ones_the_owner_chose():
+    """29 Dec 2026: a deeper search when the quick one finds no referee, and an evening alert for every match left."""
+    rules, agent = " ".join(read("tools", "analyst_rules.md").split()), read(".claude", "agents", "matchday-researcher.md")
+    assert 'ONE more search per competition per run with WebSearch `mode: "extended"`' in rules and '`mode: "extended"`' in agent
+    assert "view_inputs.py --alert`" in rules and "--alert 3" not in rules
+    assert f"kicking off within {vi.ALERT_HOURS} hours" in rules
+    assert f"from {vi.EVENING_RUN[0]}:00 to {vi.EVENING_RUN[1] - 1}:59 Madrid" in rules
+    assert all(vi.EVENING_RUN[0] <= h < vi.EVENING_RUN[1] for h in ab.DEEP_HOURS)
 
 
 def test_every_tool_and_section_the_tasks_are_sent_to_exists():
