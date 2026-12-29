@@ -62,8 +62,8 @@ holds and change the lean, size or call only where the news changed, and say wha
 A brief per match (from `tools/analyst_briefs.py`): competition, kick-off, teams, table positions and form,
 win/draw/loss probabilities, and for each stat the numbers' expected total (home/away split, before any
 judgement) and `site_call`: the take line the site highlights for the numbers alone (an over or under line with
-at least an 80% chance that is also likelier here than in a usual game of the competition; "none" when nothing stands
-out; your size moves it, since the take is recomputed from the moved numbers), plus missing players, referee,
+at least an 80% chance; every stat has one, a line likelier here than in a usual game of the competition when there is
+one, else the closest to it; your size moves it, since the take is recomputed from the moved numbers), plus missing players, referee,
 derby/stakes flags, `already_counted` (every adjustment the numbers already made, with its effect: do not size
 these again), hours left to kick-off and `max_adjust_pct` (25).
 

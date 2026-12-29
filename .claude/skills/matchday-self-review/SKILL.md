@@ -59,7 +59,7 @@ then makes it live). The model 2 vs model 3 comparison is closed (model 3 won on
 |---|---|---|
 | numbers: bias, error, take80 calibration, an adjustment kind hurting | `model/combined.py` / `tuned_combined.json` (total shots: `tuned_recipe.json` "tuning"/"rating") | backtest (step 6) |
 | subjective view: leans on a stat wrong, or the take worse than the numbers | a line in lessons.md "For the subjective view" (the analyst task reads it) | the held finding itself, n ≥ 30 |
-| anything the owner decided (owner_profile.md "Decisions", which stats use the new model, `tuned_recipe.json` "owner", the call rule (80% and likelier than usual), the competitions) | **no change**: write a proposal with the evidence in review_report.md and send a push notification | owner says yes |
+| anything the owner decided (owner_profile.md "Decisions", which stats use the new model, `tuned_recipe.json` "owner", the call rule (80%, one for every stat, likelier than usual first), the competitions) | **no change**: write a proposal with the evidence in review_report.md and send a push notification | owner says yes |
 
 6. **Backtest gate** (numbers route). Make the change, then `COMBINED_TEST_ONLY=1 python -m backtest.combined` (about a
    minute; without the variable it also fits the weights again on the earlier seasons, which is what to do when the fix

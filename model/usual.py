@@ -49,7 +49,7 @@ def rate(h, line):
     return sum(c for t, c in h["hist"].items() if int(t) > float(line)) / n if n else None
 
 
-MIN_EDGE = 0.01  # a call must be at least this much more likely than in a usual game of the competition
+MIN_EDGE = 0.01  # a line this much more likely than in a usual game of the competition is picked before any other
 
 
 def usual_of(c, h):
@@ -59,20 +59,21 @@ def usual_of(c, h):
 
 
 def pick_take(cands, h=None):
-    """The call from model/core.py take_line candidates (an over or under line with 80%+ chance). Only lines this
-    match makes MORE likely than a usual game in the competition count (h = usual histogram): an 80% line that
-    happens 85% of the time anyway says nothing, so it is never highlighted (critique of 29 Dec 2026; until then
-    shown lines came first and about 1 call in 8 was less likely than usual). Among those, shown lines first, then
-    the side that beats usual by more; ties go to the over. None = nothing unusual about this stat. Without usual
-    rates: shown lines first, then the tightest. Returns {"side", "line", "p", "shown"}. app.js takeLine mirrors it."""
+    """The best call for one stat, from the model/core.py take_line candidates (an over and an under line with 80%+
+    chance). EVERY stat gets one (owner, 29 Dec 2026: "I still want an our take for each and every stat").
+    Lines this match makes more likely than a usual game of the competition come first (h = usual histogram): among
+    them shown lines, then the side that beats usual by more; ties go to the over. When neither line beats usual, the
+    one that comes closest to it. Without usual rates: shown lines first, then the tightest. None only without
+    candidates (estimates made before 17 Nov 2026 can have a stat with no 80% line). Tested on 2024-25 and 2025-26
+    (33,566 calls): 84.4% came true against 79.5% in usual games; with shown lines first and no regard for usual (the
+    rule until 29 Dec) 84.2% against 79.8%. Returns {"side", "line", "p", "shown"}. app.js takeLine mirrors it."""
     c = [{"side": side, **v} for side, v in (cands or {}).items() if v]
 
     def edge(x):
         return x["p"] - usual_of(x, h) if h else -x["p"]
-    if h:
-        c = [x for x in c if edge(x) >= MIN_EDGE - 1e-9]
-    if any(x["shown"] for x in c):
-        c = [x for x in c if x["shown"]]
+    beats = [x for x in c if edge(x) >= MIN_EDGE - 1e-9] if h else c
+    if beats:
+        c = [x for x in beats if x["shown"]] or beats
     return max(c, key=lambda x: (round(edge(x), 9), x["side"] == "over")) if c else None
 
 
@@ -91,7 +92,7 @@ def candidates(s):
 
 def calls(stats, comp_usual=None):
     """The highlighted call of every stat in one match (what the site shows): {stat: {"side", "line", "p", "shown",
-    "usual"}}; usual = how often the same line comes true in the competition. A stat with nothing unusual has none.
+    "usual"}}; usual = how often the same line comes true in the competition. Every stat has one.
     stats = our take (numbers moved by the view) when there is one, else the numbers; comp_usual = usual.json[comp]."""
     out = {}
     for st, s in (stats or {}).items():

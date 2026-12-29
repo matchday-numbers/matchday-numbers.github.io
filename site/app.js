@@ -249,9 +249,10 @@ function usualRate(u, line) {
   for (const [t, c] of Object.entries(u.hist)) if (+t > +line) over += c;
   return over / u.n;
 }
-// Our call: a line with an 80%+ chance that is also likelier here than in a usual game of the competition
-// (model/usual.py pick_take). The data run saves each match's calls with its estimate and they freeze at kick-off, so the
-// page shows those; the rule below only serves estimates without saved calls. No call = nothing unusual in that stat.
+// Our call, one for every stat: a line with an 80%+ chance, first one that is likelier here than in a usual game of the
+// competition, else the one that comes closest (model/usual.py pick_take). The data run saves each match's calls with its
+// estimate and they freeze at kick-off, so the page shows those; the rule below only serves estimates without saved calls.
+// No call = no 80% line was stored for that stat (some matches of early Nov 2026).
 const TAKE_P = 0.8, MIN_EDGE = 0.01;
 function takeCands(s) {
   if (s.take_line) return s.take_line;
@@ -271,8 +272,8 @@ function takeLine(s, m, stat) {
     const over = u ? usualRate(u, v.line) : null, usual = u ? (side === "over" ? over : 1 - over) : null;
     return { side, ...v, usual, edge: u ? v.p - usual : -v.p };
   });
-  if (u) c = c.filter(x => x.edge >= MIN_EDGE - 1e-9);
-  if (c.some(x => x.shown)) c = c.filter(x => x.shown);
+  const beats = u ? c.filter(x => x.edge >= MIN_EDGE - 1e-9) : c;
+  if (beats.length) c = beats.some(x => x.shown) ? beats.filter(x => x.shown) : beats;
   c.sort((a, b) => (Math.abs(b.edge - a.edge) > 1e-9 ? b.edge - a.edge : (a.side === "over" ? -1 : 1)));
   return c[0] || null;
 }
@@ -322,9 +323,12 @@ function ourCall(stat, s, m) {
   let line;
   if (tl) {
     line = `${tl.side} ${tl.line} ${lab} (${pct(tl.p)}), around ${fx(s.total)} expected`;
-    if (tl.usual != null) line += `. ${name} games ${tl.side === "over" ? "go over" : "stay under"} ${tl.line} in ${pct(tl.usual)} of matches`;
+    if (tl.usual != null) {
+      const gap = tl.p - tl.usual;  // say it plainly when the call is no likelier than in any other match
+      line += `. ${name} games ${tl.side === "over" ? "go over" : "stay under"} ${tl.line} in ${pct(tl.usual)} of matches${gap >= MIN_EDGE - 1e-9 ? "" : gap > -MIN_EDGE ? ", so about as likely here as in any other" : ", so a little less likely here than usual"}`;
+    }
   } else {
-    line = `around ${fx(s.total)} ${lab} expected, and no line stands out from a usual ${name} game`;
+    line = `around ${fx(s.total)} ${lab} expected; none of the lines shown had an ${pct(TAKE_P)} chance`;
   }
   if (stat === "goals") {
     const r = [[s.home_win, `${m.home.short} win`], [s.draw, "a draw"], [s.away_win, `${m.away.short} win`]].sort((a, b) => b[0] - a[0])[0];
@@ -826,9 +830,9 @@ function callsSummary(C) {
     </details>`;
 }
 function callsSection(C, rows) {
-  if (!C || !C.matches) return `<section><h2>Our calls, match by match</h2><p class="empty">None scored yet. Every match gets up to one call per stat, frozen at kick-off and scored here after the final whistle.</p></section>`;
+  if (!C || !C.matches) return `<section><h2>Our calls, match by match</h2><p class="empty">None scored yet. Every match gets one call per stat, frozen at kick-off and scored here after the final whistle.</p></section>`;
   return `<section><h2>Our calls, match by match</h2>
-    <p class="small" style="max-width:70ch">For every match we highlight up to one call per stat: an over or under line with at least an 80% chance that is also likelier than in a usual game of the competition. Lines like that come true most of the time anyway, so the fair question is how much more often ours do. Until 29 Dec 2026 a call could also be a line that was less likely than usual.</p>
+    <p class="small" style="max-width:70ch">For every match we highlight one call per stat, our best one: an over or under line with at least an 80% chance, picked for being likelier in this match than in a usual game of the competition. When no line is, it's the one that comes closest. Lines like that come true most of the time anyway, so the fair question is how much more often ours do.</p>
     ${callsSummary(C)}
     ${rows && rows.matches.length ? `<h3 style="margin-top:22px">Latest matches</h3><ul class="calls">${rows.matches.slice(0, 8).map(r => callRow(r, rows.teams)).join("")}</ul>
       <p><a class="btn" href="#/calls">Every match, with filters</a></p>` : ""}</section>`;
@@ -840,12 +844,12 @@ async function renderCalls() {
   const st = { comp: "", view: "", shown: 60 };
   const comps = Object.keys(LEAGUES).filter(k => D.matches.some(r => r.comp === k));
   app.innerHTML = `<section class="hero turf"><div class="wrap"><h1>Our calls, match by match</h1>
-    <p class="sub" style="margin-top:8px;max-width:64ch">Up to one call per stat for every match: an over or under line with at least an 80% chance, likelier than in a usual game. Frozen at kick-off and scored together, misses included.</p></div></section>
+    <p class="sub" style="margin-top:8px;max-width:64ch">One call per stat for every match: our best over or under line with at least an 80% chance. Frozen at kick-off and scored together, misses included.</p></div></section>
     ${wrap(`${BANNER}<div class="cfilters">
       <label>Competition <select data-f="comp"><option value="">All</option>${comps.map(k => `<option value="${k}">${h(LEAGUES[k])}</option>`).join("")}</select></label>
       <label>Matches <select data-f="view"><option value="">All</option><option value="view">Moved by a subjective view</option><option value="numbers">Numbers as they were</option></select></label>
     </div><p class="small" data-sum></p><div data-list></div>
-    <p class="sub small">Calls for matches before 23 Nov 2026 were worked out afterwards from the estimate frozen at kick-off, with the same rule the site used to highlight them. <a href="#/accuracy">Back to the track record</a>.</p>`)}`;
+    <p class="sub small">Calls for matches before 23 Nov 2026 were worked out afterwards from the estimate frozen at kick-off, with the same rule the site used to highlight them; some of the first ones have fewer than five, because those estimates stored fewer lines. <a href="#/accuracy">Back to the track record</a>.</p>`)}`;
   const draw = () => {
     const rs = D.matches.filter(r => (!st.comp || r.comp === st.comp) && (!st.view || (st.view === "view") === !!r.view));
     const calls = rs.reduce((a, r) => a + r.n, 0), hits = rs.reduce((a, r) => a + r.hits, 0), all = rs.filter(r => r.hits === r.n).length;
@@ -944,7 +948,7 @@ function renderAbout() {
   <li><b>Shots</b> still come from the method used until 29 December 2026 (45% base, 55% adjustments, with recent form counted at about twice its measured size). The new method was better on shots overall but not in every competition, so it runs hidden until it proves itself.</li>
   <li><b>Probabilities.</b> Goals use a Dixon-Coles model for win/draw/loss, likely scores and over/under. Corners, cards and shots use a negative binomial distribution, which allows for more spread than a simple average suggests.</li>
   <li><b>Subjective view.</b> In the 3 days before kick-off, every match gets a subjective view, written by an AI (Claude) from the latest news and not checked by a person first (team news, rotation, motivation, a new manager, the referee): for each stat, whether judgement leans higher or lower than the numbers, by how much (at most 25% either way), and why. It's written when the match enters the 3-day window, researched in full 2 days before and checked again in the last hours before kick-off. Matches further away have the numbers only.</li>
-  <li><b>Our take.</b> The expected numbers you see on a match page are our take: the numbers moved by the subjective view, with every percentage, range and likely score worked out again from the moved number. Each stat shows five lines centred on its expected number, so a high-scoring match and a low-scoring one show different lines, and at most one of them is highlighted, our call: an over or under line with at least an 80% chance that is also likelier here than in a usual game of the same competition. If no line does both, nothing is highlighted: that stat looks like any other match. When the call sits beyond the five bars, it is added as an extra row. The faint tick and "usual" figure on each line show how often games in the same competition (last season and this one) go over it, so you can see how much of a high percentage is just what usually happens. Its "Why" box keeps the full working: the reasoning in words, the base, each adjustment, and the subjective view with its size, next to the numbers alone. Without a view (more than 3 days before kick-off, or none written), that line is labelled "The numbers" instead of "Our take".</li></ol>
+  <li><b>Our take.</b> The expected numbers you see on a match page are our take: the numbers moved by the subjective view, with every percentage, range and likely score worked out again from the moved number. Each stat shows five lines centred on its expected number, so a high-scoring match and a low-scoring one show different lines, and one is highlighted, our call: an over or under line with at least an 80% chance. Lines that are likelier here than in a usual game of the same competition come first; if none is, the call is the one that comes closest, and the text says it's about as likely as in any other match. When the call sits beyond the five bars, it is added as an extra row. The faint tick and "usual" figure on each line show how often games in the same competition (last season and this one) go over it, so you can see how much of a high percentage is just what usually happens. Its "Why" box keeps the full working: the reasoning in words, the base, each adjustment, and the subjective view with its size, next to the numbers alone. Without a view (more than 3 days before kick-off, or none written), that line is labelled "The numbers" instead of "Our take".</li></ol>
   <p>Finished matches from before estimates started show a "model check": what the method would have said using only earlier games. It's labelled as such and isn't part of the track record.</p>
   <h2>What it can't do</h2>
   <ul><li>Team news is only as good as the news reports behind it, it is refreshed with the subjective view (not every three hours), and doubtful players aren't counted.</li>

@@ -28,8 +28,8 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Subjective view is KEY; written only within 48 h (window replaced 18 Nov 2026, see below); it moves the numbers into "our take", max ±25% (15 Nov 2026).
 - Süper Lig and MLS removed; never re-add (15 Nov 2026).
 - The highlighted take is an over or under line with an 80%+ chance; when none of the 5 bars reaches 80%, go
-  further out and add an extra row (they chose "go further out", 17 Nov 2026). Since 29 Dec 2026 it must also be
-  likelier than in a usual game (point 3 of the five corrections, see below); otherwise nothing is highlighted.
+  further out and add an extra row (they chose "go further out", 17 Nov 2026). Every stat always has
+  one (29 Dec 2026, see "Our take for every stat" below).
 - They accepted the critique's honesty fixes without pushback: card bans only for the next match, no double
   counting in views, "The numbers" label without a view (17 Nov 2026).
 
@@ -163,6 +163,12 @@ replaces an older line, mark the old line "(replaced <date>)" instead of deletin
 - Scheduled tasks (29 Dec 2026): "review both the scheduled tasks to check if they are adapted to the current model or
   updates you recently made and check for any improvements as well. no miskates, use whatever you need." Done: both
   prompts match the new model and the safety net; the analyst's instructions now live in one file, checked by a test.
+
+- Our take for every stat (29 Dec 2026): "I still want an our take for each an every stat. This should be the best take
+  for that stat so we can keep a record of every game according to the takes as we used to in the past. SO change it. No
+  mistakes, and use whatever you need to accomploish it." Undoes part of correction 3 of the same day, which left about
+  1 stat in 6 without a take. Now every stat has one: a line likelier than in a usual game when there is one, else the
+  one that comes closest. Never leave a stat without a take again.
 
 ## Open questions they have not answered yet
 - (29 Dec 2026, for the end of February 2027) Move total shots to the new model too? Depends on the hidden comparison.

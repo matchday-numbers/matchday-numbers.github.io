@@ -78,11 +78,12 @@ excluded from the model. State per season in `data/state/<YYZZ>/` (season Jul–
   `adjust_pct`/100) (max ±25%; old views with a lean but no size get ±5%), probabilities recomputed; stored as
   `prediction.take` beside the unchanged `prediction.stats`. The site shows the take everywhere (Expected numbers, lines,
   strip, fixture cards via `site_data.pred_summary`); each stat shows 5 bars centred on its expected total (`core.show_lines`, `over_show`; scoring keeps the fixed
-  `LINES` in `over`) and AT MOST ONE highlighted line, the take (owner, 17 Nov 2026; since 29 Dec 2026 also ≥1 point
-  likelier than in a usual game, `model/usual.py` MIN_EDGE, else nothing is highlighted): an over or under line with ≥80% chance
+  `LINES` in `over`) and EXACTLY ONE highlighted line per stat, the take (owner, 17 Nov 2026; "I still want an our take
+  for each and every stat", 29 Dec 2026: never leave a stat without one): an over or under line with ≥80% chance
   (`model/core.py` TAKE_P, `take_line`: per side the tightest line ≥80% from the full distribution, shown lines first,
   else beyond the bars → extra highlighted row in line order; `model/usual.py` `pick_take`, mirrored by app.js `takeLine`:
-  shown first, then the side where the match beats a usual game by more, ties → over). Each line also shows a tick +
+  first the lines ≥1 point likelier than in a usual game (MIN_EDGE): shown ones, then the bigger gap, ties → over; when
+  none is, the one closest to usual, and the text says "about as likely here as in any other"). Each line also shows a tick +
   "usual NN%" from `site/data/usual.json` (run.py writes it every run, last season + this one, all 11 comps) and the
   take's text says how often games in the comp do the same. Older estimates without `take_line`: same rule on shown lines.
   Briefs carry the same call as `site_call`. Then
