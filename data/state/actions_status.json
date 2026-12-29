@@ -1,197 +1,21 @@
 {
- "written_at": "2026-12-29T21:25:27+00:00",
+ "written_at": "2026-12-29T22:10:48+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
-  "latest": "success",
-  "latest_at": "2026-12-29T20:45:02Z",
-  "failed": [],
-  "runs": [
-   {
-    "id": 52610118281,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T20:45:02Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52610118281",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52603868588,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T20:09:47Z",
-    "title": "Analyst view: Leeds v Everton (light stage)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52603868588",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52603643368,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T20:08:28Z",
-    "title": "Analyst view: Benfica v Sporting line-up check (XIs not out ~20:10 UTC)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52603643368",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52598011344,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T19:36:11Z",
-    "title": "Analyst view: Everton v Man City line-up check (XIs not out at 19:35 \u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52598011344",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52574077132,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T17:23:20Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52574077132",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52562117092,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T16:18:53Z",
-    "title": "Analyst views: referees found for tonight's three Premier League matc\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52562117092",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52561260177,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T16:14:23Z",
-    "title": "Analyst views: deep check for Benfica-Sporting, Hull-Leeds, Spurs-Bri\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52561260177",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52560632545,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T16:11:05Z",
-    "title": "Analyst view: Casa Pia-Famalic\u00e3o deep re-check (referee re-verified)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52560632545",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   }
-  ]
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "tests": {
-  "latest": "success",
-  "latest_at": "2026-12-29T16:47:42Z",
-  "failed": [],
-  "runs": [
-   {
-    "id": 52567479891,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T16:47:42Z",
-    "title": "Analyst runs: the 10:07 alert covers every kick-off up to 17:45 (owne\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52567479891",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 52566373429,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T16:41:44Z",
-    "title": "Analyst runs: one deeper search for a missing referee, and the 17:07 \u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52566373429",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 52555606961,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T15:44:28Z",
-    "title": "Our take for every stat again: the best 80% line, likelier than usual\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52555606961",
-    "jobs": {
-     "test": "success"
-    }
-   },
-   {
-    "id": 52551112335,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T15:20:35Z",
-    "title": "Scheduled tasks kept in step with the new model: view rules, status f\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52551112335",
-    "jobs": {
-     "test": "success"
-    }
-   }
-  ]
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "health": {
-  "latest": "success",
-  "latest_at": "2026-12-29T15:05:30Z",
-  "failed": [],
-  "runs": [
-   {
-    "id": 52548253351,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T15:05:30Z",
-    "title": "health",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52548253351",
-    "jobs": {
-     "health": "success"
-    }
-   }
-  ]
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "alarms": {
-  "open": []
+  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T20:45:27.253805+00:00",
-  "live_meta_updated_at": "2026-12-29T20:45:27.253805+00:00",
+  "repo_meta_updated_at": "2026-12-29T21:25:27.547166+00:00",
+  "live_meta_updated_at": "2026-12-29T21:25:27.547166+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
