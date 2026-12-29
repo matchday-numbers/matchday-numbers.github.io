@@ -28,6 +28,15 @@ def dump(path, obj):
         json.dump(rnd(obj), f, ensure_ascii=False, separators=(",", ":"))
 
 
+def in_league_phase(m, season):
+    """True when a European match counts for the league-phase table. ESPN names the phase ("league-phase", then the
+    knockout rounds); matches stored before it did (until Oct 2026) have none and are told by date and round note."""
+    phase = m.get("phase")
+    if phase:
+        return phase == "league-phase"
+    return not m.get("round") and m["date"] < f"20{season[2:]}-02-05"
+
+
 def write(root, season, now, matches, events, summaries, fd, team_map, espn_teams, squad, pdir, scored, log, reports, retro=None):
     retro = retro or {}
     out = os.path.join(root, "site", "data")
@@ -130,7 +139,7 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
         t = {}
         ms = matches[lg]
         for m in ms:
-            if lg in EUROPE and m["date"] >= f"20{season[2:]}-01-25":
+            if lg in EUROPE and not in_league_phase(m, season):
                 continue  # knockout rounds are not part of the league phase table
             for side, gf, ga in (("home", m["hg"], m["ag"]), ("away", m["ag"], m["hg"])):
                 me = tid(lg, m[side])

@@ -52,19 +52,33 @@ def merge_league(league, season, fd_matches, espn_events, summaries, fd_of_espn,
     out = []
     report = {"verified": 0, "single": 0, "conflict": 0, "conflicts": []}
 
+    def pair(e):
+        return fd_of_espn.get(e["home"]["espn_id"]), fd_of_espn.get(e["away"]["espn_id"])
+
+    rows_of = {}
+    for m in fd_matches:
+        rows_of[(m["home"], m["away"])] = rows_of.get((m["home"], m["away"]), 0) + 1
+
     def find(m):
         d = date.fromisoformat(m["date"])
-        for e in espn_done:
-            if e["espn_id"] in used:
-                continue
-            if fd_of_espn.get(e["home"]["espn_id"]) == m["home"] and fd_of_espn.get(e["away"]["espn_id"]) == m["away"]:
-                if abs((date.fromisoformat(e["kickoff"][:10]) - d).days) <= 1:
-                    return e
+        same = [e for e in espn_done if e["espn_id"] not in used and pair(e) == (m["home"], m["away"])]
+        for e in same:
+            if abs((date.fromisoformat(e["kickoff"][:10]) - d).days) <= 1:
+                return e
+        # A home/away pair meets once per league season, so one row in each source is the same match even when the
+        # dates differ: football-data.co.uk keeps a postponed match on its first date (Rayo-Athletic, 2026-27, was
+        # counted twice). A play-off rematch is a different match unless the score says otherwise.
+        if len(same) == 1 and rows_of[(m["home"], m["away"])] == 1:
+            e = same[0]
+            if "playoff" not in (e.get("season_slug") or "") or (e.get("hg"), e.get("ag")) == (m.get("hg"), m.get("ag")):
+                return e
         return None
 
     for m in fd_matches:
         rec = dict(m)
         e = find(m)
+        if e and abs((date.fromisoformat(e["kickoff"][:10]) - date.fromisoformat(m["date"])).days) > 1:
+            rec["date"] = e["kickoff"][:10]  # the day it was played
         rec["checks"] = {}
         rec["sources"] = [primary]
         if e:
@@ -75,10 +89,11 @@ def merge_league(league, season, fd_matches, espn_events, summaries, fd_of_espn,
             for stat, (hk, ak, key, tol) in CHECKS.items():
                 fh, fa = m.get(hk), m.get(ak)
                 eh, ea = _espn_val(e, s, "home", key), _espn_val(e, s, "away", key)
-                if fh is None and eh is not None:
+                have_fd, have_espn = None not in (fh, fa), None not in (eh, ea)  # one side missing = not usable
+                if not have_fd and have_espn:
                     rec[hk], rec[ak] = eh, ea
                     rec["checks"][stat] = "single"
-                elif eh is None or (s is None and key is not None):
+                elif not have_fd or not have_espn:
                     rec["checks"][stat] = "single"
                 elif abs(fh - eh) <= tol and abs(fa - ea) <= tol:
                     rec["checks"][stat] = "verified"
@@ -127,7 +142,8 @@ def europe_records(league, espn_events, summaries, season):
         s = summaries.get(e["espn_id"])
         rec = record_from_espn(league, season, e, s, e["home"]["espn_id"], e["away"]["espn_id"])
         rec.update({"espn_id": e["espn_id"], "kickoff": e["kickoff"], "venue": (s or {}).get("venue") or e.get("venue"),
-                    "sources": ["ESPN"], "checks": {k: "single" for k in CHECKS}, "round": e.get("round")})
+                    "sources": ["ESPN"], "checks": {k: "single" for k in CHECKS}, "round": e.get("round"),
+                    "phase": e.get("season_slug")})
         out.append(finish(rec))
     out.sort(key=lambda r: r["kickoff"])
     return out

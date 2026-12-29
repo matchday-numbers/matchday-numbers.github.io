@@ -71,7 +71,8 @@ def next_fixtures(events, now):
 def likely_suspended(league, team, players, matches):
     """Players probably banned for the team's NEXT league match, from cards only.
     Red card in the last league match -> 1 match. Yellow accumulation:
-    La Liga every 5th yellow; Premier League 5th yellow within 19 games, 10th within 32."""
+    La Liga every 5th yellow; Premier League 5th yellow within 19 games, 10th within 32; UEFA competitions the 4th,
+    then every 2nd (uefa.com, 2026-27 rule; it was the 3rd, 5th, 7th until 2025-26)."""
     games = team_games(matches, team)
     if not games:
         return []
@@ -91,7 +92,7 @@ def likely_suspended(league, team, players, matches):
         before = total - y_last
         n = len(games)
         if league in ("champions-league", "europa-league", "conference-league"):
-            hit = (before < 3 <= total) or (total >= 5 and total % 2 == 1 and before < total)  # UEFA: 3rd, then 5th, 7th...
+            hit = total >= 4 and total // 2 > before // 2  # UEFA since 2026-27: 4th yellow, then 6th, 8th...
         elif league == "premier-league":
             hit = (before < 5 <= total and n <= 19) or (before < 10 <= total and n <= 32)
         else:  # La Liga's rule (every 5th yellow); other leagues' rules differ in detail, so this is approximate

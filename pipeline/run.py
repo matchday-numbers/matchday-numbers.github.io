@@ -12,7 +12,7 @@ import shutil
 import sys
 import traceback
 import unicodedata
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -221,7 +221,10 @@ def news_from_view(view, now):
     if not isinstance(tn, dict) or not tn.get("checked"):
         return None
     try:
-        if now - datetime.fromisoformat(str(tn["checked"]).replace("Z", "+00:00")) > NEWS_MAX_AGE:
+        checked = datetime.fromisoformat(str(tn["checked"]).replace("Z", "+00:00"))
+        if checked.tzinfo is None:  # written without a time zone: read as UTC instead of stopping the run
+            checked = checked.replace(tzinfo=timezone.utc)
+        if now - checked > NEWS_MAX_AGE:
             return None
     except ValueError:
         return None
