@@ -1,109 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401878732": {
-   "overall": "Newcastle, 8th with 25 points and the best side in the division over the last five rounds (four wins, 4-1 at Brentford last time), host Manchester City, 2nd with 31 points and six behind Arsenal but without a win in four league away games; the numbers give Newcastle 29%, the draw 27% and City 44%, with about 3.0 goals. Newcastle miss Yoane Wissa (fifth yellow, counted) and now also Tino Livramento (hamstring, out over Christmas per two outlets), which goes into the numbers with this update; captain Dan Burn (ankle, late fitness test) and Amar Dedic (hamstring, 'race against time') are doubts the numbers do not count, so Lewis Miley may play at right-back, while Sven Botman is reported to have passed fit. City are without only Mateo Kovacic (counted); Antoine Semenyo is back and Erling Haaland, who has scored in five league games running, is expected to start, with Enzo Maresca saying he will be rested at some point but not when. Both sides play again three to four days later (City at Everton, Newcastle v Forest), Matthias Jaissle wants his side to take control from the start, and Stuart Attwell referees (counted); Confirmed XIs (The False 9, 18:57 UK, one report so far): Burn starts and captains, Botman and Dedic are on the bench, Miley and Hall are the full-backs; City start Haaland, Semenyo and Doku with Bouaddi in for Cherki. With Burn fit I drop the small lift I had given goals and stay at the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 goals",
-    "text": "The numbers say 3.0 goals (Newcastle 1.3, City 1.7), already trimming Newcastle for Wissa's ban and Livramento's injury. I had added 3% for a patched back line with Burn and Dedic doubtful, but the confirmed XIs (one report, The False 9, 18:57 UK) have Burn starting as captain next to Thiaw with Miley and Hall at full-back and Dedic fit on the bench, so I undo it and stay at 3.0. City start Haaland, Semenyo and Doku, with Cherki benched for Bouaddi, which slightly dulls their creativity but not enough to move goals."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.5 corners",
-    "text": "The numbers say 10.6 corners (Newcastle 5.5, City 5.1). Newcastle's wide play through Barnes and Murphy has won them 43 corners in their last six, which momentum already lifts by about 7%, and they gave away only 17 in that run, which already trims City. The full-back changes do not clearly push corners either way, so I stay at 10.6. Confirmed XIs as expected for the wide players: Barnes and Murphy start for Newcastle, Doku and Semenyo for City."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5 cards",
-    "text": "The numbers say 5.1 cards (Newcastle 2.5, City 2.6), now including Stuart Attwell's 4.5 a game and Newcastle's 19 bookings in their last six. Newcastle's 2.5 is flagged low next to their 3.3 a game at home, but the research found no reason in discipline or style for a bigger gap, and City have been booked only 1.2 a game in their last five away, so I stay at 5.1. Burn, Nico González and Jacob Ramsey all start on four bookings, one short of a ban, which if anything argues for care; I stay at 5.1."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 27 shots",
-    "text": "The numbers say 27.3 shots (Newcastle 11.8, City 15.6), with City's 91 shots in their last six already adding about 3%. Newcastle take 13.8 a game at home and Jaissle wants them on the front foot, while City create through Cherki and Doku with Haaland expected to start; nothing concrete points to fewer or many more shots, so I stay at 27.3. Confirmed XIs (one report): City bench Cherki for the more defensive Bouaddi but keep Haaland, Semenyo and Doku up front; a single creator benched with Foden also on the bench is not enough to cut City's shots, so I stay at 27.3."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9 on target",
-    "text": "The numbers say 9.0 on target (Newcastle 4.1, City 5.0), with City's side trimmed about 2.5% because Newcastle allowed only 23 on target in their last six. A patched Newcastle right side could give City cleaner chances, but Burn starts after all (confirmed XIs, one report), so I stay at 9.0."
-   },
-   "sources": [
-    "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
-    "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit",
-    "https://www.soccernews.com/man-city-out-to-end-away-day-blues-on-boxing-day/410598/",
-    "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html",
-    "https://sportsmole.co.uk/football/man-city/predicted-lineups/haaland-decision-how-man-city-could-line-up-against-newcastle_611730.html",
-    "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620",
-    "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash",
-    "https://thefalse9.com/2026/12/newcastle-vs-man-city-confirmed-lineups-26-december.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-26T16:15:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Yoane Wissa",
-       "reason": "suspended, 5th yellow",
-       "source": "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html"
-      },
-      {
-       "name": "Tino Livramento",
-       "reason": "hamstring injury",
-       "source": "https://britbrief.co.uk/sports/football/newcastle-injury-latest-burn-botman-dedic-updates.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Dan Burn",
-       "reason": "ankle, late fitness test (Jaissle: 'a big question mark')",
-       "source": "https://www.newcastleunited.com/en/news/matthias-jaissles-team-news-update-big-question-mark-over-burn-ahead-of-boxing-day-city-visit"
-      },
-      {
-       "name": "Amar Dedic",
-       "reason": "hamstring, race against time",
-       "source": "https://sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Mateo Kovacic",
-       "reason": "injury, out until January (Maresca)",
-       "source": "https://mancity.com/news/mens/newcastle-united-v-manchester-city-enzo-maresca-injury-update-and-team-news-63933620"
-      }
-     ],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Stuart Attwell",
-     "source": "https://www.newcastleunited.com/en/news/match-officials-revealed-for-boxing-day-clash"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "26/12 ~16:00 UTC: newcastleunited.com Jaissle update (~23/12), Sports Mole preview (upd. 25/12), Brit Brief injury latest (21/12), SoccerNews (24/12); nothing newer on Burn/Dedic"
-    },
-    "away": {
-     "searched": "Sports Mole preview and Haaland line-up piece (24/12), SoccerNews (24/12), livescore Maresca quotes (undated); Maresca's own pre-match presser not found"
-    },
-    "referee": {
-     "searched": "newcastleunited.com 'Match officials revealed for Boxing Day clash'"
-    },
-    "lineups": {
-     "status": "confirmed",
-     "source": "https://thefalse9.com/2026/12/newcastle-vs-man-city-confirmed-lineups-26-december.html",
-     "searched": "26/12 19:10 UTC: club sites (stale pages), web search 'Newcastle Man City confirmed XI'; The False 9 confirmed line-ups 18:57 UK (single source)"
-    }
-   },
-   "written_at": "2026-12-26T19:15:00Z"
-  },
   "401878736": {
    "overall": "Coventry, 16th with 16 points and one win in their last five (LWLLD), host Chelsea, 10th with 23 points (LWWDL); the numbers make Chelsea favourites (48%, draw 26%, Coventry 26%) and now expect about 3.2 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban), Reece James, Jorrel Hato, Emmanuel Emegha and Aaron Anselmino, and Coventry miss Taiwo Awoniyi and Josh Eccles; the numbers now count all of these, which is why the goals figure dropped from 3.5. The final check this morning found no new injuries: Maxence Lacroix (hamstring) and Joao Pedro (thigh) are listed as doubts but a predicted XI has both starting with Cole Palmer behind Joao Pedro, while Haji Wright, Luke Woolfenden and Jack Rudoni remain Coventry doubts. Farai Hallam referees (counted by the numbers, about 3.1 cards a game), both sides play again on Wednesday 30 Dec, and no coach has talked about rotation, so I stay at the numbers on every stat.",
    "goals": {
@@ -1327,7 +1224,7 @@
    "written_at": "2026-12-29T19:35:57Z"
   },
   "401885350": {
-   "overall": "The Lisbon derby at the Luz: Benfica are 2nd with 40 points from 15 games after five straight league wins and are three behind leaders Porto, who played the day before; Sporting are 3rd with 33 points (WLWWW), seven behind Benfica, and need a win to stay in the race. Team news is unchanged: no injured or suspended players reported on either side, Sporting's Maxi Araújo is back from his ban (Lusa, 27 December), and Benfica's Leandro Barreiro, back from a long thigh injury, remains a doubt because reports differ, so the numbers count no absences. Marco Silva is expected by A Bola to pick his strongest side (Pavlidis, Schjelderup, Prestianni, Echeverri), with 12 days off before Arouca; Paulo Fonseca, in charge of Sporting since early November and in his first derby, has a back line steadied by young Eduardo Felicíssimo and hosts Santa Clara four days later, but nothing points to rotation in a derby. The referee is Fábio Veríssimo (VAR Bruno Esteves), confirmed by A Bola and Lusa; his card record and the derby's usual extra bookings are already counted. This evening's deep check found nothing newer than the 15:25 UTC view, so every stat stays at the numbers.",
+   "overall": "The Lisbon derby at the Luz: Benfica are 2nd with 40 points from 15 games after five straight league wins and are three behind leaders Porto, who played the day before; Sporting are 3rd with 33 points (WLWWW), seven behind Benfica, and need a win to stay in the race. Team news is unchanged: no injured or suspended players reported on either side, Sporting's Maxi Araújo is back from his ban (Lusa, 27 December), and Benfica's Leandro Barreiro, back from a long thigh injury, remains a doubt because reports differ, so the numbers count no absences. Marco Silva is expected by A Bola to pick his strongest side (Pavlidis, Schjelderup, Prestianni, Echeverri), with 12 days off before Arouca; Paulo Fonseca, in charge of Sporting since early November and in his first derby, has a back line steadied by young Eduardo Felicíssimo and hosts Santa Clara four days later, but nothing points to rotation in a derby. The referee is Fábio Veríssimo (VAR Bruno Esteves), confirmed by A Bola and Lusa; his card record and the derby's usual extra bookings are already counted. This evening's deep check found nothing newer than the 15:25 UTC view, so every stat stays at the numbers. Official line-ups were still not out about 35 minutes before kick-off, so the view stays as it was.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1399,10 +1296,10 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.abola.pt/noticias/benfica-muitos-derbis-estreias-e-sabor-agridoce-2026122718395096767",
-     "searched": "Deep check 29/12/2026 ~16:10 UTC (no probable-XI hunt, lineup_check_at_2007): A Bola 27/12 projects Benfica Trubin; Bah, Tomás Araújo, Lenglet, Dahl; Aursnes, Palhinha; Schjelderup, Echeverri, Prestianni; Pavlidis (journalist projection); no Sporting XI on the pages read; earlier: Dia de Jogo onzes prováveis 29/12. Confirmed XIs not out yet."
+     "searched": "Deep check 29/12/2026 ~16:10 UTC (no probable-XI hunt, lineup_check_at_2007): A Bola 27/12 projects Benfica Trubin; Bah, Tomás Araújo, Lenglet, Dahl; Aursnes, Palhinha; Schjelderup, Echeverri, Prestianni; Pavlidis (journalist projection); no Sporting XI on the pages read; earlier: Dia de Jogo onzes prováveis 29/12. Confirmed XIs not out yet. 20:07 line-up check: official XIs not out yet at 19:55 or about 20:10 UTC (searches \"Benfica Sporting onze confirmado dérbi 29 dezembro onzes oficiais\" and \"Benfica Sporting onzes iniciais hoje Luz\"; only pages from the 5 Dec 2025 derby came back)."
     }
    },
-   "written_at": "2026-12-29T16:13:00Z"
+   "written_at": "2026-12-29T20:08:23Z"
   },
   "401878730": {
    "overall": "Coventry City, 16th with 16 points (WLLDL), host Brentford, 7th with 26 (DDWLD). The numbers make Brentford clear favourites (57%, draw 24%, Coventry 19%) and expect an open game of about 3.2 goals. Coventry miss Caleb Yirenkyi through a five-yellow ban (counted), and starting11 also lists forwards Haji Wright and Taiwo Awoniyi, plus Josh Eccles, as injured; Brentford are listed without Nathan Collins, Aaron Hickey, Rico Henry, Callum Wilson and Jannik Schuster. Only one citable outlet has these injuries, so they are shown as doubtful and the numbers do not count them; losing both strikers hurts Coventry more than Brentford's defensive gaps help them, so I take a little off the goals. Both play again on Saturday 2 Jan (Coventry at Liverpool, Brentford at home to Palace) with no rotation hints or coach quotes found, and the referee is not tied to this fixture.",
