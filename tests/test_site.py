@@ -1,5 +1,6 @@
 """Opens the real site in a headless browser and fails on script errors or error pages.
-Skipped when Playwright isn't installed (the tests workflow installs it)."""
+Skipped when Playwright isn't installed (the tests workflow installs it). Match pages aren't kept in the repo, so they
+are opened only after a data run: update.yml runs this on the site it is about to publish."""
 import functools
 import http.server
 import json
@@ -30,10 +31,10 @@ def routes():
     for lg in meta["leagues"]:
         out.append(f"#/league/{lg['key']}")
         L = json.load(open(os.path.join(data, f"league-{lg['key']}.json")))
-        if L["upcoming"]:
-            out.append(f"#/match/{L['upcoming'][0]['id']}")
-        if L["recent"]:
-            out.append(f"#/match/{L['recent'][0]['id']}")
+        for part in ("playing", "upcoming", "postponed", "recent"):
+            for m in (L.get(part) or [])[:1]:
+                if os.path.exists(os.path.join(data, "match", f"{m['id']}.json")):
+                    out.append(f"#/match/{m['id']}")
         if L["table"]:
             out.append(f"#/team/{L['table'][0]['team']['slug']}")
     return out
@@ -46,14 +47,16 @@ def test_every_page_renders(server):
         except Exception:
             browser = p.chromium.launch(executable_path="/usr/bin/google-chrome", timeout=60000)
         page = browser.new_page()
+        # only our own files: a slow club badge on another site must not stop a publish
+        page.route("**/*", lambda rt: rt.continue_() if rt.request.url.startswith(server) else rt.abort())
         errors = []
         page.on("pageerror", lambda e: errors.append(str(e)))
         bad = []
-        for r in routes():
-            page.goto(server + r)
+        for i, r in enumerate(routes()):
+            page.goto(f"{server}?p={i}{r}")  # a new address each time, so every page is really loaded
             page.wait_for_function("!document.querySelector('#app .loading')", timeout=15000)
             text = page.inner_text("#app")
-            if "Page not found" in text or len(text) < 200:
+            if "Page not found" in text or "Couldn't load" in text or len(text) < 200:
                 bad.append(f"{r}: {text[:120]!r}")
         browser.close()
     assert not errors, errors[:5]

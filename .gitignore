@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 *.tmp
+# match pages: rebuilt in full by every data run, and most of what each run added to the repo (29 Dec 2026)
+site/data/match/

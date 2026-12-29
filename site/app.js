@@ -1149,7 +1149,7 @@ async function route() {
   app.focus({ preventScroll: true });
 }
 
-const STALE_HOURS = 14;  // the longest normal gap between updates is a quiet night
+const STALE_HOURS = 16;  // the longest gap in a normal month was 13.5 h (tools/alarm.py uses the same)
 async function boot() {
   try {
     const meta = await fetch(`data/meta.json?t=${Date.now()}`, { cache: "no-store" }).then(r => r.json());
