@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-29T20:45:27+00:00",
+ "written_at": "2026-12-29T21:25:27+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-29T20:09:47Z",
+  "latest_at": "2026-12-29T20:45:02Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52610118281,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T20:45:02Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52610118281",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52603868588,
     "event": "push",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52555606955,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T15:44:28Z",
-    "title": "Our take for every stat again: the best 80% line, likelier than usual\u2026",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52555606955",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -190,8 +190,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T20:10:49.122119+00:00",
-  "live_meta_updated_at": "2026-12-29T20:10:49.122119+00:00",
+  "repo_meta_updated_at": "2026-12-29T20:45:27.253805+00:00",
+  "live_meta_updated_at": "2026-12-29T20:45:27.253805+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
