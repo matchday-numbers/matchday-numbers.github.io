@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-29T20:10:49+00:00",
+ "written_at": "2026-12-29T20:45:27+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-29T20:08:28Z",
+  "latest_at": "2026-12-29T20:09:47Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52603868588,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T20:09:47Z",
+    "title": "Analyst view: Leeds v Everton (light stage)",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52603868588",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52603643368,
     "event": "push",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52552216491,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T15:26:23Z",
-    "title": "Analyst views: final refresh for 5 matches (29 Dec, 16:20 run)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52552216491",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -190,8 +190,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T20:08:55.066470+00:00",
-  "live_meta_updated_at": "2026-12-29T20:08:55.066470+00:00",
+  "repo_meta_updated_at": "2026-12-29T20:10:49.122119+00:00",
+  "live_meta_updated_at": "2026-12-29T20:10:49.122119+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
