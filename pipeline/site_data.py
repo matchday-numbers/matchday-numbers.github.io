@@ -456,58 +456,24 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
 
     # ---------------------------------------------------------------- accuracy
     bt = {}
-    bpath = os.path.join(root, "backtest", "results.json")
-    if os.path.exists(bpath):
-        with open(bpath) as f:
-            b = json.load(f)
-        bl = b.get("by_league", {})
-        bt = {"season": "2025-26", "leagues": [LEAGUES[k]["name"] for k in bl] or ["Premier League", "La Liga"],
-              "matches": b.get("matches", 760),
-              "by_league": {k: {"matches": v["matches"], "brier_1x2": v["brier_1x2"], "baseline_brier_1x2": v["baseline_brier_1x2"],
-                                "gain_x1000": {st: (x["baseline_objective"] - x["objective"]) * 1000 for st, x in v["stats"].items()},
-                                "mix_vs_pure_x1000": {st: (x["pure_objective"] - x["objective"]) * 1000 for st, x in v["stats"].items()},
-                                "gain_pct": {st: (1 - x["objective"] / x["baseline_objective"]) * 100 for st, x in v["stats"].items()}}
-                            for k, v in bl.items()},
-              "test": {k: {kk: v[kk] for kk in ("mae", "brier", "ll", "lines") if kk in v} for k, v in b["test"].items()},
-              "baseline": {k: {kk: v[kk] for kk in ("mae", "brier", "ll", "lines") if kk in v} for k, v in b["baseline"].items()},
-              # log loss x1000 so small differences survive rounding
-              "objective_x1000": {k: v["objective"] * 1000 for k, v in b["test"].items()},
-              "baseline_objective_x1000": {k: v["objective"] * 1000 for k, v in b["baseline"].items()},
-              "pure_objective_x1000": {k: v["objective"] * 1000 for k, v in b.get("pure_stats", {}).items()},
-              "calibration": b["calibration"], "tuning": b["tuning"], "adjustment_tests": b["adjustment_tests"]}
-    epath = os.path.join(root, "backtest", "results_europe.json")
-    if bt and os.path.exists(epath):
-        with open(epath) as f:
-            e = json.load(f)
-        for k, v in e.get("by_comp", {}).items():
-            if k in PREDICTED:
-                bt["by_league"][k] = {"matches": v["matches"], "brier_1x2": v["brier_1x2"], "baseline_brier_1x2": v["baseline_brier_1x2"],
-                                      "gain_x1000": {st: (x["baseline_objective"] - x["objective"]) * 1000 for st, x in v["stats"].items()},
-                                      "mix_vs_pure_x1000": {st: (x["pure_objective"] - x["objective"]) * 1000 for st, x in v["stats"].items()},
-                                      "gain_pct": {st: (1 - x["objective"] / x["baseline_objective"]) * 100 for st, x in v["stats"].items()}}
-        if any(k in PREDICTED for k in EUROPE):
-            bt["europe"] = {"matches": e["matches"], "brier": e["test"]["goals"]["brier"], "baseline_brier": e["baseline"]["goals"]["brier"]}
-    rpath = os.path.join(root, "backtest", "results_recipe.json")
-    if os.path.exists(rpath):  # the current method (60/40 recipe) replaces the earlier test results
+    rpath = os.path.join(root, "backtest", "results_combined.json")
+    if os.path.exists(rpath):  # the live method's test on a season it had not seen (backtest/combined.py)
         with open(rpath) as f:
             r = json.load(f)
         bc = {k: v for k, v in r["by_comp"].items() if k in PREDICTED}
-        bt = {"season": "2025-26", "method": "recipe", "leagues": [LEAGUES[k]["name"] for k in bc],
-              "matches": sum(v["matches"] for v in bc.values()) or r["matches"],
+        slim = lambda x: {k: {kk: v[kk] for kk in ("mae", "brier", "ll", "lines") if kk in v} for k, v in x.items()}  # noqa: E731
+        bt = {"season": f"20{r['season'][:2]}-{r['season'][2:]}", "method": "combined", "leagues": [LEAGUES[k]["name"] for k in bc],
+              "matches": sum(v["matches"] for v in bc.values()),
               "by_league": {k: {"matches": v["matches"], "brier_1x2": v["brier_1x2"], "baseline_brier_1x2": v["baseline_brier_1x2"],
-                                "prev_brier_1x2": v.get("prev_brier_1x2"),
+                                "prev_brier_1x2": v["prev_brier_1x2"],
                                 "gain_pct": {st: (1 - x["objective"] / x["baseline_objective"]) * 100 for st, x in v["stats"].items()},
-                                "vs_prev_pct": {st: ((x["prev_objective"] - x["objective"]) / x["prev_objective"] * 100) if x.get("prev_objective") else None
-                                                for st, x in v["stats"].items()}}
+                                "vs_prev_pct": {st: (1 - x["objective"] / x["prev_objective"]) * 100 for st, x in v["stats"].items()}}
                             for k, v in bc.items()},
-              "test": {k: {kk: v[kk] for kk in ("mae", "brier", "ll", "lines") if kk in v} for k, v in r["test"].items()},
-              "baseline": {k: {kk: v[kk] for kk in ("mae", "brier", "ll", "lines") if kk in v} for k, v in r["baseline"].items()},
+              "test": slim(r["test"]), "baseline": slim(r["baseline"]),
+              # log loss x1000 so small differences survive rounding
               "objective_x1000": {k: v["objective"] * 1000 for k, v in r["test"].items()},
               "baseline_objective_x1000": {k: v["objective"] * 1000 for k, v in r["baseline"].items()},
-              "calibration": r.get("calibration", []), "tuning": r["tuning"],
-              "owner": {k: v for k, v in (r.get("owner") or {}).items() if not k.startswith("_")},
-              "measured_objective_x1000": {k: v["objective"] * 1000 for k, v in (r.get("measured") or {}).items()},
-              "measured_brier": (r.get("measured") or {}).get("goals", {}).get("brier")}
+              "calibration": r["calibration"]}
     recent = []
     for p in sorted(scored, key=lambda p: p["kickoff"], reverse=True)[:60]:
         r = p["result"]
@@ -547,6 +513,8 @@ def write(root, season, now, matches, events, summaries, fd, team_map, espn_team
                     "espn_calls": log.get("calls", {}).get("espn"), "errors": len(log.get("errors", []))},
         "cross_check": {lg: reports[lg] and {k: reports[lg][k] for k in ("verified", "single", "conflict")} for lg in DOMESTIC},
         "upcoming_count": len(upcoming_all),
+        # kicked off 4+ hours ago and still no result: the site says so and the health check raises an alarm
+        "late_results": sum(u["state"] == "late" for u in playing_all),
     })
 
 

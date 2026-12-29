@@ -149,6 +149,7 @@ p { margin: 0 0 12px; max-width: 72ch; }
 
 /* disclaimer */
 .banner { display: flex; gap: 10px; align-items: flex-start; border-radius: var(--r); background: var(--amber-soft); color: var(--ink); padding: 10px 14px; margin: 0 0 22px; font-size: .93rem; max-width: none; }
+.stale { max-width: none; margin: 0; padding: 10px 20px; background: var(--amber-soft); color: var(--ink); text-align: center; font-size: .93rem; font-weight: 600; }
 .banner::before { content: "!"; flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--amber); color: #fff; font-weight: 800; display: grid; place-items: center; font-size: .78rem; margin-top: 1px; }
 
 /* fixture cards */

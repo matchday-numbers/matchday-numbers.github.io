@@ -215,6 +215,7 @@ def make(rec, league, fixture, home_file_key, away_file_key, info, labels, made_
         trial = {st: slim(v) for st, v in rec.trial(hk, ak, ctx_key, info).items()} or None
     # our take: the numbers moved by the subjective view (only matches within judgement.JUDGE_HOURS have one)
     p["take"] = judgement.apply(p["stats"], info.get("analyst_view"), rec.rho(), rec.alpha)
+    p["analyst_view"] = judgement.refreshed(info.get("analyst_view"), p["stats"], p["take"], labels) or {}
     return rnd({
         "id": fixture["espn_id"], "league": league, "kickoff": fixture["kickoff"],
         "home": home_file_key, "away": away_file_key, "made_at": made_at, "model_version": version, "model": "combined",

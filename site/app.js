@@ -55,6 +55,14 @@ function disc(t, size = "sm") {
 const tlink = t => `<a class="tlink" href="#/team/${h(t.slug)}">${disc(t, "xs")}<span>${h(t.short || t.name)}</span></a>`;
 const norm = s => String(s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").toLowerCase();
 const daysTo = iso => (new Date(iso) - Date.now()) / 86400000;
+// upcoming | live | late | postponed | finished. Data is refreshed a few times a day, so the clock has a say too
+function phase(x) {
+  const s = x.status || x.state || x.st || "upcoming";
+  if (s === "finished" || s === "postponed") return s;
+  const h = -daysTo(x.kickoff || x.k) * 24;
+  return h < 0 ? "upcoming" : h <= 4 ? "live" : "late";
+}
+const PHASE = { live: "Being played", late: "Result not in yet", postponed: "Postponed" };
 const LTAG = LEAGUES;
 const LSHORT = { ...LEAGUES, "primeira-liga": "Primeira", "segunda-division": "Segunda", "champions-league": "UCL", "europa-league": "UEL", "conference-league": "UECL" };
 
@@ -106,7 +114,8 @@ const wrap = html => `<div class="wrap">${html}</div>`;
 
 /* ---------------------------------------------------------------- league */
 function factTag(u) {
-  const p = u.prediction;
+  const p = u.prediction, ph = PHASE[phase(u)];
+  if (ph) return `<span class="pill info">${ph}</span>`;
   if (!p) return "";
   if (p.judged) return `<span class="pill" title="Numbers include the subjective view from the latest news">Our take</span>`;
   if (p.team_news) return `<span class="pill" title="Injuries and suspensions are included">Team news in</span>`;
@@ -203,9 +212,10 @@ async function renderLeague(lg) {
   setNav("league");
   const goals = L.table.reduce((s, r) => s + r.gf, 0);
   const games = L.table.reduce((s, r) => s + r.p, 0) / 2;
-  const feat = L.upcoming.find(u => u.prediction);
+  const next = L.upcoming.filter(u => phase(u) === "upcoming"), on = [...(L.playing || []), ...L.upcoming.filter(u => phase(u) !== "upcoming")];
+  const feat = next.find(u => u.prediction);
   const featured = feat ? featureBlock(feat, "Next up") : "";
-  const rest = L.upcoming.filter(u => !feat || u.id !== feat.id);
+  const rest = next.filter(u => !feat || u.id !== feat.id);
   const soon = rest.filter(u => daysTo(u.kickoff) <= 14), later = rest.filter(u => daysTo(u.kickoff) > 14);
   app.innerHTML = `
     <section class="hero turf"><div class="wrap">
@@ -216,14 +226,16 @@ async function renderLeague(lg) {
     </div></section>
     ${wrap(`
       ${L.predictions_available ? BANNER : `<p class="note">${h(L.name)}: full match stats and results. Estimates for this competition are switched off because they didn't beat the plain average in testing.</p>`}
+      ${on.length ? `<section class="section"><h2>${on.some(u => phase(u) === "live") ? "Being played" : "Waiting for the result"}</h2>${fixtureGroups(on)}</section>` : ""}
       <section class="section"><h2>Next matches</h2>
       ${soon.length ? fixtureGroups(soon) : `<p class="empty">No other matches in the next two weeks.</p>`}
-      ${later.length ? `<details class="more"><summary>Show the rest of the month (${later.length} more)</summary>${fixtureGroups(later)}</details>` : ""}</section>
+      ${later.length ? `<details class="more"><summary>Show the rest of the month (${later.length} more)</summary>${fixtureGroups(later)}</details>` : ""}
+      ${(L.postponed || []).length ? `<p class="small">Postponed, no new date yet: ${L.postponed.map(u => `<a href="#/match/${h(u.id)}">${h(u.home.short || u.home.name)} v ${h(u.away.short || u.away.name)}</a> (was ${h(day(u.kickoff))})`).join(", ")}.</p>` : ""}</section>
       ${(L.scorers || []).length ? `<section class="section"><h2>Top scorers</h2>${scorerBars(L.scorers)}</section>` : ""}
       ${(L.shooters || []).length ? `<section class="section"><h2>Most shots</h2>${shooterBars(L.shooters)}<p class="sub small" style="margin-top:8px">Players with ${270}+ minutes in this competition. ${SHOOT_NOTE}</p></section>` : ""}
       <section class="section"><h2>Latest results</h2>
       ${L.recent.length ? `<ul class="results">${L.recent.slice(0, 12).map(resultItem).join("")}</ul>` : `<p class="empty">No results yet.</p>`}</section>
-      <section class="section"><h2>${EUROPE.has(lg) ? "League phase table" : "Table"}</h2>${tableHtml(L.table, lg)}</section>`)}`;
+      <section class="section"><h2>${L.last_season ? `Final ${EUROPE.has(lg) ? "league phase " : ""}table, ${h(L.last_season)}` : EUROPE.has(lg) ? "League phase table" : "Table"}</h2>${tableHtml(L.table, lg)}</section>`)}`;
 }
 
 /* ---------------------------------------------------------------- match */
@@ -237,11 +249,10 @@ function usualRate(u, line) {
   for (const [t, c] of Object.entries(u.hist)) if (+t > +line) over += c;
   return over / u.n;
 }
-// The take: an over or under line with 80%+ chance. model/core.py take_line gives, per side, the tightest line at
-// 80%+ from the full distribution (shown lines first, else beyond the five bars); the side is the one where the match
-// beats a usual game in the competition by more (model/usual.py pick_take; keep in step). Estimates made before
-// take lines existed: the same rule over the shown lines only.
-const TAKE_P = 0.8;
+// Our call: a line with an 80%+ chance that is also likelier here than in a usual game of the competition
+// (model/usual.py pick_take). The data run saves each match's calls with its estimate and they freeze at kick-off, so the
+// page shows those; the rule below only serves estimates without saved calls. No call = nothing unusual in that stat.
+const TAKE_P = 0.8, MIN_EDGE = 0.01;
 function takeCands(s) {
   if (s.take_line) return s.take_line;
   const out = { over: null, under: null };
@@ -253,13 +264,17 @@ function takeCands(s) {
   return out;
 }
 function takeLine(s, m, stat) {
-  let c = Object.entries(takeCands(s)).filter(([, v]) => v).map(([side, v]) => ({ side, ...v }));
-  if (!c.length) return null;
-  if (c.some(x => x.shown)) c = c.filter(x => x.shown);
+  const E = m && m.prediction, saved = E && ((E.calls || {}).stats || (E.result_calls || {}).stats);
+  if (saved) return saved[stat] ? { ...saved[stat], shown: Object.keys(shownLines(s)).some(l => +l === +saved[stat].line) } : null;
   const u = usualOf(m, stat);
-  const edge = x => { if (!u) return -x.p; const r = usualRate(u, x.line); return x.p - (x.side === "over" ? r : 1 - r); };
-  c.sort((a, b) => (Math.abs(edge(b) - edge(a)) > 1e-9 ? edge(b) - edge(a) : (a.side === "over" ? -1 : 1)));
-  return c[0];
+  let c = Object.entries(takeCands(s)).filter(([, v]) => v).map(([side, v]) => {
+    const over = u ? usualRate(u, v.line) : null, usual = u ? (side === "over" ? over : 1 - over) : null;
+    return { side, ...v, usual, edge: u ? v.p - usual : -v.p };
+  });
+  if (u) c = c.filter(x => x.edge >= MIN_EDGE - 1e-9);
+  if (c.some(x => x.shown)) c = c.filter(x => x.shown);
+  c.sort((a, b) => (Math.abs(b.edge - a.edge) > 1e-9 ? b.edge - a.edge : (a.side === "over" ? -1 : 1)));
+  return c[0] || null;
 }
 function lineRow(line, p, r, under, cls, name) {
   const q = under ? 1 - p : p, rq = r == null ? null : under ? 1 - r : r;  // an under row shows the under side
@@ -303,16 +318,13 @@ function pub(P) {
 }
 function ourCall(stat, s, m) {
   const lab = STAT[stat].toLowerCase();
-  const tl = takeLine(s, m, stat), u = usualOf(m, stat), name = LEAGUES[m.comp] || "the competition";
+  const tl = takeLine(s, m, stat), name = LEAGUES[m.comp] || "the competition";
   let line;
   if (tl) {
     line = `${tl.side} ${tl.line} ${lab} (${pct(tl.p)}), around ${fx(s.total)} expected`;
-    if (u) {
-      const r = usualRate(u, tl.line);
-      line += `. ${name} games ${tl.side === "over" ? "go over" : "stay under"} ${tl.line} in ${pct(tl.side === "over" ? r : 1 - r)} of matches`;
-    }
+    if (tl.usual != null) line += `. ${name} games ${tl.side === "over" ? "go over" : "stay under"} ${tl.line} in ${pct(tl.usual)} of matches`;
   } else {
-    line = `no line at 80% or more, around ${fx(s.total)} ${lab} expected`;
+    line = `around ${fx(s.total)} ${lab} expected, and no line stands out from a usual ${name} game`;
   }
   if (stat === "goals") {
     const r = [[s.home_win, `${m.home.short} win`], [s.draw, "a draw"], [s.away_win, `${m.away.short} win`]].sort((a, b) => b[0] - a[0])[0];
@@ -328,10 +340,11 @@ function analystStat(P, stat) {
   if (!v) return null;
   return typeof v === "string" ? { text: v } : v;
 }
-const ADJ_NAME = { momentum: "Momentum", h2h: "Head-to-head", missing: "Missing player", referee: "Referee", congestion: "Congestion", derby: "Derby", stakes: "Stakes" };
+const ADJ_NAME = { momentum: "Momentum", h2h: "Head-to-head", missing: "Missing player", referee: "Referee", congestion: "Congestion", derby: "Derby", stakes: "Stakes", other: "Other stats", balance: "How even the match is" };
 function whyBox(stat, s, P, m, acc, av, tk) {
   const R = P.recipe || {};
-  const bw = R.base_weight ? pct(R.base_weight) : "60%", aw = R.adj_weight ? pct(R.adj_weight) : "40%";
+  // estimates made before 29 Dec 2026 were split by weight; the current method has no fixed split
+  const split = R.method !== "combined", bw = split ? ` (${R.base_weight ? pct(R.base_weight) : "60%"})` : "", aw = split ? ` (${R.adj_weight ? pct(R.adj_weight) : "40%"})` : "";
   const side = a => (a.side === "home" ? m.home.short : a.side === "away" ? m.away.short : "both teams");
   const adjs = (P.adjustments || []).filter(a => a.stat === stat);
   const adjList = adjs.length
@@ -342,14 +355,15 @@ function whyBox(stat, s, P, m, acc, av, tk) {
     ? `<p class="small">${tk.adjust_pct
       ? `<b>Effect on the number: ${sgn(tk.adjust_pct, 0)}%</b>${tk.sized ? "" : " (default size: this view gave a lean but no size)"}. Numbers alone ${fx(s.total)} ${h(lab)}, our take ${fx(tk.total)}.`
       : `<b>Effect on the number: none.</b> Our take stays at the numbers' ${fx(s.total)} ${h(lab)}.`}</p>` : "";
+  const mv = P.analyst_view && P.analyst_view.moved && P.analyst_view.moved[stat];
   const subj = av && (av.text || av.call)
-    ? `<p class="small">${av.lean ? `<span class="pill lean">${h(LEAN[av.lean] || av.lean)}</span> ` : ""}${h(av.text || "")}${av.call ? ` <b>Judgement call: ${h(av.call)}</b>` : ""}</p>${size}
-       <p class="small sub">Opinion from recent news, written ${P.analyst_view.written_at ? h(ago(P.analyst_view.written_at)) : "before kick-off"}. ${tk ? "It moves this stat by the size shown (at most 25% either way) to give our take; the numbers alone are in the line above and kept in the track record." : "Written before views moved the numbers, so it sits next to them and our take is the numbers alone."}</p>`
+    ? `${mv ? `<p class="small sub">The numbers have moved since this was written: ${fx(mv[0])} then, ${fx(mv[1])} now. The total in the text is kept current.</p>` : ""}<p class="small">${av.lean ? `<span class="pill lean">${h(LEAN[av.lean] || av.lean)}</span> ` : ""}${h(av.text || "")}${av.call ? ` <b>Judgement call: ${h(av.call)}</b>` : ""}</p>${size}
+       <p class="small sub">Written by an AI (Claude) from recent news, ${P.analyst_view.written_at ? h(ago(P.analyst_view.written_at)) : "before kick-off"}. ${tk ? "It moves this stat by the size shown (at most 25% either way) to give our take; the numbers alone are in the line above and kept in the track record." : "Written before views moved the numbers, so it sits next to them and our take is the numbers alone."}</p>`
     : `<p class="small sub">No subjective view for this match${m.status === "upcoming" ? " yet. It's written from the latest news in the 3 days before kick-off, then our take includes it" : ", so our take is the numbers alone"}.</p>`;
   return `<details><summary>Why</summary>
     ${s.reasoning ? `<p class="why-h">Reasoning</p>${s.reasoning.map(x => `<p class="small reason">${h(x)}</p>`).join("")}` : ""}
-    <p class="why-h">Base (${bw})</p><ul class="why">${(s.why || []).map(w => `<li>${h(w)}</li>`).join("")}</ul>
-    ${P.recipe ? `<p class="why-h">Adjustments (${aw})</p>${adjList}` : ""}
+    <p class="why-h">Base${bw}</p><ul class="why">${(s.why || []).map(w => `<li>${h(w)}</li>`).join("")}</ul>
+    ${P.recipe ? `<p class="why-h">Adjustments${aw}</p>${adjList}${!split && ((R.by_stat || {})[stat] || {}).method === "recipe" ? `<p class="small sub">Shots still come from the earlier method: in testing, the new one wasn't better in every competition.</p>` : ""}` : ""}
     <p class="why-h">Subjective view</p>${subj}
     <p class="small sub" style="margin-top:8px">${h(accuracyLine(acc, m.comp, stat))}</p></details>`;
 }
@@ -383,23 +397,39 @@ function statPanel(stat, P, m, acc) {
     </div></section>`;
 }
 
-const ADJ_ROWS = [["momentum", "Momentum (last 6 games)"], ["h2h", "Head-to-head (minor)"], ["missing", "Missing players"],
-  ["referee", "Referee"], ["congestion", "Fixture congestion"], ["derby", "Derby"], ["stakes", "High stakes"]];
+const ADJ_ROWS = [["momentum", "Recent form"], ["other", "The teams' other stats"], ["h2h", "Head-to-head (minor)"], ["missing", "Missing players"],
+  ["referee", "Referee"], ["balance", "How even the match is"], ["congestion", "Fixture congestion"], ["derby", "Derby"], ["stakes", "High stakes"]];
+function meetings(P, m, none) {
+  const nm = k => (k === P.home ? m.home.short : k === P.away ? m.away.short : k);
+  const meet = (P.h2h || []).map(x => `<li>${h(day(x.date))}: ${h(nm(x.home))} ${x.score[0]}–${x.score[1]} ${h(nm(x.away))}</li>`).join("");
+  return meet ? `<p class="small" style="margin-top:12px">Last ${(P.h2h || []).length} meetings (${none}):</p><ul class="h2h">${meet}</ul>` : `<p class="small sub" style="margin-top:12px">No meetings in the last three seasons.</p>`;
+}
+function builtSection(P, m) {
+  const T = P.take, ps = pub(P), eu = EUROPE.has(m.comp);
+  const rows = Object.keys(STAT).map(k => {
+    const s = P.stats[k], b = s.base_home + s.base_away, tk = T && T[k];
+    return `<tr><td>${STAT[k]}</td><td class="n">${fx(b)}</td><td class="n">${sgn((s.total / b - 1) * 100, 0)}%</td><td class="n ${T ? "" : "final"}">${fx(s.total)}</td>${T ? `<td class="n final">${fx(ps[k].total)}${tk && tk.adjust_pct ? ` <span class="sub">(${sgn(tk.adjust_pct, 0)}%)</span>` : ""}</td>` : ""}</tr>`;
+  }).join("");
+  return `<section class="section"><h2>How the numbers were built</h2>
+    <p class="sub small">Base: ${h(m.home.short)}'s home numbers against ${h(m.away.short)}'s away numbers, adjusted for the opponents each has faced and pulled towards the ${eu ? "competition" : "league"} average as far as past seasons say they should be. Recent games count more.${eu ? " For European games, every league and European match of the last three seasons puts clubs from different leagues on one scale." : ""} Adjustments: recent form, what the teams' other stats say, missing players, the referee, how even the match is and derbies, each at the size measured on past seasons.${T ? " Our take = the numbers moved by the subjective view (in brackets)." : " In the 3 days before kick-off, the subjective view moves them to give our take."}</p>
+    <div class="tscroll build"><table><thead><tr><th>Total, both teams</th><th class="n">Base</th><th class="n">Adjustments</th><th class="n">Numbers</th>${T ? `<th class="n">Our take</th>` : ""}</tr></thead><tbody>${rows}</tbody></table></div>
+    ${meetings(P, m, "for information; they only count, a little, for shots")}</section>`;
+}
+// estimates frozen before 29 Dec 2026 (45% base, 55% adjustments) keep their own explanation
 function recipeSection(P, m) {
   const R = P.recipe;
+  if (R.method === "combined") return builtSection(P, m);
   const T = P.take, ps = pub(P);
   const rows = Object.keys(STAT).map(k => {
     const s = P.stats[k], tk = T && T[k];
     return `<tr><td>${STAT[k]}</td><td class="n">${fx(s.base_home + s.base_away)}</td><td class="n">${fx(s.adj_home + s.adj_away)}</td><td class="n ${T ? "" : "final"}">${fx(s.total)}</td>${T ? `<td class="n final">${fx(ps[k].total)}${tk && tk.adjust_pct ? ` <span class="sub">(${sgn(tk.adjust_pct, 0)}%)</span>` : ""}</td>` : ""}</tr>`;
   }).join("");
-  const nm = k => (k === P.home ? m.home.short : k === P.away ? m.away.short : k);
-  const meet = (P.h2h || []).map(x => `<li>${h(day(x.date))}: ${h(nm(x.home))} ${x.score[0]}–${x.score[1]} ${h(nm(x.away))}</li>`).join("");
   const eu = EUROPE.has(m.comp);
   return `<section class="section"><h2>How the numbers were built</h2>
     <div class="split" aria-label="Weights"><span class="b" style="flex:${R.base_weight}">Base ${pct(R.base_weight)}</span><span class="v1" style="flex:${R.adj_weight}">Adjustments ${pct(R.adj_weight)}</span></div>
     <p class="sub small">Base: ${h(m.home.short)}'s home numbers against ${h(m.away.short)}'s away numbers, adjusted for the strength of the opponents each has faced and measured against the ${eu ? "competition" : "league"} average. Recent games count more.${eu ? " For European games, every league and European match of the last three seasons puts clubs from different leagues on one scale." : ""} Adjustments: the same base after momentum, head-to-head (minor), missing players, referee, fixture congestion and derby or high stakes${R.adj_strength > 1.01 ? `, each counted at about ${fx(R.adj_strength, 0)}x the size measured in testing` : ""}. Numbers = ${pct(R.base_weight)} base + ${pct(R.adj_weight)} adjusted.${T ? " Our take = the numbers moved by the subjective view (shown in brackets), written from the latest news in the 3 days before kick-off." : " In the 3 days before kick-off, the subjective view moves them to give our take."}</p>
     <div class="tscroll build"><table><thead><tr><th>Total, both teams</th><th class="n">Base</th><th class="n">After adjustments</th><th class="n">Numbers (${Math.round(R.base_weight * 100)}/${Math.round(R.adj_weight * 100)})</th>${T ? `<th class="n">Our take</th>` : ""}</tr></thead><tbody>${rows}</tbody></table></div>
-    ${meet ? `<p class="small" style="margin-top:12px">Last ${(P.h2h || []).length} meetings (a minor factor):</p><ul class="h2h">${meet}</ul>` : `<p class="small sub" style="margin-top:12px">No meetings in the last three seasons.</p>`}</section>`;
+    ${meetings(P, m, "a minor factor")}</section>`;
 }
 function recipeAdjustments(P, m) {
   const adjs = P.adjustments || [];
@@ -412,7 +442,7 @@ function recipeAdjustments(P, m) {
   const rows = [];
   ADJ_ROWS.forEach(([k, label]) => {
     if (!adjs.some(a => a.kind === k)) return;
-    const sided = ["momentum", "h2h", "missing", "congestion"].includes(k);
+    const sided = ["momentum", "h2h", "missing", "congestion", "other", "balance"].includes(k);
     const sides = sided ? [["home", m.home.short], ["away", m.away.short]] : [["both", "both teams"]];
     sides.forEach(([sd, who]) => {
       if (sided && !adjs.some(a => a.kind === k && a.side === sd)) return;
@@ -420,14 +450,15 @@ function recipeAdjustments(P, m) {
     });
   });
   const statusLabel = { measured: "measured", rule: "rule", info: "context only" };
-  const notes = adjs.filter(a => !["momentum", "h2h"].includes(a.kind));
+  const notes = adjs.filter(a => !["momentum", "h2h", "other", "balance"].includes(a.kind));
+  const split = (P.recipe || {}).method !== "combined";
   const seen = new Set();
   const uniq = notes.filter(a => { const k = a.kind + a.detail; if (seen.has(k)) return false; seen.add(k); return true; });
   return `<section class="section"><h2>Adjustments</h2>
-    <p class="sub small">Effect of each adjustment on the final number. Adjustments carry ${pct((P.recipe || {}).adj_weight || 0.4)} of the weight${(P.recipe || {}).adj_strength > 1.01 ? `, at about ${fx(P.recipe.adj_strength, 0)}x the size measured in testing` : ""}.</p>
+    <p class="sub small">Effect of each adjustment on the final number.${!split ? " The sizes were measured on past seasons, none was picked to taste." : ` Adjustments carry ${pct((P.recipe || {}).adj_weight || 0.4)} of the weight${(P.recipe || {}).adj_strength > 1.01 ? `, at about ${fx(P.recipe.adj_strength, 0)}x the size measured in testing` : ""}.`}</p>
     <div class="tscroll"><table class="adjm"><thead><tr><th></th>${Object.keys(STAT).map(k => `<th class="n">${STAT[k]}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>
     ${uniq.length ? `<ul class="adj" style="margin-top:12px">${uniq.map(a => `<li><span class="eff ${a.effect_pct > 0 ? "up" : a.effect_pct < 0 ? "down" : ""}">${a.effect_pct > 0 ? "+" : ""}${fx(a.effect_pct, 1)}%</span><span>${h(STAT[a.stat] || a.stat)}: ${h(a.detail)}</span><span class="pill ${a.status === "info" ? "info" : ""}" title="${a.status === "info" ? "Shown for context; not used in the numbers" : a.status === "rule" ? "Used in the numbers; size set by a fixed rule" : "Used in the numbers; size measured on past seasons"}">${h(statusLabel[a.status] || a.status)}</span></li>`).join("")}</ul>` : ""}
-    <details><summary>Momentum details</summary><ul class="why">${adjs.filter(a => a.kind === "momentum" && a.stat === "goals").map(a => `<li>${h(a.detail)}</li>`).join("")}</ul></details></section>`;
+    <details><summary>${split ? "Momentum details" : "Form and other stats, for goals"}</summary><ul class="why">${adjs.filter(a => ["momentum", "other"].includes(a.kind) && a.stat === "goals").map(a => `<li>${h(a.detail)}</li>`).join("")}</ul></details></section>`;
 }
 
 function buildSection(P, m) {
@@ -493,13 +524,19 @@ function predictionCard(m, acc, teams) {
     ${adjs.length ? `<ul class="adj">${adjs.map(a => `<li><span class="eff ${effCls(a.effect_pct)}">${a.effect_pct > 0 ? "+" : ""}${fx(a.effect_pct, 1)}%</span><span>${h(STAT[a.stat] || a.stat)}, ${h(a.side === "both" ? "both teams" : a.side === "home" ? m.home.short : m.away.short)}: ${h(a.detail)}</span><span class="pill ${h(a.status)}" title="${a.status === "info" ? "Shown for context; not used in the numbers" : a.status === "provisional" ? "Used in the numbers; size not yet calibrated on data" : "Used in the numbers; size measured on past seasons"}">${h(statusLabel[a.status] || a.status)}</span></li>`).join("")}</ul>` : `<p class="empty">No adjustments for this match.</p>`}</section>`}
     <section class="section"><h2>Missing players</h2>
     ${out.length || dbt.length ? `<ul class="adj">${out.map(x => `<li><span class="eff">${h(x.team)}</span><span>${h(x.name)}: ${h(x.reason)}${x.share ? `, ${pct(x.share)} of team goal involvement` : ""}</span><span class="pill provisional" title="Counted in the numbers">out</span></li>`).join("")}${dbt.map(x => `<li><span class="eff">${h(x.team)}</span><span>${h(x.name)}: ${h(x.reason)}</span><span class="pill info" title="Not counted in the numbers">may play</span></li>`).join("")}</ul>` : `<p class="empty">${pr.team_news ? "No injuries or suspensions reported." : "No team news yet."}</p>`}
-    <p class="note" style="margin-top:12px">${pr.team_news ? (pr.team_news_source === "news" ? "Team news comes from news reports read for the subjective view in the last 2 days before kick-off: a player counts as out only when his club, the competition or two outlets say so (the pages are listed under \"Read before writing\"). It is checked again at every refresh and can still change before the match." : "Team news comes from FotMob in the last 3 days before kick-off and is refreshed every 3 hours. It can still change before the match.") : "Team news appears 2 days before kick-off. Until then, only suspensions worked out from cards are counted, and they may miss appeals or cup bans."}</p></section>`;
+    <p class="note" style="margin-top:12px">${pr.team_news ? (pr.team_news_source === "news" ? "Team news comes from news reports read for the subjective view in the last 2 days before kick-off: a player counts as out only when the club, the competition or two outlets say so (the pages are listed under \"Read before writing\"). It is checked again at every refresh and can still change before the match." : "Team news comes from FotMob in the last 3 days before kick-off and is refreshed every 3 hours. It can still change before the match.") : "Team news appears 2 days before kick-off. Until then, only suspensions worked out from cards are counted, and they may miss appeals or cup bans."}</p></section>`;
 }
 
+// what changed in the numbers after the view was written (its text is kept current, see judgement.refreshed)
+function movedNote(av) {
+  const w = av.chances_moved, one = x => `${x.home_win}/${x.draw}/${x.away_win}`;
+  const xs = [...(w ? [`win/draw/loss ${one(w.then)} → ${one(w.now)}`] : []), ...Object.entries(av.moved || {}).map(([k, v]) => `${h(STAT[k].toLowerCase())} ${fx(v[0])} → ${fx(v[1])}`)];
+  return xs.length ? `<p class="sub small">The numbers have moved since this was written: ${xs.join(", ")}. The figures in the text are kept current.</p>` : "";
+}
 function analystBox(av, m, moved = true) {
   if (!av || (!Array.isArray(av) && !av.overall)) {
     return m && m.status === "upcoming"
-      ? `<section class="section"><h2>Subjective view</h2><div class="panel"><p class="sub">${daysTo(m.kickoff) * 24 > JUDGE_HOURS ? "Written in the 3 days before kick-off" : "Being written"}: a subjective view for each stat from the latest news (team news, rotation, motivation, referee), redone on match day. Once it's in, the expected numbers below become our take: the numbers moved by that judgement.</p></div></section>`
+      ? `<section class="section"><h2>Subjective view</h2><div class="panel"><p class="sub">${daysTo(m.kickoff) * 24 > JUDGE_HOURS ? "Written in the 3 days before kick-off" : "Not written yet"}: a subjective view for each stat from the latest news (team news, rotation, motivation, referee), redone on match day. Once it's in, the expected numbers below become our take: the numbers moved by that judgement.</p></div></section>`
       : "";
   }
   const paras = Array.isArray(av) ? av : [av.overall];
@@ -512,7 +549,8 @@ function analystBox(av, m, moved = true) {
   return `<section class="section"><h2>Subjective view</h2><div class="panel">${paras.map(x => `<p>${h(x)}</p>`).join("")}
     ${calls ? `<ul class="jcalls">${calls}</ul>` : ""}
     ${src.length ? `<p class="sub small">Read before writing: ${src.map(u => { try { return `<a href="${h(u)}" rel="noopener">${h(new URL(u).hostname.replace("www.", ""))}</a>`; } catch (e) { return ""; } }).join(", ")}</p>` : ""}
-    <p class="sub small">Opinion from the latest news${!Array.isArray(av) && av.written_at ? `, written ${h(ago(av.written_at))}` : ""}. ${moved ? `It's redone as the news changes, and each stat's lean moves its number by the size shown (at most 25%), giving our take under Expected numbers. The reasons and the numbers alone are under each stat's "Why".` : `Written before views moved the numbers: it sits next to them and never changed them. The reasons for each stat are under its "Why".`}</p></div></section>`;
+    ${movedNote(av)}
+    <p class="sub small"><b>Written by an AI (Claude)</b> from the pages listed here; no person checks it first${!Array.isArray(av) && av.written_at ? `, written ${h(ago(av.written_at))}` : ""}. ${moved ? `It's redone as the news changes, and each stat's lean moves its number by the size shown (at most 25%), giving our take under Expected numbers. The reasons and the numbers alone are under each stat's "Why".` : `Written before views moved the numbers: it sits next to them and never changed them. The reasons for each stat are under its "Why".`}</p></div></section>`;
 }
 
 function compareSection(m, teams) {
@@ -537,7 +575,7 @@ function matchHero(m, teams) {
   const fm = i => (teams && teams[i] && teams[i].form.last5 ? `<span class="hform">${formDots(teams[i].form.last5.results)}</span>` : "");
   const mid = m.status === "finished"
     ? `<div class="score">${m.score[0]}–${m.score[1]}</div>`
-    : `<div class="vs">${h(day(m.kickoff))}<b>${h(time(m.kickoff))}</b></div>`;
+    : `<div class="vs">${PHASE[phase(m)] ? `${h(PHASE[phase(m)])}<b>${phase(m) === "postponed" ? "–" : h(time(m.kickoff))}</b>` : `${h(day(m.kickoff))}<b>${h(time(m.kickoff))}</b>`}</div>`;
   return `<section class="mhero" style="background:linear-gradient(100deg, ${css(deep(hc))} 0 49.6%, ${css(deep(ac))} 50.4% 100%)"><div class="wrap">
     <div class="mhead">
       <div class="mteam">${disc(m.home, "lg")}<a href="#/team/${h(m.home.slug)}">${h(m.home.name)}</a>${fm(0)}</div>
@@ -580,9 +618,11 @@ async function renderMatch(id) {
   const teams = await Promise.all([m.home.slug, m.away.slug].map(sl => get(`team/${sl}.json`).catch(() => null)));
   title(`${m.home.short} v ${m.away.short}`);
   setNav("league");
-  if (m.status === "upcoming") {
-    app.innerHTML = matchHero(m, teams) + wrap((m.prediction ? BANNER + predictionCard(m, acc, teams)
-      : `<p class="note">${h(m.note || "")}</p>${compareSection(m, teams)}`) + shootingSection(m));
+  if (m.status !== "finished") {
+    const ph = phase(m);
+    const note = ph === "live" ? `This match is being played. ${m.prediction ? "The estimate below was frozen at kick-off; the" : "The"} result and full stats appear here soon after the final whistle.`
+      : ph === "late" ? `The result hasn't reached us yet.${m.prediction ? " The estimate below was frozen at kick-off and is scored as soon as it does." : ""}` : m.note || "";
+    app.innerHTML = matchHero(m, teams) + wrap((note ? `<p class="note">${h(note)}</p>` : "") + (m.prediction ? BANNER + predictionCard({ ...m, status: ph }, acc, teams) : compareSection(m, teams)) + shootingSection(m));
     return;
   }
   const colors = teamColors(m.home, m.away);
@@ -606,7 +646,7 @@ async function renderMatch(id) {
   if (m.prediction && m.prediction.result) {
     const P = m.prediction.prediction, R = m.prediction.result, g = R.goals || {}, RC = m.prediction.result_calls;
     if (RC && RC.n) body += `<section class="section"><h2>Our calls: ${RC.hits} of ${RC.n} came true</h2>
-      <p class="small">One call per stat, frozen at kick-off${RC.view ? ", with the subjective view" : ""}: an over or under line with at least an 80% chance.${RC.reconstructed ? " Worked out afterwards from the frozen estimate (it was made before calls were recorded)." : ""} <a href="#/calls">All matches</a>.</p>
+      <p class="small">At most one call per stat, frozen at kick-off${RC.view ? ", with the subjective view" : ""}: an over or under line with at least an 80% chance.${RC.reconstructed ? " Worked out afterwards from the frozen estimate (it was made before calls were recorded)." : ""} <a href="#/calls">All matches</a>.</p>
       <div class="c-chips big">${callChips(RC.stats)}</div></section>`;
     body += `<section class="section"><h2>Estimate vs result</h2>
       <p>Before kick-off the model gave ${h(m.home.short)} ${pct(P.stats.goals.home_win)}, draw ${pct(P.stats.goals.draw)}, ${h(m.away.short)} ${pct(P.stats.goals.away_win)}.
@@ -689,7 +729,7 @@ async function renderTeam(slug) {
       ${t.shooters.map(p => { const r = p.recent; return `<tr><td>${h(p.name)}</td><td class="n">${p.starts}</td><td class="n">${p.shots}</td><td class="n">${p.sot}</td><td class="n">${fx(p.shots_per90)} <span class="sub">${fx(p.sot_per90)}</span></td><td class="n">${pct(p.accuracy)}</td>
         ${r ? freqCell(r.freq.shots_1, r.starts) + freqCell(r.freq.shots_2, r.starts) + freqCell(r.freq.sot_1, r.starts) : `<td class="n">–</td><td class="n">–</td><td class="n">–</td>`}</tr>`; }).join("")}
     </tbody></table></div>
-    <p class="sub small" style="margin-top:8px">Per 90: shots, then shots on target. Accuracy: shots on target ÷ shots. "Last starts": his last 10 starts (fewer if he has started fewer) in the league and the European games we cover. ${SHOOT_NOTE}</p></section>` : ""}
+    <p class="sub small" style="margin-top:8px">Per 90: shots, then shots on target. Accuracy: shots on target ÷ shots. "Last starts": the player's last 10 starts (fewer if they've started fewer) in the league and the European games we cover. ${SHOOT_NOTE}</p></section>` : ""}
     <section class="section"><h2>Game by game</h2>
     <div class="tscroll"><table><thead><tr><th>Date</th><th>Comp</th><th>Opponent</th><th class="n">H/A</th><th class="n">Score</th><th class="n">Corners</th><th class="n">Cards</th><th class="n">Shots</th><th class="n">On target</th></tr></thead><tbody>
       ${[...t.log].reverse().map(r => `<tr><td><a href="#/match/${h(r.id)}">${h(day(r.kickoff || r.date))}</a></td><td class="sub">${h(LSHORT[r.comp] || "")}</td><td>${tlink(r.opp)}</td><td class="n">${r.venue}</td>
@@ -750,7 +790,7 @@ const heat = v => (v == null ? "" : v >= 4 ? "h3" : v >= 1.5 ? "h2" : v >= 0 ? "
 const CSTAT = { goals: "Goals", corners: "Corners", cards: "Cards", shots: "Shots", shots_on_target: "On target" };
 function callChip(st, c) {
   const res = c.void ? "void" : c.hit ? "hit" : "miss";
-  const tip = c.void ? "Left out: the sources disagree on this stat" : `${pct(c.p)} chance before kick-off; actual ${c.actual}`;
+  const tip = c.void ? "Left out: the sources disagree on this stat" : `${pct(c.p)} chance before kick-off${c.usual != null ? `, ${pct(c.usual)} in ordinary matches` : ""}; actual ${c.actual}`;
   return `<span class="cchip ${res}" title="${h(tip)}">${h(CSTAT[st])} ${c.side === "over" ? "over" : "under"} ${h(c.line)}${c.void ? "" : c.hit ? " ✓" : " ✗"}</span>`;
 }
 const callChips = stats => Object.keys(CSTAT).filter(k => stats[k]).map(k => callChip(k, stats[k])).join("");
@@ -767,13 +807,13 @@ function callsSummary(C) {
   let all = 0, one = 0, more = 0;
   for (const [k, v] of Object.entries(d)) { const [x, n] = k.split("/").map(Number); if (x === n) all += v; else if (n - x === 1) one += v; else more += v; }
   const tot = all + one + more || 1;
-  const row = (label, a) => (a && a.calls ? `<tr><td>${label}</td>${a.matches == null ? "" : `<td class="n">${a.matches}</td>`}<td class="n">${a.hits} of ${a.calls}</td><td class="n ${a.hit_rate >= a.claimed - 0.03 ? "up" : a.hit_rate < a.claimed - 0.08 ? "down" : ""}">${pct(a.hit_rate)}</td><td class="n">${pct(a.claimed)}</td></tr>` : "");
-  const thead = (first, m = true) => `<thead><tr><th>${first}</th>${m ? `<th class="n">Matches</th>` : ""}<th class="n">Calls right</th><th class="n">Came true</th><th class="n">Chance given</th></tr></thead>`;
+  const row = (label, a) => (a && a.calls ? `<tr><td>${label}</td>${a.matches == null ? "" : `<td class="n">${a.matches}</td>`}<td class="n">${a.hits} of ${a.calls}</td><td class="n ${a.usual == null ? "" : a.hit_rate >= a.usual + 0.01 ? "up" : a.hit_rate < a.usual - 0.01 ? "down" : ""}">${pct(a.hit_rate)}</td><td class="n">${pct(a.usual)}</td><td class="n">${pct(a.claimed)}</td></tr>` : "");
+  const thead = (first, m = true) => `<thead><tr><th>${first}</th>${m ? `<th class="n">Matches</th>` : ""}<th class="n">Calls right</th><th class="n">Came true</th><th class="n">In ordinary matches</th><th class="n">Chance given</th></tr></thead>`;
   const R = C.recent || {};
   return `<div class="factrow">
-      <div class="fact"><b>${pct(C.hit_rate)}</b>of our calls came true (${C.hits} of ${C.calls}). We gave them ${pct(C.claimed)} on average.</div>
+      <div class="fact"><b>${pct(C.hit_rate)}</b>of our calls came true (${C.hits} of ${C.calls}).${C.usual != null ? ` In ordinary matches the same lines come true ${pct(C.usual)} of the time.` : ""}</div>
       <div class="fact"><b>${pct(C.all_right_rate)}</b>of matches had every call right (${C.all_right} of ${C.matches}).</div>
-      <div class="fact"><b>${R.calls ? pct(R.hit_rate) : "–"}</b>${R.calls ? `came true in the last ${C.days} days (${R.hits} of ${R.calls} calls, ${R.matches} matches).` : `No calls scored in the last ${C.days} days.`}</div>
+      <div class="fact"><b>${R.calls ? pct(R.hit_rate) : "–"}</b>${R.calls ? `came true in the last ${C.days} days (${R.hits} of ${R.calls} calls, ${R.matches} matches)${R.usual != null ? `, against ${pct(R.usual)} in ordinary matches` : ""}.` : `No calls scored in the last ${C.days} days.`}</div>
     </div>
     <div class="cdist" role="img" aria-label="Matches by how many calls came true">
       <span class="cd-all" style="width:${all / tot * 100}%"></span><span class="cd-one" style="width:${one / tot * 100}%"></span><span class="cd-more" style="width:${more / tot * 100}%"></span></div>
@@ -781,14 +821,14 @@ function callsSummary(C) {
     <details><summary>By stat, competition and subjective view</summary>
       <div class="tscroll"><table>${thead("Stat", false)}<tbody>${Object.keys(CSTAT).map(k => row(STAT[k], C.by_stat[k] && { ...C.by_stat[k], matches: null })).join("")}</tbody></table></div>
       <div class="tscroll" style="margin-top:12px"><table>${thead("Competition")}<tbody>${Object.keys(LEAGUES).map(k => row(h(LEAGUES[k]), C.by_comp[k])).join("")}</tbody></table></div>
-      <div class="tscroll" style="margin-top:12px"><table>${thead("Matches")}<tbody>${row("With a subjective view", C.by_view.view)}${row("Numbers only", C.by_view.numbers)}</tbody></table></div>
-      <p class="sub small">"Came true" should sit close to "Chance given": calls at 85% should come true about 85% of the time. Matches with a subjective view are the ones in the last 3 days before kick-off, so the two groups aren't the same kind of match.</p>
+      <div class="tscroll" style="margin-top:12px"><table>${thead("Matches")}<tbody>${row("Moved by a subjective view", C.by_view.view)}${row("Numbers as they were", C.by_view.numbers)}</tbody></table></div>
+      <p class="sub small">Every call has at least an 80% chance, so a high rate is no surprise by itself: the gap to "In ordinary matches" is what our estimates add. "Came true" should also sit close to "Chance given".</p>
     </details>`;
 }
 function callsSection(C, rows) {
-  if (!C || !C.matches) return `<section><h2>Our calls, match by match</h2><p class="empty">None scored yet. Every match gets one call per stat, frozen at kick-off and scored here after the final whistle.</p></section>`;
+  if (!C || !C.matches) return `<section><h2>Our calls, match by match</h2><p class="empty">None scored yet. Every match gets up to one call per stat, frozen at kick-off and scored here after the final whistle.</p></section>`;
   return `<section><h2>Our calls, match by match</h2>
-    <p class="small" style="max-width:70ch">For every match we highlight one call per stat: an over or under line with at least an 80% chance (our take). Here they're scored together, match by match, so you can see at a glance how a matchday went.</p>
+    <p class="small" style="max-width:70ch">For every match we highlight up to one call per stat: an over or under line with at least an 80% chance that is also likelier than in a usual game of the competition. Lines like that come true most of the time anyway, so the fair question is how much more often ours do. Until 29 Dec 2026 a call could also be a line that was less likely than usual.</p>
     ${callsSummary(C)}
     ${rows && rows.matches.length ? `<h3 style="margin-top:22px">Latest matches</h3><ul class="calls">${rows.matches.slice(0, 8).map(r => callRow(r, rows.teams)).join("")}</ul>
       <p><a class="btn" href="#/calls">Every match, with filters</a></p>` : ""}</section>`;
@@ -800,16 +840,17 @@ async function renderCalls() {
   const st = { comp: "", view: "", shown: 60 };
   const comps = Object.keys(LEAGUES).filter(k => D.matches.some(r => r.comp === k));
   app.innerHTML = `<section class="hero turf"><div class="wrap"><h1>Our calls, match by match</h1>
-    <p class="sub" style="margin-top:8px;max-width:64ch">One call per stat for every match (an over or under line with at least an 80% chance), frozen at kick-off and scored together. Misses included.</p></div></section>
+    <p class="sub" style="margin-top:8px;max-width:64ch">Up to one call per stat for every match: an over or under line with at least an 80% chance, likelier than in a usual game. Frozen at kick-off and scored together, misses included.</p></div></section>
     ${wrap(`${BANNER}<div class="cfilters">
       <label>Competition <select data-f="comp"><option value="">All</option>${comps.map(k => `<option value="${k}">${h(LEAGUES[k])}</option>`).join("")}</select></label>
-      <label>Matches <select data-f="view"><option value="">All</option><option value="view">With a subjective view</option><option value="numbers">Numbers only</option></select></label>
+      <label>Matches <select data-f="view"><option value="">All</option><option value="view">Moved by a subjective view</option><option value="numbers">Numbers as they were</option></select></label>
     </div><p class="small" data-sum></p><div data-list></div>
     <p class="sub small">Calls for matches before 23 Nov 2026 were worked out afterwards from the estimate frozen at kick-off, with the same rule the site used to highlight them. <a href="#/accuracy">Back to the track record</a>.</p>`)}`;
   const draw = () => {
     const rs = D.matches.filter(r => (!st.comp || r.comp === st.comp) && (!st.view || (st.view === "view") === !!r.view));
     const calls = rs.reduce((a, r) => a + r.n, 0), hits = rs.reduce((a, r) => a + r.hits, 0), all = rs.filter(r => r.hits === r.n).length;
-    app.querySelector("[data-sum]").innerHTML = rs.length ? `${rs.length} ${rs.length === 1 ? "match" : "matches"}: <b>${pct(hits / calls)}</b> of calls came true (${hits} of ${calls}); every call right in ${all} (${pct(all / rs.length)}).` : "No matches for this filter.";
+    const us = rs.flatMap(r => Object.values(r.stats).filter(c => !c.void && c.usual != null).map(c => c.usual));
+    app.querySelector("[data-sum]").innerHTML = rs.length ? `${rs.length} ${rs.length === 1 ? "match" : "matches"}: <b>${pct(hits / calls)}</b> of calls came true (${hits} of ${calls})${us.length ? `, against ${pct(us.reduce((a, b) => a + b, 0) / us.length)} in ordinary matches` : ""}; every call right in ${all} (${pct(all / rs.length)}).` : "No matches for this filter.";
     const groups = {};
     rs.slice(0, st.shown).forEach(r => { (groups[longDay(r.kickoff)] = groups[longDay(r.kickoff)] || []).push(r); });
     app.querySelector("[data-list]").innerHTML = Object.entries(groups).map(([d, xs]) => {
@@ -827,12 +868,19 @@ async function renderAccuracy() {
   title("Track record");
   setNav("accuracy");
   const live = acc.live, bt = acc.backtest;
+  // did moving the numbers by the subjective view help? said in words, whatever the answer
+  const viewVerdict = tr => {
+    const xs = Object.keys(STAT).map(k => tr.by_stat[k]).filter(x => x && x.brier_numbers != null);
+    const good = xs.filter(x => x.brier_take < x.brier_numbers).length;
+    const small = xs.every(x => Math.abs(x.brier_take / x.brier_numbers - 1) < 0.02);
+    return `So far the subjective view made ${good} of ${xs.length} stats more accurate and ${xs.length - good} not.${small ? " The differences are small: it hasn't been shown to help or hurt yet." : ""}`;
+  };
   let body = callsSection(acc.calls, calls);
   if (!live.matches) {
     body += `<section class="section"><h2>Live estimates</h2><p class="empty">None scored yet. Estimates are frozen at kick-off and appear here after the final whistle.</p></section>`;
   } else {
     const all = live.by_league.all;
-    body += `<section class="section"><h2>Live estimates: ${live.matches} matches</h2>`;
+    body += `<section class="section"><h2>Live estimates: ${live.matches} matches</h2><p class="sub small">Matches up to 29 Dec 2026 were estimated with the earlier method.</p>`;
     if (all.goals) body += `<p>Most likely result (win/draw/loss) came true in <b>${pct(all.goals.pick_rate)}</b> of matches. Brier score ${fx(all.goals.brier_1x2, 3)} vs ${fx(all.goals.baseline_brier_1x2, 3)} for league averages (lower is better). Exact score right: ${pct(all.goals.score_rate)}.</p>`;
     const err = {}, berr = {};
     Object.entries(all).forEach(([s, v]) => { err[s] = v.mae; berr[s] = v.baseline_mae; });
@@ -843,7 +891,7 @@ async function renderAccuracy() {
   }
   const tr = acc.take;
   body += `<section class="section"><h2>Our take vs the numbers alone</h2>${tr && tr.matches
-    ? `<p class="small">On the ${tr.matches} scored ${tr.matches === 1 ? "match" : "matches"} where the subjective view moved at least one stat, how our take did against the numbers alone (lower is better).</p>
+    ? `<p class="small">On the ${tr.matches} scored ${tr.matches === 1 ? "match" : "matches"} where the subjective view moved at least one stat, how our take did against the numbers alone (lower is better). ${viewVerdict(tr)}</p>
       <div class="tscroll"><table><thead><tr><th>Stat</th><th class="n">Matches</th><th class="n">Avg miss, numbers</th><th class="n">Avg miss, our take</th><th class="n">Brier per line, numbers</th><th class="n">Brier per line, our take</th></tr></thead><tbody>
       ${Object.keys(STAT).filter(k => tr.by_stat[k]).map(k => { const x = tr.by_stat[k]; return `<tr><td>${STAT[k]}</td><td class="n">${x.n}</td><td class="n">${fx(x.mae_numbers, 2)}</td><td class="n ${x.mae_take < x.mae_numbers ? "up" : x.mae_take > x.mae_numbers ? "down" : ""}">${fx(x.mae_take, 2)}</td><td class="n">${fx(x.brier_numbers, 3)}</td><td class="n ${x.brier_take < x.brier_numbers ? "up" : x.brier_take > x.brier_numbers ? "down" : ""}">${fx(x.brier_take, 3)}</td></tr>`; }).join("")}
       </tbody></table></div>${tr.by_stat.goals && tr.by_stat.goals.brier_1x2_take != null ? `<p class="small" style="margin-top:8px">Win/draw/loss Brier: numbers ${fx(tr.by_stat.goals.brier_1x2_numbers, 3)}, our take ${fx(tr.by_stat.goals.brier_1x2_take, 3)}.</p>` : ""}`
@@ -851,37 +899,23 @@ async function renderAccuracy() {
     <p class="sub small">The rest of this page tests the numbers alone, so it stays a test of the method.</p></section>`;
   if (bt && bt.test) {
     const g = bt.test.goals, gb = bt.baseline.goals;
-    const mo = bt.objective_x1000 || {}, bo = bt.baseline_objective_x1000 || {}, po = bt.pure_objective_x1000 || {};
-    const better = Object.keys(po).filter(k => mo[k] < po[k]).map(k => STAT[k].toLowerCase());
-    const worse = Object.keys(po).filter(k => mo[k] > po[k]).map(k => STAT[k].toLowerCase());
-    const rc = bt.method === "recipe";
-    const T = bt.tuning || {};
+    const mo = bt.objective_x1000 || {}, bo = bt.baseline_objective_x1000 || {};
     body += `<section class="section"><h2>Tested on last season</h2>
-      <p>${rc ? `The current method (45% base, 55% adjustments) was tuned on 2024-25, then run once over all ${bt.matches} matches of 2025-26 in ${h((bt.leagues || []).join(", "))}. Each match was estimated using only games played before its week.` : `Tuned on 2023-24 and 2024-25, then run once over all ${bt.matches} matches of 2025-26 in ${h((bt.leagues || []).join(", "))}, each estimated using only games played before it.`} This is a test, not a live record.</p>
+      <p>The current method learned its weights on 2023-24 and 2024-25, then ran once over all ${bt.matches} matches of 2025-26 in ${h((bt.leagues || []).join(", "))}. Each match was estimated using only games played before its week. This is a test, not a live record. The weights used now also learned from 2025-26.</p>
       <p>Win/draw/loss Brier score <b>${fx(g.brier, 3)}</b> vs ${fx(gb.brier, 3)} for plain averages, ${fx((1 - g.brier / gb.brier) * 100, 1)}% better.</p>
-      ${rc && bt.owner && bt.owner.adj_strength > 1.01 && bt.measured_objective_x1000 ? `<p class="small">Adjustments count about ${fx(bt.owner.adj_strength, 0)}x the size measured on 2024-25. That's the owner's choice, to give recent form, missing players, referees and the rest more say. Compared with the measured sizes, it changed the test error by ${Object.keys(STAT).filter(k => bt.measured_objective_x1000[k]).map(k => `${STAT[k].toLowerCase()} ${sgn((bt.measured_objective_x1000[k] - mo[k]) / bt.measured_objective_x1000[k] * 100, 1)}%`).join(", ")} (below zero means slightly less accurate).</p>` : ""}
-      ${!rc && bt.europe ? `<p>European competitions were tested the same way: tuned on 2024-25, then run once over ${bt.europe.matches} Champions, Europa and Conference League matches of 2025-26. Win/draw/loss Brier score <b>${fx(bt.europe.brier, 3)}</b> vs ${fx(bt.europe.baseline_brier, 3)} for the plain European average, ${fx((1 - bt.europe.brier / bt.europe.baseline_brier) * 100, 1)}% better.</p>` : ""}
-      ${Object.keys(mo).length ? duel(mo, bo, "plain averages") : ""}
-      ${Object.keys(po).length ? `<h3 style="margin-top:22px">The 60/40 mix vs statistics alone</h3>
-        <p class="small">Estimates use 60% past statistics and 40% form, team gap and head-to-head. On the test season, the mix compared with statistics alone like this (log loss, lower is better):</p>
-        <div class="tscroll"><table><thead><tr><th>Stat</th><th class="n">60/40 mix</th><th class="n">Statistics alone</th><th class="n">Difference</th></tr></thead><tbody>
-        ${Object.keys(STAT).map(s => po[s] != null ? `<tr><td>${STAT[s]}</td><td class="n">${fx(mo[s] / 1000, 4)}</td><td class="n">${fx(po[s] / 1000, 4)}</td><td class="n">${sgn((mo[s] - po[s]) / po[s] * 100, 2)}%</td></tr>` : "").join("")}
-        </tbody></table></div><p class="sub small" style="margin-top:6px">Almost a tie. The mix is slightly better on ${h(better.join(", ") || "nothing")}${worse.length ? ` and slightly worse on ${h(worse.join(", "))}` : ""}.</p>` : ""}
+      ${duel(mo, bo, "plain averages")}
       ${bt.by_league ? `<h3 style="margin-top:22px">Competition by competition</h3>
         <p class="small">How much smaller the error is than the plain average, for each competition and stat (log loss; higher is better, below zero means the average did better). For European competitions the comparison is the European average.</p>
         <div class="tscroll"><table class="heat"><thead><tr><th>Competition</th><th class="n">Matches</th><th class="n">Win/draw/loss</th>${Object.keys(STAT).map(k => `<th class="n">${STAT[k]}</th>`).join("")}</tr></thead><tbody>
         ${Object.entries(bt.by_league).map(([k, v]) => `<tr><td>${h(LEAGUES[k] || k)}</td><td class="n">${v.matches}</td><td class="n ${heat((1 - v.brier_1x2 / v.baseline_brier_1x2) * 100)}">${sgn((1 - v.brier_1x2 / v.baseline_brier_1x2) * 100, 1)}%</td>${Object.keys(STAT).map(st => `<td class="n ${heat(v.gain_pct[st])}">${sgn(v.gain_pct[st], 1)}%</td>`).join("")}</tr>`).join("")}
         </tbody></table></div>
-        ${rc ? `<h3 style="margin-top:22px">Current method vs the previous one</h3>
-        <p class="small">Change in error compared with the method used before (positive means the current method is more accurate).</p>
+        <h3 style="margin-top:22px">Current method vs the previous one</h3>
+        <p class="small">Change in error compared with the method used until 29 Dec 2026 (positive means the current method is more accurate). Shots still use the earlier method, so they don't change.</p>
         <div class="tscroll"><table class="heat"><thead><tr><th>Competition</th><th class="n">Win/draw/loss</th>${Object.keys(STAT).map(k => `<th class="n">${STAT[k]}</th>`).join("")}</tr></thead><tbody>
         ${Object.entries(bt.by_league).map(([k, v]) => { const w = v.prev_brier_1x2 ? (v.prev_brier_1x2 - v.brier_1x2) / v.prev_brier_1x2 * 100 : null; return `<tr><td>${h(LEAGUES[k] || k)}</td><td class="n ${heat(w)}">${w == null ? "–" : sgn(w, 1) + "%"}</td>${Object.keys(STAT).map(st => { const x = v.vs_prev_pct && v.vs_prev_pct[st]; return `<td class="n ${heat(x)}">${x == null ? "–" : sgn(x, 1) + "%"}</td>`; }).join("")}</tr>`; }).join("")}
-        </tbody></table></div>` : ""}` : ""}
+        </tbody></table></div>` : ""}
       <h3 style="margin-top:22px">Lines in detail</h3>${statTable(bt.test, bt.baseline)}
-      <h3 style="margin-top:22px">Calibration in testing</h3>${calibSvg(bt.calibration)}
-      <p class="sub small">${rc
-        ? `Measured on 2024-25 and used as adjustment sizes: derbies ${sgn((T.derby_cards || 0) * 100, 0)}% cards, high-stakes matches ${sgn((T.stakes_cards || 0) * 100, 0)}% cards, short rest or a European game midweek ${sgn((T.congestion_goals || 0) * 100, 0)}% goals for that team. A size of 0 means the effect was too small or too rare to apply. A referee's record is blended with ${fx(T.referee_k || 0, 0)} games at the average, so it takes a long record to move the number much. Recent form was weighed the same way and turned out to add little beyond the base, so momentum adjustments are usually small.`
-        : `Referee history didn't improve accuracy in testing, so it's shown on cards for context only. Derby matches had ${fx((T.derby_cards - 1) * 100, 0)}% more cards than expected across the leagues, so that adjustment is applied.`}</p></section>`;
+      <h3 style="margin-top:22px">Calibration in testing</h3>${calibSvg(bt.calibration)}</section>`;
   }
   app.innerHTML = `<section class="hero turf"><div class="wrap"><h1>Track record</h1>
     <p class="sub" style="margin-top:8px;max-width:64ch">Every estimate is frozen at kick-off and compared with what happened, misses included. A good model should beat plain league averages, and its 70% calls should come true about 70% of the time.</p></div></section>${wrap(body)}`;
@@ -896,29 +930,28 @@ function renderAbout() {
   <h2>Where the data comes from</h2>
   <ul><li><b>football-data.co.uk</b>: results, shots, corners and cards for every league.</li>
   <li><b>ESPN</b>: fixtures, kick-off times, team stats for every match, European competition matches, every club's games in all competitions, lineups, goals, assists and minutes, and each player's shots and shots on target (the only source for those, so they aren't cross-checked; past numbers only, no player estimates).</li>
-  <li><b>Team news and referees</b>: injured and suspended players and the appointed referee, from the news reports read for each match's subjective view in the 2 days before kick-off (club and competition sites and major outlets, each linked on the match page). A player counts as out only when his club, the competition or two outlets say so. Until 1 December 2026 this came from FotMob's public feed, which has since closed to automated requests; if it reopens, it is used again.</li></ul>
-  <p>The ESPN feed is public but unofficial, so they can change without notice. Every league match is covered by two sources (football-data.co.uk and ESPN), which are compared stat by stat; if they disagree by more than a corner or card (two shots), that stat is shown with both values and left out of the model for that match. Data refreshes every three hours.</p>
+  <li><b>Team news and referees</b>: injured and suspended players and the appointed referee, from the news reports read for each match's subjective view in the 2 days before kick-off (club and competition sites and major outlets, each linked on the match page). A player counts as out only when the club, the competition or two outlets say so. An AI (Claude) reads the reports and fills this in; no person checks it first. Until 1 December 2026 this came from FotMob's public feed, which has since closed to automated requests; if it reopens, it is used again.</li></ul>
+  <p>The ESPN feed is public but unofficial, so it can change without notice. Every league match is covered by two sources (football-data.co.uk and ESPN), which are compared stat by stat; if they disagree by more than a corner or card (two shots), that stat is shown with both values and left out of the model for that match. Data refreshes several times a day and soon after matches end.</p>
   <h2>The method, in plain words</h2>
-  <p>Every match, league or European, gets the same recipe: <b>final = 45% base + 55% adjusted</b>.</p>
-  <ol><li><b>Base (45%).</b> The home team's home numbers against the away team's away numbers, for each stat. Each team's numbers are adjusted for the strength of the opponents it faced and measured against the league average, and recent games count more (older games fade out). Teams with few games lean toward their league's level; promoted teams start from the level of past promoted or new teams. How far a team may sit from its league's level was measured per stat: team differences are real for goals, but much smaller than raw averages suggest for corners and shots, so those lean harder toward the league average. For European games, every league and European match of the last three seasons puts clubs from different leagues on one scale.</li>
-  <li><b>Adjustments (55%).</b> The same base, changed by:
-    <ul><li>Momentum: each team's last 6 games in any competition, against what was expected of them. Tested on 2024-25, recent form added little beyond the base (which already weights recent games more), so its measured size is small.</li>
-    <li>Head-to-head: past meetings, as a minor factor.</li>
-    <li>Missing key players: a team's expected goals drop with the missing player's share of its goals and assists, partly covered by his replacement. A missing regular goalkeeper or defender adds a little to the opponent.</li>
-    <li>Referee, for cards: his cards per game against the average, pulled toward the average when he has few games.</li>
-    <li>Fixture congestion: fewer than 4 days' rest or a European game midweek.</li>
-    <li>Derby or high stakes (late-season top or bottom clashes, European knockouts), for cards.</li></ul>
-    Every adjustment is listed on the match page with its effect on the final number. All sizes were measured on 2024-25, then counted at about twice that size, so the adjustments have more say than the data alone would give them (the owner's choice; the cost in accuracy is on the Track record page). One that made no measurable difference (congestion, stakes) is shown for information with a size of 0.</li>
+  <p>Every match, league or European, is estimated the same way: a <b>base</b> for each stat, moved by <b>adjustments</b> whose sizes were measured on three past seasons.</p>
+  <ol><li><b>Base.</b> The home team's home numbers against the away team's away numbers. Each team's numbers are adjusted for the strength of the opponents it faced, and recent games count more (older games fade out). Then they are pulled towards the competition's average, because a team's past average overstates how different it really is: about half way for goals and cards, and further for corners and shots on target. Promoted teams start from the level of past promoted teams. For European games, every league and European match of the last three seasons puts clubs from different leagues on one scale.</li>
+  <li><b>Adjustments.</b> The base is then moved by:
+    <ul><li>The teams' other stats: shots and shots on target say a lot about corners, goals and shots on target to come, sometimes more than the stat's own past.</li>
+    <li>Recent form: each team's last 6 and last 12 games in any competition, against what was expected of them.</li>
+    <li>Missing key players, for goals: a team's expected goals drop with the missing player's share of its goals and assists, mostly covered by the replacement. A missing regular goalkeeper or defender adds a little to the opponent.</li>
+    <li>For cards: the referee's cards against what those teams usually get, pulled towards the average when there are few games; how even the match looks (close matches bring more cards); and derbies.</li></ul>
+    Every adjustment is listed on the match page with its effect. The sizes come from a statistical fit on 2023-24 to 2025-26; the two for missing players are simple rules measured on earlier seasons. Short rest and high stakes made no measurable difference, so they are shown for information only.</li>
+  <li><b>Shots</b> still come from the method used until 29 December 2026 (45% base, 55% adjustments, with recent form counted at about twice its measured size). The new method was better on shots overall but not in every competition, so it runs hidden until it proves itself.</li>
   <li><b>Probabilities.</b> Goals use a Dixon-Coles model for win/draw/loss, likely scores and over/under. Corners, cards and shots use a negative binomial distribution, which allows for more spread than a simple average suggests.</li>
-  <li><b>Subjective view.</b> In the 3 days before kick-off, every match gets a subjective view from the latest news (team news, rotation, motivation, a new manager, the referee): for each stat, whether judgement leans higher or lower than the numbers, by how much (at most 25% either way), and why. It's written when the match enters the 3-day window, researched in full 2 days before and checked again in the last hours before kick-off. Matches further away have the numbers only.</li>
-  <li><b>Our take.</b> The expected numbers you see on a match page are our take: the numbers moved by the subjective view, with every percentage, range and likely score worked out again from the moved number. Each stat shows five lines centred on its expected number, so a high-scoring match and a low-scoring one show different lines, and ends with one highlighted line, the take: the over or under line with at least an 80% chance: on each side the tightest line that still reaches 80% (so it says as much as possible at that level), and of the two, the one where this match stands out more from a usual game in the same competition. When none of the five bars reaches 80%, the take is the nearest line beyond them, added as an extra row. The faint tick and "usual" figure on each line show how often games in the same competition (last season and this one) go over it, so you can tell when an 80% line is just what usually happens. Its "Why" box keeps the full working: the reasoning in words, the base, each adjustment, and the subjective view with its size, next to the numbers alone. Without a view (more than 3 days before kick-off, or none written), that line is labelled "The numbers" instead of "Our take".</li></ol>
+  <li><b>Subjective view.</b> In the 3 days before kick-off, every match gets a subjective view, written by an AI (Claude) from the latest news and not checked by a person first (team news, rotation, motivation, a new manager, the referee): for each stat, whether judgement leans higher or lower than the numbers, by how much (at most 25% either way), and why. It's written when the match enters the 3-day window, researched in full 2 days before and checked again in the last hours before kick-off. Matches further away have the numbers only.</li>
+  <li><b>Our take.</b> The expected numbers you see on a match page are our take: the numbers moved by the subjective view, with every percentage, range and likely score worked out again from the moved number. Each stat shows five lines centred on its expected number, so a high-scoring match and a low-scoring one show different lines, and at most one of them is highlighted, our call: an over or under line with at least an 80% chance that is also likelier here than in a usual game of the same competition. If no line does both, nothing is highlighted: that stat looks like any other match. When the call sits beyond the five bars, it is added as an extra row. The faint tick and "usual" figure on each line show how often games in the same competition (last season and this one) go over it, so you can see how much of a high percentage is just what usually happens. Its "Why" box keeps the full working: the reasoning in words, the base, each adjustment, and the subjective view with its size, next to the numbers alone. Without a view (more than 3 days before kick-off, or none written), that line is labelled "The numbers" instead of "Our take".</li></ol>
   <p>Finished matches from before estimates started show a "model check": what the method would have said using only earlier games. It's labelled as such and isn't part of the track record.</p>
   <h2>What it can't do</h2>
   <ul><li>Team news is only as good as the news reports behind it, it is refreshed with the subjective view (not every three hours), and doubtful players aren't counted.</li>
   <li>European estimates are less certain for clubs from small leagues: their ratings rest on fewer games, and the strength of their league is judged mostly from European results.</li>
-  <li>Suspensions worked out from cards use La Liga's rule (a ban every 5th yellow) for every league except the Premier League, so they're approximate. Team news from the news replaces them in the last 2 days.</li>
-  <li>Some leagues are harder to call than others. In testing, the estimates beat the plain average on win/draw/loss by 5% to 17% in the top European leagues, but only by about 2% in the Segunda División, where results are closer and more random.</li>
-  <li>Corners are hard to predict for anyone: in testing the estimates were about as good as the league average, a little better in some competitions and a little worse in others. Cards and shots beat the average in most competitions, but only slightly. Each match page says when a stat didn't beat the average in that competition.</li>
+  <li>Suspensions worked out from cards use the Premier League's and UEFA's own rules, and La Liga's (a ban every 5th yellow) for every other league, so those are approximate. Team news from the news replaces them in the last 2 days.</li>
+  <li>Some leagues are harder to call than others. In testing, the estimates beat the plain average on win/draw/loss by 7% to 17% in the top leagues and in Europe, but only by about 3% in the Segunda División, where results are closer and more random.</li>
+  <li>Corners are hard to predict for anyone: in testing the estimates beat the league average by only about 1%, and in two competitions they didn't. Cards and shots beat it by 2% to 3%. Each match page says when a stat didn't beat the average in that competition.</li>
   <li>Subjective views (new manager, motivation, rotation, lineups) are judgement, not measurement. They're written only in the 3 days before kick-off and move our take by at most 25% per stat. The track record tests the numbers alone, and our take is scored separately against them, so you can see whether the judgement helps.</li></ul>
   <p>Every estimate is saved in the project's public history before kick-off, so the track record can't be edited after the fact.</p></div>`)}`;
 }
@@ -951,7 +984,8 @@ async function renderHome() {
   title("");
   setNav("home");
   const [H, acc] = await Promise.all([get("home.json"), get("accuracy.json").catch(() => null)]);
-  const all = H.week;
+  const all = H.week.filter(u => phase(u) === "upcoming");
+  const on = [...(H.playing || []), ...H.week].filter(u => phase(u) === "live");
   const size = u => (u.rank[0] || 20) + (u.rank[1] || 20) + (WEIGHT[u.comp] ?? 4);
   const ranked = all.filter(u => u.prediction).sort((a, b) => size(a) - size(b));
   const top = ranked[0], big = ranked.slice(1, 7);
@@ -976,7 +1010,8 @@ async function renderHome() {
     </div></section>
     ${wrap(`
       ${BANNER}
-      ${big.length ? `<section><h2>Big matches this week</h2><div class="cards">${big.map(u => fixtureCard(u, true)).join("")}</div></section>` : ""}
+      ${on.length ? `<section><h2>Being played now</h2>${compactRows(on)}</section>` : ""}
+      ${big.length ? `<section${on.length ? ' class="section"' : ""}><h2>Big matches this week</h2><div class="cards">${big.map(u => fixtureCard(u, true)).join("")}</div></section>` : ""}
       ${soon.length || euro.length ? `<section class="section"><h2>Next 48 hours</h2>${soon.length ? compactRows(soon) : `<p class="empty">No other league matches in the next 48 hours.</p>`}
         ${euro.length ? `<details class="more"><summary>${euro.length} European ${euro.length === 1 ? "match" : "matches"}</summary>${compactRows(euro)}</details>` : ""}</section>` : ""}
       <section class="section"><h2>League leaders</h2><div class="leaders">${H.leaders.map(leaderCard).join("")}</div></section>
@@ -1014,12 +1049,12 @@ function runSearch(q, D) {
       const a = tn(x.h), b = tn(x.a);
       return terms.every(w => a.includes(w) || b.includes(w)) && terms.some(w => a.includes(w)) && terms.some(w => b.includes(w));
     });
-  const now = Date.now();
-  return { teams, up: hits.filter(x => !x.s && new Date(x.k) > now), past: hits.filter(x => x.s).reverse() };
+  return { teams, up: hits.filter(x => !x.s).sort((a, b) => (a.k < b.k ? -1 : 1)), past: hits.filter(x => x.s).reverse() };
 }
 function searchRow(x, D) {
   const a = D.T[x.h] || { name: x.h, slug: x.h }, b = D.T[x.a] || { name: x.a, slug: x.a };
   const right = x.s ? `<span class="r-s">${x.s[0]}–${x.s[1]}</span>`
+    : PHASE[phase(x)] ? `<span class="sub small">${PHASE[phase(x)].toLowerCase()}</span>`
     : x.p ? `<span class="sr-p"><span class="mini">${`<span style="flex:${x.p[0]};background:var(--pitch)"></span><span class="d" style="flex:${x.p[1]}"></span><span style="flex:${x.p[2]};background:#55666b"></span>`}</span><span class="tri3"><b>${pct(x.p[0])}</b><b>${pct(x.p[1])}</b><b>${pct(x.p[2])}</b></span></span>`
       : `<span class="sub small">estimate soon</span>`;
   return `<li><a class="srow" href="#/match/${h(x.id)}"><span class="r-when">${h(day(x.k))}<br><b class="ltag ${h(x.c)}">${h(LSHORT[x.c])}</b></span>
@@ -1105,20 +1140,29 @@ async function route() {
       await renderLeague(LEAGUES[lg] ? lg : "la-liga");
     } else await renderHome();
   } catch (e) {
-    app.innerHTML = wrap(`<h1 style="margin-top:28px">Page not found</h1><p>This page doesn't exist or its data hasn't been published yet. <a href="#/">Go to matches</a>.</p><p class="sub small">${h(e.message)}</p>`);
+    const off = navigator.onLine === false || e instanceof TypeError && /fetch|load|network/i.test(e.message);
+    app.innerHTML = wrap(off
+      ? `<h1 style="margin-top:28px">Couldn't load this page</h1><p>Your connection dropped or the site isn't answering. <a href="">Try again</a>.</p>`
+      : `<h1 style="margin-top:28px">Page not found</h1><p>This page doesn't exist or its data hasn't been published yet. Search for a team above, or <a href="#/">go to matches</a>.</p><p class="sub small">${h(e.message)}</p>`);
   }
   window.scrollTo(0, 0);
   app.focus({ preventScroll: true });
 }
 
+const STALE_HOURS = 14;  // the longest normal gap between updates is a quiet night
 async function boot() {
   try {
     const meta = await fetch(`data/meta.json?t=${Date.now()}`, { cache: "no-store" }).then(r => r.json());
     version = meta.updated_at;
     const fd = meta.sources.football_data_last_match || {};
     document.getElementById("freshness").textContent =
-      `Data last updated ${kick(meta.updated_at)} (your time), refreshed every 3 hours. ` +
+      `Data last updated ${kick(meta.updated_at)} (your time), refreshed several times a day. ` +
       `Latest match with full stats (football-data.co.uk): ${Object.entries(fd).filter(([k]) => LEAGUES[k]).map(([k, v]) => `${LEAGUES[k]} ${v ? day(v) : "none"}`).join(", ")}.`;
+    // say it when something holds the updates up, instead of showing old numbers as if they were new
+    const age = (Date.now() - new Date(meta.updated_at)) / 3600000, late = meta.late_results || 0;
+    const warn = age > STALE_HOURS ? `This site's data is ${age < 48 ? `${Math.round(age)} hours` : `${Math.round(age / 24)} days`} old: something is holding up the updates. Results and estimates may be out of date.`
+      : late >= 3 ? `${late} finished matches are still waiting for their result: a data source is running late.` : "";
+    if (warn) { const el = document.getElementById("stale"); el.textContent = warn; el.hidden = false; }
   } catch (e) {
     document.getElementById("freshness").textContent = "Data freshness unknown.";
   }

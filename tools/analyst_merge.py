@@ -31,7 +31,8 @@ import view_inputs  # noqa: E402  what every stat needs before kick-off (owner, 
 
 
 def ts(s):
-    return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    t = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)  # a time written without its zone counts as UTC
 
 
 def team_news_problems(tn, view_sources):

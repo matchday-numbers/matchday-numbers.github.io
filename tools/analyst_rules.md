@@ -320,7 +320,8 @@ appointment with its URL, so the writer can fill `team_news`.
   know about, heavy rotation, a manager just sacked), 13-25 only for something big and confirmed (several
   first-choice players out that the numbers don't know about, a dead-rubber with a reserve side).
   **Never count anything twice.** The brief's `already_counted` lists what the numbers have already moved for
-  (the players in `missing`, the referee, momentum, head-to-head, derby, stakes), each with its effect. Size only
+  (the players in `missing`, the referee, recent form ("momentum"), what each team's other stats say ("other"), how
+  even the match looks ("balance", cards), derby; for shots also head-to-head), each with its effect. Size only
   what is NOT on that list: a player missing who isn't in `missing`, a confirmed lineup that differs, rotation,
   a manager change, motivation, weather, tactics. A player in `missing` or the referee can only justify a size if
   the news differs from what the numbers assumed (e.g. the banned player's appeal won, the absence is longer or
@@ -328,14 +329,21 @@ appointment with its URL, so the writer can fill `team_news`.
   Your own number is the numbers' expected total x
   (1 + adjust_pct / 100); write it in `call` or `text` so it matches (e.g. 28.2 shots and -12 -> about 24.8).
 - `call`: your judgement call in a few words (a line or a rough number). No percentages or probabilities.
-- `text`: two or three plain sentences. Start from the numbers' expected total, then give the reasons for your
+- `text`: two or three plain sentences. Start with exactly "The numbers say X <stat>" (X = the brief's `expected`),
+  then give the reasons for your
   lean and its size, naming the players, manager, referee or situation involved. **Explain the circumstances
   even when the size is 0** (owner, 18 Nov 2026): say what is going on that matters for this stat (who is out
   and what that means for it, the referee and his card record, form, style, motivation) and which of it the
   numbers already count, e.g. "Without Budimir, Osasuna's main scorer, they rarely score at home; the numbers
   already take his absence off, about -0.2 goals, so I stay at 2.8". Never just "already counted, no change" or
   "I found no news the numbers can't see".
-- `overall`: three to five sentences with the main context of the match: league positions and what is at stake,
+  **Quote our own numbers as little as possible** (29 Dec 2026): they are worked out again every few hours while your
+  text stays, and about 1 page in 6 ended up showing two different totals. The site keeps three wordings current by
+  itself: "The numbers say X ...", "stay at X" and a `call` like "Around X goals". Write our totals only that way, once
+  each; never quote our win/draw/loss percentages, one team's expected share, or the size of an adjustment ("+8.4%"):
+  say it in words ("already counted"). Real past figures (season averages, a referee's cards) are fine.
+- `overall`: three to five sentences with the main context of the match (none of our own expected numbers or
+  percentages here either): league positions and what is at stake,
   form, key absences and returns on both sides (and whether the numbers count them), the managers' situation,
   rotation or congestion, the referee if named. A reader should understand the match from it alone.
 - `sources`: the pages you actually read for this match (at least one); the merge adds the team news sources.

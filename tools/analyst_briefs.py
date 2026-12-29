@@ -61,7 +61,8 @@ def jload(path, default):
 
 
 def ts(s):
-    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+    t = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)  # a time written without its zone counts as UTC
 
 
 def ordinal(n):
@@ -357,7 +358,8 @@ def main():
                 "current_team_news": (v or {}).get("team_news"),
                 # what the numbers already moved for (missing players, referee, momentum, derby...): never size these again
                 "already_counted": [f"{a_['stat']} {a_.get('side') or 'both'} {a_['kind']} {a_['effect_pct']:+.1f}%: {a_.get('detail') or ''}".strip()
-                                    for a_ in P.get("adjustments", []) if a_.get("effect_pct")],
+                                    for a_ in P.get("adjustments", [])
+                                    if abs(a_.get("effect_pct") or 0) >= (1 if a_["kind"] in ("momentum", "other", "balance", "h2h") else 0.05)],
                 "current_view_written_at": (v or {}).get("written_at"),
                 "current_view": {k: (v or {}).get(k) for k in ("overall", "goals", "corners", "cards", "shots", "shots_on_target")} if v else None,
                 "current_view_needs_sizes": bool(v) and not sized,
