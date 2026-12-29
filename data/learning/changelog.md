@@ -27,4 +27,5 @@ status (on trial / kept / reverted); check (target finding at the next 2 reviews
   comps (Serie A +0.002 worse); win/draw/loss and goals identical in every competition. Model 3 now differs from
   model 2 (cards only), so compare_models will start scoring them. Check: the [adjust] cards finding and
   momentum/referee on cards at the next 2 reviews (8 and 15 Dec 2026); revert if not better.
+- 2026-12-15, 2026-12-22 and 2026-12-29 reviews: no new change (nothing held had a testable setting).
 - 2026-11-17 and 2026-11-24 reviews: no change (nothing held / no fix passed).

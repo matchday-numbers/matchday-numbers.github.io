@@ -1,7 +1,7 @@
 {
- "matches": 618,
+ "matches": 634,
  "from": "2026-11-05",
- "to": "2026-12-21",
+ "to": "2026-12-28",
  "findings": [
   {
    "kind": "bias",
@@ -15,21 +15,10 @@
    "held": true
   },
   {
-   "kind": "adjust_kind",
-   "key": "momentum/cards",
-   "n": 458,
-   "z": -3.2,
-   "verdict": "SIGNAL",
-   "text": "momentum on cards: when it fired (2%+), the number got further by 0.05 per match",
-   "gain": -0.054,
-   "previous": "SIGNAL",
-   "held": true
-  },
-  {
    "kind": "adjust",
    "key": "cards",
-   "n": 527,
-   "z": -3.19,
+   "n": 543,
+   "z": -3.23,
    "verdict": "SIGNAL",
    "text": "cards: the adjustments hurt by 0.05 per match vs the base alone",
    "gain": -0.048,
@@ -37,35 +26,35 @@
    "held": true
   },
   {
-   "kind": "error",
-   "key": "shots",
-   "n": 618,
-   "z": 2.89,
+   "kind": "adjust_kind",
+   "key": "momentum/cards",
+   "n": 470,
+   "z": -3.19,
    "verdict": "SIGNAL",
-   "text": "shots: average miss 4.88 vs league averages 5.16 (better by 0.28 per match)",
-   "gain": 0.28,
+   "text": "momentum on cards: when it fired (2%+), the number got further by 0.05 per match",
+   "gain": -0.053,
    "previous": "SIGNAL",
    "held": true
   },
   {
-   "kind": "bias",
-   "key": "premier-league/shots_on_target",
-   "n": 69,
-   "z": 2.84,
+   "kind": "error",
+   "key": "shots",
+   "n": 634,
+   "z": 3.01,
    "verdict": "SIGNAL",
-   "text": "premier-league shots_on_target: actual minus expected averages +0.90 over 69 matches",
-   "mean": 0.901,
+   "text": "shots: average miss 4.85 vs league averages 5.14 (better by 0.29 per match)",
+   "gain": 0.288,
    "previous": "SIGNAL",
    "held": true
   },
   {
    "kind": "adjust_kind",
    "key": "referee/cards",
-   "n": 327,
-   "z": -2.74,
+   "n": 340,
+   "z": -2.79,
    "verdict": "SIGNAL",
    "text": "referee on cards: when it fired (2%+), the number got further by 0.06 per match",
-   "gain": -0.061,
+   "gain": -0.06,
    "previous": "SIGNAL",
    "held": true
   },
@@ -81,6 +70,17 @@
    "held": true
   },
   {
+   "kind": "error",
+   "key": "goals",
+   "n": 634,
+   "z": 2.63,
+   "verdict": "SIGNAL",
+   "text": "goals: average miss 1.39 vs league averages 1.43 (better by 0.05 per match)",
+   "gain": 0.045,
+   "previous": "SIGNAL",
+   "held": true
+  },
+  {
    "kind": "bias",
    "key": "ligue-1/shots",
    "n": 45,
@@ -88,17 +88,6 @@
    "verdict": "SIGNAL",
    "text": "ligue-1 shots: actual minus expected averages +2.25 over 45 matches",
    "mean": 2.251,
-   "previous": "SIGNAL",
-   "held": true
-  },
-  {
-   "kind": "error",
-   "key": "goals",
-   "n": 618,
-   "z": 2.54,
-   "verdict": "SIGNAL",
-   "text": "goals: average miss 1.40 vs league averages 1.44 (better by 0.04 per match)",
-   "gain": 0.044,
    "previous": "SIGNAL",
    "held": true
   },
@@ -125,6 +114,18 @@
    "held": true
   },
   {
+   "kind": "take80",
+   "key": "goals",
+   "n": 584,
+   "z": -2.29,
+   "verdict": "SIGNAL",
+   "text": "goals 80% take came true 81% of 584 times (given 85% on average)",
+   "hit_rate": 0.813,
+   "expected": 0.847,
+   "previous": "SIGNAL",
+   "held": true
+  },
+  {
    "kind": "bias",
    "key": "bundesliga/shots_on_target",
    "n": 54,
@@ -132,7 +133,18 @@
    "verdict": "SIGNAL",
    "text": "bundesliga shots_on_target: actual minus expected averages +1.02 over 54 matches",
    "mean": 1.021,
-   "previous": "WATCH",
+   "previous": "SIGNAL",
+   "held": true
+  },
+  {
+   "kind": "views",
+   "key": "corners",
+   "n": 38,
+   "z": 2.27,
+   "verdict": "SIGNAL",
+   "text": "subjective view on corners: lean right 26 of 38 (68%)",
+   "hit_rate": 0.684,
+   "previous": "SIGNAL",
    "held": true
   },
   {
@@ -147,58 +159,35 @@
    "held": true
   },
   {
-   "kind": "take80",
-   "key": "goals",
-   "n": 568,
-   "z": -2.14,
+   "kind": "bias",
+   "key": "primeira-liga/corners",
+   "n": 48,
+   "z": 2.19,
    "verdict": "SIGNAL",
-   "text": "goals 80% take came true 82% of 568 times (given 85% on average)",
-   "hit_rate": 0.815,
-   "expected": 0.847,
+   "text": "primeira-liga corners: actual minus expected averages +1.01 over 48 matches",
+   "mean": 1.008,
    "previous": "SIGNAL",
-   "held": true
-  },
-  {
-   "kind": "views",
-   "key": "corners",
-   "n": 37,
-   "z": 2.14,
-   "verdict": "SIGNAL",
-   "text": "subjective view on corners: lean right 25 of 37 (68%)",
-   "hit_rate": 0.676,
-   "previous": "WATCH",
    "held": true
   },
   {
    "kind": "error",
    "key": "shots_on_target",
-   "n": 617,
-   "z": 2.12,
+   "n": 633,
+   "z": 2.13,
    "verdict": "SIGNAL",
-   "text": "shots_on_target: average miss 2.57 vs league averages 2.64 (better by 0.08 per match)",
+   "text": "shots_on_target: average miss 2.55 vs league averages 2.63 (better by 0.08 per match)",
    "gain": 0.076,
-   "previous": "WATCH",
+   "previous": "SIGNAL",
    "held": true
   },
   {
    "kind": "bias",
-   "key": "primeira-liga/corners",
-   "n": 42,
-   "z": 2.03,
+   "key": "premier-league/shots_on_target",
+   "n": 79,
+   "z": 2.12,
    "verdict": "SIGNAL",
-   "text": "primeira-liga corners: actual minus expected averages +1.02 over 42 matches",
-   "mean": 1.018,
-   "previous": "WATCH",
-   "held": true
-  },
-  {
-   "kind": "views",
-   "key": "shots",
-   "n": 153,
-   "z": -2.02,
-   "verdict": "SIGNAL",
-   "text": "subjective view on shots: lean right 64 of 153 (42%)",
-   "hit_rate": 0.418,
+   "text": "premier-league shots_on_target: actual minus expected averages +0.65 over 79 matches",
+   "mean": 0.655,
    "previous": "SIGNAL",
    "held": true
   },
@@ -210,7 +199,18 @@
    "verdict": "WATCH",
    "text": "serie-a shots_on_target: actual minus expected averages +0.91 over 60 matches",
    "mean": 0.906,
-   "previous": "NOISE",
+   "previous": "WATCH",
+   "held": false
+  },
+  {
+   "kind": "views",
+   "key": "shots",
+   "n": 156,
+   "z": -1.92,
+   "verdict": "WATCH",
+   "text": "subjective view on shots: lean right 66 of 156 (42%)",
+   "hit_rate": 0.423,
+   "previous": "SIGNAL",
    "held": false
   },
   {
@@ -247,13 +247,13 @@
    "held": false
   },
   {
-   "kind": "bias",
-   "key": "premier-league/goals",
-   "n": 70,
-   "z": 1.74,
+   "kind": "error",
+   "key": "cards",
+   "n": 578,
+   "z": -1.72,
    "verdict": "WATCH",
-   "text": "premier-league goals: actual minus expected averages +0.32 over 70 matches",
-   "mean": 0.317,
+   "text": "cards: average miss 1.66 vs league averages 1.62 (worse by 0.05 per match)",
+   "gain": -0.046,
    "previous": "NOISE",
    "held": false
   },
@@ -270,12 +270,12 @@
   },
   {
    "kind": "bias",
-   "key": "premier-league/shots",
-   "n": 70,
-   "z": 1.66,
+   "key": "primeira-liga/goals",
+   "n": 48,
+   "z": 1.62,
    "verdict": "WATCH",
-   "text": "premier-league shots: actual minus expected averages +1.07 over 70 matches",
-   "mean": 1.067,
+   "text": "primeira-liga goals: actual minus expected averages +0.39 over 48 matches",
+   "mean": 0.39,
    "previous": "NOISE",
    "held": false
   },
@@ -302,17 +302,6 @@
    "held": false
   },
   {
-   "kind": "take",
-   "key": "shots_on_target",
-   "n": 141,
-   "z": -1.58,
-   "verdict": "WATCH",
-   "text": "our take on shots_on_target: missed by 0.05 more than the numbers alone",
-   "gain": -0.048,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "bias",
    "key": "serie-a/goals",
    "n": 60,
@@ -320,18 +309,18 @@
    "verdict": "WATCH",
    "text": "serie-a goals: actual minus expected averages +0.35 over 60 matches",
    "mean": 0.347,
-   "previous": "NOISE",
+   "previous": "WATCH",
    "held": false
   },
   {
-   "kind": "adjust_kind",
-   "key": "h2h/goals",
-   "n": 291,
-   "z": 1.51,
+   "kind": "take",
+   "key": "shots_on_target",
+   "n": 143,
+   "z": -1.5,
    "verdict": "WATCH",
-   "text": "h2h on goals: when it fired (2%+), the number got closer by 0.01 per match",
-   "gain": 0.011,
-   "previous": "NOISE",
+   "text": "our take on shots_on_target: missed by 0.05 more than the numbers alone",
+   "gain": -0.046,
+   "previous": "WATCH",
    "held": false
   },
   {
@@ -346,36 +335,14 @@
    "held": false
   },
   {
-   "kind": "error",
-   "key": "cards",
-   "n": 562,
-   "z": -1.46,
+   "kind": "adjust_kind",
+   "key": "h2h/goals",
+   "n": 302,
+   "z": 1.3,
    "verdict": "NOISE",
-   "text": "cards: average miss 1.66 vs league averages 1.62 (worse by 0.04 per match)",
-   "gain": -0.04,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "views",
-   "key": "shots_on_target",
-   "n": 188,
-   "z": -1.31,
-   "verdict": "NOISE",
-   "text": "subjective view on shots_on_target: lean right 85 of 188 (45%)",
-   "hit_rate": 0.452,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "bias",
-   "key": "primeira-liga/goals",
-   "n": 42,
-   "z": 1.29,
-   "verdict": "NOISE",
-   "text": "primeira-liga goals: actual minus expected averages +0.34 over 42 matches",
-   "mean": 0.344,
-   "previous": "NOISE",
+   "text": "h2h on goals: when it fired (2%+), the number got closer by 0.01 per match",
+   "gain": 0.009,
+   "previous": "WATCH",
    "held": false
   },
   {
@@ -402,6 +369,17 @@
   },
   {
    "kind": "bias",
+   "key": "premier-league/goals",
+   "n": 80,
+   "z": 1.24,
+   "verdict": "NOISE",
+   "text": "premier-league goals: actual minus expected averages +0.21 over 80 matches",
+   "mean": 0.212,
+   "previous": "WATCH",
+   "held": false
+  },
+  {
+   "kind": "bias",
    "key": "la-liga/corners",
    "n": 63,
    "z": 1.23,
@@ -412,25 +390,25 @@
    "held": false
   },
   {
-   "kind": "bias",
-   "key": "primeira-liga/shots",
-   "n": 42,
-   "z": 1.21,
+   "kind": "take",
+   "key": "shots",
+   "n": 119,
+   "z": -1.21,
    "verdict": "NOISE",
-   "text": "primeira-liga shots: actual minus expected averages +1.03 over 42 matches",
-   "mean": 1.027,
+   "text": "our take on shots: missed by 0.10 more than the numbers alone",
+   "gain": -0.103,
    "previous": "NOISE",
    "held": false
   },
   {
-   "kind": "take",
-   "key": "shots",
-   "n": 116,
+   "kind": "adjust_kind",
+   "key": "momentum/shots_on_target",
+   "n": 542,
    "z": -1.18,
    "verdict": "NOISE",
-   "text": "our take on shots: missed by 0.10 more than the numbers alone",
-   "gain": -0.102,
-   "previous": "WATCH",
+   "text": "momentum on shots_on_target: when it fired (2%+), the number got further by 0.01 per match",
+   "gain": -0.014,
+   "previous": "NOISE",
    "held": false
   },
   {
@@ -447,11 +425,22 @@
   {
    "kind": "adjust_kind",
    "key": "h2h/cards",
-   "n": 233,
+   "n": 242,
    "z": -1.16,
    "verdict": "NOISE",
    "text": "h2h on cards: when it fired (2%+), the number got further by 0.03 per match",
-   "gain": -0.029,
+   "gain": -0.028,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "views",
+   "key": "shots_on_target",
+   "n": 190,
+   "z": -1.16,
+   "verdict": "NOISE",
+   "text": "subjective view on shots_on_target: lean right 87 of 190 (46%)",
+   "hit_rate": 0.458,
    "previous": "NOISE",
    "held": false
   },
@@ -467,13 +456,35 @@
    "held": false
   },
   {
+   "kind": "adjust",
+   "key": "shots_on_target",
+   "n": 598,
+   "z": -1.14,
+   "verdict": "NOISE",
+   "text": "shots_on_target: the adjustments hurt by 0.01 per match vs the base alone",
+   "gain": -0.012,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "bias",
+   "key": "primeira-liga/shots",
+   "n": 48,
+   "z": 1.12,
+   "verdict": "NOISE",
+   "text": "primeira-liga shots: actual minus expected averages +0.89 over 48 matches",
+   "mean": 0.885,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
    "kind": "views",
    "key": "goals",
-   "n": 276,
+   "n": 278,
    "z": 1.08,
    "verdict": "NOISE",
-   "text": "subjective view on goals: lean right 147 of 276 (53%)",
-   "hit_rate": 0.533,
+   "text": "subjective view on goals: lean right 148 of 278 (53%)",
+   "hit_rate": 0.532,
    "previous": "NOISE",
    "held": false
   },
@@ -486,6 +497,17 @@
    "text": "la-liga shots_on_target: actual minus expected averages +0.38 over 63 matches",
    "mean": 0.383,
    "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "bias",
+   "key": "premier-league/shots",
+   "n": 80,
+   "z": 1.06,
+   "verdict": "NOISE",
+   "text": "premier-league shots: actual minus expected averages +0.63 over 80 matches",
+   "mean": 0.631,
+   "previous": "WATCH",
    "held": false
   },
   {
@@ -511,39 +533,6 @@
    "held": false
   },
   {
-   "kind": "adjust_kind",
-   "key": "momentum/shots_on_target",
-   "n": 526,
-   "z": -0.93,
-   "verdict": "NOISE",
-   "text": "momentum on shots_on_target: when it fired (2%+), the number got further by 0.01 per match",
-   "gain": -0.011,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "error",
-   "key": "corners",
-   "n": 618,
-   "z": 0.92,
-   "verdict": "NOISE",
-   "text": "corners: average miss 2.62 vs league averages 2.65 (better by 0.03 per match)",
-   "gain": 0.027,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "adjust_kind",
-   "key": "missing/goals",
-   "n": 437,
-   "z": 0.91,
-   "verdict": "NOISE",
-   "text": "missing on goals: when it fired (2%+), the number got closer by 0.01 per match",
-   "gain": 0.007,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "bias",
    "key": "ligue-1/shots_on_target",
    "n": 45,
@@ -555,24 +544,13 @@
    "held": false
   },
   {
-   "kind": "adjust",
-   "key": "shots_on_target",
-   "n": 582,
-   "z": -0.89,
-   "verdict": "NOISE",
-   "text": "shots_on_target: the adjustments hurt by 0.01 per match vs the base alone",
-   "gain": -0.01,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "adjust_kind",
    "key": "momentum/goals",
-   "n": 330,
-   "z": 0.84,
+   "n": 336,
+   "z": 0.87,
    "verdict": "NOISE",
    "text": "momentum on goals: when it fired (2%+), the number got closer by 0.01 per match",
-   "gain": 0.006,
+   "gain": 0.007,
    "previous": "NOISE",
    "held": false
   },
@@ -584,6 +562,17 @@
    "verdict": "NOISE",
    "text": "eredivisie shots_on_target: actual minus expected averages -0.41 over 52 matches",
    "mean": -0.409,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "adjust_kind",
+   "key": "missing/goals",
+   "n": 450,
+   "z": 0.82,
+   "verdict": "NOISE",
+   "text": "missing on goals: when it fired (2%+), the number got closer by 0.01 per match",
+   "gain": 0.006,
    "previous": "NOISE",
    "held": false
   },
@@ -610,17 +599,6 @@
    "held": false
   },
   {
-   "kind": "adjust",
-   "key": "goals",
-   "n": 583,
-   "z": 0.76,
-   "verdict": "NOISE",
-   "text": "goals: the adjustments helped by 0.00 per match vs the base alone",
-   "gain": 0.004,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "bias",
    "key": "champions-league/goals",
    "n": 36,
@@ -643,13 +621,13 @@
    "held": false
   },
   {
-   "kind": "adjust_kind",
-   "key": "momentum/shots",
-   "n": 563,
-   "z": 0.7,
+   "kind": "error",
+   "key": "corners",
+   "n": 634,
+   "z": 0.71,
    "verdict": "NOISE",
-   "text": "momentum on shots: when it fired (2%+), the number got closer by 0.03 per match",
-   "gain": 0.032,
+   "text": "corners: average miss 2.62 vs league averages 2.64 (better by 0.02 per match)",
+   "gain": 0.021,
    "previous": "NOISE",
    "held": false
   },
@@ -665,17 +643,6 @@
    "held": false
   },
   {
-   "kind": "adjust",
-   "key": "shots",
-   "n": 583,
-   "z": 0.68,
-   "verdict": "NOISE",
-   "text": "shots: the adjustments helped by 0.03 per match vs the base alone",
-   "gain": 0.03,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "bias",
    "key": "conference-league/goals",
    "n": 72,
@@ -683,6 +650,17 @@
    "verdict": "NOISE",
    "text": "conference-league goals: actual minus expected averages -0.13 over 72 matches",
    "mean": -0.132,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "adjust_kind",
+   "key": "h2h/shots_on_target",
+   "n": 204,
+   "z": -0.67,
+   "verdict": "NOISE",
+   "text": "h2h on shots_on_target: when it fired (2%+), the number got further by 0.01 per match",
+   "gain": -0.011,
    "previous": "NOISE",
    "held": false
   },
@@ -698,13 +676,47 @@
    "held": false
   },
   {
-   "kind": "take",
-   "key": "goals",
-   "n": 230,
-   "z": 0.59,
+   "kind": "adjust_kind",
+   "key": "momentum/shots",
+   "n": 578,
+   "z": 0.65,
    "verdict": "NOISE",
-   "text": "our take on goals: missed by 0.00 less than the numbers alone",
-   "gain": 0.005,
+   "text": "momentum on shots: when it fired (2%+), the number got closer by 0.03 per match",
+   "gain": 0.029,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "take80",
+   "key": "cards",
+   "n": 516,
+   "z": 0.64,
+   "verdict": "NOISE",
+   "text": "cards 80% take came true 85% of 516 times (given 84% on average)",
+   "hit_rate": 0.849,
+   "expected": 0.838,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "adjust",
+   "key": "goals",
+   "n": 599,
+   "z": 0.64,
+   "verdict": "NOISE",
+   "text": "goals: the adjustments helped by 0.00 per match vs the base alone",
+   "gain": 0.003,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "adjust",
+   "key": "shots",
+   "n": 599,
+   "z": 0.62,
+   "verdict": "NOISE",
+   "text": "shots: the adjustments helped by 0.03 per match vs the base alone",
+   "gain": 0.027,
    "previous": "NOISE",
    "held": false
   },
@@ -720,14 +732,13 @@
    "held": false
   },
   {
-   "kind": "take80",
-   "key": "cards",
-   "n": 500,
-   "z": 0.58,
+   "kind": "take",
+   "key": "goals",
+   "n": 232,
+   "z": 0.55,
    "verdict": "NOISE",
-   "text": "cards 80% take came true 85% of 500 times (given 84% on average)",
-   "hit_rate": 0.848,
-   "expected": 0.839,
+   "text": "our take on goals: missed by 0.00 less than the numbers alone",
+   "gain": 0.004,
    "previous": "NOISE",
    "held": false
   },
@@ -750,17 +761,6 @@
    "verdict": "NOISE",
    "text": "conference-league shots_on_target: actual minus expected averages +0.23 over 72 matches",
    "mean": 0.231,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "adjust_kind",
-   "key": "h2h/shots_on_target",
-   "n": 198,
-   "z": -0.49,
-   "verdict": "NOISE",
-   "text": "h2h on shots_on_target: when it fired (2%+), the number got further by 0.01 per match",
-   "gain": -0.009,
    "previous": "NOISE",
    "held": false
   },
@@ -794,28 +794,17 @@
    "verdict": "NOISE",
    "text": "h2h on corners: when it fired (2%+), the number got closer by 0.02 per match",
    "gain": 0.015,
-   "previous": "WATCH",
-   "held": false
-  },
-  {
-   "kind": "bias",
-   "key": "primeira-liga/cards",
-   "n": 36,
-   "z": 0.45,
-   "verdict": "NOISE",
-   "text": "primeira-liga cards: actual minus expected averages +0.16 over 36 matches",
-   "mean": 0.156,
    "previous": "NOISE",
    "held": false
   },
   {
-   "kind": "bias",
-   "key": "primeira-liga/shots_on_target",
-   "n": 42,
-   "z": 0.41,
+   "kind": "take",
+   "key": "corners",
+   "n": 25,
+   "z": 0.46,
    "verdict": "NOISE",
-   "text": "primeira-liga shots_on_target: actual minus expected averages +0.16 over 42 matches",
-   "mean": 0.158,
+   "text": "our take on corners: missed by 0.05 less than the numbers alone",
+   "gain": 0.046,
    "previous": "NOISE",
    "held": false
   },
@@ -831,14 +820,13 @@
    "held": false
   },
   {
-   "kind": "take80",
-   "key": "shots",
-   "n": 588,
+   "kind": "bias",
+   "key": "primeira-liga/shots_on_target",
+   "n": 48,
    "z": 0.38,
    "verdict": "NOISE",
-   "text": "shots 80% take came true 84% of 588 times (given 83% on average)",
-   "hit_rate": 0.837,
-   "expected": 0.831,
+   "text": "primeira-liga shots_on_target: actual minus expected averages +0.13 over 48 matches",
+   "mean": 0.134,
    "previous": "NOISE",
    "held": false
   },
@@ -865,17 +853,6 @@
    "held": false
   },
   {
-   "kind": "adjust_kind",
-   "key": "momentum/corners",
-   "n": 481,
-   "z": 0.36,
-   "verdict": "NOISE",
-   "text": "momentum on corners: when it fired (2%+), the number got closer by 0.00 per match",
-   "gain": 0.003,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
    "kind": "bias",
    "key": "segunda-division/goals",
    "n": 71,
@@ -887,12 +864,36 @@
    "held": false
   },
   {
-   "kind": "adjust",
-   "key": "corners",
-   "n": 583,
-   "z": 0.25,
+   "kind": "take80",
+   "key": "shots",
+   "n": 604,
+   "z": 0.34,
    "verdict": "NOISE",
-   "text": "corners: the adjustments helped by 0.00 per match vs the base alone",
+   "text": "shots 80% take came true 84% of 604 times (given 83% on average)",
+   "hit_rate": 0.836,
+   "expected": 0.831,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "take80",
+   "key": "shots_on_target",
+   "n": 581,
+   "z": 0.23,
+   "verdict": "NOISE",
+   "text": "shots_on_target 80% take came true 83% of 581 times (given 83% on average)",
+   "hit_rate": 0.833,
+   "expected": 0.829,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "adjust_kind",
+   "key": "momentum/corners",
+   "n": 494,
+   "z": 0.21,
+   "verdict": "NOISE",
+   "text": "momentum on corners: when it fired (2%+), the number got closer by 0.00 per match",
    "gain": 0.002,
    "previous": "NOISE",
    "held": false
@@ -909,6 +910,18 @@
    "held": false
   },
   {
+   "kind": "take80",
+   "key": "corners",
+   "n": 544,
+   "z": 0.17,
+   "verdict": "NOISE",
+   "text": "corners 80% take came true 83% of 544 times (given 83% on average)",
+   "hit_rate": 0.829,
+   "expected": 0.826,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
    "kind": "bias",
    "key": "eredivisie/corners",
    "n": 52,
@@ -916,17 +929,6 @@
    "verdict": "NOISE",
    "text": "eredivisie corners: actual minus expected averages -0.08 over 52 matches",
    "mean": -0.081,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "take",
-   "key": "corners",
-   "n": 24,
-   "z": 0.16,
-   "verdict": "NOISE",
-   "text": "our take on corners: missed by 0.02 less than the numbers alone",
-   "gain": 0.015,
    "previous": "NOISE",
    "held": false
   },
@@ -964,37 +966,24 @@
    "held": false
   },
   {
+   "kind": "adjust",
+   "key": "corners",
+   "n": 599,
+   "z": 0.08,
+   "verdict": "NOISE",
+   "text": "corners: the adjustments helped by 0.00 per match vs the base alone",
+   "gain": 0.001,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
    "kind": "bias",
    "key": "premier-league/corners",
-   "n": 70,
-   "z": 0.1,
+   "n": 80,
+   "z": 0.06,
    "verdict": "NOISE",
-   "text": "premier-league corners: actual minus expected averages +0.04 over 70 matches",
-   "mean": 0.044,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "take80",
-   "key": "shots_on_target",
-   "n": 565,
-   "z": -0.07,
-   "verdict": "NOISE",
-   "text": "shots_on_target 80% take came true 83% of 565 times (given 83% on average)",
-   "hit_rate": 0.828,
-   "expected": 0.829,
-   "previous": "NOISE",
-   "held": false
-  },
-  {
-   "kind": "take80",
-   "key": "corners",
-   "n": 528,
-   "z": 0.07,
-   "verdict": "NOISE",
-   "text": "corners 80% take came true 83% of 528 times (given 83% on average)",
-   "hit_rate": 0.828,
-   "expected": 0.826,
+   "text": "premier-league corners: actual minus expected averages +0.02 over 80 matches",
+   "mean": 0.023,
    "previous": "NOISE",
    "held": false
   },
@@ -1006,6 +995,17 @@
    "verdict": "NOISE",
    "text": "champions-league cards: actual minus expected averages -0.02 over 36 matches",
    "mean": -0.019,
+   "previous": "NOISE",
+   "held": false
+  },
+  {
+   "kind": "bias",
+   "key": "primeira-liga/cards",
+   "n": 42,
+   "z": 0.04,
+   "verdict": "NOISE",
+   "text": "primeira-liga cards: actual minus expected averages +0.01 over 42 matches",
+   "mean": 0.012,
    "previous": "NOISE",
    "held": false
   },
@@ -1023,16 +1023,16 @@
   {
    "kind": "bias",
    "key": "premier-league/cards",
-   "n": 61,
-   "z": 0.03,
+   "n": 71,
+   "z": -0.03,
    "verdict": "NOISE",
-   "text": "premier-league cards: actual minus expected averages +0.01 over 61 matches",
-   "mean": 0.006,
+   "text": "premier-league cards: actual minus expected averages -0.01 over 71 matches",
+   "mean": -0.008,
    "previous": "NOISE",
    "held": false
   }
  ],
- "compared_with": "2026-12-15 07:39 UTC",
+ "compared_with": "2026-12-22 07:39 UTC",
  "season": "2627",
- "made_at": "2026-12-22 07:39 UTC"
+ "made_at": "2026-12-29 07:40 UTC"
 }
