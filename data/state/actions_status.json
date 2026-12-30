@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-29T23:50:31+00:00",
+ "written_at": "2026-12-30T03:28:38+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-29T23:46:05Z",
+  "latest_at": "2026-12-29T23:50:03Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52640205350,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-29T23:50:03Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52640205350",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52639613906,
     "event": "schedule",
@@ -92,19 +105,6 @@
     "created_at": "2026-12-29T20:45:02Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52610118281",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52603868588,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-29T20:09:47Z",
-    "title": "Analyst view: Leeds v Everton (light stage)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52603868588",
     "jobs": {
      "update": "success",
      "publish": "success"
@@ -202,8 +202,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-29T23:46:31.010088+00:00",
-  "live_meta_updated_at": "2026-12-29T23:46:31.010088+00:00",
+  "repo_meta_updated_at": "2026-12-29T23:50:31.813609+00:00",
+  "live_meta_updated_at": "2026-12-29T23:50:31.813609+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
