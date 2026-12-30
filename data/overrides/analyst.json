@@ -1,151 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401878736": {
-   "overall": "Coventry, 16th with 16 points and one win in their last five (LWLLD), host Chelsea, 10th with 23 points (LWWDL); the numbers make Chelsea favourites (48%, draw 26%, Coventry 26%) and now expect about 3.2 goals, and Frank Lampard faces his old club. Chelsea miss Levi Colwill (fifth-yellow ban), Reece James, Jorrel Hato, Emmanuel Emegha and Aaron Anselmino, and Coventry miss Taiwo Awoniyi and Josh Eccles; the numbers now count all of these, which is why the goals figure dropped from 3.5. The final check this morning found no new injuries: Maxence Lacroix (hamstring) and Joao Pedro (thigh) are listed as doubts but a predicted XI has both starting with Cole Palmer behind Joao Pedro, while Haji Wright, Luke Woolfenden and Jack Rudoni remain Coventry doubts. Farai Hallam referees (counted by the numbers, about 3.1 cards a game), both sides play again on Wednesday 30 Dec, and no coach has talked about rotation, so I stay at the numbers on every stat.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.2 goals",
-    "text": "The numbers say 3.2 goals (Coventry 1.3, Chelsea 1.9), down from 3.5 now that Awoniyi, Emegha, Hato and Colwill are all counted (Colwill's ban also adds a little to Coventry's side). Coventry's attack is thin (0.8 goals a game at home in their last five, Wright and Rudoni doubts), while Chelsea get Joao Pedro and Palmer back in the predicted XI against a Coventry defence that conceded 15 in their last six. Nothing in this morning's check is beyond what the numbers already hold, so I stay at 3.2."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 corners",
-    "text": "The numbers say 10.2 corners (Coventry 3.7, Chelsea 6.4), with Chelsea already up about 6% because Coventry have conceded 46 corners in their last six. Coventry are expected in a back three or back five, which tends to hand Chelsea the ball and the corners, and that is what the numbers show; Chelsea's predicted 4-2-3-1 with Neto and Rogers wide fits it too. No set-piece plan or new news changes it, so I stay at 10.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.5 cards",
-    "text": "The numbers say 3.5 cards (Coventry 1.7, Chelsea 1.8), already 5% lower for Farai Hallam (3.1 cards a game in 8 games). Coventry are booked only 0.9 a game at home this season and Chelsea 3.1 away, so the two flagged gaps roughly cancel in the total; Chelsea lose the booking-prone Colwill to a ban and Pedro Neto is one booking from a suspension, which may make him careful. Nothing new on the referee or discipline, so I stay at 3.5."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 29 shots",
-    "text": "The numbers say 28.6 shots (Coventry 10.9, Chelsea 17.6). Chelsea's 17.6 is flagged against their 12.4 a game away this season, but they took 16.4 in their last five, Coventry have allowed 113 shots in their last six (momentum already adds about 9% to Chelsea), and the predicted XI has Joao Pedro and Palmer starting. Coventry are short up front without Awoniyi, yet the numbers already have them below their own 13.1 at home; with no concrete fact pointing to fewer shots, I stay at 28.6."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 on target",
-    "text": "The numbers say 10.2 on target (Coventry 4.4, Chelsea 5.8). Chelsea's 5.8 is flagged against 4.3 away this season, but they managed 6.2 in their last five and Coventry have conceded 39 on target in their last six, which momentum already counts; Joao Pedro and Palmer are expected to start. Coventry's thinner attack and Chelsea's returning finishers balance out, so I stay at 10.2."
-   },
-   "sources": [
-    "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry",
-    "https://sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-pedro-james-hato-injury-updates-ahead-of-coventry-trip_611692.html",
-    "https://www.livescore.com/en/news/football/premier-league/colwill-suspended-for-coventry-trip-as-alonso-reshuffles-a-defence-that-has-conceded-29-chelsea-news/",
-    "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/",
-    "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412",
-    "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27",
-    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up",
-    "https://roundtable.io/sports/soccer/premier-league/chelsea/match-day/coventry-vs-chelsea-premier-league-preview-team-news-prediction-how-to-watch",
-    "https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-27T09:13:17Z",
-    "home": {
-     "out": [
-      {
-       "name": "Taiwo Awoniyi",
-       "reason": "ankle injury",
-       "source": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
-      },
-      {
-       "name": "Josh Eccles",
-       "reason": "ankle injury",
-       "source": "https://www.thestatszone.com/coventry-vs-chelsea-preview-team-news-prediction-254412"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Haji Wright",
-       "reason": "returning from injury, fitness",
-       "source": "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/"
-      },
-      {
-       "name": "Luke Woolfenden",
-       "reason": "knee injury",
-       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
-      },
-      {
-       "name": "Jack Rudoni",
-       "reason": "shoulder knock, being monitored",
-       "source": "https://www.livescore.com/en/news/football/more/lampard-on-rudoni-injury-worry-and-wrights-return-hayters/"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Levi Colwill",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.livescore.com/en/news/football/premier-league/colwill-suspended-for-coventry-trip-as-alonso-reshuffles-a-defence-that-has-conceded-29-chelsea-news/"
-      },
-      {
-       "name": "Reece James",
-       "reason": "knee injury",
-       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"
-      },
-      {
-       "name": "Jorrel Hato",
-       "reason": "back injury",
-       "source": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-coventry"
-      },
-      {
-       "name": "Emmanuel Emegha",
-       "reason": "hamstring injury",
-       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
-      },
-      {
-       "name": "Aaron Anselmino",
-       "reason": "thigh injury",
-       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Jamie Gittens",
-       "reason": "fitness doubt",
-       "source": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27"
-      },
-      {
-       "name": "Maxence Lacroix",
-       "reason": "back from a hamstring problem, may not be fully fit",
-       "source": "https://roundtable.io/sports/soccer/premier-league/chelsea/match-day/coventry-vs-chelsea-premier-league-preview-team-news-prediction-how-to-watch"
-      },
-      {
-       "name": "Joao Pedro",
-       "reason": "back from thigh injury, start decided near kick-off",
-       "source": "https://roundtable.io/sports/soccer/premier-league/chelsea/match-day/coventry-vs-chelsea-premier-league-preview-team-news-prediction-how-to-watch"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Farai Hallam",
-     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "thestatszone preview (24/12) + footballdream (23/12) + LiveScore (Lampard on Rudoni and Wright); no Coventry club page found. Awoniyi and Eccles out in two outlets. Final check 27/12/2026 ~09:10 UTC (2 searches, 2 fetches): roundtable.io and britbrief previews (23/12) have no new Coventry news; nothing contradicts the list."
-    },
-    "away": {
-     "searched": "chelseafc.com Alonso team news + Sports Mole (23/12) + LiveScore on Colwill's ban + thestatszone + footballdream. Final check 27/12/2026 ~09:10 UTC: roundtable.io (23/12) and britbrief (23/12) re-confirm Colwill banned and James, Hato, Emegha, Anselmino out; Lacroix and Joao Pedro listed as fitness doubts but predicted to start."
-    },
-    "referee": {
-     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News). Final check 27/12/2026: neither page fetched names the referee and no newer appointment page turned up; Farai Hallam (24/12 appointments list) kept."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html",
-     "searched": "thestatszone and footballdream predicted XIs (Coventry 3-4-3/5-4-1, Chelsea 4-2-3-1 with Palmer and Joao Pedro), Sports Mole on Lacroix for Colwill. Final check 27/12/2026 ~09:10 UTC: britbrief predicted Chelsea XI (23/12, 4-2-3-1: Martinez; Palestra, Acheampong, Lacroix, Chavarria; Caicedo, Lavia; Rogers, Palmer, Neto; Joao Pedro); no Coventry predicted XI found; confirmed XIs not out 4.8 h before kick-off."
-    }
-   },
-   "written_at": "2026-12-27T09:13:17Z"
-  },
   "401879195": {
    "overall": "Manchester United are bottom with 11 points, seven behind 13th-placed Forest, and spent Christmas last for the first time since 1936 after a 3-2 defeat at Arsenal (Bruno Fernandes scored twice); Forest are unbeaten in five after a 2-1 home win over Everton. The numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Team news: United are without Leny Yoro, Benjamin Sesko, Carlos Baleba and Manuel Ugarte, with Matthijs de Ligt and Lisandro Martinez doubts and Matheus Cunha back, and that Forest miss Chris Wood and James McAtee (both hamstring). Both play again on Wednesday 30 Dec and no coach has spoken about rotation. My only move is a few more shots: Forest are the league's fourth-highest shooters and the numbers have them well below their away season. Deep check on 27 Dec (about 15 minutes before kick-off): Sports Mole (24 Dec) confirms RotoWire's report that Sesko, Yoro, Baleba and Ugarte are out, so they are now listed as out; De Ligt and Martinez stay doubts and Bryan Mbeumo is a new doubt after limping off at Arsenal. Confirmed XIs were not found in time, and with kick-off this close the numbers may not count the four absences before they freeze, so the sizes stay as they were. Andy Madley referees.",
    "goals": {
@@ -404,77 +259,6 @@
     }
    },
    "written_at": "2026-12-27T16:16:00Z"
-  },
-  "401885351": {
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners, 5.6 for Santa Clara and 4.2 for Estrela. Both have averaged fewer at these venues this season (Santa Clara 4.5 at home, Estrela 3.1 away), but Santa Clara's recent rise (34 in their last six) and Estrela conceding plenty are already in the numbers through momentum. No team news or tactical detail turned up, so I stay at 9.7."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 25.4 shots",
-    "text": "The numbers say 25.4 shots, 15.3 for Santa Clara and 10.1 for Estrela, a little above Santa Clara's 13.4 a game at home this season. Their recent rise (81 shots in the last six) and Estrela allowing many (97 in six) are already counted by momentum. With no news on line-ups or a change of plan, nothing concrete points to fewer or more shots, so I stay at 25.4."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 7 shots on target",
-    "text": "The numbers say 7.0 shots on target, 4.2 for Santa Clara and 2.8 for Estrela; this season they have averaged 3.8 at home and 3.6 away, about the same in total. Estrela's quieter recent run (15 in their last six) and Doué's absence are already in the numbers. No current news beyond Doué's ban was found, so I stay at 7.0."
-   },
-   "overall": "Santa Clara are 4th with 26 points from 15 games but have won only one of their last five (LWDLD); Estrela are 14th with 15 points after a similar LDWLD run, and the numbers make Santa Clara favourites (48% home win, 31% draw, 20% away win). This refresh found the referee, Miguel Nogueira (VAR Rui Costa), from the federation's round 16 appointments as reprinted by Notícias ao Minuto, and A Bola confirmed that Estrela's Eddy Doué misses the game after his fifth yellow card, which the numbers already take off. No current team news for Santa Clara and nothing else for Estrela turned up (searches keep returning last season's pages), and Estrela's 1.7 goals a game away against 0.8 expected here still has no explanation, so every stat stays at the numbers. Santa Clara visit Sporting six days later and Estrela have a 15-day break, with no word on rotation.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.2 goals",
-    "text": "The numbers say 2.2 goals, 1.4 for Santa Clara and 0.8 for Estrela. Estrela have scored 1.7 a game away this season (1.4 in their last five), far above the 0.8 expected, but the research found no reason (a new coach, a change of style, a key signing) to say the gap holds here. Eddy Doué's ban, now confirmed by A Bola, was already in the numbers (about -4% on Estrela's goals), as are form and the four past meetings, so I stay at 2.2."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 5.4 cards",
-    "text": "The numbers say 5.4 cards, 2.6 for Santa Clara and 2.8 for Estrela, close to their real season (2.9 at home, 2.3 away). The referee is now known, Miguel Nogueira, and his card record goes into the numbers with the next data run; nothing found about his style beyond that record, so there is nothing extra to add on top of it. Form and the past meetings are already counted, so I stay at 5.4."
-   },
-   "sources": [
-    "https://www.abola.pt/noticias/estava-a-voltar-a-ser-aposta-no-estrela-mas-vai-falhar-o-proximo-jogo-2026122214243542141",
-    "https://www.noticiasaominuto.com/desporto/3104538/ja-ha-arbitro-para-o-derbi-da-16-jornada-entre-benfica-e-sporting"
-   ],
-   "team_news": {
-    "checked": "2026-12-27T09:12:25Z",
-    "home": null,
-    "away": {
-     "out": [
-      {
-       "name": "Eddy Doué",
-       "reason": "suspended, 5th yellow",
-       "source": "https://www.abola.pt/noticias/estava-a-voltar-a-ser-aposta-no-estrela-mas-vai-falhar-o-proximo-jogo-2026122214243542141"
-      }
-     ],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Miguel Nogueira",
-     "source": "https://www.noticiasaominuto.com/desporto/3104538/ja-ha-arbitro-para-o-derbi-da-16-jornada-entre-benfica-e-sporting"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Searched 'Santa Clara Estrela Amadora Liga Portugal 27 dezembro antevisão convocados' and 'Santa Clara Estrela da Amadora Vasco Matos conferência de imprensa dezembro 2026 Sporting jornada' (25/12/2026 ~19:15 UTC): only 2024-25 and 2025-26 pages (Soccerway, A Bola, Record, ESPN, FotMob); no December 2026 preview, injury list or press conference found. Gaps refresh 26/12/2026 ~09:30 UTC: searched 'árbitros nomeados 16.ª jornada Liga Portugal Betclic Santa Clara Estrela dezembro 2026' and 'Santa Clara Estrela Amadora antevisão convocados lesionados Vasco Matos'; fetched vsports.pt and flashscore.pt '16.ª jornada' referee lists, both from past seasons (Estrela-Vizela / Famalicão-Estrela, not this match); every preview found was from 2024-25 or 2025-26. Gaps refresh 27/12/2026 ~09:00 UTC: searched 'Santa Clara Estrela da Amadora convocados ausências Eddy Doué suspenso' and 'Santa Clara Estrela da Amadora Liga Betclic jornada 16 antevisão lesionados convocados'; the A Bola article (22/12/2026) names no Santa Clara absence; no club or preview page for this match surfaced. An undated Soccerway 'Ausências Liga Portugal' page labelled round 16 was read but its lists match December 2025 news (probably last season's round 16), so none of its names are used as out or doubtful. So Santa Clara's team news stays unknown."
-    },
-    "away": {
-     "searched": "Gaps refresh 27/12/2026 ~09:00 UTC: same two searches as home. Found: Eddy Doué suspended (5th league yellow), A Bola 22/12/2026, matching our own card count. No other Estrela absence found in a dated December 2026 page. An undated Soccerway 'Ausências Liga Portugal' page labelled round 16 was read but its lists match December 2025 news (probably last season's round 16), so none of its names are used as out or doubtful."
-    },
-    "referee": {
-     "searched": "27/12/2026 ~09:00 UTC: Conselho de Arbitragem FPF nomeações for round 16, reprinted by Notícias ao Minuto on 23/12/2026 (one outlet, not checked against the FPF site itself); a Record round 16 page dated 24/12/2025 was last season and ignored."
-    },
-    "lineups": {
-     "status": "not found",
-     "searched": "27/12/2026: no probable XI in the pages read (A Bola Doué article, Notícias ao Minuto appointments); line-ups are soft."
-    }
-   },
-   "written_at": "2026-12-27T09:12:25Z"
   },
   "401885354": {
    "overall": "Marítimo are 17th with 9 points from 14 games and are in the relegation fight; Braga are 5th with 24 points (WDWLW) and the numbers make them clear favourites (61% away win, 23% draw, 16% home win) with about 3.2 goals. Marítimo now have a new coach, João Pereira, who called himself a newcomer to Madeira at Sunday's press conference (Dia de Jogo, 27 Dec), said the team prepared the week to win and that its best version has not been seen yet; Marítimo come in unbeaten in two (Rio Ave, Estrela da Amadora), and that recent form is already in the numbers. Braga coach Franclim Carvalho (in charge since late October) said on Sunday that Braga's away record is 'painful' and must change now, and named four injured: Sikou Niakaté, Tommy Marqués, striker Jonas Wind and Adrian Barisic, with Lagerbielke back (A Bola, 27 Dec); those absences go into the numbers with the next data run. No dated page named absences for Marítimo, so their news stays unknown. The referee is Miguel Fonseca, from the federation's round 16 appointments (A Bola), and his short record (3.5 cards a game in 2 games) is already counted. Congestion is no issue: Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto.",
@@ -1302,161 +1086,167 @@
    "written_at": "2026-12-29T20:08:23Z"
   },
   "401878730": {
-   "overall": "Coventry City, 16th with 16 points (WLLDL), host Brentford, 7th with 26 (DDWLD); the numbers make Brentford clear favourites and expect an open game. Coventry miss Caleb Yirenkyi through a five-yellow ban, which the numbers count, and starting11 also lists forwards Haji Wright and Taiwo Awoniyi, plus Josh Eccles, as injured; Brentford are listed without Nathan Collins, Aaron Hickey, Rico Henry, Callum Wilson and Jannik Schuster. Only one citable outlet has these injuries, so they are shown as doubtful and the numbers do not count them; losing both strikers hurts Coventry more than Brentford's defensive gaps help them, so I take a little off the goals. Both play again on Saturday 2 Jan (Coventry at Liverpool, Brentford at home to Palace) with no rotation hints or coach quotes found, and no official referee appointment for this match was found this morning, so the cards use an average referee.",
+   "overall": "Coventry City, 16th with 16 points and four games without a win, host Brentford, 7th with 26; the numbers make Brentford clear favourites in an open game. Coventry miss Caleb Yirenkyi through a five-yellow ban, and Sports Mole (28 Dec) now joins starting11 in listing forwards Taiwo Awoniyi and Haji Wright and midfielder Josh Eccles as out (Awoniyi is not expected back until 2027), while Jack Rudoni is back in the squad. Brentford lose Mathias Jensen, whose knock at Ipswich will keep him out for a while according to Keith Andrews on the club's site, and the same two outlets list Collins, Hickey, Henry, Schuster and striker Callum Wilson out. With two outlets or the club behind them, all of these are now in the numbers, so the small cut I made this morning for Coventry's missing strikers is gone. Josh Smith referees; both teams play again on Saturday 2 Jan and nobody spoke of rotation.",
    "goals": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "Around 3.0 goals",
-    "text": "The numbers say 3.1 goals. Coventry are reported without both Haji Wright and Taiwo Awoniyi up front, while Brentford miss defenders Collins, Hickey and Henry, which partly offsets it; Brentford have scored 1.5 a game away this season, but Coventry have conceded 16 in their last six, so the opponent explains their higher figure here. One citable outlet, not in the numbers, so I take a little off."
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.1 goals",
+    "text": "The numbers say 3.1 goals. This morning I took a little off because Awoniyi and Wright were reported out by one outlet only; Sports Mole now confirms them, so the numbers count them, along with Brentford's missing defenders Collins, Hickey and Henry and striker Wilson, and I drop my trim to avoid counting it twice. Coventry have conceded 16 in their last six, which explains the higher Brentford figure, so I stay at 3.1."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.8 corners",
-    "text": "The numbers say 9.8 corners. Brentford's share is flagged well above their 3.5 a game away this season, but the numbers expect them to have the ball against a bottom-five side and the other stats already lift their corners for that; the research found nothing on style that changes it. I stay at 9.8."
+    "text": "The numbers say 9.8 corners. Brentford's share is flagged well above their 3.5 a game away this season, and no preview explains it, but the numbers expect them to have the ball against a side that has lost four of its last six, and Coventry tend to sit closer to a back five away from home rather than at home, per BBC Coventry's notes on the Brentford site. Nothing on style points clearly either way, so I stay at 9.8."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.2 cards",
-    "text": "The numbers say 3.2 cards, a low figure: Coventry are booked 1.0 at home this season and Brentford only 0.8 away in their last five, which recent form already counts, and a one-sided match usually brings fewer. No coach quotes or derby edge were found and the referee's appointment could not be confirmed, so the numbers use an average referee; I stay at 3.2."
+    "text": "The numbers say 3.2 cards, a low figure: Coventry are booked 1.0 a game at home this season and Brentford 0.8 away in their last five, and a one-sided match usually brings fewer. Josh Smith is now confirmed by Brentford's own preview and the numbers will use his record; no derby edge or bad blood was found, so I stay at 3.2."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 30.6 shots",
-    "text": "The numbers say 30.6 shots, well above both sides' season figures (12.9 and 12.6), largely because both defences have leaked shots lately (Brentford 111 conceded in their last six, Coventry 112), which recent form already counts. Coventry's missing strikers are reported by one citable outlet only, which is not the confirmed weakened attack the shots lesson asks for, so I stay at 30.6."
+    "text": "The numbers say 30.6 shots, well above both sides' season figures (12.9 and 12.6), mostly because both defences have leaked shots lately, which recent form already counts. Coventry's missing strikers and Brentford's missing Wilson and Jensen cost each side only a few shots, and nobody stated a plan to sit deep, so under the shots lesson I stay at 30.6."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.2 on target",
-    "text": "The numbers say 9.2 shots on target. Brentford's share is flagged against 3.2 away this season, but Coventry have allowed 38 on target in their last six, so the opponent explains it. The unconfirmed striker absences are carried by the small goals lean, so I stay at 9.2."
+    "text": "The numbers say 9.2 shots on target. Brentford's share is flagged against 3.2 away this season, with no preview explaining it, but Coventry have allowed 38 on target in their last six, so the opponent explains much of the gap. Losing Awoniyi and Wright trims Coventry's attempts a little, a small effect for the match total, so I stay at 9.2."
    },
    "sources": [
+    "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026",
     "https://starting11.com/fixtures/coventry-vs-brentford-20261230",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
      "out": [
       {
        "name": "Caleb Yirenkyi",
        "reason": "suspended, 5th yellow",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Haji Wright",
-       "reason": "muscle injury (one citable outlet)",
-       "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Taiwo Awoniyi",
-       "reason": "ankle injury (one citable outlet)",
+       "reason": "foot/ankle injury, expected back in 2027 (Sports Mole 28/12 and starting11)",
+       "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
+      },
+      {
+       "name": "Haji Wright",
+       "reason": "thigh/muscle injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Josh Eccles",
-       "reason": "ankle injury (one citable outlet)",
-       "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
-      },
-      {
-       "name": "Jack Rudoni",
-       "reason": "shoulder, doubtful",
+       "reason": "ankle injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       }
-     ]
+     ],
+     "doubtful": []
     },
     "away": {
-     "out": [],
-     "doubtful": [
+     "out": [
+      {
+       "name": "Mathias Jensen",
+       "reason": "knock at Ipswich on 26 Dec, out 'for a little bit' (Keith Andrews)",
+       "source": "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026"
+      },
       {
        "name": "Nathan Collins",
-       "reason": "knee injury (one citable outlet)",
+       "reason": "knee injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Aaron Hickey",
-       "reason": "hamstring injury (one citable outlet)",
+       "reason": "thigh/hamstring injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Callum Wilson",
-       "reason": "foot injury (one citable outlet)",
+       "reason": "thigh/foot injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Rico Henry",
-       "reason": "hip injury (one citable outlet)",
+       "reason": "hip injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       },
       {
        "name": "Jannik Schuster",
-       "reason": "foot injury (one outlet)",
+       "reason": "ankle/foot injury (Sports Mole 28/12 and starting11)",
        "source": "https://starting11.com/fixtures/coventry-vs-brentford-20261230"
       }
-     ]
+     ],
+     "doubtful": []
     },
-    "referee": null
+    "referee": {
+     "name": "Josh Smith",
+     "source": "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "starting11 Coventry v Brentford (retrieved 29/12 07:04 UTC) + Squawka preview (28/12, not cited: reported to carry bookmaker offers) agree on Yirenkyi, Wright, Awoniyi, Eccles; search 'Coventry City Brentford press conference manager ... injuries' returned old pages only."
+     "searched": "30/12, this run: Sports Mole preview 28/12 (Yirenkyi ban; Awoniyi, Wright, Eccles out; Rudoni back), starting11 (29/12), africasoccer 24/12 (Awoniyi out until 2027, Lampard quote), Brentford FC preview 28/12; no Coventry press conference found."
     },
     "away": {
-     "searched": "starting11 (Collins, Hickey, Wilson, Henry, Schuster) + Squawka (not cited; also says keeper Kelleher suspended, which starting11 does not have, so left out). No Brentford press conference found."
+     "searched": "30/12, this run: Brentford FC preview 28/12 (Jensen knock, club quote), Sports Mole preview 28/12 (Schuster, Collins, Hickey, Wilson, Henry) and starting11 (29/12); no other Brentford absences."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Josh Smith for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "Brentford FC match preview (28/12) names Josh Smith, assistants Hussin and Antrobus, fourth official Kavanagh; matches The Ref's Verdict table (29/12) and the premierleague.com MW18 list (21/12)."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "starting11 gave formation diagrams only; the Squawka probable XIs contradict its own team news and are not cited."
+     "status": "probable",
+     "source": "https://www.brentfordfc.com/en/news/match-previews-coventry-city-v-brentford-premier-league-30-12-2026",
+     "searched": "Sports Mole preview 28/12 (URL not kept in the notes): Coventry Rushworth; Amenda, Thomas, Pinnock; Van Ewijk, Torp, Hamer, Mfuni; Sakamoto, Gboho; Thomas-Asante. Brentford Kelleher; Kayode, Ajer, Van den Berg, Lewis-Potter; Sangare, Janelt; Ouattara, Damsgaard, Anthony; Thiago. Shapes from the Brentford FC preview."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879193": {
-   "overall": "Crystal Palace, 19th with 13 points (LDWDD), host Bournemouth, 12th with 23 and without a win in five (DLLDL), so Palace are fighting relegation; the numbers see it as fairly even, with Bournemouth slightly ahead. Bournemouth miss Adrien Truffert through a five-yellow ban from the Boxing Day defeat to Spurs (counted in the numbers), and Sports Mole's preview (28 Dec) also has Juanlu Sanchez and Alex Toth injured while calling Iraola's squad much healthier. The same preview lists Palace without Jean-Philippe Mateta, Ismaila Sarr, Ben Chilwell, Chadi Riad, Honest Ahanor, Quintin Timber, Cheick Doucoure and Takehiro Tomiyasu, with Jorgen Strand Larsen (no league goal in a month) or Eddie Nketiah up front; it is the only outlet found, so these are shown as doubtful and not counted, and I take a little off the goals for Palace's missing forwards. Both play again on Saturday 2 Jan (Palace at Brentford, Bournemouth at home to Villa) with no rotation hints found, and no official referee appointment was found this morning.",
+   "overall": "Crystal Palace, 19th with 13 points and a draw with Arsenal last time, host Bournemouth, 12th with 23 and without a win in five, so Palace are fighting relegation; the numbers see a fairly even game with Bournemouth slightly ahead. Bournemouth miss Adrien Truffert through a five-yellow ban from the Boxing Day defeat to Spurs (counted), and Sports Mole's preview also has Juanlu Sanchez and Alex Toth injured. The same preview lists Palace without Jean-Philippe Mateta, Ismaila Sarr, Ben Chilwell, Chadi Riad, Honest Ahanor, Quintin Timber, Cheick Doucoure and Takehiro Tomiyasu, with Jorgen Strand Larsen leading the line; a fresh search this afternoon found no second outlet, so these stay doubtful and uncounted and I keep the small goals trim for Palace's missing forwards. Andrew Kitchen referees; both play again on Saturday 2 Jan (Palace at Brentford, Bournemouth at home to Villa) and no coach comments or rotation hints were found.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
     "call": "Around 2.9 goals",
-    "text": "The numbers say 3.0 goals. Sports Mole has Palace without their main scorer Mateta and winger Sarr, leaving Strand Larsen, who has not scored in the league for a month, to lead the line; Palace's back line is also thin (Chilwell, Riad, Ahanor, Tomiyasu), which partly offsets it, and Truffert's ban is already counted for both sides. One outlet only and not in the numbers, so a small trim."
+    "text": "The numbers say 3.0 goals. Sports Mole has Palace without their main scorer Mateta and winger Sarr, leaving Strand Larsen to lead the line, while Palace's back line is also thin (Chilwell, Riad, Ahanor, Tomiyasu), which partly offsets it; Truffert's ban is already counted for both sides. Still one outlet only and not in the numbers, so I keep this morning's small trim."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.2 corners",
-    "text": "The numbers say 10.2 corners. Palace have won just 1.0 corner a game at home in their last five and Bournemouth 9.4 away, and recent form already moves both sides that way. The reported Palace absences say nothing clear about corners and nothing citable on style adds to it, so I stay at 10.2."
+    "text": "The numbers say 10.2 corners. Palace have won just 1.0 corner a game at home in their last five and Bournemouth 9.4 away, and recent form already moves both sides that way. The reported Palace absences say nothing clear about corners and no page described a change of style, so I stay at 10.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.3 cards",
-    "text": "The numbers say 4.3 cards. Palace are booked 2.4 at home lately while Bournemouth have dropped to 1.2 away in their last five, and the numbers already count that form and the closeness of the match. Palace's relegation fight could add edge, but that is not a fact, and the referee's appointment could not be confirmed, so the numbers use an average referee; I stay at 4.3."
+    "text": "The numbers say 4.3 cards. Palace are booked 2.4 at home lately while Bournemouth have dropped to 1.2 away in their last five, and the numbers count that form and how close the match is. Andrew Kitchen is now named and the numbers will use his record; Palace's relegation fight could add edge, but nothing concrete says so, so I stay at 4.3."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26.5 shots",
-    "text": "The numbers say 26.5 shots. Palace have managed only 7.2 shots at home in their last five and Bournemouth 19.0 away, and recent form already takes a lot off Palace and adds to Bournemouth. Mateta and Sarr are reported out by one outlet only, and Palace's low shot count may already reflect their absence, so with no confirmed weakened attack I stay at 26.5."
+    "text": "The numbers say 26.5 shots. Palace have managed only 7.2 shots at home in their last five and Bournemouth 19.0 away, and recent form already takes a lot off Palace and adds to Bournemouth. Mateta and Sarr are reported out by one outlet only and Palace's low count may already reflect it, so with no confirmed weakened attack I stay at 26.5."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.2 on target",
-    "text": "The numbers say 9.2 shots on target, close to Palace's 4.3 at home this season and Bournemouth's 5.6 away in the last five. Losing a scorer like Mateta would cost Palace a few shots on target, but one unconfirmed report alone earns no size here; the goals trim carries it, so I stay at 9.2."
+    "text": "The numbers say 9.2 shots on target, close to Palace's 4.3 at home this season and Bournemouth's 5.6 away in the last five. Losing a scorer like Mateta would cost Palace a few shots on target, but one unconfirmed report alone earns no size here and the goals trim carries it, so I stay at 9.2."
    },
    "sources": [
     "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
    ],
    "team_news": {
-    "checked": "2026-12-30T09:14:18Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
      "out": [],
      "doubtful": [
@@ -1492,12 +1282,12 @@
       },
       {
        "name": "Cheick Doucoure",
-       "reason": "listed unavailable, no reason given (one outlet)",
+       "reason": "listed injured, no reason given (one outlet)",
        "source": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
       },
       {
        "name": "Takehiro Tomiyasu",
-       "reason": "listed unavailable, no reason given (one outlet)",
+       "reason": "listed injured, no reason given (one outlet)",
        "source": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
       }
      ]
@@ -1523,203 +1313,219 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Andrew Kitchen",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "30/12 09:10 UTC search 'Crystal Palace v Bournemouth team news injuries preview 30 December 2026': Sports Mole preview (28/12/2026 14:40, fetched) lists Mateta, Sarr, Riad, Ahanor, Timber, Chilwell injured and Doucoure, Tomiyasu unavailable; no second outlet, club or press-conference page found (AOL page was an October fixture; cpfc.co.uk and premierleague.com results were old seasons; Squawka not used, bookmaker offers). One outlet only, so all are doubtful and none counted as out."
+     "searched": "30/12, this run: Sports Mole preview (28/12 14:40) lists the eight Palace absences; a search for press conferences returned only older pages and no second outlet was found, so all stay doubtful."
     },
     "away": {
-     "searched": "Same search and Sports Mole preview (28/12/2026 14:40): Truffert suspended (fifth booking v Spurs on Boxing Day, which our card record confirms, so kept as out as the numbers already had him), Juanlu Sanchez (ankle) and Toth (thigh) injured, doubtful on one outlet; no Iraola press conference or second outlet found."
+     "searched": "30/12, this run: Sports Mole preview (28/12 14:40): Truffert suspended (also in our card record), Juanlu Sanchez and Toth injured; no second outlet or coach comments found."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Andrew Kitchen for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "30/12/2026 ~16:30 UTC (researcher b01_a): premierleague.com MW18 appointments page (published 21/12, fetched) lists the ten referees without fixtures (Bramall, Gillett, Kavanagh, Smith, Kitchen, Pawson, Attwell, Hooper, Madley, England); one extended search for the six matches still missing returned The Ref's Verdict (substack, 29/12/2026 08:52 UTC, fetched), whose table of referee/VAR per match follows the official list order exactly; two of its pairings (Smith for Coventry-Brentford, Hooper for Newcastle-Forest) are confirmed by the clubs' own pages. No club or major-outlet page named this match's referee, so the source is the substack, checked against the official list."
     },
     "lineups": {
      "status": "probable",
      "source": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html",
-     "searched": "Sports Mole preview 28/12: Palace 3-4-2-1 Henderson; Richards, Disasi, Canvot; Mingueza, Wharton, Kamada, Mitchell; Osorio, Pino; Strand Larsen (Nketiah could start). Bournemouth 4-2-3-1 Petrovic; Smith, Hill, Silva, Soler; Adams, Scott; Rayan, Kluivert, Tavernier; Evanilson."
+     "searched": "Sports Mole preview 28/12: Palace Henderson; Richards, Disasi, Canvot; Mingueza, Wharton, Kamada, Mitchell; Osorio, Pino; Larsen. Bournemouth Petrovic; Smith, Hill, Silva, Soler; Adams, Scott; Rayan, Kluivert, Tavernier; Evanilson."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879191": {
-   "overall": "Fulham, 18th with 13 points and three straight defeats (DDLLL), host leaders Arsenal, 1st with 38 points (DDWWD). Fulham's last game was a heavy home defeat to Brighton on Boxing Day, with no shots in the first half, no league win since October and fans booing (TSN); no quotes from either coach about this game were found. The numbers make Arsenal clear favourites. Bukayo Saka (quad, out since 21 October) is ahead of schedule and could return here or on 2 Jan, but he is only a doubt, and Kepa missed the Palace game for family reasons; an aggregator lists Fulham without King, Bobb, Lecomte and Sessegnon, unconfirmed, and nobody is suspended. Both play again on Saturday 2 Jan (Fulham at Forest, Arsenal at home to Ipswich) with no rotation hints, and no official referee appointment was found this morning.",
+   "overall": "Fulham, 18th with 13 points, three straight defeats and 270 minutes without a goal after the 4-0 home loss to Brighton, host leaders Arsenal, four points clear after a 1-1 draw at Palace, unbeaten in six league away games and scoring in 18 straight; the numbers make Arsenal clear favourites. Bukayo Saka (quad, out since 21 October) is still a major doubt and Kepa's return after missing the Palace game for family reasons is unknown; Arsenal have nobody suspended, and Sports Mole expects several changes after a 72-hour turnaround, though no coach said so. Fulham get Shea Charles and Antonee Robinson back from suspension, while Sports Mole and an aggregator now both list Sessegnon, Bobb, King and Lecomte out, so the numbers count them. Craig Pawson referees; Fulham go to Forest and Arsenal host Ipswich on Saturday 2 Jan.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.5 goals",
-    "text": "The numbers say 2.5 goals. Arsenal score 1.2 a game away this season but 2.2 in their last five, and Fulham have conceded 14 in their last six, which the numbers already count. A Saka return would add to Arsenal but is only a doubt, and Fulham's reported absences are unconfirmed, so I stay at 2.5."
+    "text": "The numbers say 2.5 goals. Arsenal score 1.2 a game away this season but 2.2 in their last five, and Fulham have conceded 17 of their 27 goals in the last nine and not scored for 270 minutes; recent form counts that, and the four Fulham absences are now in the numbers too. Saka is only a doubt and Arsenal's expected changes are a preview's guess, so I stay at 2.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners. Fulham win 5.5 at home this season but 3.8 in their last five, and the numbers already expect them to be pinned back by the leaders; Arsenal have taken 6.0 away lately. A probable Fulham back five fits that low figure, already in the numbers, so I stay at 9.5."
+    "text": "The numbers say 9.5 corners. Fulham win 5.5 at home this season but 3.8 in their last five, and the numbers already expect them to be pinned back by the leaders, while Arsenal have taken 6.0 away lately. Fulham may switch to a back four with Robinson back, which says little about corners either way, so I stay at 9.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.7 cards",
-    "text": "The numbers say 3.7 cards, close to Fulham's 2.3 at home this season and Arsenal's 1.8 away in their last five. Arsenal have nobody on the edge of a ban, and the referee's appointment could not be confirmed, so the numbers use an average referee; I stay at 3.7."
+    "text": "The numbers say 3.7 cards, close to Fulham's 2.3 at home this season and Arsenal's 1.8 away in their last five, and a one-sided match usually brings fewer. Craig Pawson is now named and the numbers will use his record; nobody at Arsenal is on the edge of a ban, so I stay at 3.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 23.9 shots",
-    "text": "The numbers say 23.9 shots, in line with Fulham's 11.0 at home in the last five and Arsenal's 12.0 away. Fulham had no first-half shots against Brighton, but that is one game and their recent form is counted, so I stay at 23.9."
+    "text": "The numbers say 23.9 shots, in line with Fulham's 11.0 at home in the last five and Arsenal's 12.0 away. Fulham had no first-half shots against Brighton, but that is one game and their form is counted, and Arsenal's possible rotation is only a preview's guess, not a confirmed weaker attack, so I stay at 23.9."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.2 on target",
-    "text": "The numbers say 8.2 shots on target. Fulham's share is flagged against 5.2 at home this season (4.5 in the last five), but they face the league leaders and their attack just failed to trouble Brighton, so the opponent and current form explain the gap. I stay at 8.2."
+    "text": "The numbers say 8.2 shots on target. Fulham's share is flagged against 5.2 at home this season (4.5 in the last five), and no page explains it, but they face the league leaders, have not scored in three games and now miss Bobb and King, so the opponent and current form explain the gap. I stay at 8.2."
    },
    "sources": [
+    "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html",
     "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
-    "https://www.tsn.ca/soccer/article/fulhams-worries-deepen-after-home-thrashing-to-brighton-n1-50813156/",
+    "https://www.sportsmole.co.uk/football/fulham/predicted-lineups/charles-robinson-return-how-fulham-could-line-up-against-arsenal_611951.html",
     "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
-       "name": "King",
-       "reason": "ankle injury, back mid-January (one aggregator)",
-       "source": "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175"
+       "name": "Sessegnon",
+       "reason": "thigh injury (Sports Mole 28/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
       },
       {
        "name": "Bobb",
-       "reason": "groin injury, back mid-January (one aggregator)",
-       "source": "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175"
+       "reason": "groin injury, back mid-January (Sports Mole 28/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+      },
+      {
+       "name": "King",
+       "reason": "ankle injury, back mid-January (Sports Mole 28/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
       },
       {
        "name": "Lecomte",
-       "reason": "Achilles injury (one aggregator)",
-       "source": "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175"
-      },
-      {
-       "name": "Sessegnon",
-       "reason": "thigh injury (one aggregator)",
-       "source": "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175"
+       "reason": "Achilles injury (Sports Mole 28/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
       }
-     ]
+     ],
+     "doubtful": []
     },
     "away": {
      "out": [],
      "doubtful": [
       {
        "name": "Bukayo Saka",
-       "reason": "quad injury, ahead of schedule, needs assessment",
+       "reason": "quad injury, major doubt, ahead of schedule, to be assessed in training",
        "source": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html"
       },
       {
        "name": "Kepa Arrizabalaga",
-       "reason": "missed the Palace game for family reasons",
+       "reason": "missed the Palace game for family reasons, return unknown",
        "source": "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Craig Pawson",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Sports Mole Arsenal list v Fulham (28/12) names no Fulham absences; onsidearena match page (about 29/12, aggregator) lists King, Bobb, Lecomte, Sessegnon; TSN 26/12 on the Brighton defeat; no Fulham press conference found (onsidearena: 'nothing from the press room yet')."
+     "searched": "30/12, this run: Sports Mole preview (28/12, upd. 11:19) and Fulham predicted line-up page (28/12): Sessegnon, Bobb, King, Lecomte out, Charles and Robinson back from bans; onsidearena (29/12) lists the same four. No Fulham press conference found."
     },
     "away": {
-     "searched": "Sports Mole Arsenal injury and suspension list v Fulham (27/12, updated 28/12 17:39): Saka major doubt, Kepa absent for family reasons, no suspensions; 'Arteta Fulham press conference' returned old pages."
+     "searched": "30/12, this run: Sports Mole Arsenal injury list (27/12, upd. 28/12 17:39) and preview: Saka major doubt, Kepa absent for family reasons, Lewis-Skelly left out for tactical reasons (Arteta), no suspensions; Arteta press-conference search returned only old pages."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Craig Pawson for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "30/12/2026 ~16:30 UTC (researcher b01_a): premierleague.com MW18 appointments page (published 21/12, fetched) lists the ten referees without fixtures (Bramall, Gillett, Kavanagh, Smith, Kitchen, Pawson, Attwell, Hooper, Madley, England); one extended search for the six matches still missing returned The Ref's Verdict (substack, 29/12/2026 08:52 UTC, fetched), whose table of referee/VAR per match follows the official list order exactly; two of its pairings (Smith for Coventry-Brentford, Hooper for Newcastle-Forest) are confirmed by the clubs' own pages. No club or major-outlet page named this match's referee, so the source is the substack, checked against the official list."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://onsidearena.com/match/fulham-vs-arsenal-gw18-175",
-     "searched": "onsidearena model XIs from the last five starts: Fulham 5-4-1 (Leno; Robinson, Bassey, Affengruber, Tete, Castagne; ...; Muniz), Arsenal 4-5-1 with Havertz up front and Saka not in it."
+     "source": "https://www.sportsmole.co.uk/football/fulham/predicted-lineups/charles-robinson-return-how-fulham-could-line-up-against-arsenal_611951.html",
+     "searched": "Sports Mole 28/12: Fulham Leno; Tete, Affengruber, Bassey, Robinson; Berge, Charles, Cairney; Palacios, Muniz, Iwobi. Arsenal Raya; Timber, Saliba, Gabriel, Hincapie; Rice, Guimaraes; Madueke, Odegaard, Tzolis; Havertz."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879188": {
-   "overall": "Manchester United, 17th with 14 points but one point above the drop after beating Forest 2-0 on 27 Dec (two goals from corners, their first clean sheet of the season), host Sunderland, 15th with 17 (LWDDW); the numbers make United favourites. Sunderland miss Nilson Angulo through a five-yellow ban (counted), and Sports Mole also has Brian Brobbey and Chemsdine Talbi injured until mid or late January; United are listed without Ugarte, Baleba, Sesko and Yoro, with Lisandro Martinez a major doubt and Dorgu and De Ligt minor ones. Those injuries come from one outlet, so they are shown as doubtful and not counted, and with strikers missing on both sides I take a little off the goals. Both play again on Saturday 2 Jan (United at Brighton, Sunderland at home to Hull), Pochettino praised a 'professional and solid' display last time, and no official referee appointment was found this morning.",
+   "overall": "Manchester United, 17th with 14 points and one point above the drop after beating Forest 2-0 on 27 Dec, host Sunderland, 15th with 17, who won 2-0 at Everton last time; the numbers make United favourites. Sports Mole and britbrief both have United without Ugarte, Baleba, Sesko and Yoro, so the numbers now count them, while Lisandro Martinez is close (a fitness test), Dorgu and De Ligt are doubts, and Matheus Cunha is ill and has missed three days of training, 'very unlikely' to play per britbrief. Sunderland miss Nilson Angulo through a five-yellow ban (counted), and Sports Mole's latest list adds Granit Xhaka, Brian Brobbey, Chemsdine Talbi, Alan Browne and Thomas Meunier out, with Le Fee, Mundle, Rigg and Alderete doubtful; that is one outlet, so they are shown as doubtful and not counted. Stuart Attwell referees; United go to Brighton and Sunderland host Hull on Saturday 2 Jan.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -4,
     "call": "Around 2.8 goals",
-    "text": "The numbers say 2.9 goals and already take Angulo's ban off Sunderland. Sports Mole has United without striker Sesko and midfielders Ugarte and Baleba, and Sunderland also without forwards Brobbey and Talbi; one outlet only and not in the numbers, so a small trim."
+    "text": "The numbers say 2.9 goals and now count United's missing Sesko, Ugarte and Baleba as well as Angulo's ban. What they cannot see is Cunha, ill and unlikely to play for United, and Sunderland's reported losses of Xhaka, Brobbey and Talbi from one outlet; with attacking players short on both sides I keep this morning's small trim, now for those reasons."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.2 corners",
-    "text": "The numbers say 10.2 corners, most of them United's, close to United's 5.8 at home lately and Sunderland's 3.6 away. United scored twice from front-post corners against Forest, but the count of corners is about territory, and Sunderland's 43 conceded in their last six is already counted. I stay at 10.2."
+    "text": "The numbers say 10.2 corners, most of them United's, close to United's 5.8 at home lately and Sunderland's 3.6 away. United scored twice from corners against Forest, but the count of corners is about territory, and Sunderland's 43 conceded in their last six is already counted; a missing Xhaka would weaken Sunderland's hold on the ball a little, not enough to move. I stay at 10.2."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.2 cards",
-    "text": "The numbers say 4.2 cards, near both sides' season figures (2.2 and 1.9). Andrey Santos was one yellow from a ban before the Forest game and Fernandes and Mbeumo are on three, which could make them careful, but that is not a reason to move; the referee's appointment could not be confirmed, so I stay at 4.2."
+    "text": "The numbers say 4.2 cards, near both sides' season figures (2.2 and 1.9), with a close-ish relegation-zone match already counted. Stuart Attwell is now named and the numbers will use his record; no edge beyond the table was found, so I stay at 4.2."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 30.5 shots",
-    "text": "The numbers say 30.5 shots, most of them United's, in line with United's 19.5 at home this season, and recent form already adds a little to them. Sesko's absence is reported by one outlet only and United have been shooting without him, so with no confirmed weakened attack I stay at 30.5."
+    "text": "The numbers say 30.5 shots, most of them United's, in line with United's 19.5 at home this season. Sesko and probably Cunha are missing, with Rashford expected up front, but United have been shooting without Sesko and a missing forward costs a side only a few shots, so under the shots lesson I stay at 30.5."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.4 on target",
-    "text": "The numbers say 9.4 shots on target, a little below the two sides' season figures added up (United 6.7 at home, Sunderland 4.2 away). The unconfirmed striker absences are carried by the small goals lean, so I stay at 9.4."
+    "text": "The numbers say 9.4 shots on target, a little below the two sides' season figures added up (United 6.7 at home, Sunderland 4.2 away). Cunha's illness and Sunderland's thin attack trim a little on target, which the goals lean already carries, so I stay at 9.4."
    },
    "sources": [
+    "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
     "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html",
-    "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html",
-    "https://skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://britbrief.co.uk/sports/football/man-utd-injury-latest-cunha-dorgu-de-ligt-sesko-yoro-baleba-martinez-ugarte.html",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+    "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
        "name": "Manuel Ugarte",
-       "reason": "serious knee injury (one outlet)",
+       "reason": "knee ligament injury, no timeline (Sports Mole and britbrief)",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
       },
       {
        "name": "Carlos Baleba",
-       "reason": "hamstring injury (one outlet)",
+       "reason": "hamstring, about 10-12 weeks per Pochettino",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
       },
       {
        "name": "Benjamin Sesko",
-       "reason": "shin injury (one outlet)",
+       "reason": "shin injury, not before January (Sports Mole and britbrief)",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
       },
       {
        "name": "Leny Yoro",
-       "reason": "hamstring injury (one outlet)",
+       "reason": "hamstring injury, January (Sports Mole and britbrief)",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Matheus Cunha",
+       "reason": "illness, three days without training, 'very unlikely' per britbrief",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
       },
       {
        "name": "Lisandro Martinez",
-       "reason": "major doubt, fitness test",
+       "reason": "major doubt, fitness test; 'close' (Pochettino 26/12)",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
       },
       {
        "name": "Patrick Dorgu",
-       "reason": "minor doubt, subbed off v Forest",
+       "reason": "minor doubt, knock to the leg v Forest",
        "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
       },
       {
        "name": "Matthijs de Ligt",
-       "reason": "minor doubt",
-       "source": "https://www.sportsmole.co.uk/football/man-utd/injury-news/injuries-and-suspensions/dorgu-doubt-sesko-latest-man-united-injury-suspension-list-vs-sunderland_611919.html"
+       "reason": "has not played since the Leipzig draw, possible return 2 Jan",
+       "source": "https://britbrief.co.uk/sports/football/man-utd-injury-latest-cunha-dorgu-de-ligt-sesko-yoro-baleba-martinez-ugarte.html"
       }
      ]
     },
@@ -1733,109 +1539,135 @@
      ],
      "doubtful": [
       {
+       "name": "Granit Xhaka",
+       "reason": "calf injury (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
        "name": "Brian Brobbey",
-       "reason": "injured until mid/late January (one outlet)",
-       "source": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html"
+       "reason": "thigh injury, until mid/late January (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
       },
       {
        "name": "Chemsdine Talbi",
-       "reason": "injured until mid/late January (one outlet)",
-       "source": "https://www.sportsmole.co.uk/football/man-utd/news/sunderland-suspension-hands-man-utd-early-boost_611841.html"
+       "reason": "thigh injury, until mid/late January (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Alan Browne",
+       "reason": "ankle injury (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Thomas Meunier",
+       "reason": "listed out, no reason given (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Enzo Le Fee",
+       "reason": "knee, doubtful",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Romaine Mundle",
+       "reason": "knee, doubtful",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Christopher Rigg",
+       "reason": "fatigue, doubtful",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+      },
+      {
+       "name": "Omar Alderete",
+       "reason": "illness, doubtful",
+       "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Stuart Attwell",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Sports Mole Man United injury and suspension list v Sunderland (27/12, updated 28/12 17:40); Sky Sports report of United 2-0 Forest (27/12); footballdream 23/12 conflicts and is stale, not used. Searches 'Manchester United v Sunderland team news preview' found nothing newer."
+     "searched": "30/12, this run: Sports Mole preview (28/12, upd. 29/12 11:05), Sports Mole United injury list (27/12, upd. 28/12 17:40) and britbrief (28/12 15:31); press-conference search returned only the pre-Forest conference of 26/12."
     },
     "away": {
-     "searched": "Sports Mole 26/12 (Angulo suspended; Brobbey, Talbi injured; Isidor available); no Sunderland coach quotes found."
+     "searched": "30/12, this run: Sports Mole preview (29/12): Angulo suspended; Xhaka, Brobbey, Talbi, Browne, Meunier out; Le Fee, Mundle, Rigg, Alderete doubtful. No second outlet or Sunderland coach comments found."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Stuart Attwell for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "30/12/2026 ~16:30 UTC (researcher b01_a): premierleague.com MW18 appointments page (published 21/12, fetched) lists the ten referees without fixtures (Bramall, Gillett, Kavanagh, Smith, Kitchen, Pawson, Attwell, Hooper, Madley, England); one extended search for the six matches still missing returned The Ref's Verdict (substack, 29/12/2026 08:52 UTC, fetched), whose table of referee/VAR per match follows the official list order exactly; two of its pairings (Smith for Coventry-Brentford, Hooper for Newcastle-Forest) are confirmed by the clubs' own pages. No club or major-outlet page named this match's referee, so the source is the substack, checked against the official list."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "'Manchester United v Sunderland team news preview' and 'Man United Sunderland 30 December 2026' searches: no probable XI from a current preview (footballdream 23/12 stale and conflicting)."
+     "status": "probable",
+     "source": "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+     "searched": "Sports Mole 29/12: United Lammens; Mazraoui, Maguire, Shaw, Dalot; Tielemans, Santos; Mbeumo, Fernandes, Mount; Rashford. Sunderland Roefs; Mukiele, Danso, O'Nien; Hume, Ahoka, Diarra, Mandava; Sadiki, Fofana; Isidor."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879187": {
-   "overall": "Newcastle United, 9th with 25 points (WLWWL), host Nottingham Forest, 14th with 18 (DDDWL), who lost 2-0 at Manchester United on 27 Dec; the numbers make Newcastle favourites. Two team-news pages agree that Newcastle are without Livramento and Jaouen and Forest without striker Chris Wood (hamstring, back around 5 Jan) and Savona, and the numbers count them; Thiaw (head) is expected back soon but not confirmed, and Forest's Munoz, Jair Cunha and Schlager are listed as small doubts. News for this game was thin (aggregators only, no club page or press conference found). Newcastle go to Chelsea four days later and Forest host Fulham after three, with no rotation hints found, and no official referee appointment was found this morning.",
+   "overall": "Newcastle United, 9th with 25 points, host Nottingham Forest, 14th with 18; Newcastle lost 2-1 to Manchester City on 26 Dec, their second home defeat in a row (two wins in nine at home), and Forest lost 2-0 at Manchester United and have won once in nine away. The numbers make Newcastle favourites. Livramento and reserve keeper Jaouen are out for Newcastle and striker Chris Wood for Forest (hamstring), all counted; Wissa is back from a one-match ban, while Thiaw's head cut leaves him touch and go, with his coach 'hopeful' and Schar on standby. Forest's Munoz, taken off at half-time at Old Trafford, could still start. Simon Hooper referees, confirmed by Newcastle; Newcastle go to Chelsea four days later, Forest host Fulham after three, and their coach admitted his side's 'tank was a bit empty' late on against City.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals. Newcastle score 1.2 a game at home this season but 2.0 in their last five, and no reason was found to doubt that form. Wood's absence is already in the numbers, so I add nothing for it and stay at 2.8."
+    "text": "The numbers say 2.8 goals. Newcastle score 1.2 a game at home this season but 2.0 in their last five, and Wissa's return from his ban adds an option the numbers never took away; Wood's absence for Forest is counted. A tired finish against City and a possible Thiaw absence point both ways, so I stay at 2.8."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.9 corners",
-    "text": "The numbers say 9.9 corners. Newcastle have won 7.6 a game at home lately and Forest only 3.0 away, and recent form already moves Forest down; a probable Forest back five fits a low count for them. I stay at 9.9."
+    "text": "The numbers say 9.9 corners. Newcastle have won 7.6 a game at home lately and Forest only 3.0 away, and recent form already moves Forest down; a probable Forest back three with wing-backs fits a low count for them. I stay at 9.9."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.4 cards",
-    "text": "The numbers say 4.4 cards. Newcastle's share is flagged against 2.9 at home this season, but they have been booked 2.2 in their last five and recent form already adds a little, so the recent figure supports the numbers. The referee's appointment could not be confirmed, so the numbers use an average referee; I stay at 4.4."
+    "text": "The numbers say 4.4 cards. Newcastle's share is flagged against 2.9 at home this season and no page explains it, but they have been booked 2.2 in their last five, closer to the numbers. Simon Hooper is confirmed by the club and the numbers will use his record, so I stay at 4.4."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 27.8 shots",
-    "text": "The numbers say 27.8 shots, close to both sides' recent figures (15.0 and 14.0). Forest lose Wood, whose absence costs a side only a few shots, and the research found no stated plan to sit deep, so I stay at 27.8."
+    "text": "The numbers say 27.8 shots, close to both sides' recent figures (15.0 and 14.0). Forest lose Wood, whose absence costs a side only a few shots, and nobody stated a plan to sit deep, so I stay at 27.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.5 on target",
-    "text": "The numbers say 8.5 shots on target. Newcastle manage 3.4 at home this season but 5.4 in the last five, and Forest without Wood may land a few fewer on target, a small effect for one absence. No reason was found to move, so I stay at 8.5."
+    "text": "The numbers say 8.5 shots on target. Newcastle manage 3.4 at home this season but 5.4 in the last five, and their coach said they lacked 'the final pass and the final decision' against City; Forest without Wood may land a few fewer on target, a small effect for one absence. I stay at 8.5."
    },
    "sources": [
+    "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
+    "https://britbrief.co.uk/sports/football/newcastle-issue-thiaw-update-as-schar-on-standby-for-forest.html",
+    "https://www.livescore.com/en/news/football/premier-league/jaissle-gives-update-on-thiaws-injury-and-insists-newcastle-are-on-the-right-track-despite-man-city-defeat-hayters/",
+    "https://www.newcastleunited.com/en/news/match-officials-confirmed-for-magpies-visit-of-nottingham-forest",
     "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179",
-    "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27",
-    "https://skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
      "out": [
       {
-       "name": "Livramento",
-       "reason": "hamstring injury",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
+       "name": "Tino Livramento",
+       "reason": "injury (Sports Mole 29/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
       },
       {
        "name": "Ewen Jaouen",
-       "reason": "hamstring injury",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
+       "reason": "hamstring injury (Sports Mole 29/12 and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
       }
      ],
      "doubtful": [
       {
-       "name": "Thiaw",
-       "reason": "head injury, expected back soon",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
-      },
-      {
-       "name": "Burn",
-       "reason": "ankle, 75% (older report)",
-       "source": "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27"
-      },
-      {
-       "name": "Botman",
-       "reason": "back, 75% (older report)",
-       "source": "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27"
-      },
-      {
-       "name": "Dedic",
-       "reason": "hamstring, 75% (older report)",
-       "source": "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27"
+       "name": "Malick Thiaw",
+       "reason": "head cut v Man City, 'touch and go', coach hopeful",
+       "source": "https://britbrief.co.uk/sports/football/newcastle-issue-thiaw-update-as-schar-on-standby-for-forest.html"
       }
      ]
     },
@@ -1843,83 +1675,76 @@
      "out": [
       {
        "name": "Chris Wood",
-       "reason": "hamstring injury, back around 5 Jan",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
-      },
-      {
-       "name": "Nicolo Savona",
-       "reason": "knee injury",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
+       "reason": "hamstring injury, back around 5 Jan (Sports Mole and onsidearena)",
+       "source": "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
       }
      ],
      "doubtful": [
       {
+       "name": "Nicolo Savona",
+       "reason": "knee injury, listed by one aggregator only, not on Sports Mole's 29/12 list",
+       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
+      },
+      {
+       "name": "Daniel Munoz",
+       "reason": "taken off at half-time at Man Utd, could keep his place",
+       "source": "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
+      },
+      {
        "name": "James McAtee",
        "reason": "injured, back 2 Jan (one older report)",
        "source": "https://www.footballdream.in/blog/newcastle-united-vs-nottingham-forest-gw18-premier-league-2026-27"
-      },
-      {
-       "name": "Munoz",
-       "reason": "knee, 75%",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
-      },
-      {
-       "name": "Jair Cunha",
-       "reason": "75% (one aggregator)",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
-      },
-      {
-       "name": "Schlager",
-       "reason": "knee, 75%",
-       "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Simon Hooper",
+     "source": "https://www.newcastleunited.com/en/news/match-officials-confirmed-for-magpies-visit-of-nottingham-forest"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "onsidearena match page (about 29/12) + footballdream GW18 preview (23/12); newcastleunited.com results were 2025 pages; no press conference found (onsidearena: pressers usually Thursday/Friday)."
+     "searched": "30/12, this run: Sports Mole preview (28/12, upd. 29/12 11:07): Livramento, Jaouen out, Wissa back from ban; britbrief (26/12) and LiveScore (coach quotes after City) on Thiaw. Botman, Burn and Dedic are not listed by any newer page (Burn in the probable XI), so this morning's older doubts were dropped."
     },
     "away": {
-     "searched": "Same two pages; Forest manager and coach quotes not found."
+     "searched": "30/12, this run: Sports Mole preview (29/12): Wood out, Munoz could keep his place; Jair Cunha and Schlager in the probable XI, so their old doubts were dropped; Savona only on onsidearena (one aggregator), so moved to doubtful. No Forest press conference found."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Simon Hooper for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "Newcastle United club page 'Match officials confirmed for Magpies' visit of Nottingham Forest' (about 29/12) names Simon Hooper; matches The Ref's Verdict (29/12) and the premierleague.com MW18 list."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://onsidearena.com/match/newcastle-vs-nottm-forest-gw18-179",
-     "searched": "onsidearena model XIs from the last five starts: Newcastle 3-6-1 (Hornicek; Hall, Burn, Thiaw; ...; Fernandez-Pardo), Forest 5-4-1 (Sels; ...; Delap)."
+     "source": "https://sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html",
+     "searched": "Sports Mole 29/12: Newcastle Hornicek; Miley, Thiaw, Burn, Hall; Joelinton, Gonzalez, Ramsey; Murphy, Fernandez-Pardo, Barnes. Forest Sels; Cunha, Milenkovic, Murillo; Munoz, Schlager, Sangare, Williams; Gibbs-White, Jesus; Delap."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879194": {
-   "overall": "Aston Villa, 6th with 28 points (WDWWW) after winning 2-0 at Chelsea with ten men on 21 Dec, host Liverpool, 5th with 30 (WLDWD), two points apart near the top; the numbers see a close game. Liverpool miss Kerkez through a five-yellow ban and Gravenberch, Endo and Ekitike through injury, all counted, while Van Dijk (knee) has missed four or five games and Gakpo, Barcola and Wirtz (illness) were left out of the XI against Hull, all still doubts. For Villa, an aggregator lists Joao Gomes as suspended, but a red card for two yellows carries a one-match ban that looks served against Leeds on 26 Dec, so he is shown as a doubt; Lindelof, Goretzka and Onana are listed out by one aggregator. Both play again on Saturday 2 Jan (Villa at Bournemouth, Liverpool at home to Coventry), no press conference for this game was found, and no official referee appointment was found this morning.",
+   "overall": "Aston Villa, 6th with 28 points and 13 league games unbeaten, host Liverpool, 5th with 30, in a top-four race where only two points separate them; Liverpool drew 1-1 at Hull on 26 Dec and looked tired after the break, per The Analyst. The numbers see a close game. Liverpool miss Kerkez (fifth yellow, confirmed by three outlets), Gravenberch, Endo and Ekitike, all counted; Bradley's return is now put at 16 Jan, Van Dijk's knee keeps him a major doubt after five games out, Gakpo and Barcola are minor doubts and Wirtz could return to the No. 10 role, while Araujo is back from suspension. Sports Mole and The Analyst list no Villa absences, so the aggregator's Villa doubts stay unconfirmed. Andy Madley referees; both play again on Saturday 2 Jan (Villa at Bournemouth, Liverpool at home to Coventry), and one report floats Isak being rested for that game, not this one.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.1 goals",
-    "text": "The numbers say 3.1 goals. Liverpool score 2.1 a game away this season but only 0.8 in their last five, with Gakpo, Barcola and Wirtz in and out and Ekitike and Gravenberch out, who are counted; a missing Van Dijk would help Villa, who score 2.8 at home lately. Those cut both ways, so I stay at 3.1."
+    "text": "The numbers say 3.1 goals. Liverpool score 2.1 a game away this season but only 0.8 in their last five, with Ekitike and Gravenberch out (counted) and Gakpo, Barcola and Wirtz in and out; a missing Van Dijk helps Villa, who score 2.8 at home lately with Jackson and Manzambi in form. Those cut both ways and none is confirmed, so I stay at 3.1."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 10.7 corners",
-    "text": "The numbers say 10.7 corners, a little below both sides' season figures (6.5 and 6.8). Recent form is counted and nothing on style points either way, so I stay at 10.7."
+    "text": "The numbers say 10.7 corners, a little below both sides' season figures (6.5 and 6.8), with recent form counted. No page described a change of style for either side, so I stay at 10.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.6 cards",
-    "text": "The numbers say 4.6 cards. Liverpool's share is flagged against 1.7 a game away this season, but they have been booked 2.5 away in their last five and Villa had a man sent off at Chelsea, so the recent figures support the numbers, which also count how close the match is. The referee's appointment could not be confirmed, so I stay at 4.6."
+    "text": "The numbers say 4.6 cards. Liverpool's share is flagged against 1.7 a game away this season, and no page explains it, but they have been booked 2.5 away in their last five (Kerkez's fifth came for simulation at Hull), so the recent figure supports the numbers, which also count how close the match is. Andy Madley is now named and the numbers will use his record, so I stay at 4.6."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 31.4 shots",
-    "text": "The numbers say 31.4 shots, with recent form already adding a lot to Villa. Liverpool average 18.4 away this season and Isak leads a full front line in the probable XI, so no concrete fact points to fewer; I stay at 31.4."
+    "text": "The numbers say 31.4 shots, with recent form already adding a lot to Villa. Liverpool average 18.4 away this season and both probable XIs keep a full front line with Isak up front, so no concrete fact points to fewer; I stay at 31.4."
    },
    "shots_on_target": {
     "lean": "same",
@@ -1928,40 +1753,36 @@
     "text": "The numbers say 9.3 shots on target, a little below both sides' season figures (5.8 and 5.5). Ekitike's absence costs Liverpool a little on target, a small effect for one player, and the doubts may all play, so I stay at 9.3."
    },
    "sources": [
-    "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171",
-    "https://www.khaleejtimes.com/sports/football/ten-man-villa-hold-firm-as-alysson-double-sinks-chelsea-2",
-    "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html",
-    "https://www.empireofthekop.com/2026/12/26/liverpool-team-news-v-hull-van-dijk-misses-out-again-as-iraola-makes-huge-florian-wirtz-call/",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html",
+    "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html",
+    "https://theanalyst.com/articles/aston-villa-vs-liverpool-prediction-premier-league-preview-12-2026",
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+    "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
      "out": [],
      "doubtful": [
       {
-       "name": "Joao Gomes",
-       "reason": "listed suspended by one aggregator; his one-match ban for two yellows looks served on 26 Dec",
-       "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
-      },
-      {
        "name": "Lindelof",
-       "reason": "hamstring (one aggregator)",
+       "reason": "hamstring (one aggregator; Sports Mole and The Analyst list no Villa absences)",
        "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
       },
       {
        "name": "Goretzka",
-       "reason": "injury (one aggregator)",
+       "reason": "injury (one aggregator; not listed by Sports Mole or The Analyst)",
        "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
       },
       {
        "name": "Onana",
-       "reason": "knee (one aggregator)",
+       "reason": "knee (one aggregator; not listed by Sports Mole or The Analyst)",
        "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
       },
       {
        "name": "Alysson",
-       "reason": "doubt, 75% (one aggregator)",
+       "reason": "doubt (one aggregator)",
        "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
       }
      ]
@@ -1971,49 +1792,49 @@
       {
        "name": "Milos Kerkez",
        "reason": "suspended, 5th yellow",
-       "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
       },
       {
        "name": "Ryan Gravenberch",
-       "reason": "foot/heel injury, still in pain (Iraola)",
-       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html"
+       "reason": "heel injury",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
       },
       {
        "name": "Wataru Endo",
-       "reason": "calf injury, back around 30 Jan",
-       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html"
+       "reason": "calf injury, back in January",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
       },
       {
        "name": "Hugo Ekitike",
-       "reason": "Achilles rupture, possible return mid-January",
-       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html"
+       "reason": "Achilles rupture, return unclear",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
       }
      ],
      "doubtful": [
       {
        "name": "Virgil van Dijk",
-       "reason": "knee, has missed recent games",
-       "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
-      },
-      {
-       "name": "Gakpo",
-       "reason": "minor injury, left out v Hull",
-       "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
-      },
-      {
-       "name": "Barcola",
-       "reason": "minor injury, left out v Hull",
-       "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171"
-      },
-      {
-       "name": "Florian Wirtz",
-       "reason": "benched v Hull after illness",
-       "source": "https://www.empireofthekop.com/2026/12/26/liverpool-team-news-v-hull-van-dijk-misses-out-again-as-iraola-makes-huge-florian-wirtz-call/"
+       "reason": "knee, major doubt, missed the last five games",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
       },
       {
        "name": "Conor Bradley",
-       "reason": "knee, possible return 2 Jan (one outlet)",
-       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-araujo-ekitike-latest-liverpool-injury-suspension-list-vs-hull_611674.html"
+       "reason": "knee, possible return 16 Jan (one outlet)",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
+      },
+      {
+       "name": "Gakpo",
+       "reason": "minor doubt, missed Hull",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
+      },
+      {
+       "name": "Barcola",
+       "reason": "minor doubt (illness), missed Hull",
+       "source": "https://sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/van-dijk-gakpo-barcola-latest-liverpool-injury-suspension-list-vs-villa_611934.html"
+      },
+      {
+       "name": "Florian Wirtz",
+       "reason": "not fit to start v Hull after illness, expected back",
+       "source": "https://britbrief.co.uk/sports/football/liverpool-xi-vs-aston-villa-team-news-lineup-injury-latest.html"
       },
       {
        "name": "Jaros",
@@ -2022,45 +1843,48 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Andy Madley",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "onsidearena match page (about 29/12) + Khaleej Times/Reuters 22/12 (Gomes sent off for a second yellow at Chelsea); searches 'Aston Villa v Liverpool team news' returned old-season pages (Sports Mole 597458 is May 2026); no Emery press conference for this game found."
+     "searched": "30/12, this run: Sports Mole (28/12, upd. 17:38) and The Analyst preview (28/12) list no Villa absences; 'Emery press conference ahead of Liverpool team news' returned no page for this game. Joao Gomes dropped (his ban was served on 26 Dec)."
     },
     "away": {
-     "searched": "Sports Mole Liverpool list v Hull (23/12) + Empire of the Kop team news v Hull (26/12) + onsidearena (about 29/12); no Iraola press conference for this game found."
+     "searched": "30/12, this run: Sports Mole Liverpool list v Villa (28/12, upd. 17:38), britbrief (27/12), The Analyst (28/12); no Iraola press conference for this game found."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Andy Madley for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "30/12/2026 ~16:30 UTC (researcher b01_a): premierleague.com MW18 appointments page (published 21/12, fetched) lists the ten referees without fixtures (Bramall, Gillett, Kavanagh, Smith, Kitchen, Pawson, Attwell, Hooper, Madley, England); one extended search for the six matches still missing returned The Ref's Verdict (substack, 29/12/2026 08:52 UTC, fetched), whose table of referee/VAR per match follows the official list order exactly; two of its pairings (Smith for Coventry-Brentford, Hooper for Newcastle-Forest) are confirmed by the clubs' own pages. No club or major-outlet page named this match's referee, so the source is the substack, checked against the official list."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://onsidearena.com/match/aston-villa-vs-liverpool-gw18-171",
-     "searched": "onsidearena model XIs from the last five starts: Villa 4-5-1 (Suzuki; ...; N. Jackson), Liverpool 3-6-1 (A. Becker; Jacquet, Araujo, Gomez; ...; Isak)."
+     "source": "https://theanalyst.com/articles/aston-villa-vs-liverpool-prediction-premier-league-preview-12-2026",
+     "searched": "The Analyst 28/12: Villa Suzuki; Cash, Harwood-Bellis, Mings, Maatsen; Kamara, Barkley, McGinn, Buendia, Manzambi; Jackson. Liverpool Alisson; Frimpong, Araujo, Jacquet, Tsimikas; Nyoni, Mac Allister, Szoboszlai; Ngumoha, Munoz, Isak. britbrief 27/12 has Wirtz and Barcola in."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401879189": {
-   "overall": "Ipswich Town are bottom with 13 points (LLLLD) and sacked Gary O'Neil on 20 Dec after a 4-0 defeat at Brighton, ten league games without a win and 35 without a clean sheet (SI, BBC); who leads the team now and what has changed was not found. They host Chelsea, 8th with 26 (WWDLW), who lost 2-0 at home to Villa on 21 Dec with two goals ruled out; the numbers make Chelsea clear favourites. Chelsea are without Reece James, Hato, Emegha and Anselmino, which the numbers count, Joao Pedro is a major doubt after limping off against Coventry and Colwill is back from his ban; an aggregator lists Ipswich without Furlong and Palacios, unconfirmed. Ipswich go to Arsenal three days later and Chelsea host Newcastle after four, and no official referee appointment was found this morning.",
+   "overall": "Ipswich Town are bottom with 13 points (LLLLD) and sacked Gary O'Neil on 20 Dec; Sports Mole now says Sone Aluko takes charge for his first game, after the club failed to complete Anthony Barry's appointment and is still looking for a permanent manager. They host Chelsea, 8th with 26 (WWDLW), who face six games in 27 days over the new year; the numbers make Chelsea clear favourites. Chelsea are without Reece James, Hato, Emegha and Anselmino (counted), Joao Pedro faces a late fitness test on his knee and Colwill is back from his ban, while Ipswich are listed without Emersonn and with Furlong and Palacios doubtful, from one outlet. Darren England referees; Ipswich go to Arsenal three days later and Chelsea host Newcastle after four.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.0 goals",
-    "text": "The numbers say 3.0 goals. Ipswich have scored once in their last five home games and changed coach, which could go either way and is partly in the numbers' form; Chelsea's Joao Pedro is a doubt, and Emegha's absence is counted. Nothing confirmed points one way, so I stay at 3.0."
+    "text": "The numbers say 3.0 goals. Ipswich have scored once in their last five home games and now play their first game under Aluko, which could lift them or not, and nothing says how he will set them up; Chelsea's Joao Pedro is a doubt with Welbeck the likely stand-in, and Emegha's absence is counted. Nothing confirmed points one way, so I stay at 3.0."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.7 corners",
-    "text": "The numbers say 9.7 corners. Ipswich win only 2.8 at home this season (3.4 lately) and Chelsea 6.6 away lately, attacking in numbers under Alonso; the numbers already expect Chelsea to dominate. I stay at 9.7."
+    "text": "The numbers say 9.7 corners. Ipswich win only 2.8 at home this season (3.4 lately) and Chelsea 6.6 away lately, and the numbers already expect Chelsea to have most of the ball. The new coach's likely back four with two holding midfielders says nothing clear about corners, so I stay at 9.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.5 cards",
-    "text": "The numbers say 4.5 cards. Chelsea's share is flagged against 3.1 a game away this season (2.7 in the last five), but the numbers expect a one-sided match, which brings fewer cards, and no reason was found to expect an edgier game; Neto is one yellow from a ban and several Ipswich players were on four before Boxing Day. The referee's appointment could not be confirmed, so I stay at 4.5."
+    "text": "The numbers say 4.5 cards. Chelsea's share is flagged against 3.1 a game away this season (2.7 in the last five), and no page explains it, but the numbers expect a one-sided match, which brings fewer. Pedro Neto is one booking from a ban and Darren England is now named, so the numbers will use his record; I stay at 4.5."
    },
    "shots": {
     "lean": "same",
@@ -2072,36 +1896,33 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.0 on target",
-    "text": "The numbers say 9.0 shots on target. Chelsea's share is flagged above 4.2 away this season, but they managed 6.4 in the last five against an Ipswich side that concedes plenty; Ipswich themselves managed only 2.0 at home lately, which form already counts. The coaching change gives no clear direction, so I stay at 9.0."
+    "text": "The numbers say 9.0 shots on target. Chelsea's share is flagged above 4.2 away this season, but they managed 6.4 in the last five and Ipswich concede plenty; Ipswich themselves managed only 2.0 at home lately, which form already counts. The new coach gives no clear direction, so I stay at 9.0."
    },
    "sources": [
+    "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
     "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
-    "https://sportsmole.co.uk/football/chelsea/news/chelsea-could-receive-early-triple-boost-for-ipswich-game_611597.html",
-    "https://onsidearena.com/match/ipswich-town-vs-chelsea-gw18-177",
-    "https://www.si.com/soccer/gary-oneil-fired-ipswich-miserable-winless-run",
-    "https://myjoyonline.com/ipswich-sack-manager-oneil-after-just-six-months",
-    "https://www.khaleejtimes.com/sports/football/ten-man-villa-hold-firm-as-alysson-double-sinks-chelsea-2",
-    "https://www.footballwebpages.co.uk/premier-league/20261230"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars",
+    "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:25:00Z",
+    "checked": "2026-12-30T16:17:29Z",
     "home": {
      "out": [],
      "doubtful": [
       {
+       "name": "Emersonn",
+       "reason": "knee, listed out by Sports Mole only (an aggregator had him as a doubt)",
+       "source": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
+      },
+      {
        "name": "Furlong",
-       "reason": "knee (one aggregator)",
-       "source": "https://onsidearena.com/match/ipswich-town-vs-chelsea-gw18-177"
+       "reason": "knee (Sports Mole and an aggregator list him as a doubt)",
+       "source": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
       },
       {
        "name": "Palacios",
-       "reason": "hamstring (one aggregator)",
-       "source": "https://onsidearena.com/match/ipswich-town-vs-chelsea-gw18-177"
-      },
-      {
-       "name": "Emersonn",
-       "reason": "doubt, 75% (one aggregator)",
-       "source": "https://onsidearena.com/match/ipswich-town-vs-chelsea-gw18-177"
+       "reason": "hamstring (Sports Mole and an aggregator list him as a doubt)",
+       "source": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
       }
      ]
     },
@@ -2109,91 +1930,96 @@
      "out": [
       {
        "name": "Reece James",
-       "reason": "knee injury",
+       "reason": "knee injury, possible return 3 Jan",
        "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
       },
       {
        "name": "Jorrel Hato",
-       "reason": "back injury",
+       "reason": "back injury, return around 3 Jan",
        "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
       },
       {
        "name": "Emmanuel Emegha",
-       "reason": "thigh injury",
+       "reason": "thigh/hamstring injury, late January",
        "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
       },
       {
        "name": "Aaron Anselmino",
-       "reason": "thigh injury",
+       "reason": "thigh injury, about a month",
        "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
       }
      ],
      "doubtful": [
       {
        "name": "Joao Pedro",
-       "reason": "knee, limped off v Coventry, too soon to rule out",
+       "reason": "knee, forced off v Coventry, late fitness test",
        "source": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Darren England",
+     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-ten-games-ten-vars"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "onsidearena match page (about 29/12) + Sports Mole 21/12 (yellow-card watch); SI and BBC (via MyJoyOnline) 20/12 on O'Neil's sacking; who is in charge now and an Ipswich press conference not found."
+     "searched": "30/12, this run: Sports Mole preview (28/12 15:16): Emersonn out, Furlong and Palacios doubts, Aluko in charge; 'Ipswich Aluko press conference Chelsea' returned only old-season pages. One outlet only."
     },
     "away": {
-     "searched": "Sports Mole Chelsea injury and suspension list v Ipswich (27/12, updated 28/12 17:38) + onsidearena (same four out); no Alonso pre-match quotes found."
+     "searched": "30/12, this run: Sports Mole Chelsea injury list (27/12, upd. 28/12 17:38) and preview (28/12): Joao Pedro late fitness test, James, Hato, Emegha, Anselmino out, Colwill back; no Alonso pre-match quotes found."
     },
     "referee": {
-     "searched": "30/12/2026 09:10-09:11 UTC: standard searches 'Premier League match officials 30 December 2026 referee ...' and 'Premier League referee appointments Matchweek 18 2026/27 officials' returned only older-season officials pages and a fixture list (footballwebpages 30/12, fetched, no referees); one extended search (all 7 matches of 30/12) returned only Wikipedia/old pages and a third-party GitHub pull request from a hobby project, which names Darren England for this match citing a premierleague.com article that no search returned; a confirmation search found nothing on premierleague.com, a club site or an outlet, so the name is unverified and not used. Earlier, 29/12: premierleague.com 'referee appointments matchweek 18' (21/12) lists ten referees without fixtures."
+     "searched": "30/12/2026 ~16:30 UTC (researcher b01_a): premierleague.com MW18 appointments page (published 21/12, fetched) lists the ten referees without fixtures (Bramall, Gillett, Kavanagh, Smith, Kitchen, Pawson, Attwell, Hooper, Madley, England); one extended search for the six matches still missing returned The Ref's Verdict (substack, 29/12/2026 08:52 UTC, fetched), whose table of referee/VAR per match follows the official list order exactly; two of its pairings (Smith for Coventry-Brentford, Hooper for Newcastle-Forest) are confirmed by the clubs' own pages. No club or major-outlet page named this match's referee, so the source is the substack, checked against the official list."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://onsidearena.com/match/ipswich-town-vs-chelsea-gw18-177",
-     "searched": "onsidearena model XIs from the last five starts: Ipswich 4-5-1 (Walton; ...; Flemming), Chelsea 4-5-1 (Martinez; ...; Palmer; Welbeck)."
+     "source": "https://sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html",
+     "searched": "Sports Mole 28/12: Ipswich Walton; Ouattara, Diop, O'Shea, Davis; Lukic, Matusiwa; Fatawu, Luis, Clarke; Flemming. Chelsea (if Pedro is out) Martinez; Gusto, Acheampong, Colwill, Chavarria; Caicedo, Lavia; Palmer, Rogers, Pedro Neto; Welbeck."
     }
    },
-   "written_at": "2026-12-30T09:14:18Z"
+   "written_at": "2026-12-30T16:17:29Z"
   },
   "401885356": {
-   "overall": "Estoril are bottom with 6 points from 14 games (LLDWL), coming off a 1-3 loss at Sporting, and Alverca are 9th with 18 points from 15 (DWWLL) in what A Bola calls their last game of the year, so the home side are fighting to get off the bottom while Alverca sit safely mid-table. Both sides lose a player to a five-yellow ban, confirmed by Record and A Bola: Estoril's defender Ferro, with Xavi Sintes expected to come into a back three beside Amissah and Andreou, and Alverca's Davy Gui, with Rayan Lucas expected to replace him; the numbers already count both. Alverca's midfield may be short beyond that (A Bola reports Sabit Abdulai and Zé Rafael injured, and score aggregators read this morning list more names, but undated and disagreeing with each other), so these stay doubts, not counted or sized. Estoril's scoring at home is the striking figure, 0.7 a game in seven, well under what the numbers expect, and no specific reason beyond poor form has turned up. The referee is still not officially known: two unofficial live-score pages name Cláudio Pereira, but no FPF list, club or major outlet has confirmed it, so the numbers keep an average official; Estoril host Marítimo five days later while Alverca have 11 days off, and every stat stays at the numbers.",
+   "overall": "Estoril are bottom with 6 points from 14 games (LLDWL), six behind safety, with the league's lowest goal tally (9) and their only league wins at home, while Alverca are 9th with 18 points from 15 (DWWLL), comfortable mid-table in their last game of the year. Estoril have been under João Gião since late November (Sports Mole), and both sides are expected in a back three. Each side loses a player to a five-yellow ban, confirmed by two outlets and already counted by the numbers: Estoril's defender Ferro (Xavi Sintes expected in) and Alverca's Davy Gui (Rayan Lucas expected in). The deep check this afternoon found nothing newer than Sunday: a Sports Mole preview from 28/12 adds possible absences on both sides (Fabricio Garcia and Israel Salazar for Estoril; Meupiyou, Touaizi, Abdulai and Zé Rafael for Alverca, with Baseya carrying a knock), but these come from one outlet or from reports more than two days old, so they stay doubts and are not sized. The referee is still not officially known (an extended search found no appointment for this match), the numbers keep an average official, Estoril host Marítimo five days later while Alverca have 11 days off, and every stat stays at the numbers; the confirmed line-ups get one more check about an hour before kick-off.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.7 goals",
-    "text": "The numbers say 2.7 goals. Estoril have scored only 0.7 a game at home this season (0.8 in the last five), well below what the numbers give them, but Alverca have conceded 8 in their last six, and the numbers already count Ferro's ban and Estoril's poor recent scoring. No new coach, injury or style change explains Estoril's weak home scoring, and Alverca's possible midfield absences (Abdulai, Zé Rafael) are unconfirmed, so I stay at 2.7."
+    "text": "The numbers say 2.7 goals. Estoril have scored only 0.7 a game at home this season (0.8 in the last five) and 9 league goals in all, well below what the numbers give them, but the numbers already take part of that off through their poor recent scoring and Ferro's ban, and Alverca have conceded 8 in their last six. A new coach since late November is the only change found, with no sign yet of a different attacking plan, and Alverca's reported midfield and forward absences rest on one outlet or older reports, so I stay at 2.7."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners. Estoril have averaged 6.6 at home this season but 4.6 in their last five, and Alverca concede plenty (36 in their last six), which recent form already counts. Both teams use a back three, Alverca having switched to it recently, which is already part of their recent games, so I stay at 9.5."
+    "text": "The numbers say 9.5 corners. Estoril have averaged 6.6 at home this season but 4.6 in their last five, and Alverca have conceded plenty lately (36 in six), which recent form already counts. Both sides are expected in a back three, already part of their recent games, and the possible absences (unconfirmed) are not the kind that clearly move corners, so I stay at 9.5."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards, close to the two sides' seasons at these venues (Estoril 2.3 at home, Alverca 2.7 away and 2.2 in their last five), and the even look of the match is already counted. Both sides have a player banned for five yellows. The referee is still not officially appointed in anything read: two unofficial live-score pages name Cláudio Pereira, but without the FPF list or an outlet quoting it he is not used, so the numbers keep an average official and I stay at 4.7."
+    "text": "The numbers say 4.7 cards, close to the two sides' seasons at these venues (Estoril 2.3 at home, Alverca 2.7 away and 2.2 in their last five), and the even look of the match is already counted. Both sides have a player banned for five yellows, and Estoril's fight at the bottom could raise the temperature, but there is no concrete sign of that. The referee is still not officially appointed in anything read, even after an extended search, so the numbers keep an average official and I stay at 4.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 26.3 shots",
-    "text": "The numbers say 26.3 shots. Estoril's shots at home have dropped to 9.4 a game in the last five from 15.7 over the season, while Alverca's recent rise against a side that has allowed 108 shots in six is already counted. The changes found are in midfield or defence (Sintes for Ferro, Rayan Lucas for Gui), not a weakened attack or a stated plan to sit deep, so I stay at 26.3."
+    "text": "The numbers say 26.3 shots. Estoril's shots at home have dropped to 9.4 a game in the last five from 15.7 over the season, while Alverca's rise in shots against a side that has allowed 108 in six is already counted. The confirmed changes are in defence and midfield (Sintes for Ferro, Rayan Lucas for Gui) and the forward absences reported for both sides come from one outlet, not a confirmed weakened attack or a stated plan to sit deep, so I stay at 26.3."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.4 shots on target",
-    "text": "The numbers say 8.4 shots on target. Estoril have managed only 2.8 on target a game in their last five at home (5.1 over the season), and Alverca's sharper recent finishing is already counted. The two bans hit a defender and a midfielder, not either attack, and nothing confirmed touches the forwards, so I stay at 8.4."
+    "text": "The numbers say 8.4 shots on target. Estoril have managed only 2.8 on target a game in their last five at home (5.1 over the season), and Alverca's sharper recent finishing is already counted. The two bans hit a defender and a midfielder, and the reported forward absences (Salazar for Estoril, Touaizi for Alverca) come from a single preview, so nothing confirmed touches either attack and I stay at 8.4."
    },
    "sources": [
+    "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html",
     "https://www.record.pt/futebol/futebol-nacional/liga-betclic/estoril/amp/xavi-sintes-deve-render-o-castigado-ferro-na-rececao-ao-alverca",
-    "https://www.abola.pt/noticias/alverca-quem-ocupa-a-vaga-no-miolo-2026122621014823389"
+    "https://www.abola.pt/noticias/alverca-quem-ocupa-a-vaga-no-miolo-2026122621014823389",
+    "https://vsports.pt/noticia/liga-betclic-arbitros-nomeados-para-a-16-a-jornada"
    ],
    "team_news": {
-    "checked": "2026-12-29T09:15:00Z",
+    "checked": "2026-12-30T16:14:17Z",
     "home": {
      "out": [
       {
@@ -2202,7 +2028,28 @@
        "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/estoril/amp/xavi-sintes-deve-render-o-castigado-ferro-na-rececao-ao-alverca"
       }
      ],
-     "doubtful": []
+     "doubtful": [
+      {
+       "name": "Fabricio Garcia",
+       "reason": "knee injury (one report, 28/12)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Israel Salazar",
+       "reason": "knee injury (one report, 28/12)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Xeka",
+       "reason": "fitness doubt (one report)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Andre Lacximant",
+       "reason": "fitness doubt (one report)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      }
+     ]
     },
     "away": {
      "out": [
@@ -2215,13 +2062,28 @@
      "doubtful": [
       {
        "name": "Zé Rafael",
-       "reason": "thigh injury (A Bola 26/12, unclear second report)",
-       "source": "https://www.abola.pt/noticias/alverca-quem-ocupa-a-vaga-no-miolo-2026122621014823389"
+       "reason": "thigh injury (A Bola 26/12, Sports Mole 28/12; no report in the last 48 h)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
       },
       {
        "name": "Sabit Abdulai",
-       "reason": "injured (one report)",
-       "source": "https://www.abola.pt/noticias/alverca-quem-ocupa-a-vaga-no-miolo-2026122621014823389"
+       "reason": "injured (A Bola 26/12, Sports Mole 28/12; no report in the last 48 h)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Bastien Meupiyou",
+       "reason": "injured (one report, 28/12)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Nabil Touaizi",
+       "reason": "injured (one report, 28/12)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
+      },
+      {
+       "name": "Steven Baseya",
+       "reason": "ankle knock, may play (one report)",
+       "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html"
       }
      ]
     },
@@ -2229,21 +2091,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "29/12/2026: Record (Xavi Sintes to replace the suspended Ferro, c. 28/12) + our cards data; Footmercato live page (28/12) lists Medrano and Sintes injuries but unclear and conflicting, not used; searches 'Estoril Alverca antevisão conferência de imprensa baixas', 'Estoril Alverca Ferro suspenso Estoril treinador conferência de imprensa último jogo do ano' found no press conference. 30/12/2026 (referee lookup, not a team news search): Flashscore match page lists Ferro (suspended) and Fabricio Garcia (knee ligament) out, undated, single source, not used."
+     "searched": "30/12/2026 deep run ~16:10-16:25 UTC: Sports Mole preview (28/12) confirms Ferro suspended (with Record 29/12) and adds Fabricio Garcia and Israel Salazar (knee) and Xeka, Lacximant (fitness), one outlet only; no press conference or coach quote found; nothing newer than 28/12."
     },
     "away": {
-     "searched": "29/12/2026: A Bola 26/12/2026 (Davy Gui suspended, Abdulai and Zé Rafael injured, Rayan Lucas to start) + Record (Rayan Lucas replaces Gui) + Footmercato live page (Zé Rafael thigh); same two searches, no press conference. 30/12/2026 (referee lookup, not a team news search): Flashscore lists Davy Gui suspended and Steven Baseya doubtful; Tefzon lists Sabit Abdulai and Bastien Meupiyou injured; both undated aggregators that disagree, not used."
+     "searched": "30/12/2026 deep run ~16:10-16:25 UTC: Sports Mole preview (28/12) confirms Davy Gui suspended (with A Bola 26/12) and lists Meupiyou, Abdulai, Touaizi, Zé Rafael injured and Baseya with a knock; Abdulai and Zé Rafael also in A Bola 26/12, but neither report is from the last 48 h, so kept doubtful; no coach quote found."
     },
     "referee": {
-     "searched": "29/12/2026: round 16 nomeações via A Bola (fetch blocked), Record and Notícias ao Minuto; a pt.soccerway nomeações page was a stale round; searches 'árbitros 16.ª jornada Liga Betclic Estoril Alverca nomeado árbitro', 'Cláudio Pereira árbitro Estoril Alverca nomeações 16.ª jornada VAR'. 30/12/2026 around 09:10 UTC: standard search 'nomeações árbitros Liga Portugal Estoril Alverca 30 dezembro 2026 árbitro' (only old rounds and the Benfica-Sporting round-16 derby article), extended search 'árbitro Estoril - Alverca 30 dezembro 2026 Liga Portugal nomeado árbitro jogo em atraso'; fetched the Flashscore match page (no referee) and the Tefzon match page (names Cláudio Pereira). Tefzon is an unofficial score aggregator and Footmercato's live page (28/12) the only other mention; no FPF/Conselho de Arbitragem list, club or major outlet quoting the appointment was found, so the name is unverified and not filled. Not fetched (budget): zerozero preview, A Bola round-16 article."
+     "searched": "30/12/2026 ~16:10-16:25 UTC: standard search 'Estoril Alverca árbitro nomeado Conselho de Arbitragem nomeações Liga Betclic jornada 30 dezembro'; extended search 'Liga Betclic jornada 16 árbitros nomeados Estoril-Alverca 30 dezembro 2026 árbitro VAR'. Fetched Record 'última jornada' (old season's round 34, not usable), Record '16.ª jornada Sporting e FC Porto' (no Estoril-Alverca, undated) and vsports.pt 'Árbitros nomeados para a 16.ª jornada' (Cláudio Pereira for Sporting-Estoril only, undated, season unclear). The extended search also returned a zerozero.pt preview (does not open) and the official ligaportugal.pt nomeações page (not fetched: fetch budget used). No page names this match's referee; the earlier Cláudio Pereira mention from live-score pages stays unconfirmed. Earlier, 29-30/12: A Bola (blocked), Record, Notícias ao Minuto, Flashscore and Tefzon pages, no official appointment."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/estoril/amp/xavi-sintes-deve-render-o-castigado-ferro-na-rececao-ao-alverca",
-     "searched": "Record (Sintes in a back three with Amissah and Andreou) and A Bola/Record (Rayan Lucas for Gui); no full predicted XIs found."
+     "source": "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html",
+     "searched": "Sports Mole predicted XIs (28/12): Estoril back three Andreou, Sintes, Amissah (Sintes for Ferro, as Record); Alverca back three with Rayan Lucas for Gui (as Record and A Bola). Confirmed XIs not out at research time; 20:07 run checks them."
     }
    },
-   "written_at": "2026-12-30T09:12:09Z"
+   "written_at": "2026-12-30T16:14:17Z"
   },
   "401879182": {
    "overall": "Leeds are 6th with 27 points from 17 games (last five LWDWL) and host Everton, who are 14th on 18 points and have lost four of their last five (LDLLL). Leeds have scored 1.9 a game at Elland Road this season but only 1.0 over their last five home games, while Everton have managed 0.8 a game away. Both play again within days, Everton at home to Aston Villa four days later and Leeds at home to Manchester City five days later, so some rotation is possible but nothing has been said about it yet. This is an early view written 72 hours out from the numbers and their recent form alone: no team news or referee has been looked up, and full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so every stat stays at the numbers for now.",
