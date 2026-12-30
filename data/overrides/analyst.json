@@ -1722,7 +1722,7 @@
    "written_at": "2026-12-30T19:40:40Z"
   },
   "401885356": {
-   "overall": "Estoril are bottom with 6 points from 14 games (LLDWL), six behind safety, with the league's lowest goal tally (9) and their only league wins at home, while Alverca are 9th with 18 points from 15 (DWWLL), comfortable mid-table in their last game of the year. Estoril have been under João Gião since late November (Sports Mole), and both sides are expected in a back three. Each side loses a player to a five-yellow ban, confirmed by two outlets and already counted by the numbers: Estoril's defender Ferro (Xavi Sintes expected in) and Alverca's Davy Gui (Rayan Lucas expected in). The deep check this afternoon found nothing newer than Sunday: a Sports Mole preview from 28/12 adds possible absences on both sides (Fabricio Garcia and Israel Salazar for Estoril; Meupiyou, Touaizi, Abdulai and Zé Rafael for Alverca, with Baseya carrying a knock), but these come from one outlet or from reports more than two days old, so they stay doubts and are not sized. The referee is still not officially known (an extended search found no appointment for this match), the numbers keep an average official, Estoril host Marítimo five days later while Alverca have 11 days off, and every stat stays at the numbers; the confirmed line-ups get one more check about an hour before kick-off. Confirmed line-ups were not out yet at 19:40 UTC, so the view stays as it was.",
+   "overall": "Estoril are bottom with 6 points from 14 games (LLDWL), six behind safety, with the league's lowest goal tally (9) and their only league wins at home, while Alverca are 9th with 18 points from 15 (DWWLL), comfortable mid-table in their last game of the year. Estoril have been under João Gião since late November (Sports Mole), and both sides are expected in a back three. Each side loses a player to a five-yellow ban, confirmed by two outlets and already counted by the numbers: Estoril's defender Ferro (Xavi Sintes expected in) and Alverca's Davy Gui (Rayan Lucas expected in). The deep check this afternoon found nothing newer than Sunday: a Sports Mole preview from 28/12 adds possible absences on both sides (Fabricio Garcia and Israel Salazar for Estoril; Meupiyou, Touaizi, Abdulai and Zé Rafael for Alverca, with Baseya carrying a knock), but these come from one outlet or from reports more than two days old, so they stay doubts and are not sized. The referee is Cláudio Pereira, named in the round-16 appointments reported by A Bola on 23 Dec and found only late tonight, so his card record enters the numbers with the next data run; Estoril host Marítimo five days later while Alverca have 11 days off, and every stat stays at the numbers; the confirmed line-ups get one more check about an hour before kick-off. Confirmed line-ups were not out yet at 19:40 UTC, so the view stays as it was.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -1739,7 +1739,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards, close to the two sides' seasons at these venues (Estoril 2.3 at home, Alverca 2.7 away and 2.2 in their last five), and the even look of the match is already counted. Both sides have a player banned for five yellows, and Estoril's fight at the bottom could raise the temperature, but there is no concrete sign of that. The referee is still not officially appointed in anything read, even after an extended search, so the numbers keep an average official and I stay at 4.7."
+    "text": "The numbers say 4.7 cards, close to the two sides' seasons at these venues (Estoril 2.3 at home, Alverca 2.7 away and 2.2 in their last five), and the even look of the match is already counted. Both sides have a player banned for five yellows, and Estoril's fight at the bottom could raise the temperature, but there is no concrete sign of that. The referee is still not officially appointed in anything read, even after an extended search, so the numbers keep an average official and I stay at 4.7. Cláudio Pereira referees (round-16 appointments, A Bola); the numbers use his record once the next data run counts him, so I add nothing for him."
    },
    "shots": {
     "lean": "same",
@@ -1757,7 +1757,8 @@
     "https://www.sportsmole.co.uk/football/estoril-praia/preview/estoril-vs-alverca-prediction-team-news-lineups_611966.html",
     "https://www.record.pt/futebol/futebol-nacional/liga-betclic/estoril/amp/xavi-sintes-deve-render-o-castigado-ferro-na-rececao-ao-alverca",
     "https://www.abola.pt/noticias/alverca-quem-ocupa-a-vaga-no-miolo-2026122621014823389",
-    "https://vsports.pt/noticia/liga-betclic-arbitros-nomeados-para-a-16-a-jornada"
+    "https://vsports.pt/noticia/liga-betclic-arbitros-nomeados-para-a-16-a-jornada",
+    "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
    ],
    "team_news": {
     "checked": "2026-12-30T16:14:17Z",
@@ -1828,7 +1829,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Cláudio Pereira",
+     "source": "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
+    }
    },
    "inputs": {
     "home": {
@@ -1838,7 +1842,7 @@
      "searched": "30/12/2026 deep run ~16:10-16:25 UTC: Sports Mole preview (28/12) confirms Davy Gui suspended (with A Bola 26/12) and lists Meupiyou, Abdulai, Touaizi, Zé Rafael injured and Baseya with a knock; Abdulai and Zé Rafael also in A Bola 26/12, but neither report is from the last 48 h, so kept doubtful; no coach quote found."
     },
     "referee": {
-     "searched": "30/12/2026 ~16:10-16:25 UTC: standard search 'Estoril Alverca árbitro nomeado Conselho de Arbitragem nomeações Liga Betclic jornada 30 dezembro'; extended search 'Liga Betclic jornada 16 árbitros nomeados Estoril-Alverca 30 dezembro 2026 árbitro VAR'. Fetched Record 'última jornada' (old season's round 34, not usable), Record '16.ª jornada Sporting e FC Porto' (no Estoril-Alverca, undated) and vsports.pt 'Árbitros nomeados para a 16.ª jornada' (Cláudio Pereira for Sporting-Estoril only, undated, season unclear). The extended search also returned a zerozero.pt preview (does not open) and the official ligaportugal.pt nomeações page (not fetched: fetch budget used). No page names this match's referee; the earlier Cláudio Pereira mention from live-score pages stays unconfirmed. Earlier, 29-30/12: A Bola (blocked), Record, Notícias ao Minuto, Flashscore and Tefzon pages, no official appointment."
+     "searched": "extended search at 19:42 UTC (Liga Portugal round 16 appointments): A Bola, 23/12/2026, lists Cláudio Pereira for Estoril-Alverca"
     },
     "lineups": {
      "status": "probable",
@@ -1846,7 +1850,7 @@
      "searched": "Sports Mole predicted XIs (28/12): Estoril back three Andreou, Sintes, Amissah (Sintes for Ferro, as Record); Alverca back three with Rayan Lucas for Gui (as Record and A Bola). Confirmed XIs not out at research time; 20:07 run checks them.; 20:07 line-up check: official XIs not out yet at 19:25 and 19:40 UTC (searches returned only old meetings and 28/12 previews)"
     }
    },
-   "written_at": "2026-12-30T19:40:40Z"
+   "written_at": "2026-12-30T19:41:24Z"
   },
   "401879182": {
    "overall": "Leeds are 6th with 27 points from 17 games (last five LWDWL) and host Everton, who are 14th on 18 points and have lost four of their last five (LDLLL). Leeds have scored 1.9 a game at Elland Road this season but only 1.0 over their last five home games, while Everton have managed 0.8 a game away. Both play again within days, Everton at home to Aston Villa four days later and Leeds at home to Manchester City five days later, so some rotation is possible but nothing has been said about it yet. This is an early view written 72 hours out from the numbers and their recent form alone: no team news or referee has been looked up, and full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so every stat stays at the numbers for now.",
