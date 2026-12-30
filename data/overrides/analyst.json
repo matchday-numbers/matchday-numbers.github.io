@@ -1,265 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401879195": {
-   "overall": "Manchester United are bottom with 11 points, seven behind 13th-placed Forest, and spent Christmas last for the first time since 1936 after a 3-2 defeat at Arsenal (Bruno Fernandes scored twice); Forest are unbeaten in five after a 2-1 home win over Everton. The numbers still give United 39%, the draw 27% and Forest 33%, with about 3.1 goals. Team news: United are without Leny Yoro, Benjamin Sesko, Carlos Baleba and Manuel Ugarte, with Matthijs de Ligt and Lisandro Martinez doubts and Matheus Cunha back, and that Forest miss Chris Wood and James McAtee (both hamstring). Both play again on Wednesday 30 Dec and no coach has spoken about rotation. My only move is a few more shots: Forest are the league's fourth-highest shooters and the numbers have them well below their away season. Deep check on 27 Dec (about 15 minutes before kick-off): Sports Mole (24 Dec) confirms RotoWire's report that Sesko, Yoro, Baleba and Ugarte are out, so they are now listed as out; De Ligt and Martinez stay doubts and Bryan Mbeumo is a new doubt after limping off at Arsenal. Confirmed XIs were not found in time, and with kick-off this close the numbers may not count the four absences before they freeze, so the sizes stay as they were. Andy Madley referees.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3 goals",
-    "text": "The numbers say 3.1 goals (United 1.6, Forest 1.5). If the single report is right, United's defence and midfield are thin (Yoro, Baleba, Ugarte out, De Ligt and Martinez doubts; they have conceded 49 in 23 games), which helps Forest, but Forest would be without their striker Wood, and United lose Sesko while Cunha returns. None of it is confirmed by a second source and the effects point both ways, so I stay at 3.1. Update 27 Dec: a second outlet confirms Sesko, Yoro, Baleba and Ugarte out, and Mbeumo is a doubt; that thins United's attack and defence alike, so I still stay at 3.1."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners (United 5.6, Forest 4.0). Forest have won only 18 corners in their last six (2.8 a game away lately), which momentum already takes about 6% off; Pochettino tried a back three at Arsenal, but I found nothing on how either side plans to play here, so I stay at 9.5."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 4 cards",
-    "text": "The numbers say 4.2 cards (United 1.9, Forest 2.3), with recent bookings adding about 3% on each side and past meetings a little more. A bottom side under pressure at home can make it scrappy, but that is a hunch; I stay at 4.2. Update 26 Dec: Andy Madley has been appointed referee (VAR Paul Howard); his card record goes into the numbers with this update, so I add nothing for him on top."
-   },
-   "shots": {
-    "lean": "higher",
-    "adjust_pct": 3,
-    "call": "About 32 shots",
-    "text": "The numbers say 30.9 shots (United 18.8, Forest 12.1). Forest's 12.1 is flagged low against their 16.6 a game away this season; The Analyst has them fourth in the league for shots, and they meet a United side that has leaked chances all season and, by one report, misses Baleba and Ugarte in midfield. Momentum already adds about 6% to Forest and Wood may be out, so I move only a little: +3%, about 31.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10 on target",
-    "text": "The numbers say 9.9 on target (United 6.0, Forest 3.9). Forest put only 24% of their shots on target, the league's worst rate, so more Forest shots barely add here, and United's 6.0 sits below their 7.1 at home but in line with their last five (6.4). I stay at 9.9."
-   },
-   "sources": [
-    "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
-    "https://theanalyst.com/articles/man-utd-vs-nottingham-forest-prediction-premier-league-preview-12-2026",
-    "https://www.caughtoffside.com/2026/12/18/man-united-injury-news-for-arsenal-clash/?noamp=mobile",
-    "https://sportsmole.co.uk/football/man-utd/relegation-battle/how-to-watch/how-to-watch-man-united-vs-forest-date-time-live-stream-and-tv-channel_611686.html",
-    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up",
-    "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-27T16:15:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Benjamin Sesko",
-       "reason": "shin injury, mid-January at the earliest",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      },
-      {
-       "name": "Leny Yoro",
-       "reason": "hamstring injury",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      },
-      {
-       "name": "Carlos Baleba",
-       "reason": "hamstring injury",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      },
-      {
-       "name": "Manuel Ugarte",
-       "reason": "knee ligament surgery",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Matthijs de Ligt",
-       "reason": "fitness doubt, assessed day by day",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      },
-      {
-       "name": "Lisandro Martinez",
-       "reason": "fitness doubt, missed last four games",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      },
-      {
-       "name": "Bryan Mbeumo",
-       "reason": "ankle/foot, limped off at Arsenal",
-       "source": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Chris Wood",
-       "reason": "hamstring injury (one report says out)",
-       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
-      },
-      {
-       "name": "James McAtee",
-       "reason": "hamstring injury (one report says out until January)",
-       "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Andy Madley",
-     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Sports Mole injury list (24/12) + RotoWire preview (23/12); search 'Manchester United v Nottingham Forest confirmed line-ups team news 27 December 2026' (16:12 UTC) gave no 2026 confirmed XI (the Goal line-ups page was the 2022 game)."
-    },
-    "away": {
-     "searched": "RotoWire preview (23/12); search 'Nottingham Forest team news Glasner press conference' found no club page or second outlet, so Wood and McAtee are doubtful."
-    },
-    "referee": {
-     "searched": "26/12/2026 ~09:20 UTC: searched 'Premier League referee appointments Boxing Day 26 December 2026 match officials', '\"Premier League referee appointments: Matchweek 17 officials\"' (only older seasons) and a Boxing Day referees search; found The Ref's Verdict Boxing Day preview (24/12/2026), which lists the full Matchweek 17 appointments with VAR and assistant VAR for all ten games (it gives Rob Jones for Villa v Leeds, matching Leeds United's official announcement; Tony Harrington for Everton v Sunderland, also named by Last Word on Sports and Everton News)."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.rotowire.com/soccer/article/manchester-united-vs-nottingham-forest-prediction-predicted-lineups-team-news-153022",
-     "searched": "RotoWire predicted XIs (United 4-2-3-1 with Cunha up front; Forest 3-4-2-1 with Delap). 27/12 16:12 UTC: confirmed XIs not found (the Goal line-ups page was from 2022)."
-    }
-   },
-   "written_at": "2026-12-27T16:15:00Z"
-  },
-  "401878735": {
-   "overall": "Crystal Palace, 18th-19th with 12 points and the league's leakiest defence (38 conceded, 13 of them in the last 15 minutes), host leaders Arsenal, six points clear after beating United 3-2 but without a league clean sheet in six and with three straight away draws before that. Palace have no fit senior striker: Thomas Frank confirmed Jean-Philippe Mateta (hamstring, some weeks) out and said Jorgen Strand Larsen (ankle) is definitely out, so Eddie Nketiah is expected to lead a 3-4-2-1; Chilwell, Sarr, Timber, Ahanor, Doucoure and Riad are also out and Mitchell, Benitez and Canvot face late tests. Arsenal miss Bukayo Saka (Arteta: 'we're not going to rush him back'), while Zubimendi is back in contention and Saliba may return at centre-back. These absences go into the numbers with this update. Both sides play again on Wednesday 30 Dec and neither coach has spoken about rotation. Paul Tierney referees (counted by the numbers). Deep check on 27 Dec: Strand Larsen moved from doubt to out, so I drop the small goals cut (the numbers now count him) and keep the cuts on Palace's shots, which the missing-player adjustment does not touch.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.8 goals",
-    "text": "The numbers say 2.8 goals (Palace 0.8, Arsenal 2.0), already taking Mateta and the others off Palace. Palace's 1.8 a game at home is flagged, but Arsenal are far stronger than their usual opponents and now Strand Larsen is out too, which the numbers will also count, so the -3% I had for his doubt would count him twice. Palace's weak defence (no Arsenal clean sheet in six, though) keeps Arsenal's 2.0 credible even without Saka, so I stay at 2.8."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.5 corners",
-    "text": "The numbers say 9.4 corners (Palace 3.8, Arsenal 5.6). Palace have won only 10 corners in their last six (momentum -8%) and conceded 49, which explains why Arsenal's 5.6 sits above their 4.0 a game away; losing Chilwell and maybe Mitchell, their wing-backs, cuts Palace's wide play further, but the numbers already have them very low, so I stay at 9.4. Update 27 Dec: Chilwell is out and Mitchell faces a late test (one outlet says out); nothing changes the size."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.5 cards",
-    "text": "The numbers say 3.6 cards (Palace 1.9, Arsenal 1.7). Palace have been booked 2.8 a game at home lately, which momentum counts, past meetings trim the number, and Daichi Kamada is one booking from a ban. I stay at 3.6. Paul Tierney (3.6 a game) referees and is already in the numbers, so I add nothing for him."
-   },
-   "shots": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 24 shots",
-    "text": "The numbers say 25.0 shots (Palace 10.4, Arsenal 14.7). Frank has confirmed both Mateta and Strand Larsen out, so Nketiah leads a weakened attack, with Sarr also missing; the missing-player adjustment only moves goals, not shots, and Palace took just 7.8 a game at home in their last five. Taking about a tenth off Palace's side gives -4%, about 24.0; Arsenal's side stays, since Saka has been out for weeks and is already in their recent shot numbers."
-   },
-   "shots_on_target": {
-    "lean": "lower",
-    "adjust_pct": -4,
-    "call": "About 8.3 on target",
-    "text": "The numbers say 8.6 on target (Palace 3.4, Arsenal 5.2). Palace's 3.4 is flagged against 4.6 at home this season, but it matches their last five, and with Mateta and Strand Larsen both confirmed out they lose their two main finishers. I take about a tenth off Palace's side: -4%, about 8.3."
-   },
-   "sources": [
-    "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/",
-    "https://www.livescore.com/en/news/football/premier-league/crystal-palace-dealt-major-injury-blow-ahead-of-arsenal-clash-hayters/",
-    "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
-    "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up",
-    "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
-    "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/",
-    "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
-    "https://sportsmole.co.uk/football/arsenal/injury-news/news/the-price-of-rushing-arteta-warns-on-saka-gamble_611710.html"
-   ],
-   "team_news": {
-    "checked": "2026-12-27T16:16:00Z",
-    "home": {
-     "out": [
-      {
-       "name": "Jean-Philippe Mateta",
-       "reason": "hamstring injury",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
-       "name": "Jorgen Strand Larsen",
-       "reason": "ankle injury, Frank says definitely out",
-       "source": "https://www.livescore.com/en/news/football/premier-league/crystal-palace-missing-two-senior-strikers-ahead-of-arsenal-game-just-arsenal/"
-      },
-      {
-       "name": "Ben Chilwell",
-       "reason": "calf injury",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
-       "name": "Ismaila Sarr",
-       "reason": "injury, not back yet",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
-       "name": "Quinten Timber",
-       "reason": "ankle injury",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
-       "name": "Honest Ahanor",
-       "reason": "hamstring injury",
-       "source": "https://www.cpfc.co.uk/news/first-team/team-news-frank-on-mitchell-and-mateta-ahead-of-arsenal/"
-      },
-      {
-       "name": "Cheick Doucoure",
-       "reason": "injury",
-       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
-      },
-      {
-       "name": "Chadi Riad",
-       "reason": "injury",
-       "source": "https://www.squawka.com/ca/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Tyrick Mitchell",
-       "reason": "late fitness test (one outlet says out)",
-       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
-      },
-      {
-       "name": "Walter Benitez",
-       "reason": "late fitness test",
-       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
-      },
-      {
-       "name": "Jaydee Canvot",
-       "reason": "late fitness test",
-       "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html"
-      }
-     ]
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Bukayo Saka",
-       "reason": "quad/thigh injury, Arteta 'not going to rush him back'",
-       "source": "https://sportsmole.co.uk/football/arsenal/injury-news/news/the-price-of-rushing-arteta-warns-on-saka-gamble_611710.html"
-      }
-     ],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Paul Tierney",
-     "source": "https://therefsverdict.substack.com/p/the-refs-verdict-howard-doubles-up"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "cpfc.co.uk Frank team news (23/12), Sports Mole preview (updated 26/12), LiveScore (Frank via Standard: Strand Larsen definitely out), Squawka preview (26/12)."
-    },
-    "away": {
-     "searched": "Sports Mole preview (26/12) and Saka article (24/12, Arteta quote via BBC), Squawka preview (26/12); search 'Arteta Crystal Palace press conference Saka Saliba injury update December 2026'."
-    },
-    "referee": {
-     "searched": "The Ref's Verdict Boxing Day preview (24/12/2026) lists Matchweek 17 appointments: Paul Tierney, VAR John Brooks."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
-     "searched": "Sports Mole predicted XIs (26/12): Palace 3-4-2-1 with Nketiah; Arsenal 4-2-3-1 with Havertz, Madueke, Odegaard, Tzolis. Squawka's XI still has Mateta, so outdated."
-    }
-   },
-   "written_at": "2026-12-27T16:16:00Z"
-  },
   "401885354": {
    "overall": "Marítimo are 17th with 9 points from 14 games and are in the relegation fight; Braga are 5th with 24 points (WDWLW) and the numbers make them clear favourites (61% away win, 23% draw, 16% home win) with about 3.2 goals. Marítimo now have a new coach, João Pereira, who called himself a newcomer to Madeira at Sunday's press conference (Dia de Jogo, 27 Dec), said the team prepared the week to win and that its best version has not been seen yet; Marítimo come in unbeaten in two (Rio Ave, Estrela da Amadora), and that recent form is already in the numbers. Braga coach Franclim Carvalho (in charge since late October) said on Sunday that Braga's away record is 'painful' and must change now, and named four injured: Sikou Niakaté, Tommy Marqués, striker Jonas Wind and Adrian Barisic, with Lagerbielke back (A Bola, 27 Dec); those absences go into the numbers with the next data run. No dated page named absences for Marítimo, so their news stays unknown. The referee is Miguel Fonseca, from the federation's round 16 appointments (A Bola), and his short record (3.5 cards a game in 2 games) is already counted. Congestion is no issue: Marítimo go to Estoril a week later and Braga have 13 days before hosting Porto.",
    "goals": {
@@ -2164,6 +1905,1050 @@
     }
    },
    "written_at": "2026-12-29T20:09:23Z"
+  },
+  "401878728": {
+   "overall": "Brighton are 3rd with 34 points from 18 games and unbeaten in five (DWWWD), while Manchester United are 17th with 14 points from 17 games (LWLLW) and sit just above the bottom three. Brighton have scored 2.8 a game at home this season, well above what the numbers expect here, and United have scored only 0.9 a game away, though 1.8 over their last five. Brighton play again three days later at home to Bournemouth and United five days later at home to Newcastle, so rotation is possible but nothing has been said about it yet. This is an early view written about 65 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 3.0 goals. Brighton have scored 2.8 a game at home this season (2.4 over the last five), which is more than the numbers give them here; United score 0.9 a game away but 1.8 over their last five. The numbers already add a little for Brighton's recent scoring and their other stats, and without team news to say why the home record should hold against this opponent, I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.1 corners",
+    "text": "The numbers say 10.1 corners. Brighton have won 6.8 corners a game at home and United 5.6 away, both above their shares here; the numbers already weigh Brighton's other stats and United's recent corner counts. With nothing yet on line-ups or tactics, I stay at 10.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.2 cards",
+    "text": "The numbers say 4.2 cards. Brighton have taken 2.2 cards a game at home and United 2.0 away, and both have been booked more than expected over their last 12 games, which the numbers already count, as they count that a one-sided game tends to bring fewer cards. The referee is not known yet and his record will come into the numbers once he is named, so I stay at 4.2."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29.1 shots",
+    "text": "The numbers say 29.1 shots. Brighton have had 22.3 shots a game at home and United 15.2 away (18.0 over their last five), both above what the numbers expect here; Brighton's recent shot counts are already added. Our past views leaned wrongly on shots without a concrete reason, and there is no team news yet in either direction, so I stay at 29.1."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 shots on target",
+    "text": "The numbers say 9.6 shots on target. Brighton have put 7.3 shots a game on target at home and United 4.3 away (6.4 over the last five); the numbers already count Brighton's recent shooting and what their other stats say. No line-up news yet to move it, so I stay at 9.6."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 65 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 65 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 65 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 65 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401879185": {
+   "overall": "Arsenal lead the league with 38 points from 17 games (DDWWD) and host bottom side Ipswich Town, who have 13 points and have not won in five (LLLLD). Ipswich scored 1.1 a game away over the season but only 0.2 over their last five away games, which is closer to what the numbers expect; Arsenal have scored 2.3 a game at home. Arsenal play again three days later at home to Brentford and Ipswich four days later at home to Coventry, so some rotation by Arsenal against the bottom side is possible, but nothing has been said yet. This is an early view written about 68 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.2 goals",
+    "text": "The numbers say 3.2 goals. Arsenal have scored 2.3 a game at home, and Ipswich 1.1 a game away over the season but only one goal in their last five away games; the numbers' low figure for Ipswich follows that recent form, and Arsenal's other stats already push their share up. Without team news, I stay at 3.2."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.4 corners",
+    "text": "The numbers say 10.4 corners. Arsenal have won 6.6 corners a game at home (6.0 over the last five), fewer than the numbers give them here, and Ipswich 3.7 away; the numbers lean on how far apart the sides are in their other stats, which is a fair reason against the bottom side. Nothing yet on tactics or line-ups, so I stay at 10.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.5 cards",
+    "text": "The numbers say 3.5 cards. Arsenal take 1.6 cards a game at home and Ipswich 2.3 away; the numbers already expect fewer cards because Arsenal are clear favourites and one-sided games bring fewer bookings. The referee is not named yet and his record comes into the numbers once he is, so I stay at 3.5."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.2 shots",
+    "text": "The numbers say 27.2 shots. Arsenal have had 17.3 shots a game at home but only 12.0 over their last five, below what the numbers expect, while Ipswich have had 10.3 away. That recent dip is worth checking in the full research (opponents, tactics), but our lessons say not to lean lower on shots without a concrete fact, so I stay at 27.2."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.3 shots on target",
+    "text": "The numbers say 9.3 shots on target. Arsenal have put 6.3 shots a game on target at home and Ipswich 3.4 away, only 2.0 over their last five; the numbers already lean on Arsenal's other stats and Ipswich's weak recent shooting. No team news yet, so I stay at 9.3."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401879184": {
+   "overall": "Brentford are 7th with 26 points from 17 games (DDWLD) and host Crystal Palace, 19th with 13 points (LDWDD). The striking figure is corners: Brentford have won only 4.4 a game at home and Palace 2.2 away (1.0 over their last five), far below what the numbers expect for both, and Palace have also had few shots away. Brentford travel to Arsenal three days later and Palace host Chelsea four days later, so rotation is possible but nothing has been said yet. This is an early view written about 68 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 3.0 goals. Brentford have scored 1.9 a game at home (only 1.0 over the last five) and Palace 1.4 away (2.0 over the last five); the numbers already count Brentford's recent scoring and what the other stats say. No team news yet, so I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.1 corners",
+    "text": "The numbers say 10.1 corners. The numbers expect many more corners than either side's season shows: Brentford have won 4.4 a game at home (3.6 over the last five) and Palace only 2.2 away (1.0 over the last five), while Palace have conceded plenty. The numbers already take some of Palace's drop off through their recent corner counts; the full research will look for a reason (style, new coach) that would justify moving further, so for now I stay at 10.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.7 cards",
+    "text": "The numbers say 3.7 cards. Brentford have taken only 1.2 cards a game at home (0.8 over the last five) and Palace 2.1 away (2.4 recently); the numbers already count both teams' recent card counts and that Brentford are favourites. The referee is not named yet, so I stay at 3.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.0 shots",
+    "text": "The numbers say 28.0 shots. Brentford have had 14.7 shots a game at home and Palace only 8.7 away (7.2 over the last five), both below the numbers, though Brentford's recent shooting against Palace's leaky defence is already added. Our lessons say not to lean lower on shots without a concrete fact, and there is no team news yet, so I stay at 28.0."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 shots on target",
+    "text": "The numbers say 9.1 shots on target. Brentford have put only 4.1 shots a game on target at home (3.2 over the last five), well below the numbers' figure for them, and Palace 3.3 away. The numbers already weigh Brentford's goals and recent shooting; the full research will check whether the home dip has a reason, so for now I stay at 9.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401879181": {
+   "overall": "Liverpool are 5th with 30 points from 17 games (WLDWD) and host Coventry City, 16th with 16 points (WLLDL). Liverpool's home season is far below what the numbers expect: 1.6 goals a game at home and only 0.8 over the last five, with fewer shots and shots on target too, while the numbers rely on three years of results and Liverpool's other stats. Coventry have scored 0.6 a game away. Liverpool go to Sunderland three days later and Coventry to Ipswich four days later. This is an early view written about 68 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.6 goals",
+    "text": "The numbers say 3.6 goals. Liverpool have scored only 1.6 a game at home this season and 0.8 over their last five, far below what the numbers expect, while Coventry score 0.6 a game away. The numbers lean on Liverpool's other stats against a weak side; whether the home drought has a reason (injuries, a change of style) is the main question for the full research, so for now I stay at 3.6."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11.6 corners",
+    "text": "The numbers say 11.6 corners. Liverpool have won 7.3 corners a game at home and Coventry 3.2 away; the numbers already add a lot for how much Liverpool should dominate the ball here. No team news or tactics yet, so I stay at 11.6."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 cards",
+    "text": "The numbers say 3.0 cards. Liverpool have taken 1.8 cards a game at home (2.5 over the last five) and Coventry 1.4 away; the numbers already count recent bookings and expect fewer cards because Liverpool are clear favourites. The referee is not named yet, so I stay at 3.0."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 35.7 shots",
+    "text": "The numbers say 35.7 shots. Liverpool have had 18.4 shots a game at home, well below the numbers' figure for them, and Coventry 9.8 away (12.6 over the last five). The gap needs a concrete reason before I move, and our lessons say not to lean lower on shots on a hunch, so I stay at 35.7 until the full research."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.7 shots on target",
+    "text": "The numbers say 10.7 shots on target. Liverpool have put 5.7 shots a game on target at home, below the numbers' figure, and Coventry 3.0 away; the numbers lean on Liverpool's other stats. The season gap goes to the full research, so for now I stay at 10.7."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401879179": {
+   "overall": "Nottingham Forest are 14th with 18 points from 17 games (DDDWL) and host Fulham, 18th with 13 points and without a win in five (DDLLL), so this matters at the bottom end of the table. Forest have scored only 1.0 a game at home and Fulham 0.8 away (0.6 over their last five), both below what the numbers expect. Forest host Hull three days later and Fulham host Tottenham four days later. This is an early view written about 68 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.5 goals. Forest have scored 1.0 a game at home and Fulham 0.8 away (0.6 over the last five), both under the numbers; the numbers already take a little off both sides for recent form and their other stats. Without team news, I stay at 2.5."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 corners",
+    "text": "The numbers say 9.5 corners. Forest have won only 4.0 corners a game at home (3.0 over the last five) and Fulham 4.8 away; the numbers already count both teams' low recent corner counts. Nothing yet on tactics or line-ups, so I stay at 9.5."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.8 cards",
+    "text": "The numbers say 3.8 cards. Fulham have taken 2.4 cards a game away and Forest 1.7 at home; the numbers already count Fulham's recent bookings and that an even game near the bottom tends to bring more cards. The referee is not named yet, so I stay at 3.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.6 shots",
+    "text": "The numbers say 25.6 shots. Forest have had 14.4 shots a game at home and Fulham 10.4 away, close to what the numbers expect for both. No team news yet, so I stay at 25.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.2 shots on target",
+    "text": "The numbers say 8.2 shots on target. Forest have put 3.5 shots a game on target at home, below the numbers, and Fulham 3.6 away, in line with them; recent form is already counted. No team news yet, so I stay at 8.2."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401879178": {
+   "overall": "Sunderland are 15th with 17 points from 17 games (LWDDW) and host Hull City, 10th with 25 points from 18 (WWLDL). Sunderland have scored only 0.7 a game at home this season, though 1.4 over their last five, and Hull have taken 3.6 cards a game away. Both play again three days later, Sunderland at home to Liverpool and Hull away at Nottingham Forest. This is an early view written about 68 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.4 goals",
+    "text": "The numbers say 2.4 goals. Sunderland have scored 0.7 a game at home over the season but 1.4 over their last five, closer to what the numbers expect, and Hull 1.2 away. The numbers already count Sunderland's weak home scoring over 12 games, so I stay at 2.4."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers say 9.6 corners. Sunderland have won 5.1 corners a game at home (3.6 over the last five) and Hull 3.8 away, close to the numbers. No team news yet, so I stay at 9.6."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.3 cards",
+    "text": "The numbers say 4.3 cards. Hull have been booked 3.6 times a game away (3.2 over the last five), more than their share here, and Sunderland 2.0 at home; the numbers already count Hull's recent bookings and that an even game brings more cards. The referee is not named yet, so I stay at 4.3."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.8 shots",
+    "text": "The numbers say 25.8 shots. Sunderland have had 13.5 shots a game at home (10.6 over the last five), below the numbers, and Hull 9.6 away, in line with them; Hull's defence has conceded plenty of shots lately, which is already counted. Our lessons say not to lean lower on shots without a concrete fact, so I stay at 25.8."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.2 shots on target",
+    "text": "The numbers say 8.2 shots on target. Sunderland have put 4.0 shots a game on target at home and Hull 3.2 away, slightly under the numbers. No team news yet, so I stay at 8.2."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 68 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401878729": {
+   "overall": "Bournemouth are 12th with 23 points from 17 games and without a win in five (DLLDL), while Aston Villa are 6th with 28 points and four wins in their last five (WDWWW). Villa have scored 1.9 a game away and 2.8 over their last five, well above what the numbers expect, while Bournemouth have scored 0.8 a game over their last five at home. Both play again three days later away from home, Bournemouth at Brighton and Villa at Everton. This is an early view written about 70 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.9 goals",
+    "text": "The numbers say 2.9 goals. Villa have scored 1.9 a game away (2.8 over the last five), more than the numbers give them here, while Bournemouth have scored 1.5 at home but only 0.8 over the last five. The numbers use three years of results and Villa's other stats; whether Villa's away form has a reason the numbers miss is for the full research, so for now I stay at 2.9."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.4 corners",
+    "text": "The numbers say 10.4 corners. Bournemouth have won 6.8 corners a game at home (9.4 over the last five) and Villa 3.6 away (6.0 recently); the numbers already add Bournemouth's recent corner counts. No team news yet, so I stay at 10.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.7 cards",
+    "text": "The numbers say 4.7 cards. Villa have been booked more than expected lately (16 cards in their last six) and Bournemouth less; the numbers already count both, and that an even game brings more cards. The referee is not named yet, so I stay at 4.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.2 shots",
+    "text": "The numbers say 28.2 shots. Bournemouth have had 18.9 shots a game at home and Villa 12.8 away (17.2 over the last five); both teams' recent shooting is already added. No team news yet, so I stay at 28.2."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.8 shots on target",
+    "text": "The numbers say 8.8 shots on target. Bournemouth have put 6.2 shots a game on target at home and Villa 4.1 away (6.2 over the last five), both a bit above the numbers. Without team news to explain why, I stay at 8.8."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:12:06Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light stage, 70 h before kick-off: no search yet; full research at 48 h. The referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light stage, 70 h before kick-off: no search yet; full research at 48 h. Probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:12:06Z"
+  },
+  "401875057": {
+   "overall": "Cagliari (13th, 17 points, LLLDL) host Genoa (14th, also 17 points, WLDLL) in a meeting of two sides drifting towards the relegation fight, so both have plenty to play for. Neither attack has fired: Cagliari have scored 0.4 a game at home this season and only two goals in their last six, while Genoa average 0.7 away. Our card record has no absences for either side, the referee is not known yet, and Genoa play again three days later at home to Monza while Cagliari visit Napoli five days later. This is the light-stage view from our own data only; full research (team news, referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.2 goals",
+    "text": "The numbers say 2.3 goals. Cagliari have scored just 0.4 a game at home this season and 7 in their last 12 games, well short of what was expected, and Genoa manage only 0.7 away. The numbers already trim for recent form and the other stats, but over 12 games the drought looks real, so I take a little more off, well under half the gap that is left."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 corners",
+    "text": "The numbers say 9.1 corners. Cagliari average 4.0 at home and Genoa 3.7 away this season, a little under the numbers, but Cagliari have conceded more corners than expected lately and the numbers already weigh both sides' recent counts. Nothing beyond that is known yet, so I stay at 9.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.8 cards",
+    "text": "The numbers say 3.8 cards. Two struggling sides in a close game usually means more fouls, and the numbers already add for how even it looks while taking a bit off for both teams' low recent card counts (Genoa 0.8 a game away in the last five). The referee is not named yet and his record will count once he is, so I stay at 3.8 for now."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.8 shots",
+    "text": "The numbers say 25.8 shots. Both sides shoot a little less than that this season (Cagliari 11.6 at home, Genoa 10.9 away), but Cagliari have allowed plenty lately and the numbers already count recent shooting on both sides. With no team news yet and no concrete reason to expect fewer, I stay at 25.8."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.0 shots on target",
+    "text": "The numbers say 8.0 shots on target. Cagliari (3.3 at home) and Genoa (3.0 away) have both been short of that this season, which fits the goal drought, and the numbers already take a bit off Cagliari for what their other stats say. Without team news or line-ups yet I leave it there and stay at 8.0."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 64 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 64 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 64 h before kick-off: no search yet; full research at 48 h (AIA designazioni (Gazzetta, TuttoMercatoWeb)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 64 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401875014": {
+   "overall": "Lazio top Serie A with 42 points from 16 games (WWDWW) and go to Fiorentina, 17th with 12 points and four defeats in five, so the hosts are in a relegation fight and the visitors in a title race. Lazio have scored 2.9 a game away this season, far more than their longer record suggests. Fiorentina miss Christ Inao Oulaï, sent off last time (counted by the numbers, a small share of their goals), and the referee is not known yet. Both play again quickly, Fiorentina at AC Milan three days later and Lazio at home to Inter four days later, which could bring some rotation. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "higher",
+    "adjust_pct": 6,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 2.8 goals. Lazio have scored 2.9 a game away this season and 34 in their last 12 games against about 20 expected, while Fiorentina have conceded more than expected lately; the numbers lift Lazio for recent form but still sit well below their season. Over 12 games that looks real, so I add a little, well short of half the gap since Inter come four days later and Lazio may manage minutes."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers say 9.6 corners. Fiorentina win 6.5 a game at home and Lazio 5.2 away this season, both a bit above what the numbers expect from them, and the numbers already lift both sides for recent corner counts. I stay at 9.6 until the team news is in."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.7 cards",
+    "text": "The numbers say 4.7 cards. A struggling home side against the leaders can get niggly, but Fiorentina have averaged 1.9 cards at home and Lazio 1.5 away this season, and the numbers already weigh both sides' recent cards and how even the game looks. The referee is not named yet, so I stay at 4.7."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 29.0 shots",
+    "text": "The numbers say 29.0 shots. Fiorentina shoot a lot at home (19.6 a game this season, 107 in their last six games), which the numbers already count, and Lazio's 14.8 away is above what they are expected to manage here. No team news yet and no reason to expect fewer, so I stay at 29.0."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 shots on target",
+    "text": "The numbers say 9.1 shots on target. Fiorentina have put 6.1 a game on target at home and Lazio 5.1 away this season, a little above the numbers, and the recent counts are already in. Oulaï's ban means little here, as he has only a small share of Fiorentina's goals, so I stay at 9.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h (AIA designazioni (Gazzetta, TuttoMercatoWeb)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401875042": {
+   "overall": "Torino, 11th with 19 points (LLDDW), host Venezia, 19th with 11 points, so the visitors are deep in the relegation fight. Venezia have scored only 0.4 a game away this season and miss defender Juan Jesus through a five-yellow ban (counted by the numbers). Torino visit Juventus four days later and Venezia host Roma three days later, so either side could rotate, though nothing is known yet, and the referee is not named. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.6 goals. Venezia have scored 0.4 a game away this season and 7 in their last 12 games against about 11 expected; the numbers trim them for recent form but still expect far more than their season, and Torino's 1.2 a game at home is also modest. I take a little off, well under half the gap, while Juan Jesus's ban, which helps Torino, is already counted."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.4 corners",
+    "text": "The numbers say 9.4 corners. Torino have won only 3.5 a game at home this season, though 4.4 in their last five, well under what the numbers expect from them; Venezia have conceded about as many as expected lately, so the opponent does not explain it. Over eight games and with the recent count closer to the numbers, I stay at 9.4 and will look again with the research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.4 cards",
+    "text": "The numbers say 3.4 cards. Torino have been booked rarely at home (1.0 a game) but more lately, Venezia pick up 1.9 a game away, and the numbers already weigh both sides' recent cards. Juan Jesus's ban means little for cards and the referee is not named yet, so I stay at 3.4."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.7 shots",
+    "text": "The numbers say 27.7 shots. Venezia have shot more than expected lately (89 in their last six), which the numbers already add, and Torino's 11.2 a game at home is a little low. Nothing concrete points either way yet, so I stay at 27.7."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.7 shots on target",
+    "text": "The numbers say 8.7 shots on target. Venezia put only 2.6 a game on target away this season (3.6 in the last five), part of the same drought as their goals, which I have already trimmed, while Torino are close to the numbers. I keep this stat where it is until the research rather than count the drought twice."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; full research at 48 h (AIA designazioni (Gazzetta, TuttoMercatoWeb)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 67 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401875076": {
+   "overall": "Roma, 4th with 33 points, host Frosinone, 7th with 27, a strong position for the visitors. Roma have lost their last three (WWLLL) and scored only 1.0 a game in their last five at home, against 2.5 over the season, while Frosinone have been bold away, with 2.6 goals, 19 shots and 7 corners a game in their last five there. Our card record shows no absences for either side and the referee is not known yet. Roma go to Venezia three days later and Frosinone host Bologna four days later. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.1 goals",
+    "text": "The numbers say 4.1 goals, a high figure for Serie A. Roma have scored 2.5 a game at home this season but only 1.0 in their last five there, while Frosinone have scored 2.6 a game in their last five away; the numbers count recent form over 6 and 12 games and what each side's shots say. Five games is too short a dip to move on alone, so I stay at 4.1 until the team news is in."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 11.5 corners",
+    "text": "The numbers say 11.5 corners, most of them Roma's. Frosinone have won 7.9 a game away this season, far above what the numbers expect from them here, but at the Olimpico against a side that wins many corners they will likely defend more than usual. Seven games is a short run, so I stay at 11.5 and will check the research on how they set up."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.9 cards",
+    "text": "The numbers say 3.9 cards. Roma have been booked more lately (22 in their last six) and Frosinone average 3.2 away this season over five games, but Roma are clear favourites and one-sided games bring fewer cards; the numbers weigh all of this. The referee is not named yet, so I stay at 3.9."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 36.8 shots",
+    "text": "The numbers say 36.8 shots, very high for this league. Both sides have shot a lot lately (Frosinone 19.2 a game in their last five away), which the numbers already add, while Roma's last five at home brought 16.8. No concrete reason points either way yet, so I stay at 36.8."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 12.2 shots on target",
+    "text": "The numbers say 12.2 shots on target. Roma managed only 4.4 a game on target in their last five at home against 7.0 over the season, while Frosinone's 6.6 away is above what the numbers expect from them. The two runs pull in opposite directions, so I stay at 12.2 for now."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h (AIA designazioni (Gazzetta, TuttoMercatoWeb)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401882750": {
+   "overall": "Rayo Vallecano, 11th with 21 points (WWLLW), host Atlético Madrid, 3rd with 38 points but on a patchy run (WLLDW). Rayo are strong at Vallecas this season, winning 6.8 corners and putting 6.0 shots on target a game there. Neither side has an absence in our card record and the referee is not known yet. Both play again a week later (Rayo at Deportivo, Atlético at home to Racing Santander), so there is no congestion. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.9 goals",
+    "text": "The numbers say 2.9 goals. Rayo score 1.6 a game at home and Atlético 1.8 away this season, both close to the numbers, and Atlético's attack is already lifted for what their other stats say. Nothing yet points either way, so I stay at 2.9."
+   },
+   "corners": {
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 10.9 corners",
+    "text": "The numbers say 10.4 corners. Rayo have won 6.8 corners a game at home over nine games this season and 6.4 in the last five, well above what the numbers expect from them, while Atlético concede about as many as usual, so the opponent does not explain it. The numbers pull Rayo down for what their other stats say; I give back a little, under half the gap."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.6 cards",
+    "text": "The numbers say 4.6 cards. Rayo collect 2.7 a game at home and Atlético 1.9 away this season, close to the numbers, which already weigh both sides' recent cards and how even the game looks. The referee is not named yet, so I stay at 4.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.0 shots",
+    "text": "The numbers say 28.0 shots. Rayo shoot 16.6 a game at home and have had 103 in their last six, while Atlético have restricted opponents lately (62 conceded in six), and the numbers already count both. No team news yet, so I stay at 28.0."
+   },
+   "shots_on_target": {
+    "lean": "higher",
+    "adjust_pct": 4,
+    "call": "Around 9.7 shots on target",
+    "text": "The numbers say 9.3 shots on target. Rayo have put 6.0 a game on target at home over nine games (5.4 in the last five), well above what the numbers expect from them, and the numbers mark them down for their goals record. Against an Atlético side that has allowed a few more than expected lately, I add a little, under half the gap."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h (RFEF/LaLiga designaciones arbitrales (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401882753": {
+   "overall": "A Valencian derby near the bottom: Levante are 18th with 13 points and no win in five (DLLDL), Valencia 15th with 17. Levante miss Nacho Pérez, sent off last time (counted by the numbers, a small share of their goals), and the numbers already add cards for the derby. Levante scored 2.2 a game at home this season but only 1.2 in the last five, and Valencia shoot little away (7.5 a game). Both play again a week later, Levante at Real Madrid, and the referee is not known yet. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.7 goals",
+    "text": "The numbers say 2.7 goals. Levante averaged 2.2 at home this season but only 1.2 over their last five there, close to the numbers, and Valencia score 1.4 away; Nacho Pérez's ban, a small share of Levante's goals and a regular in their defence, is already counted. The recent run matches the numbers better than the season figure, so I stay at 2.7."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.4 corners",
+    "text": "The numbers say 9.4 corners. Levante win 4.6 a game at home and Valencia 3.4 away this season, a little below the numbers, and Valencia have won fewer than expected lately, which the numbers already take off. Derbies do not clearly change corners, so I stay at 9.4."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.6 cards",
+    "text": "The numbers say 5.6 cards. This is a derby between two sides near the relegation places, and the numbers already add a lot for the rivalry and for how even the game looks; both sides have been booked a little more in their last five (Levante 3.0 at home, Valencia 2.8 away). The referee is not named yet, so I stay at 5.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.6 shots",
+    "text": "The numbers say 26.6 shots. Valencia shoot little away (7.5 a game, 9.4 in the last five) and Levante 17.5 at home, and the numbers already count Valencia's thin recent output and the many shots Levante have allowed. Nothing concrete yet, so I stay at 26.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.5 shots on target",
+    "text": "The numbers say 8.5 shots on target. Levante put only 3.2 a game on target in their last five at home against 5.8 over the season, and Valencia 2.5 away; the numbers sit between those runs. Nacho Pérez's absence makes only a small dent here, so I stay at 8.5."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h (RFEF/LaLiga designaciones arbitrales (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401882748": {
+   "overall": "Real Sociedad, 8th with 25 points, have lost four of their last five (LLLWL) and host Osasuna, 14th with 19 (WDWLL). Real Sociedad have scored 1.4 a game at home over 12 games this season, less than their longer record suggests. Osasuna miss Enzo Boyomo, sent off last time (counted by the numbers as a regular defender out), and have won only 2.4 corners a game away. Both play again eight days later, Osasuna at home to Barcelona, and the referee is not known yet. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.9 goals. Real Sociedad have scored 1.4 a game at home over 12 games this season and 1.2 in the last five, below what the numbers expect from them, and they have lost four of five; Boyomo's absence from the Osasuna defence, already counted, works the other way. Over 12 games the gap looks real, so I take a little off."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.1 corners",
+    "text": "The numbers say 10.1 corners. Real Sociedad win 7.1 a game at home, Osasuna only 2.4 away (2.6 in the last five), and Osasuna have conceded more than expected lately; the numbers already weigh all of it. I stay at 10.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.8 cards",
+    "text": "The numbers say 4.8 cards. Real Sociedad pick up 2.4 a game at home and Osasuna 2.5 away this season, both close to the numbers, which already weigh recent cards. Boyomo's ban means little for cards and the referee is not named yet, so I stay at 4.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.1 shots",
+    "text": "The numbers say 27.1 shots. Real Sociedad have shot more lately and Osasuna have allowed more than expected (93 in their last six), which the numbers already add, while Osasuna shoot 9.4 a game away. No concrete reason for fewer or more yet, so I stay at 27.1."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.9 shots on target",
+    "text": "The numbers say 8.9 shots on target. Real Sociedad put 5.2 a game on target at home this season (4.4 in the last five) and Osasuna 3.1 away, close to the numbers. The small goals trim already covers the home side's poor finishing run, so I stay at 8.9."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h (RFEF/LaLiga designaciones arbitrales (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401883077": {
+   "overall": "Eibar, 4th with 32 points, host Real Sociedad II, 19th with 17 and in the relegation places, so both have a lot to play for. The visitors miss goalkeeper Aitor Fraga, sent off last time, and Alex Lebarbier through a five-yellow ban; the numbers count both. Eibar's attack has cooled at home lately (1.0 goals and 12 shots a game in their last five). Both play again eight or nine days later and the referee is not known yet. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals. Eibar have scored 1.6 a game at home this season but only 1.0 in the last five, while the numbers lift them for what their shots say; Real Sociedad II score 1.2 away and lose their regular keeper Fraga, which the numbers already count for Eibar. Five games is too short to move on, so I stay at 2.8."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.0 corners",
+    "text": "The numbers say 10.0 corners. Eibar win 5.0 a game at home and Real Sociedad II 4.7 away this season, close to the numbers, which already weigh both sides' recent counts. I stay at 10.0."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.1 cards",
+    "text": "The numbers say 5.1 cards. Real Sociedad II average 2.6 away but only 1.3 in their last five, Eibar 1.9 at home, and the numbers already take a bit off because Eibar are clear favourites. Lebarbier's ban means little for cards and the referee is not named yet, so I stay at 5.1."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.6 shots",
+    "text": "The numbers say 28.6 shots. Eibar averaged 16.0 at home this season but 12.0 in the last five, and Real Sociedad II 13.4 away; the numbers already weigh recent shooting. A five-game dip is not a concrete reason for fewer, so I stay at 28.6."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.5 shots on target",
+    "text": "The numbers say 9.5 shots on target. Eibar have put 6.1 a game on target at home this season (4.4 in the last five) and Real Sociedad II 4.4 away, and the numbers already count both runs. Lebarbier's ban costs the visitors little here, so I stay at 9.5."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; full research at 48 h (RFEF designaciones arbitrales Segunda (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 66 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401883075": {
+   "overall": "Girona, 7th with 31 points, host CD Sabadell, 13th with 25 and four draws in their last five (DDDDW). Girona are without goalkeeper Paulo Gazzaniga and midfielder Fran Beltrán, both sent off last time, and Sabadell miss Urri through a five-yellow ban, a tenth of their goal involvement; the numbers count all three. Girona scored 2.0 a game at home this season but only 1.4 in their last five, with their shots there falling to 10.2 a game. Both play again six or seven days later and the referee is not known yet. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.1 goals",
+    "text": "The numbers say 2.1 goals. Girona's 2.0 a game at home over ten games is well above what the numbers expect from them, but their last five there brought 1.4 and their shots have dropped, which is why the numbers mark them down; Gazzaniga's and Beltrán's absences and Urri's ban for Sabadell are already counted. The recent run sides with the numbers, so I stay at 2.1."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 corners",
+    "text": "The numbers say 9.1 corners. Sabadell have won 7.8 a game away in their last five, above their season, which the numbers partly add, while Girona's count has fallen to 3.8 at home lately. The two trends roughly cancel, so I stay at 9.1."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.5 cards",
+    "text": "The numbers say 5.5 cards. Girona had two players sent off last time and both sides are booked 2.2 to 2.6 times a game at these venues, while Girona being favourites takes a little off in the numbers. The referee is not named yet, so I stay at 5.5."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 24.4 shots",
+    "text": "The numbers say 24.4 shots. Girona's shots at home fell to 10.2 a game in their last five against 15.8 over the season, and the numbers already take some off for that; Sabadell shoot about 13 a game away. Without a concrete reason to expect fewer, I stay at 24.4."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 7.5 shots on target",
+    "text": "The numbers say 7.5 shots on target. Girona managed only 2.8 a game on target in their last five at home, Sabadell 2.3 away over the season (3.6 lately), and losing Beltrán and Urri makes only a small dent here. The numbers sit between the season and the recent run, so I stay at 7.5."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; full research at 48 h (RFEF designaciones arbitrales Segunda (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 68 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401882284": {
+   "overall": "A regional derby between two sides in the promotion race: Burgos are 3rd with 33 points, Real Valladolid 9th with 28 and three wins in their last four (DWLWW). Valladolid miss Iván Alejo (ten-yellow ban), Burgos miss Pablo Galdames (five-yellow ban) and Álex Lizancos (sent off last time); the numbers count all three and already add cards for the derby. Valladolid have scored 2.2 a game at home this season. Both play again six to eight days later and the referee is not known yet. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 2.6 goals",
+    "text": "The numbers say 2.5 goals. Valladolid have scored 2.2 a game at home this season and 25 in their last 12 games against about 16 expected, and Burgos have conceded more than expected lately; the numbers lift Valladolid for form but stay well below their season. The bans on both sides are already counted, so I add a little, well under half the gap."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.2 corners",
+    "text": "The numbers say 9.2 corners. Burgos have won more corners than expected lately and Valladolid have conceded more, which the numbers already add, and both sides win about 5 a game at these venues. I stay at 9.2."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 6.8 cards",
+    "text": "The numbers say 6.8 cards, high because the numbers add a lot for the derby and for how even the game is. Valladolid pick up 2.6 a game at home and Burgos 2.9 away this season; the referee is not named yet and his record will count once he is, so I stay at 6.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.3 shots",
+    "text": "The numbers say 25.3 shots. Burgos have shot far more than expected lately (94 in their last six), which the numbers already add, and Valladolid shoot 13.7 a game at home. Nothing concrete points either way, so I stay at 25.3."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.3 shots on target",
+    "text": "The numbers say 8.3 shots on target. Both sides have put more on target than expected over their last 12 games, which the numbers already count, and their season figures at these venues (5.0 and 3.5) are close to them. Galdames's and Lizancos's absences cost Burgos little here, so I stay at 8.3."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; full research at 48 h (RFEF designaciones arbitrales Segunda (AS, Marca)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 70 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401876367": {
+   "overall": "Brest, 9th with 21 points (WWWLL), host Marseille, 2nd with 27 points and four wins in five (WLWWW). Neither side has an absence in our card record and the referee is not known yet. Brest have won few corners at home this season (3.3 a game, 2.0 in their last five), and Marseille have been booked rarely away (1.5 a game over ten games). Both play again about two weeks later, so there is no congestion. This is the light-stage view from our own data only; full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 3.0 goals. Brest score 1.6 a game at home and Marseille 1.5 away this season, close to the numbers, which already weigh both attacks' other stats. Nothing yet points either way, so I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.2 corners",
+    "text": "The numbers say 9.2 corners. Brest win only 3.3 corners a game at home (2.0 in the last five), but Marseille have conceded many more than expected lately, so the opponent helps explain the gap, and the numbers already take Brest down for their recent counts. I stay at 9.2."
+   },
+   "cards": {
+    "lean": "lower",
+    "adjust_pct": -3,
+    "call": "Around 4.0 cards",
+    "text": "The numbers say 4.1 cards. Marseille have been booked only 1.5 times a game away over ten games this season (1.0 in the last five), well below what the numbers expect from them, and the numbers take nothing off them for recent form while adding for a close game. I take a little off; the referee is not named yet and his record will count once he is."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 28.2 shots",
+    "text": "The numbers say 28.2 shots. Brest shoot 16.7 a game at home and Marseille have allowed many shots lately, which the numbers already add, while Marseille's 12.3 away is in line. No concrete reason for fewer, so I stay at 28.2."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.3 shots on target",
+    "text": "The numbers say 9.3 shots on target. Brest put 6.1 a game on target at home this season but 4.2 in the last five, and Marseille 3.6 away (4.6 lately); the numbers already weigh both runs. I stay at 9.3."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-30T19:14:07Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light stage, 69 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Not searched: light stage, 69 h before kick-off: no search yet; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Not searched: light stage, 69 h before kick-off: no search yet; full research at 48 h (LFP désignations (L'Equipe, Foot Mercato)). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light stage, 69 h before kick-off: no search yet; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-30T19:14:07Z"
   }
  }
 }
