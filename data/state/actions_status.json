@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-30T21:30:29+00:00",
+ "written_at": "2026-12-30T22:10:24+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-30T21:25:01Z",
+  "latest_at": "2026-12-30T21:30:03Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52843860661,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-30T21:30:03Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52843860661",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52843050510,
     "event": "workflow_dispatch",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 52697539768,
-    "event": "schedule",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-30T06:47:44Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52697539768",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -169,9 +169,21 @@
  },
  "health": {
   "latest": "success",
-  "latest_at": "2026-12-30T13:07:44Z",
+  "latest_at": "2026-12-30T21:39:02Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52845327673,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-30T21:39:02Z",
+    "title": "health",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52845327673",
+    "jobs": {
+     "health": "success"
+    }
+   },
    {
     "id": 52756390860,
     "event": "schedule",
@@ -214,8 +226,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-30T21:25:24.740729+00:00",
-  "live_meta_updated_at": "2026-12-30T21:25:24.740729+00:00",
+  "repo_meta_updated_at": "2026-12-30T21:30:29.390355+00:00",
+  "live_meta_updated_at": "2026-12-30T21:30:29.390355+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
