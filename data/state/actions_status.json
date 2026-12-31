@@ -1,11 +1,24 @@
 {
- "written_at": "2026-12-31T03:39:51+00:00",
+ "written_at": "2026-12-31T06:47:59+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2026-12-30T23:45:03Z",
+  "latest_at": "2026-12-31T03:39:20Z",
   "failed": [],
   "runs": [
+   {
+    "id": 52895427211,
+    "event": "schedule",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-31T03:39:20Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52895427211",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 52864540301,
     "event": "schedule",
@@ -92,19 +105,6 @@
     "created_at": "2026-12-30T21:25:01Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52843050510",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 52825821253,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2026-12-30T19:41:29Z",
-    "title": "Analyst views: referee for Estoril v Alverca (Cl\u00e1udio Pereira)",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/52825821253",
     "jobs": {
      "update": "success",
      "publish": "success"
@@ -226,8 +226,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2026-12-30T23:45:27.376739+00:00",
-  "live_meta_updated_at": "2026-12-30T23:45:27.376739+00:00",
+  "repo_meta_updated_at": "2026-12-31T03:39:51.002966+00:00",
+  "live_meta_updated_at": "2026-12-31T03:39:51.002966+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
