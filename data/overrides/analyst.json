@@ -1853,62 +1853,97 @@
    "written_at": "2026-12-30T19:41:24Z"
   },
   "401879182": {
-   "overall": "Leeds are 6th with 27 points from 17 games (last five LWDWL) and host Everton, who are 14th on 18 points and have lost four of their last five (LDLLL). Leeds have scored 1.9 a game at Elland Road this season but only 1.0 over their last five home games, while Everton have managed 0.8 a game away. Both play again within days, Everton at home to Aston Villa four days later and Leeds at home to Manchester City five days later, so some rotation is possible but nothing has been said about it yet. This is an early view written 72 hours out from the numbers and their recent form alone: no team news or referee has been looked up, and full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so every stat stays at the numbers for now.",
+   "overall": "Leeds are 5th with 30 points from 18 games (last five WDWLW) and host Everton, 14th on 19 points with one win in their last five (DLLLD), on New Year's Day at Elland Road. Team news is partial: Everton are without Christian Nørgaard after Achilles surgery (reported by three outlets; the numbers will count him from the next data run), Garner is back from his ban and Grealish is eligible, while Leeds get Ampadu back from suspension and Stach and Gudmundsson back from injury; Aaronson, Mateo Joseph and Daniel James are reported out or short of fitness by single sources only, so they are listed as doubtful and not counted. Farke said late calls are still to be made, and no words from either coach about priorities or rotation were found, even though Everton host Aston Villa four days later and Leeds host Manchester City five days later. Farai Hallam referees, appointed on 30 Dec; his card record goes into the numbers once this view is merged. With no confirmed fact the numbers can't see, every stat stays at the numbers; the only line-ups found are a weak, auto-generated predicted XI.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 2.5 goals",
-    "text": "The numbers say 2.5 goals, with Leeds the more likely scorers. Leeds have scored 1.9 a game at home this season but only 1.0 in their last five there, and Everton score 0.8 a game away; the numbers already weigh both sides' recent goals and what their other stats say. With no team news read yet at this stage, I stay at 2.5 until the full research two days out."
+    "text": "The numbers say 2.5 goals, with Leeds the more likely scorers: they have scored 1.9 a game at home this season and 2.0 over their last five there, while Everton score 0.8 a game away and have one win in five. Everton's Nørgaard, a holding midfielder who scores little, is out and goes into the numbers after the merge; Leeds' possible absentees (Aaronson, Joseph, James) rest on single reports and Ampadu is back, so nothing firm moves the total and I stay at 2.5."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 9.8 corners",
-    "text": "The numbers say 9.8 corners. Leeds have taken fewer at home this season (4.9 a game) than the numbers give them, while Everton have taken more away (5.0, and 7.4 over their last five), so the real season points to about the same total from a different split; recent corners are already in the numbers. Nothing the numbers can't see points either way yet, so I stay at 9.8."
+    "call": "Around 9.7 corners",
+    "text": "The numbers say 9.7 corners. Leeds have taken fewer at home this season (4.9 a game) than the numbers give them and Everton more away (5.0, and 7.0 over their last five), so the real season points to about the same total from a different split, and the teams' recent corners and other stats are already weighed. Nørgaard's absence means little for corners and no tactical news turned up, so I stay at 9.7."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 3.8 cards",
-    "text": "The numbers say 3.8 cards, with Everton expected to collect more of them, in line with their 2.2 a game away this season (2.6 over the last five). The referee is not known yet, so the numbers use an average one for now; his record will count once he is appointed and the full research finds him. Without that or any other news, I stay at 3.8."
+    "call": "Around 3.7 cards",
+    "text": "The numbers say 3.7 cards, with Everton expected to collect more, in line with their 2.2 a game away this season; Leeds have averaged 1.3 at home. Farai Hallam was appointed on 30 Dec and his card record will count in the numbers after the merge, and Leeds being clear favourites (fewer cards in one-sided games) is already counted. Nothing else, such as a rivalry or a heated build-up, turned up, so I stay at 3.7."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 26.3 shots",
-    "text": "The numbers say 26.3 shots. Leeds have averaged 14.4 shots at home this season but 11.0 over their last five, while Everton have taken 14.6 a game over their last five away, more than usual; recent shots are already in the numbers. There is no confirmed fact yet, such as a weakened attack or a stated deep plan, that points away from the numbers, so I stay at 26.3."
+    "call": "Around 24.8 shots",
+    "text": "The numbers say 24.8 shots. Leeds have averaged 14.4 shots at home this season but 12.2 over their last five, while Everton have taken 14.0 a game over their last five away, more than their 11.4 for the season; recent shots are already in the numbers. One missing midfielder for Everton and unconfirmed doubts for Leeds are not a weakened attack or a stated deep plan, so I stay at 24.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
-    "call": "Around 8.3 shots on target",
-    "text": "The numbers say 8.3 shots on target. Leeds have put 4.4 a game on target at home this season and 3.2 over their last five, Everton 4.0 away; the numbers already weigh recent form and what the teams' other stats say. With no team news read yet, I stay at 8.3 until the full research two days before kick-off."
+    "call": "Around 8.1 shots on target",
+    "text": "The numbers say 8.1 shots on target. Leeds have put 4.4 a game on target at home this season and Everton 4.0 away (3.4 over their last five), and the numbers already weigh recent form and what the teams' other stats say. Nørgaard rarely shoots, so his absence barely touches this, and Leeds' doubts are unconfirmed, so I stay at 8.1."
    },
    "sources": [
-    "https://matchday-numbers.github.io/"
+    "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash",
+    "https://readeverton.com/leeds-united-everton-how-to-watch-tv-channel-kick-off-time/",
+    "https://www.soccernews.com/prediction-leeds-vs-everton/410849/",
+    "https://onsidearena.com/match/leeds-vs-everton-gw19-186"
    ],
    "team_news": {
-    "checked": "2026-12-29T20:09:23Z",
-    "home": null,
-    "away": null,
-    "referee": null
+    "checked": "2026-12-31T09:11:56Z",
+    "home": {
+     "out": [],
+     "doubtful": [
+      {
+       "name": "Brenden Aaronson",
+       "reason": "foot injury, one report only",
+       "source": "https://onsidearena.com/match/leeds-vs-everton-gw19-186"
+      },
+      {
+       "name": "Mateo Joseph",
+       "reason": "knee injury, one report only",
+       "source": "https://onsidearena.com/match/leeds-vs-everton-gw19-186"
+      },
+      {
+       "name": "Daniel James",
+       "reason": "returning from hamstring injury",
+       "source": "https://www.soccernews.com/prediction-leeds-vs-everton/410849/"
+      }
+     ]
+    },
+    "away": {
+     "out": [
+      {
+       "name": "Christian Nørgaard",
+       "reason": "Achilles tendon surgery",
+       "source": "https://readeverton.com/leeds-united-everton-how-to-watch-tv-channel-kick-off-time/"
+      }
+     ],
+     "doubtful": []
+    },
+    "referee": {
+     "name": "Farai Hallam",
+     "source": "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "Not searched: light stage, 72 h before kick-off, no research by design; team news is needed from 48 h and comes with the full research then. Brief had no current team news."
+     "searched": "Partial: SoccerNews preview 29 Dec, Read Everton 30 Dec, Onside Arena match page ~31 Dec; searches for Leeds v Everton team news and Farke press conference found no club-confirmed list or press-conference text (headline 'Late calls to be made', 30 Dec, not read)."
     },
     "away": {
-     "searched": "Not searched: light stage, 72 h before kick-off, no research by design; team news is needed from 48 h and comes with the full research then. Brief had no current team news."
+     "searched": "Partial: SoccerNews preview 29 Dec, Read Everton 30 Dec, Onside Arena match page ~31 Dec; no Moyes press-conference text or club injury list found."
     },
     "referee": {
-     "searched": "Not searched: light stage, 72 h before kick-off; the referee is needed from 48 h and will be looked up then (premierleague.com match officials). Brief had no referee."
+     "searched": "Quick search found only old-season pages; premierleague.com matchweek 19 appointments (28 Dec) list crews without teams; extended search found the Leeds United officials page (30 Dec), confirmed by Read Everton (30 Dec)."
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Not searched: light stage, 72 h before kick-off; probable line-ups are researched from 48 h."
+     "status": "probable",
+     "source": "https://onsidearena.com/match/leeds-vs-everton-gw19-186",
+     "searched": "Weak: auto-generated predicted XI on Onside Arena only; no outlet-written predicted line-ups found in searches for Leeds v Everton predicted XI."
     }
    },
-   "written_at": "2026-12-29T20:09:23Z"
+   "written_at": "2026-12-31T09:11:56Z"
   },
   "401878728": {
    "overall": "Brighton are 3rd with 34 points from 18 games and unbeaten in five (DWWWD), while Manchester United are 17th with 14 points from 17 games (LWLLW) and sit just above the bottom three. Brighton have scored 2.8 a game at home this season, well above what the numbers expect here, and United have scored only 0.9 a game away, though 1.8 over their last five. Brighton play again three days later at home to Bournemouth and United five days later at home to Newcastle, so rotation is possible but nothing has been said about it yet. This is an early view written about 65 hours out from the numbers and both teams' season figures alone: no team news or referee has been looked up. Full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so for now every stat stays at the numbers.",
@@ -2953,6 +2988,470 @@
     }
    },
    "written_at": "2026-12-30T19:14:07Z"
+  },
+  "401874986": {
+   "overall": "Monza, 12th on 19 points from 16 games, are in good form (four wins in their last five) and host AC Milan, 3rd on 35 points and unbeaten in five (three wins, two draws). Monza have scored 2.0 a game at home this season, well above what the numbers give them here, but Milan have conceded only 4 in their last six league games, which is why the numbers stay lower. No absences are listed for either side and the referee is not known yet; both teams play again three days later (Monza at Genoa, Milan at home to Fiorentina), so some rotation is possible but nothing has been said. This is an early view from the brief alone, with no web research: full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off, so every stat stays at the numbers for now.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.9 goals",
+    "text": "The numbers say 2.9 goals. Monza have scored 2.0 a game at home this season, far above what the numbers give them, but Milan have conceded only 4 in their last six and both teams' recent scoring form is already counted. With no team news looked up yet, I stay at 2.9 until the full research two days out."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.6 corners",
+    "text": "The numbers say 8.6 corners. Milan have won 6.4 corners a game over their last five away games against 3.5 across the season, while Monza have taken only 2.6 at home lately; the numbers already weigh both teams' recent corners and other stats. Nothing in the brief points either way, so I stay at 8.6."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.6 cards",
+    "text": "The numbers say 3.6 cards. Milan have been booked only 0.6 times a game in their last five away games and Monza 1.2 at home, and the numbers already count that form and that Milan are clear favourites, which tends to mean fewer cards. The referee is not known yet and his record will be added once he is named, so I stay at 3.6."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.2 shots",
+    "text": "The numbers say 26.2 shots. Both sides have been shooting a little more than usual lately (Milan 15.4 a game in their last five away), and the numbers already count that recent form. With no news on line-ups or rotation yet, I stay at 26.2."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 shots on target",
+    "text": "The numbers say 9.1 shots on target. Monza average 5.4 on target at home this season but only 3.6 in their last five, which fits a strong Milan defence, and the numbers already count both sides' recent accuracy. Nothing new to add before the full research, so I stay at 9.1."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:11:09Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light pass at about 59 h before kick-off, no search or fetch by design; the brief's current team news was empty. Team news is needed from 48 h and comes with the full research then."
+    },
+    "away": {
+     "searched": "Not searched: light pass at about 59 h before kick-off, no search or fetch by design; the brief's current team news was empty. Team news is needed from 48 h and comes with the full research then."
+    },
+    "referee": {
+     "searched": "Not searched: light pass, no search; brief had no referee. It will be looked up from 48 h (AIA designazioni, Gazzetta, TuttoMercatoWeb)."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light pass; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:11:09Z"
+  },
+  "401882754": {
+   "overall": "Espanyol, 10th on 21 points from 17 games and unbeaten in five (two wins, three draws), host leaders Barcelona, who have 51 points from 18 games and five straight wins, in the Barcelona derby. Barcelona have scored 4.1 a game away this season, but Espanyol have conceded only 3 in their last six league games, so the numbers sit between the two. Barcelona are without Gerard Martín, sent off last match, which the numbers already count; no other team news or referee has been looked up yet, and both sides then have eight days off before their next league game, so rotation looks unlikely. This is an early view from the brief alone, with no web research: full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.3 goals",
+    "text": "The numbers say 3.3 goals. Barcelona have scored 4.1 a game away this season, much more than the numbers give them here, but Espanyol have conceded only 3 in their last six and the numbers already lift Barcelona strongly for their shots and form; Gerard Martín's suspension is a defender's absence and already counted. With both trends pulling against each other and no news yet, I stay at 3.3."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10.4 corners",
+    "text": "The numbers say 10.4 corners. Barcelona have taken only 4.4 corners a game away this season, well below what the numbers give them, but Espanyol have conceded plenty lately (40 in their last six) and have themselves taken 6.2 a game at home over their last five. The opponent explains much of the gap, so I stay at 10.4."
+   },
+   "cards": {
+    "lean": "lower",
+    "adjust_pct": -5,
+    "call": "Around 4.9 cards",
+    "text": "The numbers say 5.2 cards. The numbers already add a lot for the derby and Espanyol's card count, but they also expect far more bookings for Barcelona than their season shows: 0.9 a game in 11 away games and 1.0 in the last five, so this looks like a real, lasting trait rather than a short run. I lean a little lower, keeping it small because the referee is not known yet and derbies can still boil over."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.8 shots",
+    "text": "The numbers say 26.8 shots. Espanyol have taken 14.1 shots a game at home this season, more than the numbers give them, but against the league leaders they are likely to defend more than usual, which explains the gap; Barcelona's shooting form is already counted. Nothing concrete points either way, so I stay at 26.8."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.8 shots on target",
+    "text": "The numbers say 9.8 shots on target. Barcelona average 8.9 on target away this season, above what the numbers give them, but Espanyol have allowed only 23 on target in their last six, below what was expected, so the opponent explains the gap. I stay at 9.8 until the full research two days out."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:11:09Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Not searched: light pass at about 59 h before kick-off, no search or fetch by design; the brief's current team news was empty. Team news is needed from 48 h and comes with the full research then."
+    },
+    "away": {
+     "searched": "Not searched: light pass at about 59 h before kick-off, no search or fetch by design; the brief's current team news was empty. Team news is needed from 48 h and comes with the full research then."
+    },
+    "referee": {
+     "searched": "Not searched: light pass, no search; brief had no referee. It will be looked up from 48 h (RFEF/LaLiga designaciones arbitrales, AS, Marca)."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Not searched: light pass; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:11:09Z"
+  },
+  "401876363": {
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:55Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "away": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "referee": {
+     "searched": "Light pass about 59 h before kick-off: no search by design. Ligue 1 referee appointments (LFP désignations) are looked up in the full research from 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass, no search; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:55Z",
+   "overall": "Monaco are 5th with 23 points from 14 games and host Nice, 11th on 20 points, in the Riviera derby; Nice have lost three of their last five (WLWLL), Monaco won two of their last five (DDWWL). Monaco have been strong at home this season, scoring 2.3 a game at the Louis II and 3.0 over their last five there, while Nice have scored only 0.8 a game away, though 1.8 over their last five. Both sides then have two weeks off before their next league games, so there is no rotation pressure from the calendar. We have no team news or referee yet: this is an early view from the numbers and the season record alone, and full research (injuries, suspensions, referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 3.0 goals. Monaco's home scoring this season is above what the numbers give them and Nice's away scoring below, so the two gaps roughly cancel on the total; Nice's recent scoring run is already counted as momentum. Without team news yet I stay at 3.0."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers say 9.6 corners. Nice have averaged 6.5 corners away this season, far more than the numbers expect here, but only 4.4 over their last five away games, close to what the numbers give them, and Monaco usually have most of the ball at home. With the recent trend matching the numbers I stay at 9.6 until the full research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.5 cards",
+    "text": "The numbers say 4.5 cards. This is a derby, and the numbers already add a good deal for that, plus a little because it looks fairly even; Monaco have been booked only 1.4 a game in their last five at home. The referee is not known yet and will be checked in the full research, so I stay at 4.5."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.3 shots",
+    "text": "The numbers say 26.3 shots. Both teams' season shot counts sit close to what the numbers expect, and Nice's busier recent shooting is already counted as momentum. Nothing new points either way yet, so I stay at 26.3."
+   },
+   "shots_on_target": {
+    "lean": "higher",
+    "adjust_pct": 4,
+    "call": "Around 9.8 shots on target",
+    "text": "The numbers say 9.4 shots on target. Both sides have put more shots on target this season than the numbers give them here: Monaco 6.2 a game at home (6.4 over the last five) and Nice 4.5 away (5.0 over the last five), and the gap holds on both sides and over recent games. Momentum covers only part of it, so I lean slightly higher, to be checked when team news is in."
+   }
+  },
+  "401876364": {
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:55Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "away": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "referee": {
+     "searched": "Light pass about 59 h before kick-off: no search by design. Ligue 1 referee appointments (LFP désignations) are looked up in the full research from 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass, no search; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:55Z",
+   "overall": "Lorient are 8th with 22 points from 14 games and in decent form (WDLWW), while Auxerre are 16th on 13 points, without a win in five (LDLDD) and in the relegation fight. Lorient have scored only 1.1 a game at home this season (1.4 over their last five) and Auxerre have managed 0.6 a game over their last five away games, both below what the numbers expect here. Both teams then have two weeks before their next league game, so no rotation is expected from the calendar. We have no team news or referee yet: this is an early view from the numbers and the season record, and full research comes two days before kick-off.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.5 goals",
+    "text": "The numbers say 2.6 goals. Lorient have scored 1.1 a game at home this season and Auxerre only 0.6 a game over their last five away games, so both sides have been scoring less than the numbers give them here; recent form is counted only in part. I lean slightly lower, a small size until the team news is known."
+   },
+   "corners": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 9.0 corners",
+    "text": "The numbers say 9.4 corners. Lorient have taken 5.0 corners a game at home this season (4.4 over the last five) and Auxerre 3.4 away (3.0 over the last five), both below what the numbers expect; Lorient's recent busier spell is counted as momentum. I lean slightly lower on the season record, to be checked in the full research."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.8 cards",
+    "text": "The numbers say 3.8 cards. Lorient are booked little at home (1.1 a game this season) while Auxerre have picked up 2.8 a game over their last five away games, so the two roughly balance out against the numbers. The referee is not known yet, so I stay at 3.8."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.4 shots",
+    "text": "The numbers say 27.4 shots. They expect more from Lorient at home than their season so far (14.7 a game), but Auxerre have conceded a lot of shots lately and that is already counted as momentum. Our past views leaned lower on shots too often, and a season gap alone is not enough, so I stay at 27.4."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.4 shots on target",
+    "text": "The numbers say 8.4 shots on target. Both teams have been slightly below that this season, Auxerre especially in recent away games (2.8 a game over the last five), but the numbers already take a fair amount off Auxerre for what their other stats say. Without team news I stay at 8.4."
+   }
+  },
+  "401876361": {
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:55Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "away": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "referee": {
+     "searched": "Light pass about 59 h before kick-off: no search by design. Ligue 1 referee appointments (LFP désignations) are looked up in the full research from 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass, no search; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:55Z",
+   "overall": "Toulouse are 12th with 18 points from 14 games (WDWLD) and host Angers, 17th on 11 points, who have lost four of their last five (LLLLW) and are deep in the relegation fight. The numbers make Toulouse clear favourites, but Toulouse have scored only 1.3 a game at home this season and been booked more often there than the numbers expect; Angers have scored 0.8 a game away. Both teams then have two weeks before their next league games (Angers host PSG), so the calendar gives no reason to rotate. We have no team news or referee yet: this is an early view from the numbers and the season record, and full research comes two days before kick-off.",
+   "goals": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 2.7 goals",
+    "text": "The numbers say 2.8 goals. They expect far more from Toulouse at home than their season so far (1.3 a game, 1.6 over the last five); part of that is Angers' weak defence lately, which the numbers count, so I take off only a little. Angers have scored 0.8 a game away, in line with the numbers."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers say 9.6 corners. Toulouse have taken a few fewer corners at home than expected (5.1 a game) while Angers have taken a few more away (4.5), so the total is close to the numbers. I stay at 9.6 until the team news is in."
+   },
+   "cards": {
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 3.6 cards",
+    "text": "The numbers say 3.4 cards. Toulouse have been booked 2.5 times a game at home this season (2.2 over the last five), far more than the numbers give them, and the numbers also take cards off because the match looks one-sided. A relegation-threatened Angers side is unlikely to make it a quiet game, so I lean slightly higher; the referee is not known yet."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 25.1 shots",
+    "text": "The numbers say 25.1 shots. Toulouse have taken fewer shots at home this season than the numbers expect (12.7 a game, 10.4 over the last five), but Angers have conceded many shots lately and that is counted as momentum. A season gap alone does not justify leaning lower on shots, so I stay at 25.1 until the full research."
+   },
+   "shots_on_target": {
+    "lean": "lower",
+    "adjust_pct": -4,
+    "call": "Around 8.5 shots on target",
+    "text": "The numbers say 8.9 shots on target. Toulouse have put 4.4 shots a game on target at home this season and over their last five, well below what the numbers give them, while Angers away match the numbers. Angers' poor defence explains part of the gap, so I lean only slightly lower."
+   }
+  },
+  "401876360": {
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:55Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "away": {
+     "searched": "Light pass about 59 h before kick-off: no search by design (full research comes at 48 h). Brief's current team news: none on file."
+    },
+    "referee": {
+     "searched": "Light pass about 59 h before kick-off: no search by design. Ligue 1 referee appointments (LFP désignations) are looked up in the full research from 48 h."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass, no search; probable line-ups are researched from 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:55Z",
+   "overall": "Troyes are 14th with 14 points from 14 games (LWLLW) and host Rennes, 6th on 23 points, who have won their last two (LDLWW) and have been shooting a lot in recent away games. Rennes are without Adrien Thomasson, banned after his fifth yellow card, which the numbers already count in the goals. Both teams then have two weeks before their next league game, so no rotation is expected from the calendar. We have no other team news or referee yet: this is an early view from the numbers and the season record, and full research comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 3.0 goals",
+    "text": "The numbers say 3.0 goals. Rennes have scored 2.6 a game over their last five away games, but 1.4 over the season, and Troyes score about what the numbers expect at home. Thomasson's suspension is already taken off Rennes' goals, so I stay at 3.0."
+   },
+   "corners": {
+    "lean": "higher",
+    "adjust_pct": 5,
+    "call": "Around 9.8 corners",
+    "text": "The numbers say 9.3 corners. Rennes have taken 6.0 corners a game away this season and 7.6 over their last five, far more than the numbers give them here, and Troyes have averaged 6.7 at home. Troyes concede few corners, which explains part of the gap, so I lean only slightly higher. Thomasson's ban means little for corners."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 4.4 cards",
+    "text": "The numbers say 4.4 cards. Both teams' card counts this season are close to the numbers, which already add a little because the match looks even. The referee is not known yet and will be checked in the full research, so I stay at 4.4."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.5 shots",
+    "text": "The numbers say 27.5 shots. Rennes have taken 17.2 shots a game away this season and 22.4 over the last five, well above the numbers, but Troyes allow few shots and Rennes' recent burst is already counted as momentum. Thomasson's absence takes only a little off their shooting. I stay at 27.5 until the full research."
+   },
+   "shots_on_target": {
+    "lean": "higher",
+    "adjust_pct": 4,
+    "call": "Around 9.9 shots on target",
+    "text": "The numbers say 9.5 shots on target. Rennes have put 5.9 shots a game on target away this season and 8.4 over their last five, and Troyes 5.1 at home, both above what the numbers expect; momentum covers only part of that. Losing Thomasson costs Rennes a little, so I lean only slightly higher."
+   }
+  },
+  "401883074": {
+   "overall": "An Andalusian derby near the top of Segunda: Almería are 2nd with 39 points and chasing automatic promotion, Granada 6th with 32 and holding a play-off place, both from 19 games. Both arrive in patchy form (Granada WDLDL, Almería WWLDL), and Granada have scored only 0.6 a game at home over their last five after 1.4 across the season. The brief lists nobody missing on either side and no referee yet, so the numbers so far count no absences and use an average referee; the derby and how close the match looks are already in the cards. This is the light pass written from the brief alone, with no new searching: full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.8 goals",
+    "text": "The numbers say 2.8 goals. Granada's home scoring has dried up lately (0.6 a game in the last five against 1.4 over nine home games), while Almería have been scoring well away recently (1.6 in the last five); recent form and what the other stats say are already counted. With no team news read yet I see nothing the numbers miss, so I stay at the numbers until the full research."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.6 corners",
+    "text": "The numbers say 9.6 corners. Almería have earned only 2.9 corners a game away this season, though 4.2 in their last five, and Granada have conceded far more corners than expected lately, which is why the numbers sit above Almería's season figure; that recent pattern and the other stats are already counted. Without research on tactics or line-ups there is no reason to move yet."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 6.8 cards",
+    "text": "The numbers say 6.8 cards. That is well above both sides' real season (Granada 2.1 a game at home, Almería 2.0 away), but the derby, the close look of the match and Granada's busier recent record (20 cards in their last six) are already counted and explain much of the gap. The referee is not known yet; his record will be added once he is appointed, so I hold here for now."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 26.4 shots",
+    "text": "The numbers say 26.4 shots. Granada take 15.2 shots a game at home this season, and Almería's away volume has risen from 9.3 over the season to 13.0 in the last five; Almería's slower run before that is already counted in their momentum. No confirmed fact points to fewer or more shots, so I stay at the numbers."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 9.1 shots on target",
+    "text": "The numbers say 9.1 shots on target. Almería have managed only 2.9 on target a game away this season but 5.0 in their last five, and the numbers lean on that recent sharper finishing and their other stats, which are already counted. Granada's home figure (4.2) sits a little under what is expected; with no line-up or injury news read yet, I leave it unchanged."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:39Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; full research at 48 h. Brief had no current team news."
+    },
+    "away": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; the referee is needed from 48 h and will be looked up in the full research (RFEF/LaLiga designaciones). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass: no search by design; probable line-ups come with the full research at 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:39Z"
+  },
+  "401885340": {
+   "overall": "Third against fourth at Alvalade: Sporting are 3rd with 33 points from 16 games and Santa Clara a surprising 4th with 29, so the race for the European places is at stake for both. Sporting's form is mixed (LWWWL) and they are without Luis Suárez, banned after his fifth yellow card; the numbers already take his absence off Sporting's goals. Santa Clara come in better than their record suggests (WDLDW), scoring 1.3 a game away this season and 1.8 in their last five. Both sides have two weeks before their next league game, so rotation looks unlikely. This is the light pass written from the brief alone, with no new searching: full research (team news for both sides, the referee, probable line-ups) comes two days before kick-off.",
+   "goals": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 2.6 goals",
+    "text": "The numbers say 2.6 goals. That sits below both sides' real season (Sporting 2.3 a game at home, Santa Clara 1.3 away and 1.8 in their last five), mainly because Luis Suárez, involved in about a fifth of Sporting's goals, is banned, and because Santa Clara's other stats point to fewer goals than they have scored; both are already counted. Without research on the rest of the team news I have no reason yet to lean towards the season figures, so I stay at the numbers until the full research."
+   },
+   "corners": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 10 corners",
+    "text": "The numbers say 10 corners. Sporting win 5.9 corners a game at home this season and Santa Clara's recent away games have been busy (7.4 for them in the last five, and their opponents have earned many too); recent form and the other stats are already counted. Suárez's ban means little for corners, and nothing else I can see moves them yet."
+   },
+   "cards": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 5.2 cards",
+    "text": "The numbers say 5.2 cards, close to both teams' real season (Sporting 2.4 at home, Santa Clara 2.8 away). Sporting being clear favourites, which usually means fewer cards, and Santa Clara's slightly busier recent record are already counted. The referee is not known yet; his record will come in once he is appointed, so I hold here."
+   },
+   "shots": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 27.5 shots",
+    "text": "The numbers say 27.5 shots. Both sides have been shooting more than expected lately (Sporting 16.6 a game at home in the last five, Santa Clara 14.8 away), and that momentum is already counted. Without Suárez Sporting may lose a little shooting volume, but one absence alone is small for shots, so I stay at the numbers."
+   },
+   "shots_on_target": {
+    "lean": "same",
+    "adjust_pct": 0,
+    "call": "Around 8.2 shots on target",
+    "text": "The numbers say 8.2 shots on target. Sporting put 5.2 on target a game at home this season (6.6 in the last five) and Santa Clara 3.6 away; the numbers expect less from Santa Clara because their other stats point lower, which is already counted. Suárez's ban takes a little off Sporting's accuracy, but with no other news read yet I leave it unchanged."
+   },
+   "sources": [
+    "https://matchday-numbers.github.io/"
+   ],
+   "team_news": {
+    "checked": "2026-12-31T09:10:39Z",
+    "home": null,
+    "away": null,
+    "referee": null
+   },
+   "inputs": {
+    "home": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; full research at 48 h. Brief had no current team news (Luis Suárez's ban comes from our own card count)."
+    },
+    "away": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; full research at 48 h. Brief had no current team news."
+    },
+    "referee": {
+     "searched": "Light pass, 59 h before kick-off: no search by design; the referee is needed from 48 h and will be looked up in the full research (FPF Conselho de Arbitragem nomeações). Brief had no referee."
+    },
+    "lineups": {
+     "status": "not found",
+     "searched": "Light pass: no search by design; probable line-ups come with the full research at 48 h."
+    }
+   },
+   "written_at": "2026-12-31T09:10:39Z"
   }
  }
 }
