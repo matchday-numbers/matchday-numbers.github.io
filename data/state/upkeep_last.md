@@ -1,33 +1,14 @@
-# Upkeep run — 2026-12-29 08:38–09:00 Madrid (Tuesday, weekly review day)
+# Upkeep run — 2027-01-01 08:38–08:39 Madrid (Friday; 07:38–07:39 UTC)
 
-Previous report: 25 Dec 08:50 (4 days old, not stale).
+Previous report: 29 Dec 08:38 (3 days old, not stale). Weekly review: not due (review_last.json made 29 Dec, 3 days).
 GitHub job logs / workflow dispatch: unavailable (no mcp__github__ tools this run); status from data/state/actions_status.json.
 
 ## Checked
-- actions_status.json written 07:23 UTC (1.3 h before this run), no error: last update runs all success (update + publish),
-  none failed; tests latest success (10 Dec, no failures since); live_site ok (live meta = committed meta 04:37 UTC).
-- last_run.json (finished 07:23 UTC): only error the expected FotMob refusal (HTTP 403; calls.fotmob 0, still closed).
-  Model 13,481 matches, 544 teams, referees_linked 8,043. 379 estimates made/updated, 635 frozen. team_news_linked 327.
-- Leagues: all 8 have events (162–264), 0 single (La Liga 2), normal conflicts (3–17, mostly yellow-card counts),
-  predictions 27–50 each. CL/EL 144 events, 36 predictions each; UECL 108 events, 0 predictions (no games within 31 days).
-- usual.json: all 11 comps, 261–671 games each (last changed in the 28 Dec 22:41 data commit; unchanged content since).
-  calls.json in the latest data commit, has the 27–28 Dec matches scored (e.g. Palace–Arsenal 5/5, Porto–Nacional 3/5).
-  meta.json 07:23 UTC.
-- Take lines / shadow / calls: all 379 upcoming estimates have take_line ≥0.80 on every stat (numbers and take),
-  a shadow and calls.
-- Coverage: 13 of 13 matches within 72 h have a sized view. Spot check Tottenham–Brighton: take adjust_pct matches the
-  view (goals −4, rest 0); the −4 rests on injuries that are not in the estimate's adjustments, so no double counting.
-- Missing inputs (view_inputs): 13 matches. Tonight: referee for Spurs–Brighton, Hull–Leeds, Everton–Man City; team news
-  for Casa Pia–Famalicão and Benfica–Sporting (referee known). 30–31 Dec: 8 matches still lack team news and referee
-  (36 h away, not yet in the 48 h hard-input window). Only 3 of 13 estimates within 96 h carry team news from the views
-  (researchers found none for the rest; news_from_view works). Analyst task enabled, last run 28 Dec 20:07 succeeded;
-  next run 10:07 today. Usage mode normal (projected 14%).
-- Card bans: Crystal Palace–Bournemouth (30 Dec): Truffert's yellow-card ban is on Bournemouth's next PL match (no
-  earlier unplayed PL fixture). Rule OK.
+1. actions_status.json written 07:13 UTC today: last 8 update runs success (update + publish), tests latest success (29 Dec), health latest success (31 Dec 21:31), no open alarms, live_site ok (live meta = committed meta). code_check: current code = last passing version (True).
+2. last_run.json finished 07:14 UTC: only error is the expected "fotmob refused us" (calls.fotmob 0 — FotMob still closed). Model 13,474 matches, 544 teams, referees_linked 8,056. 439 estimates made/updated, 647 frozen. usual: all 11 comps, 261–671 games each. All 8 leagues have events, single 0, conflicts 3–18 (card-count disagreements, normal). CL/EL 36 estimates each; Conference League 0 (no fixtures in the next 31 days — knockout round is in February, expected). team_news_linked 327. meta late_results 0. usual.json + calls.json in the 07:14 data commit.
+3. All 442 upcoming estimates: model "combined", take_line ≥0.80 on every stat (numbers and take), shadow "model 3" with stats, trial with shots, calls with 5 stats each ≥0.80. calls.json: 641 matches incl. 30 Dec games with hits/n.
+4. Coverage: 45 of 50 posted matches within 72 h have a sized view (missing inputs: home 11, away 12, referee 21 — analyst task's job). Within 2 days: 15 of 27 matches with a view carry team_news from "news". Spot check Arsenal–Ipswich (2 Jan): take goals −4%, others 0, matches the view; no double counting (view's goals cut rests on Saka's doubtful start, not on anything in the adjustments list).
+5. Card bans: 49 ban/sent-off entries in upcoming estimates; every one is on the team's next fixture in that competition.
 
-## Fixed
-Nothing needed fixing.
-
-## Weekly review
-Model 3 better (cards, 4th week). Held: same list as last week (Europe shots on target, league shot/corner biases,
-goals takes 81% vs 85%). Changed: nothing (no testable setting). Inputs last 7 days: 0 without referee, 2 without team news.
+## Found / fixed
+Nothing broken; no changes made.
