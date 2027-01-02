@@ -1,11 +1,24 @@
 {
- "written_at": "2027-01-02T16:05:46+00:00",
+ "written_at": "2027-01-02T16:13:32+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2027-01-02T16:00:03Z",
+  "latest_at": "2027-01-02T16:05:04Z",
   "failed": [],
   "runs": [
+   {
+    "id": 53321910614,
+    "event": "workflow_dispatch",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T16:05:04Z",
+    "title": "update",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53321910614",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 53321286045,
     "event": "workflow_dispatch",
@@ -92,19 +105,6 @@
     "created_at": "2027-01-02T13:25:01Z",
     "title": "update",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53303535199",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
-   },
-   {
-    "id": 53277830318,
-    "event": "push",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2027-01-02T09:22:10Z",
-    "title": "Analyst views: referees for 4 matches from LaLiga match pages",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53277830318",
     "jobs": {
      "update": "success",
      "publish": "success"
@@ -226,8 +226,8 @@
   "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2027-01-02T16:00:27.743402+00:00",
-  "live_meta_updated_at": "2027-01-02T16:00:27.743402+00:00",
+  "repo_meta_updated_at": "2027-01-02T16:05:46.884722+00:00",
+  "live_meta_updated_at": "2027-01-02T16:05:46.884722+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
