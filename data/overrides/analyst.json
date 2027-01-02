@@ -2614,7 +2614,7 @@
    "written_at": "2027-01-02T09:18:06Z"
   },
   "401882750": {
-   "overall": "Rayo Vallecano, 11th with 21 points, host Atlético Madrid, 3rd with 38, at Vallecas; Atlético ended 2026 with a 2-0 win at Celta (goals by Llorente and Hancko) and Rayo with a 3-2 win over Málaga, so both arrive after a win, and Atlético need points to stay near the top while Rayo sit safely mid-table. The only team news still comes from one fantasy-site network: Sørloth, Lookman, Baena and Hjulmand listed out for Atlético, Hancko a doubt after training apart, and Batalla, Lejeune and Luiz Felipe out for Rayo; a fresh search this morning found no club confirmation, no squad list and no press conference, so the numbers count none of it and I lean only a little on it. Rayo have been strong at Vallecas this season (6.8 corners and 6.0 shots on target a game), both play again a week later in the league, and the referee was still not named on the morning of 2 January after an extended search.",
+   "overall": "Rayo Vallecano, 11th with 21 points, host Atlético Madrid, 3rd with 38, at Vallecas; Atlético ended 2026 with a 2-0 win at Celta (goals by Llorente and Hancko) and Rayo with a 3-2 win over Málaga, so both arrive after a win, and Atlético need points to stay near the top while Rayo sit safely mid-table. The only team news still comes from one fantasy-site network: Sørloth, Lookman, Baena and Hjulmand listed out for Atlético, Hancko a doubt after training apart, and Batalla, Lejeune and Luiz Felipe out for Rayo; a fresh search this morning found no club confirmation, no squad list and no press conference, so the numbers count none of it and I lean only a little on it. Rayo have been strong at Vallecas this season (6.8 corners and 6.0 shots on target a game), both play again a week later in the league, and Muñiz Muñoz referees, listed first among the officials on LaLiga's match page.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -4,
@@ -2631,7 +2631,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.6 cards",
-    "text": "The numbers say 4.6 cards. Rayo collect 2.7 a game at home and Atlético 1.9 away, close to the numbers, which already weigh recent cards and how even the game looks; no suspensions were found for either side. The referee was still not named on the morning of 2 January, so the numbers use an average one, and I stay at 4.6."
+    "text": "The numbers say 4.6 cards. Rayo collect 2.7 a game at home and Atlético 1.9 away, close to the numbers, which already weigh recent cards and how even the game looks; no suspensions were found for either side. Muñiz Muñoz referees; the numbers will use his record once the data run picks him up, so for now I stay at 4.6."
    },
    "shots": {
     "lean": "same",
@@ -2649,7 +2649,8 @@
     "https://www.atleticodemadrid.com/noticias/arrancamos-el-ano-en-vallecas",
     "https://www.eldebate.com/deportes/futbol/la-liga/20261231/rayo-vallecano-atletico-madrid-horario-donde-ver-tv-jornada-18-laliga-ea-sports_496892.html",
     "https://www.comuniate.com/partido/26/5/18/rayo-vallecano-atletico",
-    "https://www.comuniate.com/noticias/39977/hancko-preocupa-a-simeone-antes-del-derbi-de-vallecas"
+    "https://www.comuniate.com/noticias/39977/hancko-preocupa-a-simeone-antes-del-derbi-de-vallecas",
+    "https://www.laliga.com/en-MA/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-atletico-de-madrid-18"
    ],
    "team_news": {
     "checked": "2027-01-02T09:20:00Z",
@@ -2703,7 +2704,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Muñiz Muñoz",
+     "source": "https://www.laliga.com/en-MA/match/temporada-2026-2027-laliga-ea-sports-rayo-vallecano-atletico-de-madrid-18"
+    }
    },
    "inputs": {
     "home": {
@@ -2713,17 +2717,17 @@
      "searched": "Same searches and pages, 2 Jan 2027: no Atlético squad list or Simeone press conference for this game (only old seasons came back); doubts from comuniate only, unconfirmed."
     },
     "referee": {
-     "searched": "Not announced yet. 2 Jan 2027 from about 09:12 UTC: quick search 'designaciones arbitrales jornada 18 LaLiga árbitros ...' returned only old RFEF PDFs and old-season club pages; fetched rfef.es 1a_jornada_18.pdf, which is the 2016-17 list, not usable. Then an extended search (one query with the competition, round 18, 2-4 Jan and all eight matches still missing) returned schedule and preview pages (cope.es, elnacional.com, eldesmarque.com, Wikipedia season page, laliga.com results, aupaathletic.com forum, estadisticaslaliga.es), none naming a referee; fetched the aupaathletic.com jornada 18 thread (schedule only). Club and preview pages read this run (atleticodemadrid.com, eldebate.com, comuniate, asesoriasfantasy) name no referee. No official page read says the list is not out yet; the CTA usually publishes it the day before each match day. Also searched on 31 Dec and 1 Jan (quick and extended), nothing found."
+     "searched": "Found 2027-01-02T09:22 UTC (end-of-run check): LaLiga's official match page for this fixture (dated 2 Jan 2027) lists the match officials without role labels; Muñiz Muñoz is listed first, the place of the referee on LaLiga match pages. Earlier this run: quick and extended searches found no appointment list."
     },
     "lineups": {
      "status": "not found",
      "searched": "2 Jan 2027: comuniate preview still 'cargando alineaciones'; atleticodemadrid.com and eldebate.com have no probable XI; a Sports Mole preview came up but was not read."
     }
    },
-   "written_at": "2027-01-02T09:20:00Z"
+   "written_at": "2027-01-02T09:22:06Z"
   },
   "401882753": {
-   "overall": "A Valencian derby near the bottom: Levante are 18th with 13 points and no win in five (DLLDL), Valencia 15th with 17, so both need the points in the relegation fight. Levante miss Nacho Pérez, sent off last time (our card record has it and the numbers count him); a preview from 31 December adds Manu Sánchez (knee) out, Toljan and Oriol Rey doubts and Dominik Prpic not registered in time, while Valencia have Danjuma as a late doubt, new winger Ilias Akhomach waiting for his registration and Diego López, Dieng and Jesús Vázquez reported injured earlier; all of this comes from one fantasy-site network, so it is shown but not counted. Both play again a week later (Levante at Real Madrid), no press conferences were found, and the referee was still not named on the morning of 2 January after an extended search.",
+   "overall": "A Valencian derby near the bottom: Levante are 18th with 13 points and no win in five (DLLDL), Valencia 15th with 17, so both need the points in the relegation fight. Levante miss Nacho Pérez, sent off last time (our card record has it and the numbers count him); a preview from 31 December adds Manu Sánchez (knee) out, Toljan and Oriol Rey doubts and Dominik Prpic not registered in time, while Valencia have Danjuma as a late doubt, new winger Ilias Akhomach waiting for his registration and Diego López, Dieng and Jesús Vázquez reported injured earlier; all of this comes from one fantasy-site network, so it is shown but not counted. Both play again a week later (Levante at Real Madrid), no press conferences were found, and Alejandro Quintero González referees, listed first among the officials on LaLiga's match page.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -2740,7 +2744,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.5 cards",
-    "text": "The numbers say 5.5 cards. A derby between two sides near the relegation places, and the numbers already add a lot for the rivalry and for how even the game looks; several players one booking from a ban (Mandi, Dela, Maffeo, Pepelu, Javi Guerra) may hold back a little. The referee was still not named on the morning of 2 January, so I stay at 5.5."
+    "text": "The numbers say 5.5 cards. A derby between two sides near the relegation places, and the numbers already add a lot for the rivalry and for how even the game looks; several players one booking from a ban (Mandi, Dela, Maffeo, Pepelu, Javi Guerra) may hold back a little. Alejandro Quintero González referees; the numbers will use his record once the data run picks him up, so for now I stay at 5.5."
    },
    "shots": {
     "lean": "same",
@@ -2757,6 +2761,7 @@
    "sources": [
     "https://www.comuniate.com/noticias/39984/levante-valencia-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga",
     "https://asesoriasfantasy.com/previa-fantasy-jornada-18-levante-vs-valencia/",
+    "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-levante-ud-valencia-cf-18",
     "https://www.comuniate.com/partido/26/3/18/levante-valencia"
    ],
    "team_news": {
@@ -2822,7 +2827,10 @@
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Alejandro Quintero González",
+     "source": "https://www.laliga.com/en-FR/match/temporada-2026-2027-laliga-ea-sports-levante-ud-valencia-cf-18"
+    }
    },
    "inputs": {
     "home": {
@@ -2832,7 +2840,7 @@
      "searched": "2 Jan 2027: same comuniate preview (Danjuma doubt, Akhomach registration); no club page or press conference found; no Valencia suspensions mentioned."
     },
     "referee": {
-     "searched": "Not announced yet. 2 Jan 2027 from about 09:12 UTC: quick search 'designaciones arbitrales jornada 18 LaLiga árbitros ...' returned only old RFEF PDFs and old-season club pages; fetched rfef.es 1a_jornada_18.pdf, which is the 2016-17 list, not usable. Then an extended search (one query with the competition, round 18, 2-4 Jan and all eight matches still missing) returned schedule and preview pages (cope.es, elnacional.com, eldesmarque.com, Wikipedia season page, laliga.com results, aupaathletic.com forum, estadisticaslaliga.es), none naming a referee; fetched the aupaathletic.com jornada 18 thread (schedule only). Club and preview pages read this run (atleticodemadrid.com, eldebate.com, comuniate, asesoriasfantasy) name no referee. No official page read says the list is not out yet; the CTA usually publishes it the day before each match day. Also searched on 31 Dec and 1 Jan (quick and extended), nothing found."
+     "searched": "Found 2027-01-02T09:22 UTC (end-of-run check): LaLiga's official match page for this fixture (dated 2 Jan 2027) lists the match officials without role labels; Alejandro Quintero González is listed first, the place of the referee on LaLiga match pages. Earlier this run: quick and extended searches found no appointment list."
     },
     "lineups": {
      "status": "probable",
@@ -2840,7 +2848,7 @@
      "searched": "comuniate probable XIs, 31/12/2026 (one fantasy network)."
     }
    },
-   "written_at": "2027-01-02T09:20:00Z"
+   "written_at": "2027-01-02T09:22:06Z"
   },
   "401882748": {
    "overall": "Real Sociedad, 8th with 25 points, have lost four of their last five (LLLWL) and host Osasuna, 14th with 19 (WDWLL); neither is close to the European places or the drop, and no press conferences for this game were found. Osasuna miss Enzo Boyomo, sent off last time (in our card record, counted by the numbers), and a preview from 30 December now lists Jon Moncayola as banned for yellow cards and says Aitor Fernández has recovered, with Jorge Herrando likely to replace Boyomo; that preview comes from one fantasy-site network and our own card count shows no ban for Moncayola, so he stays a doubt. For Real Sociedad the same preview lists no absences and has Gorrotxategi in its probable XI, while earlier pages had Barrenetxea out long-term and Odriozola, Ochieng and Carlos Soler as doubts; coach Matarazzo said in early December he would keep an attacking approach. Both play again eight days later, Osasuna at home to Barcelona, and the referee was still not named on the morning of 2 January after an extended search.",
@@ -2948,7 +2956,7 @@
    "written_at": "2027-01-02T09:20:00Z"
   },
   "401883077": {
-   "overall": "Eibar, 4th with 32 points from 19 games, host Real Sociedad II, 19th with 17 and in the relegation places, so both have plenty to play for at Ipurua. Two sites (FotMob's match page and jornadaperfecta's lists, 2 January) now agree that the visitors are without goalkeeper Aitor Fraga (straight red) and Alex Lebarbier (yellow-card ban), which our card record already had, and also Ekain Orobengoa (injured); all three go in as out and the numbers count them. For Eibar, Sergio Álvarez and Peru Nolaskoain are doubts with muscle problems on both sites, so they are shown but not counted. Eibar's attack has cooled at home lately (1.0 goals and 12 shots a game in their last five), no preview or press conference turned up, both play again eight or nine days later, and the referee was still not found after an extended search.",
+   "overall": "Eibar, 4th with 32 points from 19 games, host Real Sociedad II, 19th with 17 and in the relegation places, so both have plenty to play for at Ipurua. Two sites (FotMob's match page and jornadaperfecta's lists, 2 January) now agree that the visitors are without goalkeeper Aitor Fraga (straight red) and Alex Lebarbier (yellow-card ban), which our card record already had, and also Ekain Orobengoa (injured); all three go in as out and the numbers count them. For Eibar, Sergio Álvarez and Peru Nolaskoain are doubts with muscle problems on both sites, so they are shown but not counted. Eibar's attack has cooled at home lately (1.0 goals and 12 shots a game in their last five), no preview or press conference turned up, both play again eight or nine days later, and Daniel Palencia Caballero referees, listed first among the officials on LaLiga's match page.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -2965,7 +2973,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.1 cards",
-    "text": "The numbers say 5.1 cards. Real Sociedad II average 2.6 cards away but only 1.3 in their last five, Eibar 1.9 at home, and the numbers take a little off because Eibar are clear favourites. The referee was still not found, so the numbers use an average one; Lebarbier's ban changes little here, so I stay at 5.1."
+    "text": "The numbers say 5.1 cards. Real Sociedad II average 2.6 cards away but only 1.3 in their last five, Eibar 1.9 at home, and the numbers take a little off because Eibar are clear favourites. Daniel Palencia Caballero referees; the numbers will use his record once the data run picks him up, and Lebarbier’s ban changes little here, so for now I stay at 5.1."
    },
    "shots": {
     "lean": "same",
@@ -2982,7 +2990,8 @@
    "sources": [
     "https://www.fotmob.com/matches/eibar-vs-real-sociedad-b/6naygou",
     "https://www.jornadaperfecta.com/segunda/lesionados/",
-    "https://www.jornadaperfecta.com/segunda/sancionados/"
+    "https://www.jornadaperfecta.com/segunda/sancionados/",
+    "https://www.laliga.com/en-BR/match/temporada-2026-2027-laliga-hypermotion-sd-eibar-r-sociedad-b-20"
    ],
    "team_news": {
     "checked": "2027-01-02T09:20:38Z",
@@ -3021,7 +3030,10 @@
      ],
      "doubtful": []
     },
-    "referee": null
+    "referee": {
+     "name": "Daniel Palencia Caballero",
+     "source": "https://www.laliga.com/en-BR/match/temporada-2026-2027-laliga-hypermotion-sd-eibar-r-sociedad-b-20"
+    }
    },
    "inputs": {
     "home": {
@@ -3031,17 +3043,17 @@
      "searched": "Same searches and pages (2 Jan 2027): Fraga (red) and Lebarbier (yellows) suspended on FotMob and jornadaperfecta, Orobengoa injured on both."
     },
     "referee": {
-     "searched": "2 Jan 2027 ~09:12-09:25 UTC (this run's researcher, one group for all Segunda matches): quick search 'designaciones arbitrales Segunda División jornada 20' returned only rfef.es pages of old seasons; the rfef.es page fetched was the 2019-20 jornada 20 list, no names for these matches; then ONE extended search (Segunda, jornada 20, 2-3 Jan 2027, all eight matches) returned fotmob, futbolme, ceroacero, 365scores, siguetuliga (fetch refused), ESPN and an EFE preview (uruguayaldia, 1 Jan, no referee): no official RFEF/CTA list and no outlet quoting an appointment. No official page said the list is not out yet. A FotMob web match page for this fixture listed a referee name, but FotMob is not an appointment source (not the RFEF list, a club or an outlet quoting the appointment), so it is not used; still not found after the extended search."
+     "searched": "Found 2027-01-02T09:22 UTC (end-of-run check): LaLiga's official match page for this fixture (dated 2 Jan 2027) lists the match officials without role labels; Daniel Palencia Caballero is listed first, the place of the referee on LaLiga match pages. A FotMob page names the same referee. Earlier this run: quick and extended searches found no appointment list."
     },
     "lineups": {
      "status": "not found",
      "searched": "2 Jan 2027: no probable XI found; FotMob shows only Eibar's last starting XI, not a prediction."
     }
    },
-   "written_at": "2027-01-02T09:20:38Z"
+   "written_at": "2027-01-02T09:22:06Z"
   },
   "401883075": {
-   "overall": "Girona, 7th with 31 points, host CD Sabadell, 13th with 25 and four draws in their last five (DDDDW), with both sides in mid-table. Our card record has Girona without goalkeeper Paulo Gazzaniga and Fran Beltrán, both sent off last time, and Sabadell without Urri (five yellows); the numbers count all three. The only team news found on 2 January is jornadaperfecta's undated league-wide list (one outlet, with some stale entries): it shows the two Girona bans, Van de Beek and Jastin García as doubts and Mauro Furtado injured, and for Sabadell Patrick Nuamah as a doubt and Arthur Bonaldo injured, but not Urri's ban. Because that list is a single, partly out-of-date source, both sides stay as unknown and the card-record bans keep counting. Girona scored 2.0 a game at home over the season but 1.4 in their last five, both play again six or seven days later, and the referee was still not found after an extended search.",
+   "overall": "Girona, 7th with 31 points, host CD Sabadell, 13th with 25 and four draws in their last five (DDDDW), with both sides in mid-table. Our card record has Girona without goalkeeper Paulo Gazzaniga and Fran Beltrán, both sent off last time, and Sabadell without Urri (five yellows); the numbers count all three. The only team news found on 2 January is jornadaperfecta's undated league-wide list (one outlet, with some stale entries): it shows the two Girona bans, Van de Beek and Jastin García as doubts and Mauro Furtado injured, and for Sabadell Patrick Nuamah as a doubt and Arthur Bonaldo injured, but not Urri's ban. Because that list is a single, partly out-of-date source, both sides stay as unknown and the card-record bans keep counting. Girona scored 2.0 a game at home over the season but 1.4 in their last five, both play again six or seven days later, and Andrés Fuentes Molina referees, listed first among the officials on LaLiga's match page.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -3058,7 +3070,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 5.5 cards",
-    "text": "The numbers say 5.5 cards. Girona had two players sent off last time and both sides are booked 2.2 to 2.6 times a game at these venues, while Girona being favourites takes a little off in the numbers. The referee was still not found, so the numbers use an average one and I stay at 5.5."
+    "text": "The numbers say 5.5 cards. Girona had two players sent off last time and both sides are booked 2.2 to 2.6 times a game at these venues, while Girona being favourites takes a little off in the numbers. Andrés Fuentes Molina referees; the numbers will use his record once the data run picks him up, so for now I stay at 5.5."
    },
    "shots": {
     "lean": "same",
@@ -3075,13 +3087,17 @@
    "sources": [
     "https://www.jornadaperfecta.com/segunda/lesionados/",
     "https://www.jornadaperfecta.com/segunda/sancionados/",
-    "https://starting11.com/fixtures/girona-vs-sabadell"
+    "https://starting11.com/fixtures/girona-vs-sabadell",
+    "https://www.laliga.com/en-MA/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20"
    ],
    "team_news": {
     "checked": "2027-01-02T09:20:38Z",
     "home": null,
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "Andrés Fuentes Molina",
+     "source": "https://www.laliga.com/en-MA/match/temporada-2026-2027-laliga-hypermotion-girona-fc-ce-sabadell-20"
+    }
    },
    "inputs": {
     "home": {
@@ -3091,14 +3107,14 @@
      "searched": "Same searches and pages (2 Jan 2027): jornadaperfecta only, Nuamah doubt, Bonaldo injured, no Sabadell suspension listed (our card record has Urri on five yellows). One undated outlet, nothing else found, so left unknown."
     },
     "referee": {
-     "searched": "2 Jan 2027 ~09:12-09:25 UTC (this run's researcher, one group for all Segunda matches): quick search 'designaciones arbitrales Segunda División jornada 20' returned only rfef.es pages of old seasons; the rfef.es page fetched was the 2019-20 jornada 20 list, no names for these matches; then ONE extended search (Segunda, jornada 20, 2-3 Jan 2027, all eight matches) returned fotmob, futbolme, ceroacero, 365scores, siguetuliga (fetch refused), ESPN and an EFE preview (uruguayaldia, 1 Jan, no referee): no official RFEF/CTA list and no outlet quoting an appointment. No official page said the list is not out yet. Still not found after the extended search. Match-specific searches returned the laliga.com match page (no referee), starting11 (no referee) and a FotMob page of the reverse fixture."
+     "searched": "Found 2027-01-02T09:22 UTC (end-of-run check): LaLiga's official match page for this fixture (dated 2 Jan 2027) lists the match officials without role labels; Andrés Fuentes Molina is listed first, the place of the referee on LaLiga match pages. Earlier this run: quick and extended searches found no appointment list."
     },
     "lineups": {
      "status": "not found",
      "searched": "2 Jan 2027: starting11 fixture page has no probable XI; no other line-up page found."
     }
    },
-   "written_at": "2027-01-02T09:20:38Z"
+   "written_at": "2027-01-02T09:22:06Z"
   },
   "401882284": {
    "overall": "A regional derby between two sides in the promotion race: Burgos are 3rd with 33 points, Real Valladolid 9th with 28 and three wins in their last four (DWLWW). Our card record has Valladolid without Iván Alejo (ten yellows) and Burgos without Pablo Galdames (five yellows) and Álex Lizancos (sent off); the numbers count all three and already add cards for the derby. The only team news found on 2 January is jornadaperfecta's undated league-wide list (one outlet): it confirms those three bans, adds a ban for Burgos's Unai Vencedor, and lists Kaj de Rooij, Julien Ponceau and Guille Bueno as Valladolid doubts and Gregorio Sierra and David González as Burgos doubts. As a single source it is not enough to replace the card-record bans, so both sides stay as unknown. Both play again six to eight days later, no preview or press conference turned up, and the referee was still not found after an extended search.",
