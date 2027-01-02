@@ -3188,10 +3188,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "Deep pass 2 Jan ~16:10 UTC: searches 'Real Valladolid Burgos previa convocatoria bajas sancionados derbi' and 'Burgos CF convocatoria Valladolid Zorrilla sancionados Vencedor Lizancos' returned only laliga.com fixture pages, old-season pages (elgoldigital Feb 2026, jornadaperfecta match page for March 2026, fetched) and ESPN; laliga.com match page (fetched) lists no injuries. Still one outlet (jornadaperfecta) only, so the side stays unknown."
+     "searched": "Deep pass 2 Jan ~16:10 UTC: searches 'Real Valladolid Burgos previa convocatoria bajas sancionados derbi' and 'Burgos CF convocatoria Valladolid Zorrilla sancionados Vencedor Lizancos' returned only laliga.com fixture pages, old-season pages (elgoldigital Feb 2026, jornadaperfecta match page for March 2026, fetched) and ESPN; laliga.com match page (fetched) lists no injuries. Still one outlet (jornadaperfecta) only, so the side stays unknown. Retry 2 Jan ~16:21 UTC: 'Diario de Burgos Burgos CF Pucela bajas convocatoria Zorrilla 2 enero' and 'El Norte de Castilla Real Valladolid Burgos convocatoria lesionados' returned only old-season pages; nothing current found."
     },
     "away": {
-     "searched": "Same searches and pages, 2 Jan ~16:10 UTC: nothing newer than jornadaperfecta's list (Vencedor, Lizancos, Galdames banned; Sierra, David González doubts); left unknown."
+     "searched": "Same searches and pages, 2 Jan ~16:10 UTC: nothing newer than jornadaperfecta's list (Vencedor, Lizancos, Galdames banned; Sierra, David González doubts); left unknown. Retry 2 Jan ~16:21 UTC: 'Diario de Burgos Burgos CF Pucela bajas convocatoria Zorrilla 2 enero' and 'El Norte de Castilla Real Valladolid Burgos convocatoria lesionados' returned only old-season pages; nothing current found."
     },
     "referee": {
      "searched": "2 Jan ~16:10 UTC: laliga.com match page for round 20 (fetched) lists the officials with José Luis Guzmán Mansilla first (then Tomé Alonso, Ávalos Barrera, Etayo Herrera, Jiménez Yustos, Almarche González); laliga.com lists the referee first."
