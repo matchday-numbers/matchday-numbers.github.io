@@ -1,178 +1,6 @@
 {
  "_about": "Subjective view per upcoming match, keyed by ESPN match id, written by a scheduled task from recent news. Shown in each stat's 'Why' box and next to 'Our call'; never mixed into the numbers. Per stat (goals, corners, cards, shots, shots_on_target): {lean: higher|lower|same, call: short judgement call, text: reasoning}. Also: overall, sources (URLs), written_at (ISO). Never use 'lock', 'sure thing' or 'guaranteed'.",
  "matches": {
-  "401879192": {
-   "overall": "Everton, 14th with 18 points and without a league win since early November (last five LDLLL), host Manchester City, 2nd with 34 points, in David Moyes' 600th game in charge of Everton; City come as clear favourites. Everton are without Norgaard (Achilles) and Jack Grealish, on loan from City and ineligible against his parent club, while Garner is back from his ban and Barry is available; City miss only Kovacic, and all three absences are in the numbers. Maresca hinted at rotation because of the busy schedule (club preview, 27 Dec) and Sports Mole expects Rulli to replace Donnarumma in goal after another costly error, but also says Haaland will not be rested; these are predictions, not facts, so they earn no size. Everton go to Leeds three days later while City have five days before Spurs. The referee is Chris Kavanagh, confirmed by the Premier League according to City Xtra on 27 December, and his card record is in the numbers; confirmed XIs were still not out at 19:35 UTC, 40 minutes before kick-off, so the view stays as it was; whether Haaland starts is unclear (a headline on City's site says he will be rested, a preview says he starts) and is left unsized until the team sheet is known.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 2.9 goals",
-    "text": "The numbers say 2.9 goals, in line with City's 1.9 a game away this season and Everton's 1.0 at home lately. Grealish, Kovacic and Norgaard are all already counted; Haaland, who has scored nearly half of City's league goals, is expected to start, and Maresca's rotation hint and a likely switch from Donnarumma to Rulli are not concrete reasons to move, so I stay where the numbers are."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 10.3 corners",
-    "text": "The numbers say 10.3 corners. Everton have won 42 corners in their last six (7.4 a game at home lately) and City have conceded 32 in theirs, and recent form already counts both; City's dominance on the ball pulls Everton's share down. Without Grealish Everton's wide play leans on Dibling and George, which does not clearly change corners, so I stay where the numbers are."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.7 cards",
-    "text": "The numbers say 3.7 cards. City were booked 2.4 a game away this season but only 1.4 in their last five, and Everton 1.9 at home, 2.6 lately; the numbers sit close to that recent form. The referee is Chris Kavanagh and his card record is already counted, so I do not move."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 27 shots",
-    "text": "The numbers say 26.8 shots. They expect Everton to shoot less than their 16.0 a game at home this season (14.6 in the last five); recent form already pulls part of that back, City allow few shots, which explains the rest, and the deep check found no other reason. Maresca's rotation hint names no players beyond the keeper and Haaland is expected to start, so with no concrete fact I stay at 26.8."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 8.8 on target",
-    "text": "The numbers say 8.8 shots on target. Everton have managed 3.4 a game at home in their last five and City 5.9 away this season, close to what the numbers expect. With Haaland in the probable XI there is no reason to cut City's threat, and a change of keeper is not a fact the numbers need on this stat, so I stay where the numbers are."
-   },
-   "sources": [
-    "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
-    "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html",
-    "https://www.mancity.com/news/mens/everton-v-man-city-premier-league-match-preview-29-december-63933899",
-    "https://cityxtra.co.uk/match-coverage/match-officials-chris-kavanagh-to-referee-everton-vs-manchester-city-premier-league"
-   ],
-   "team_news": {
-    "checked": "2026-12-29T16:14:03Z",
-    "home": {
-     "out": [
-      {
-       "name": "Christian Norgaard",
-       "reason": "Achilles injury, long-term",
-       "source": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
-      },
-      {
-       "name": "Jack Grealish",
-       "reason": "on loan from Man City, cannot play against his parent club",
-       "source": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
-      }
-     ],
-     "doubtful": []
-    },
-    "away": {
-     "out": [
-      {
-       "name": "Mateo Kovacic",
-       "reason": "injury",
-       "source": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
-      }
-     ],
-     "doubtful": [
-      {
-       "name": "Gianluigi Donnarumma",
-       "reason": "may be dropped for Rulli after recent errors (one outlet, prediction)",
-       "source": "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html"
-      }
-     ]
-    },
-    "referee": {
-     "name": "Chris Kavanagh",
-     "source": "https://cityxtra.co.uk/match-coverage/match-officials-chris-kavanagh-to-referee-everton-vs-manchester-city-premier-league"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Everton v Man City team news Maresca'; fetched Sports Mole preview (27/12, updated 28/12 17:16): Norgaard out (Achilles), Grealish ineligible v parent club, Garner back from ban, Barry available. No Moyes quotes found."
-    },
-    "away": {
-     "searched": "Deep check 29/12, before 16:13 UTC: search 'Maresca Donnarumma Haaland'; fetched Sports Mole predicted City XI (27/12 22:10: Rulli expected to replace Donnarumma, Haaland not rested; Kovacic the only absentee) and mancity.com preview (27/12 09:00: Maresca hinted at rotation; 28/12 press conference headline 'We're starting to gather momentum', no further text found)."
-    },
-    "referee": {
-     "searched": "Found 16:18 UTC 29/12/2026: City Xtra (27/12/2026, updated 28/12) quotes the Premier League's appointment: Chris Kavanagh, VAR Michael Salisbury. The 17:07 run's quick searches had missed it."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html",
-     "searched": "Sports Mole predicted XIs (27-28/12): Everton Pickford; Rohl, Tarkowski, Branthwaite, Mykolenko; Hackney, Garner; Dibling, Dewsbury-Hall, George; Barry. City Rulli; Khusanov, Dias, Guehi, Gvardiol; Bouaddi, Anderson; Ndiaye, Cherki, Doku; Haaland. Confirmed XIs left to the 20:07 check. 20:07 line-up check: confirmed XIs not out yet at 19:27 or 19:35 UTC (searches \"Everton v Man City confirmed line-ups team news 29 December\" and \"... starting XI\"; read Sports Mole predicted XI and mancity.com preview 27/12). The City preview page also showed a headline \"Maresca: Haaland will be rested\" with no text or date read, against Sports Mole saying he starts; not confirmed, no size."
-    }
-   },
-   "written_at": "2026-12-29T19:35:57Z"
-  },
-  "401885350": {
-   "overall": "The Lisbon derby at the Luz: Benfica are 2nd with 40 points from 15 games after five straight league wins and are three behind leaders Porto, who played the day before; Sporting are 3rd with 33 points (WLWWW), seven behind Benfica, and need a win to stay in the race. Team news is unchanged: no injured or suspended players reported on either side, Sporting's Maxi Araújo is back from his ban (Lusa, 27 December), and Benfica's Leandro Barreiro, back from a long thigh injury, remains a doubt because reports differ, so the numbers count no absences. Marco Silva is expected by A Bola to pick his strongest side (Pavlidis, Schjelderup, Prestianni, Echeverri), with 12 days off before Arouca; Paulo Fonseca, in charge of Sporting since early November and in his first derby, has a back line steadied by young Eduardo Felicíssimo and hosts Santa Clara four days later, but nothing points to rotation in a derby. The referee is Fábio Veríssimo (VAR Bruno Esteves), confirmed by A Bola and Lusa; his card record and the derby's usual extra bookings are already counted. This evening's deep check found nothing newer than the 15:25 UTC view, so every stat stays at the numbers. Official line-ups were still not out about 35 minutes before kick-off, so the view stays as it was.",
-   "goals": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 3.2 goals",
-    "text": "The numbers say 3.2 goals. Benfica have scored 3.0 a game at home this season (4.4 in the last five, Pavlidis has 18 league goals), but those came mostly against weaker visitors than Sporting, who have conceded only 7 in their last six; Benfica's run and the past meetings are already counted. Both sides report no absences, so the numbers are right not to take anyone off, and Fonseca's 'not going to defend' is a headline, not a plan, so I stay at the numbers. The deep check found no new absence or stated plan."
-   },
-   "corners": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.5 corners",
-    "text": "The numbers say 9.5 corners. Benfica average 8.6 at home this season but 5.6 in their last five, and Sporting have allowed only 21 corners in their last six, so the opponent explains the gap; Sporting take 3.6 a game away this season and 5.2 in their last five. The probable XIs (a low-weight projection; no confirmed XIs yet) show Benfica's usual wide players and nothing firm about Sporting's shape, so I stay at the numbers. Nothing newer turned up in the deep check."
-   },
-   "cards": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 6 cards",
-    "text": "The numbers say 6.2 cards, far above both sides' season at these venues (1.5 a game for Benfica at home, 2.0 for Sporting away) because derby bookings follow their own pattern, and the derby, how even the match looks and the referee are all already counted. Fábio Veríssimo, now confirmed by a second outlet, has averaged 5.8 cards a game in five of our games; no change of referee or new fact about him turned up, so I stay at the numbers. Lusa named him again on 27 December; the deep check found nothing else."
-   },
-   "shots": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 26.5 shots",
-    "text": "The numbers say 26.5 shots. Benfica have taken 23.2 a game at home this season (21.4 in the last five), but Sporting have allowed only 65 shots in their last six, so the opponent explains much of that, and Benfica's recent rise is already counted; Sporting take 13.5 a game away. Both sides are at full strength and no confirmed line-up or stated game plan points either way, so I stay at the numbers. The deep check found no rotation hint or game plan either, and the lessons keep shots at the numbers without one."
-   },
-   "shots_on_target": {
-    "lean": "same",
-    "adjust_pct": 0,
-    "call": "Around 9.2 shots on target",
-    "text": "The numbers say 9.2 shots on target. Benfica's 8.3 a game at home this season (9.8 in the last five) and Sporting's 6.0 away are above what the numbers expect, but each is the toughest opponent the other meets, and both sides' recent finishing is already counted. A Bola expects Benfica's usual attack led by Pavlidis, as the numbers assume, and the deep check found no Sporting absence, so I stay at the numbers."
-   },
-   "sources": [
-    "https://www.noticiasaominuto.com/desporto/3105316/benfica-sporting-favoritismo-encarnado-na-despedida-a-2026",
-    "https://www.abola.pt/noticias/benfica-muitos-derbis-estreias-e-sabor-agridoce-2026122718395096767",
-    "https://www.noticiasaominuto.com/desporto/3104341/o-benfica-tem-algum-favoritismo-mas-o-sporting-nao-tem-nada-a-perder",
-    "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938",
-    "https://www.noticiasaominuto.com/desporto/3104125/marco-silva-tem-tres-dores-de-cabeca-para-o-benfica-sporting"
-   ],
-   "team_news": {
-    "checked": "2026-12-29T16:13:00Z",
-    "home": {
-     "out": [],
-     "doubtful": [
-      {
-       "name": "Leandro Barreiro",
-       "reason": "long thigh injury, return date unclear (reports differ)",
-       "source": "https://www.noticiasaominuto.com/desporto/3104125/marco-silva-tem-tres-dores-de-cabeca-para-o-benfica-sporting"
-      }
-     ]
-    },
-    "away": {
-     "out": [],
-     "doubtful": []
-    },
-    "referee": {
-     "name": "Fábio Veríssimo",
-     "source": "https://www.abola.pt/noticias/eis-o-arbitro-para-o-derbi-entre-benfica-e-sporting-na-luz-2026122318325125938"
-    }
-   },
-   "inputs": {
-    "home": {
-     "searched": "29/12/2026: Dia de Jogo 29/12 (no Benfica absences, Rafa Silva, Durán, Barreiro recovered) and Notícias ao Minuto 23/12 citing O Jogo (Barreiro, Rafa Silva, Durán injured then); Marco Silva's press conference of 28/12 announced by A Bola 27/12, no report of its content found. Re-checked 29/12/2026 ~15:20 UTC (final mode): search 'Benfica Sporting onze provável convocados Marco Silva Fonseca baixas derby Luz'; Lusa via Notícias ao Minuto 27/12/2026 names no injuries or doubts; nothing newer. Deep check 29/12/2026 ~16:10 UTC: searches 'Benfica Sporting derby Luz Marco Silva ... lesoes onze provavel' and 'Marco Silva Paulo Fonseca antevisao Benfica-Sporting 29 dezembro Luz baixas Barreiro Pavlidis'; read Lusa via Notícias ao Minuto 27/12, A Bola 27/12, Notícias ao Minuto 23/12: no new Benfica absence, Barreiro not mentioned."
-    },
-    "away": {
-     "searched": "29/12/2026: Dia de Jogo 29/12 (no Sporting injured or suspended) and Notícias ao Minuto 27/12 (Maxi Araújo back from suspension); Sporting press conference not found. Re-checked 29/12/2026 ~15:20 UTC with the same search: Lusa via Notícias ao Minuto 27/12/2026 confirms Maxi Araújo back from suspension and names no Sporting injuries. Deep check 29/12/2026 ~16:10 UTC, same searches and pages: no Sporting absence, Maxi Araújo back from ban."
-    },
-    "referee": {
-     "searched": "FPF round 16 nomeações (23/12/2026) via A Bola and DN 23/12: Fábio Veríssimo (AF Leiria), VAR Bruno Esteves; confirmed again by Dia de Jogo 29/12 and by Lusa via Notícias ao Minuto 27/12/2026 (re-read ~15:20 UTC 29/12). Deep check ~16:10 UTC 29/12: Lusa via Notícias ao Minuto 27/12 names Fábio Veríssimo again."
-    },
-    "lineups": {
-     "status": "probable",
-     "source": "https://www.abola.pt/noticias/benfica-muitos-derbis-estreias-e-sabor-agridoce-2026122718395096767",
-     "searched": "Deep check 29/12/2026 ~16:10 UTC (no probable-XI hunt, lineup_check_at_2007): A Bola 27/12 projects Benfica Trubin; Bah, Tomás Araújo, Lenglet, Dahl; Aursnes, Palhinha; Schjelderup, Echeverri, Prestianni; Pavlidis (journalist projection); no Sporting XI on the pages read; earlier: Dia de Jogo onzes prováveis 29/12. Confirmed XIs not out yet. 20:07 line-up check: official XIs not out yet at 19:55 or about 20:10 UTC (searches \"Benfica Sporting onze confirmado dérbi 29 dezembro onzes oficiais\" and \"Benfica Sporting onzes iniciais hoje Luz\"; only pages from the 5 Dec 2025 derby came back)."
-    }
-   },
-   "written_at": "2026-12-29T20:08:23Z"
-  },
   "401878730": {
    "overall": "Coventry City, 16th with 16 points and four games without a win, host Brentford, 7th with 26; the numbers make Brentford clear favourites in an open game. Coventry miss Caleb Yirenkyi through a five-yellow ban, and Sports Mole (28 Dec) now joins starting11 in listing forwards Taiwo Awoniyi and Haji Wright and midfielder Josh Eccles as out (Awoniyi is not expected back until 2027), while Jack Rudoni is back in the squad. Brentford lose Mathias Jensen, whose knock at Ipswich will keep him out for a while according to Keith Andrews on the club's site, and the same two outlets list Collins, Hickey, Henry, Schuster and striker Callum Wilson out. With two outlets or the club behind them, all of these are now in the numbers, so the small cut I made this morning for Coventry's missing strikers is gone. Josh Smith referees; both teams play again on Saturday 2 Jan and nobody spoke of rotation.",
    "goals": {
@@ -2296,47 +2124,45 @@
    "written_at": "2027-01-01T09:13:00Z"
   },
   "401875057": {
-   "overall": "Cagliari (13th, 17 points, LLLDL) host Genoa (14th, also 17 points, WLDLL), two sides sliding towards the relegation fight; the local paper calls it a fundamental game for Cagliari after a poor run, and Genoa have taken one point from their last four. Cagliari's attack is the main worry: they have scored 0.4 a game at home and two goals in their last six, striker Kevin Carlos has been training on his own, Yerry Mina and Raphael Kofler are reported injured, and Mattia Felici and Joseph Liteta are out long-term (the long-term pair will be counted by the numbers; the others are listed as doubtful because no report from the last two days confirms them). Genoa hope to have Leo Ostigard back and may hand new forward Lucca a debut. Valerio Crezzini referees; Genoa host Monza three days later and Cagliari visit Napoli five days later.",
+   "overall": "Cagliari (13th, 17 points, LLLDL) host Genoa (14th, also 17 points, WLDLL): two sides sliding towards the relegation fight, and Genoa have taken one point from their last four. Cagliari's attack is the worry: 0.4 goals a game at home this season, and Pisacane has left striker Kevin Carlos out of the squad (TuttoMercatoWeb; Sports Mole reports a hamstring problem), with Yerry Mina also left out while his exit is arranged; Paul Mendy is back from a two-match ban to partner Maldini. Genoa may pair the new loan striker Lucca with Osmajic, Leo Ostigard returns after illness probably from the bench, and Sports Mole reports Colombo (knee ligament) and Messias (calf) out, which we list as doubtful on one report. Valerio Crezzini referees; Genoa host Monza three days later and Cagliari visit Napoli five days later.",
    "goals": {
     "lean": "lower",
-    "adjust_pct": -6,
+    "adjust_pct": -4,
     "call": "Around 2.2 goals",
-    "text": "The numbers say 2.3 goals. Cagliari have scored 0.4 a game at home and 7 in their last 12, and now Kevin Carlos, their main striker, has been training apart with Mina and Kofler also reported injured; Felici's long-term absence will be counted, but the doubtful striker will not. The numbers already trim both sides for form and Genoa have managed only 0.7 a game away, so I take a little more off than before, still well under half the gap to Cagliari's season."
+    "text": "The numbers say 2.3 goals. Cagliari have scored 0.4 a game at home and 7 in their last 12, Genoa only 0.7 a game away; Kevin Carlos is now out and will be counted by the numbers, so I take back part of my earlier cut, but a Mendy-Maldini pairing that has rarely scored still leaves me a little lower. Genoa losing Colombo is offset by Lucca arriving, so that side stays where the numbers have it."
    },
    "corners": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 9.1 corners",
-    "text": "The numbers say 9.1 corners. Cagliari average 4.0 at home and Genoa 3.7 away this season, slightly below the numbers, but Cagliari have been conceding more corners than expected lately and the numbers weigh both sides' recent counts. No tactical news was found for either side, and the absences mean little for corners, so I stay at 9.1."
+    "text": "The numbers say 9.1 corners. Cagliari average 4.0 at home and Genoa 3.7 away this season, slightly below the numbers, but Cagliari have conceded more corners than expected lately and the numbers weigh both sides' recent counts. The probable line-ups (a 4-4-2 against Genoa's wing-backs) point neither way and the absences mean little for corners, so I stay at 9.1."
    },
    "cards": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 3.8 cards",
-    "text": "The numbers say 3.8 cards. Two struggling sides level on points usually make a scrappy game, which the numbers already add for, while both have been booked less than expected lately (Genoa 0.8 a game away in their last five). Valerio Crezzini is the referee and the numbers will use his record; with nothing else new, I stay at 3.8."
+    "text": "The numbers say 3.8 cards. Two struggling sides level on points usually make a scrappy game, which the numbers already add for, while both have been booked less than expected lately (Genoa 0.8 a game away in their last five). Valerio Crezzini, who averages 2.6 cards a game, is already in the numbers; nothing new, so I stay at 3.8."
    },
    "shots": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 25.8 shots",
-    "text": "The numbers say 25.8 shots. Cagliari (11.6 at home) and Genoa (10.9 away) both shoot a little less than that this season, but Cagliari have allowed plenty lately and the numbers already count recent shooting. Kevin Carlos's likely absence takes only a little off Cagliari's shots, and there is no confirmed line-up or stated game plan pointing lower, so I stay at 25.8."
+    "text": "The numbers say 25.8 shots. Cagliari (11.6 at home) and Genoa (10.9 away) both shoot a little less than that this season, but Cagliari have allowed plenty lately and the numbers already count recent shooting. Kevin Carlos's absence takes only a little off Cagliari's shots and Genoa are expected to start two strikers, so with no stated low-block plan I stay at 25.8."
    },
    "shots_on_target": {
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 8.0 shots on target",
-    "text": "The numbers say 8.0 shots on target. Cagliari (3.3 at home) and Genoa (3.0 away) have both fallen short of that, which fits their goal droughts, and the numbers already take a bit off Cagliari for what their other stats say. One doubtful striker alone moves shots on target only slightly and I have sized the drought on goals, so I stay at 8.0."
+    "text": "The numbers say 8.0 shots on target. Cagliari (3.3 at home) and Genoa (3.0 away) have both fallen short of that, which fits their goal droughts, and the numbers already take a bit off Cagliari for what their other stats say. One absent striker moves shots on target only slightly and I have sized the drought on goals, so I stay at 8.0."
    },
    "sources": [
-    "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk",
-    "https://www.tuttomercatoweb.com/serie-a/cagliari-seduta-natale-personalizzato-kevin-carlos-terapie-mina-2306737",
-    "https://www.tuttomercatoweb.com/serie-a/genoa-testa-trasferta-cagliari-tavolo-condizioni-ostigard-2308033",
-    "https://www.sosfanta.com/news/ostigard-rientro-genoa-cagliari-news/",
+    "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623",
+    "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html",
     "https://www.unionesarda.it/sport/calcio/cagliari-genoa-crezzini-arbitro-della-partita-inaugurale-del-2027-l9iegz4l?amp=1",
-    "https://www.fantamaster.it/squalificati-diffidati-17-giornata-seriea-2026-2027-elenco-completo/"
+    "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk"
    ],
    "team_news": {
-    "checked": "2026-12-31T19:13:00Z",
+    "checked": "2027-01-02T09:10:41Z",
     "home": {
      "out": [
       {
@@ -2348,23 +2174,28 @@
        "name": "Joseph Liteta",
        "reason": "long-term injury",
        "source": "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk"
+      },
+      {
+       "name": "Kevin Carlos",
+       "reason": "left out of the squad (hamstring per Sports Mole)",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623"
+      },
+      {
+       "name": "Yerry Mina",
+       "reason": "left out of the squad, exit being arranged",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623"
       }
      ],
      "doubtful": [
       {
-       "name": "Kevin Carlos",
-       "reason": "injured, training apart (reports of 23 and 27 Dec)",
-       "source": "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk"
-      },
-      {
-       "name": "Yerry Mina",
-       "reason": "injured, receiving therapy (reports of 23 and 27 Dec)",
-       "source": "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk"
-      },
-      {
        "name": "Raphael Kofler",
-       "reason": "injured (one report, 27 Dec)",
-       "source": "https://www.unionesarda.it/sport/calcio/per-il-cagliari-cominciata-operazione-genoa-sgpz5yzk"
+       "reason": "injured (one report)",
+       "source": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
+      },
+      {
+       "name": "M'Bala Nzola",
+       "reason": "left out of the squad, may leave (one report)",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623"
       }
      ]
     },
@@ -2373,8 +2204,18 @@
      "doubtful": [
       {
        "name": "Leo Ostigard",
-       "reason": "back in full training, fitness being assessed",
-       "source": "https://www.tuttomercatoweb.com/serie-a/genoa-testa-trasferta-cagliari-tavolo-condizioni-ostigard-2308033"
+       "reason": "back after illness, fitness being assessed",
+       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623"
+      },
+      {
+       "name": "Lorenzo Colombo",
+       "reason": "knee ligament injury (one report)",
+       "source": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
+      },
+      {
+       "name": "Junior Messias",
+       "reason": "calf injury (one report)",
+       "source": "https://www.sportsmole.co.uk/football/cagliari/preview/cagliari-vs-genoa-prediction-team-news-lineups_612095.html"
       }
      ]
     },
@@ -2385,20 +2226,21 @@
    },
    "inputs": {
     "home": {
-     "searched": "Unione Sarda 'operazione Genoa' (27/12) and TuttoMercatoWeb Cagliari training report (23/12), fantamaster suspensions list (29/12); no club statement or report from the last 48 h found, 31/12/2026."
+     "searched": "TuttoMercatoWeb probable XIs (01/01 22:03) and Sports Mole preview (31/12), 02/01/2027 09:10 UTC"
     },
     "away": {
-     "searched": "TuttoMercatoWeb Genoa preview on Ostigard (29/12), SOS Fanta (24/12), fantamaster suspensions list (29/12); nobody reported out, 31/12/2026."
+     "searched": "TuttoMercatoWeb probable XIs (01/01 22:03) and Sports Mole preview (31/12), 02/01/2027 09:10 UTC"
     },
     "referee": {
-     "searched": "Searched 'Serie A designazioni arbitrali' round 17 (AIA list, published 29/12/2026); fetched calciomercato.com full designations and unionesarda.it on 31/12/2026 19:00 UTC."
+     "searched": "Unione Sarda appointment report (AIA round 17 designations), 31/12/2026"
     },
     "lineups": {
-     "status": "not found",
-     "searched": "Searched 'probabili formazioni' for this match on 31/12/2026: previews found were from old seasons or had no names; no probable XI found (soft input). Press conferences usually come on 01/01."
+     "status": "probable",
+     "source": "https://www.tuttomercatoweb.com/probabili-formazioni/cagliari-genoa-probabili-formazioni-osmajic-centravanti-titolare-de-rossi-2308623",
+     "searched": "'Cagliari Genoa probabili formazioni', TMW + Sports Mole, 02/01/2027 09:10 UTC"
     }
    },
-   "written_at": "2026-12-31T19:16:31Z"
+   "written_at": "2027-01-02T09:11:02Z"
   },
   "401875014": {
    "overall": "Fiorentina are 17th with 12 points and four defeats in five, deep in the relegation fight, with the most goals conceded in Serie A and no clean sheet all season; Lazio top the table with 42 points, unbeaten, fresh from winning the Supercoppa against Inter. Fiorentina miss Christ Oulaï through suspension (counted by the numbers; Nicolò Fagioli is expected to replace him), while Marin Pongracic and Fabiano Parisi are back on the pitch and Pedro Gonçalves had an ankle knock. Lazio's problem is at the back: with Doekhi and Sutalo unavailable, Gattuso has only Diogo Leite and Provstgaard as recognised centre-backs and may move Marusic inside. Pairetto referees; Fiorentina go to AC Milan three days later and Lazio host Inter four days later, with rotation expected across Lazio's three tough games.",
