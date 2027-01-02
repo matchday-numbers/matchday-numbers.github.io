@@ -1,11 +1,24 @@
 {
- "written_at": "2027-01-02T16:23:14+00:00",
+ "written_at": "2027-01-02T16:25:18+00:00",
  "note": "Written by the update workflow (tools/actions_status.py) before each run; the current run is not in the list.",
  "update": {
   "latest": "success",
-  "latest_at": "2027-01-02T16:20:12Z",
+  "latest_at": "2027-01-02T16:20:24Z",
   "failed": [],
   "runs": [
+   {
+    "id": 53323791500,
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2027-01-02T16:20:24Z",
+    "title": "Analyst views: Valladolid-Burgos team news retry noted",
+    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53323791500",
+    "jobs": {
+     "update": "success",
+     "publish": "success"
+    }
+   },
    {
     "id": 53323764492,
     "event": "push",
@@ -96,19 +109,6 @@
      "update": "success",
      "publish": "success"
     }
-   },
-   {
-    "id": 53311395261,
-    "event": "workflow_dispatch",
-    "status": "completed",
-    "conclusion": "success",
-    "created_at": "2027-01-02T14:35:01Z",
-    "title": "update",
-    "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53311395261",
-    "jobs": {
-     "update": "success",
-     "publish": "success"
-    }
    }
   ]
  },
@@ -192,7 +192,9 @@
     "created_at": "2027-01-01T21:49:12Z",
     "title": "health",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53204792692",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
+    "jobs": {
+     "health": "success"
+    }
    },
    {
     "id": 53148140421,
@@ -202,7 +204,9 @@
     "created_at": "2027-01-01T13:55:53Z",
     "title": "health",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53148140421",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
+    "jobs": {
+     "health": "success"
+    }
    },
    {
     "id": 53041553286,
@@ -212,16 +216,18 @@
     "created_at": "2026-12-31T21:31:22Z",
     "title": "health",
     "url": "https://github.com/matchday-numbers/matchday-numbers.github.io/actions/runs/53041553286",
-    "jobs_error": "HTTP Error 403: rate limit exceeded"
+    "jobs": {
+     "health": "success"
+    }
    }
   ]
  },
  "alarms": {
-  "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+  "open": []
  },
  "live_site": {
-  "repo_meta_updated_at": "2027-01-02T16:20:53.983385+00:00",
-  "live_meta_updated_at": "2027-01-02T16:20:53.983385+00:00",
+  "repo_meta_updated_at": "2027-01-02T16:23:14.412214+00:00",
+  "live_meta_updated_at": "2027-01-02T16:23:14.412214+00:00",
   "ok": true,
   "ok_rule": "live meta.json updated_at equals the last committed one (previous publish deployed)"
  }
