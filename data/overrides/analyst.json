@@ -2033,7 +2033,7 @@
    "written_at": "2027-01-02T09:19:11Z"
   },
   "401878729": {
-   "overall": "Bournemouth are 10th with 26 points from 18 games after winning 2-0 at Crystal Palace on 30 Dec, and host Aston Villa, 8th with 28 points, whose 13-game unbeaten run ended in a 5-2 home loss to Liverpool the same day after leading 2-0, with Tyrone Mings sent off. Mings (ban) and Bournemouth's Ryan Christie (5th booking) are already in the numbers; Villa are also without Onana and Goretzka with Lindelöf a doubt, so their centre of defence is thin, and Bournemouth lack Toth and Juanlu Sánchez with James Hill a doubt. Villa have scored 1.9 a game away this season, far more than the numbers expect. Both play again away three days later (Bournemouth at Brighton, Villa at Everton); no coach quotes or rotation hints were found; the referee is Simon Hooper (VAR Michael Salisbury), named by two referee-watch pages quoting the appointments but not yet seen on the Premier League's own list.",
+   "overall": "Bournemouth are 10th with 26 points from 18 games after winning 2-0 at Crystal Palace on 30 Dec, and host Aston Villa, 8th with 28 points, whose 13-game unbeaten run ended in a 5-2 home loss to Liverpool the same day after leading 2-0, with Tyrone Mings sent off. Mings (ban) and Bournemouth's Ryan Christie (5th booking) are in the numbers; Villa are also without Onana and Goretzka with Lindelöf a doubt, so their centre of defence is thin. Marco Rose's Bournemouth lack Toth, Juanlu Sánchez and Gannon-Doak (concussion), with James Hill still to be assessed after a head knock (Diakite would come in) and Adli back from illness. Villa have scored 1.9 a game away this season, far more than the numbers expect. Both play away again three days later (Bournemouth at Brighton, Villa at Everton) and no rotation hints were found; Simon Hooper referees, named by two referee-watch pages quoting the appointments.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 5,
@@ -2065,7 +2065,7 @@
     "text": "The numbers say 9.0 shots on target. Bournemouth put 6.2 a game on target at home and Villa 4.1 away (6.2 over the last five), and the numbers already count Villa's recent accuracy. Nothing concrete points either way, so I stay at 9.0."
    },
    "team_news": {
-    "checked": "2026-12-31T19:10:00Z",
+    "checked": "2027-01-02T16:12:46Z",
     "home": {
      "out": [
       {
@@ -2082,18 +2082,28 @@
        "name": "Juanlu Sánchez",
        "reason": "ankle injury",
        "source": "https://onsidearena.com/match/bournemouth-vs-aston-villa-gw19-182"
+      },
+      {
+       "name": "Ben Gannon-Doak",
+       "reason": "concussion, coach expects him back after this game",
+       "source": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/rose-delivers-triple-bournemouth-fitness-update-ahead-of-villa-fixture_612239.html"
       }
      ],
      "doubtful": [
       {
        "name": "James Hill",
-       "reason": "head injury",
-       "source": "https://onsidearena.com/match/bournemouth-vs-aston-villa-gw19-182"
+       "reason": "head knock, needs assessment (coach)",
+       "source": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/rose-delivers-triple-bournemouth-fitness-update-ahead-of-villa-fixture_612239.html"
       },
       {
-       "name": "Ben Gannon-Doak",
-       "reason": "concussion, due back 5 Jan",
-       "source": "https://onsidearena.com/match/bournemouth-vs-aston-villa-gw19-182"
+       "name": "Julian Araujo",
+       "reason": "thigh injury (one outlet)",
+       "source": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html"
+      },
+      {
+       "name": "Amine Adli",
+       "reason": "missed last game ill, 'feeling better' (coach)",
+       "source": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/rose-delivers-triple-bournemouth-fitness-update-ahead-of-villa-fixture_612239.html"
       }
      ]
     },
@@ -2135,27 +2145,29 @@
    },
    "inputs": {
     "home": {
-     "searched": "onsidearena (club news on Hill 31/12) and footballdream 31/12 previews, agree on Christie, Toth, Juanlu Sánchez; no press conference found; 31/12 ~19:10 UTC"
+     "searched": "Deep pass 2 Jan ~16:10 UTC: Sports Mole injury list (31/12, updated 01/01 19:52) and Marco Rose's fitness update (Sports Mole 31/12): Christie banned, Toth and Juanlu Sánchez out on both earlier pages and Sports Mole; Gannon-Doak out per the coach; Hill, Araujo (one outlet) and Adli doubts. Earlier: onsidearena and footballdream 31/12."
     },
     "away": {
-     "searched": "same two pages, agree on Mings, Onana, Goretzka and Lindelöf doubt; 31/12 ~19:10 UTC"
+     "searched": "Deep pass 2 Jan ~16:10 UTC: Sports Mole injury list (01/01 19:52) agrees with onsidearena and footballdream: Mings banned, Onana and Goretzka out, Lindelöf a doubt. No Emery quotes on rotation found."
     },
     "referee": {
      "searched": "01/01/2027 ~09:10 UTC (researcher batch_06_a, gaps mode): quick searches (premierleague.com appointments, soccergraph) returned only older rounds; one extended search for all 7 Saturday matches returned The Ref's Verdict (substack, 31/12/2026, fetched), which names Simon Hooper (VAR Michael Salisbury) for this match with teams and kick-off matching; touchlinewire.com/referee-appointments (fetched 31/12) named the same referee. Not yet confirmed on premierleague.com; two referee-watch pages agree, so recorded."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://onsidearena.com/match/bournemouth-vs-aston-villa-gw19-182",
-     "searched": "onsidearena model XIs and footballdream predicted XIs (both 4-5-1)"
+     "source": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html",
+     "searched": "Sports Mole predicted XIs (01/01/2027): Bournemouth with Diakite/Hill, Kroupi, Kluivert, Evanilson; Villa Suzuki; Cash, Harwood-Bellis, Torres, Maatsen; Kamara, Gomes; McGinn, Manzambi, Alysson; Jackson."
     }
    },
    "sources": [
     "https://onsidearena.com/match/bournemouth-vs-aston-villa-gw19-182",
     "https://www.footballdream.in/blog/afc-bournemouth-vs-aston-villa-gw19-premier-league-2026-27",
     "https://touchlinewire.com/referee-appointments",
-    "https://therefsverdict.substack.com/p/the-refs-verdict-hallams-fifa-start"
+    "https://therefsverdict.substack.com/p/the-refs-verdict-hallams-fifa-start",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-aston-villa-injury-suspension-list-predicted-xis_612208.html",
+    "https://www.sportsmole.co.uk/football/bournemouth/injury-news/news/rose-delivers-triple-bournemouth-fitness-update-ahead-of-villa-fixture_612239.html"
    ],
-   "written_at": "2027-01-01T09:13:00Z"
+   "written_at": "2027-01-02T16:12:46Z"
   },
   "401875057": {
    "overall": "Cagliari (13th, 17 points, LLLDL) host Genoa (14th, also 17 points, WLDLL): two sides sliding towards the relegation fight, and Genoa have taken one point from their last four. Cagliari's attack is the worry: 0.4 goals a game at home this season, and Pisacane has left striker Kevin Carlos out of the squad (TuttoMercatoWeb; Sports Mole reports a hamstring problem), with Yerry Mina also left out while his exit is arranged; Paul Mendy is back from a two-match ban to partner Maldini. Genoa may pair the new loan striker Lucca with Osmajic, Leo Ostigard returns after illness probably from the bench, and Sports Mole reports Colombo (knee ligament) and Messias (calf) out, which we list as doubtful on one report. Valerio Crezzini referees; Genoa host Monza three days later and Cagliari visit Napoli five days later.",
@@ -2508,7 +2520,7 @@
    "written_at": "2027-01-02T09:18:06Z"
   },
   "401875076": {
-   "overall": "Roma, 4th with 33 points, host surprise package Frosinone, 7th with 27, with Roma beaten in their last three league games (Bologna, Lazio, Juventus) and needing the points to hold their top-four place; Frosinone come off a 6-2 home defeat by Lazio. Roma are without defenders Gianluca Mancini (ankle ligaments) and Hermoso, both now named out by two outlets and so counted by the numbers; Wesley is back and expected at left wing-back, Pellegrini is reported recovered and Nahuel Molina (hamstring) has no newer news. Frosinone coach Massimo Alvini wants vertical football and a high press; they miss Oyono through injury (counted), Monterisi's availability is reported both ways, and Raimondo is expected to lead the line in a 4-2-3-1. Michael Fabbri referees; Roma go to Venezia three days later and Frosinone host Bologna four days later.",
+   "overall": "Roma, 4th with 33 points, host surprise package Frosinone, 7th with 27, with Roma beaten in their last three league games (Bologna, Lazio, Juventus) and needing the points to hold their top-four place; Frosinone come off a 6-2 home defeat by Lazio. Roma are without defenders Gianluca Mancini (ankle ligaments), Hermoso and, on two outlets now, Nahuel Molina (hamstring), all counted by the numbers; Wesley is back and expected at left wing-back, Pellegrini has trained fully but is not in the probable XIs, and Gasperini watches from the stands, serving a two-match touchline ban. Frosinone coach Massimo Alvini wants vertical football and a high press; two previews report no absences and have Oyono and Monterisi in their side, while one had Oyono injured, so he is now only a doubt. Michael Fabbri referees; Roma go to Venezia three days later and Frosinone host Bologna four days later.",
    "goals": {
     "lean": "same",
     "adjust_pct": 0,
@@ -2544,10 +2556,12 @@
     "https://www.pazzidifanta.com/news/roma-probabile-formazione-frosinone-461744",
     "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/29-153573817/gli_arbitri_della_serie_a_pairetto_per_fiorentina-lazio_fabbri_dirige_roma-frosinone",
     "https://www.pazzidifanta.com/news/roma-condizioni-wesley-mancini-molina-serie-a-news-2026-2027-461692",
-    "https://www.pazzidifanta.com/news/roma-buone-notizie-gasperini-pronti-rientro-pellegrini-wesley-461732"
+    "https://www.pazzidifanta.com/news/roma-buone-notizie-gasperini-pronti-rientro-pellegrini-wesley-461732",
+    "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-frosinone-prediction-team-news-lineups_612120.html",
+    "https://www.goal.com/it/notizie/formazioni-roma-frosinone-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blte92123e06bcb3ee8"
    ],
    "team_news": {
-    "checked": "2027-01-02T09:18:06Z",
+    "checked": "2027-01-02T16:12:46Z",
     "home": {
      "out": [
       {
@@ -2559,14 +2573,14 @@
        "name": "Hermoso",
        "reason": "injured",
        "source": "https://www.tuttomercatoweb.com/probabili-formazioni/roma-frosinone-probabili-formazioni-mora-vantaggio-dybala-sinistra-rivede-wesley-2308639"
+      },
+      {
+       "name": "Nahuel Molina",
+       "reason": "hamstring injury, still unavailable",
+       "source": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-frosinone-prediction-team-news-lineups_612120.html"
       }
      ],
      "doubtful": [
-      {
-       "name": "Nahuel Molina",
-       "reason": "hamstring, training apart (one outlet, 27 Dec; no newer report)",
-       "source": "https://www.pazzidifanta.com/news/roma-condizioni-wesley-mancini-molina-serie-a-news-2026-2027-461692"
-      },
       {
        "name": "Lorenzo Pellegrini",
        "reason": "reported recovered, not in the probable squad text",
@@ -2575,18 +2589,17 @@
      ]
     },
     "away": {
-     "out": [
-      {
-       "name": "Oyono",
-       "reason": "injured",
-       "source": "https://www.tuttomercatoweb.com/probabili-formazioni/roma-frosinone-probabili-formazioni-mora-vantaggio-dybala-sinistra-rivede-wesley-2308639"
-      }
-     ],
+     "out": [],
      "doubtful": [
       {
-       "name": "Monterisi",
-       "reason": "reported unavailable by one outlet, back from suspension by another",
+       "name": "Oyono",
+       "reason": "injured on one outlet (TMW, 1 Jan); Sports Mole and Goal (31 Dec) list no Frosinone absences and have him starting",
        "source": "https://www.tuttomercatoweb.com/probabili-formazioni/roma-frosinone-probabili-formazioni-mora-vantaggio-dybala-sinistra-rivede-wesley-2308639"
+      },
+      {
+       "name": "Monterisi",
+       "reason": "back from a one-match ban per Sports Mole and pazzidifanta, unavailable per TMW",
+       "source": "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-frosinone-prediction-team-news-lineups_612120.html"
       }
      ]
     },
@@ -2597,10 +2610,10 @@
    },
    "inputs": {
     "home": {
-     "searched": "TuttoMercatoWeb probable XIs Roma-Frosinone (01/01/2027 22:03) and pazzidifanta Roma probable XI (01/01/2027 11:29): Mancini and Hermoso out on both, Wesley starts."
+     "searched": "TuttoMercatoWeb probable XIs Roma-Frosinone (01/01/2027 22:03) and pazzidifanta Roma probable XI (01/01/2027 11:29): Mancini and Hermoso out on both, Wesley starts. Deep pass 2 Jan ~16:10 UTC: Sports Mole (31/12) and Goal Italia (31/12) both have Molina still out and Mancini out; Hermoso a doubt on Sports Mole. Gasperini serves a two-match touchline ban."
     },
     "away": {
-     "searched": "TuttoMercatoWeb probable XIs Roma-Frosinone (01/01/2027 22:03) and pazzidifanta (01/01/2027 11:29): Oyono injured on both; Monterisi unavailable on TMW but back from suspension on pazzidifanta (unresolved); no Alvini press quotes found."
+     "searched": "TuttoMercatoWeb probable XIs Roma-Frosinone (01/01/2027 22:03) and pazzidifanta (01/01/2027 11:29): Oyono injured on both; Monterisi unavailable on TMW but back from suspension on pazzidifanta (unresolved); no Alvini press quotes found. Deep pass 2 Jan ~16:10 UTC: Sports Mole and Goal Italia (31/12) list no Frosinone absences and have Oyono and Monterisi in their probable XIs, so Oyono moves to doubtful (one outlet only)."
     },
     "referee": {
      "searched": "AIA round 17 designations (29/12/2026, TuttoMercatoWeb and Corriere dello Sport reprints): Fabbri, VAR Aureliano. One TMW probable-XI page (01/01) names Ayroldi instead; no replacement announcement found, so the official Fabbri is kept."
@@ -2608,10 +2621,10 @@
     "lineups": {
      "status": "probable",
      "source": "https://www.tuttomercatoweb.com/probabili-formazioni/roma-frosinone-probabili-formazioni-mora-vantaggio-dybala-sinistra-rivede-wesley-2308639",
-     "searched": "TuttoMercatoWeb probable XIs (01/01/2027, both teams) and pazzidifanta (01/01/2027); not confirmed."
+     "searched": "TuttoMercatoWeb probable XIs (01/01/2027, both teams) and pazzidifanta (01/01/2027); not confirmed. Search for official XIs at 16:10 UTC found none yet; Sports Mole and Goal probable XIs agree (Roma 3-4-2-1 with Ghilardi, Wesley, Soulé, Dybala, Malen; Frosinone 4-2-3-1 with Raimondo)."
     }
    },
-   "written_at": "2027-01-02T09:18:06Z"
+   "written_at": "2027-01-02T16:12:46Z"
   },
   "401882750": {
    "overall": "Rayo Vallecano, 11th with 21 points, host Atlético Madrid, 3rd with 38, at Vallecas; Atlético ended 2026 with a 2-0 win at Celta (goals by Llorente and Hancko) and Rayo with a 3-2 win over Málaga, so both arrive after a win, and Atlético need points to stay near the top while Rayo sit safely mid-table. The only team news still comes from one fantasy-site network: Sørloth, Lookman, Baena and Hjulmand listed out for Atlético, Hancko a doubt after training apart, and Batalla, Lejeune and Luiz Felipe out for Rayo; a fresh search this morning found no club confirmation, no squad list and no press conference, so the numbers count none of it and I lean only a little on it. Rayo have been strong at Vallecas this season (6.8 corners and 6.0 shots on target a game), both play again a week later in the league, and Muñiz Muñoz referees, listed first among the officials on LaLiga's match page.",
@@ -2851,7 +2864,7 @@
    "written_at": "2027-01-02T09:22:06Z"
   },
   "401882748": {
-   "overall": "Real Sociedad, 8th with 25 points, have lost four of their last five (LLLWL) and host Osasuna, 14th with 19 (WDWLL); neither is close to the European places or the drop, and no press conferences for this game were found. Osasuna miss Enzo Boyomo, sent off last time (in our card record, counted by the numbers), and a preview from 30 December now lists Jon Moncayola as banned for yellow cards and says Aitor Fernández has recovered, with Jorge Herrando likely to replace Boyomo; that preview comes from one fantasy-site network and our own card count shows no ban for Moncayola, so he stays a doubt. For Real Sociedad the same preview lists no absences and has Gorrotxategi in its probable XI, while earlier pages had Barrenetxea out long-term and Odriozola, Ochieng and Carlos Soler as doubts; coach Matarazzo said in early December he would keep an attacking approach. Both play again eight days later, Osasuna at home to Barcelona, and the referee was still not named on the morning of 2 January after an extended search.",
+   "overall": "Real Sociedad, 8th with 25 points, have lost four of their last five and host Osasuna, 14th with 19, who arrive on three straight defeats and with 4 points from 8 away games; neither is close to the European places or the drop. Osasuna miss Enzo Boyomo (sent off) and Jon Moncayola (yellow cards, now reported by two outlets), both counted by the numbers, with Herrando expected to replace Boyomo and Asier Bonel a doubt; Budimir, with 10 goals, leads the line. Real Sociedad are without Barrenetxea (long-term) and Ochieng, with Carlos Soler ruled out by one preview, while Oyarzabal, Guedes and Oskarsson are expected to start; Real Sociedad have won the last four meetings. Isidro Díaz de Mera referees, whose card record now goes into the numbers. Both play again eight days later, Osasuna at home to Barcelona.",
    "goals": {
     "lean": "lower",
     "adjust_pct": -3,
@@ -2868,7 +2881,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 4.7 cards",
-    "text": "The numbers say 4.7 cards. Real Sociedad pick up 2.4 a game at home and Osasuna 2.5 away, close to the numbers; Moncayola, if he is banned, would matter little, since one absence shows no clear effect on cards. The referee was still not named on the morning of 2 January, so I stay at 4.7."
+    "text": "The numbers say 4.7 cards. Real Sociedad pick up 2.4 a game at home and Osasuna 2.5 away, close to the numbers, and Moncayola's ban matters little for cards. Isidro Díaz de Mera was named this morning and his card record goes into the numbers, so I stay at 4.7."
    },
    "shots": {
     "lean": "same",
@@ -2885,17 +2898,30 @@
    "sources": [
     "https://www.comuniate.com/noticias/39963/real-sociedad-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga",
     "https://asesoriasfantasy.com/previa-fantasy-jornada-18-real-sociedad-vs-osasuna/",
-    "https://www.comuniate.com/partido/26/9/18/real-sociedad-osasuna"
+    "https://www.comuniate.com/partido/26/9/18/real-sociedad-osasuna",
+    "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html",
+    "https://iusport.com/art/141189/javier-alberola-arbitro-del-derbi-entre-espanyol-y-barcelona-y-carlos-muniz-del-rayo-atletico"
    ],
    "team_news": {
-    "checked": "2027-01-02T09:20:00Z",
+    "checked": "2027-01-02T16:12:46Z",
     "home": {
-     "out": [],
-     "doubtful": [
+     "out": [
       {
        "name": "Barrenetxea",
-       "reason": "thigh tendon surgery, reported out until the end of May; one fantasy-site network (comuniate/asesoriasfantasy), not confirmed by the club",
-       "source": "https://asesoriasfantasy.com/previa-fantasy-jornada-18-real-sociedad-vs-osasuna/"
+       "reason": "thigh tendon surgery, long-term",
+       "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"
+      },
+      {
+       "name": "Ochieng",
+       "reason": "ankle sprain",
+       "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"
+      }
+     ],
+     "doubtful": [
+      {
+       "name": "Carlos Soler",
+       "reason": "ruled out by Sports Mole, a doubt on comuniate",
+       "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"
       },
       {
        "name": "Odriozola",
@@ -2903,19 +2929,9 @@
        "source": "https://www.comuniate.com/partido/26/9/18/real-sociedad-osasuna"
       },
       {
-       "name": "Ochieng",
-       "reason": "ankle sprain, listed out by one page and doubtful by another",
-       "source": "https://www.comuniate.com/partido/26/9/18/real-sociedad-osasuna"
-      },
-      {
        "name": "Gorrotxategi",
        "reason": "undisplaced nasal fracture; in the 30 Dec preview's probable XI",
        "source": "https://www.comuniate.com/noticias/39963/real-sociedad-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga"
-      },
-      {
-       "name": "Carlos Soler",
-       "reason": "physical discomfort, doubt (one page)",
-       "source": "https://www.comuniate.com/partido/26/9/18/real-sociedad-osasuna"
       }
      ]
     },
@@ -2925,35 +2941,43 @@
        "name": "Enzo Boyomo",
        "reason": "suspended, sent off last match (in our card record too)",
        "source": "https://www.comuniate.com/noticias/39963/real-sociedad-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga"
+      },
+      {
+       "name": "Jon Moncayola",
+       "reason": "suspended, yellow-card accumulation (Sports Mole and comuniate)",
+       "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"
       }
      ],
      "doubtful": [
       {
-       "name": "Jon Moncayola",
-       "reason": "reported suspended for yellow-card accumulation by one fantasy-site network (comuniate/asesoriasfantasy), not confirmed by the club; our card count shows no ban",
-       "source": "https://www.comuniate.com/noticias/39963/real-sociedad-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga"
+       "name": "Asier Bonel",
+       "reason": "fitness doubt",
+       "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html"
       }
      ]
     },
-    "referee": null
+    "referee": {
+     "name": "Isidro Díaz de Mera Escuderos",
+     "source": "https://iusport.com/art/141189/javier-alberola-arbitro-del-derbi-entre-espanyol-y-barcelona-y-carlos-muniz-del-rayo-atletico"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "2 Jan 2027: comuniate Real Sociedad-Osasuna preview (30/12/2026) read; search 'Real Sociedad Osasuna previa bajas Boyomo Moncayola Matarazzo ...' returned only old pages (Jan/Feb 2026 cup); no club page or press conference found."
+     "searched": "Deep pass 2 Jan ~16:10 UTC: Sports Mole preview (31/12) lists Barrenetxea, Soler and Ochieng out, no doubts; with comuniate (30/12) that makes Barrenetxea and Ochieng two outlets. Matarazzo press search returned only March 2026 pages."
     },
     "away": {
-     "searched": "2 Jan 2027: same preview (Boyomo and Moncayola suspended, Aitor Fernández recovered); no club page or press conference found."
+     "searched": "Deep pass 2 Jan ~16:10 UTC: Sports Mole preview (31/12) has Boyomo and Moncayola suspended, Bonel a doubt; Moncayola now on two outlets, so out."
     },
     "referee": {
-     "searched": "Not announced yet. 2 Jan 2027 from about 09:12 UTC: quick search 'designaciones arbitrales jornada 18 LaLiga árbitros ...' returned only old RFEF PDFs and old-season club pages; fetched rfef.es 1a_jornada_18.pdf, which is the 2016-17 list, not usable. Then an extended search (one query with the competition, round 18, 2-4 Jan and all eight matches still missing) returned schedule and preview pages (cope.es, elnacional.com, eldesmarque.com, Wikipedia season page, laliga.com results, aupaathletic.com forum, estadisticaslaliga.es), none naming a referee; fetched the aupaathletic.com jornada 18 thread (schedule only). Club and preview pages read this run (atleticodemadrid.com, eldebate.com, comuniate, asesoriasfantasy) name no referee. No official page read says the list is not out yet; the CTA usually publishes it the day before each match day. Also searched on 31 Dec and 1 Jan (quick and extended), nothing found."
+     "searched": "2 Jan ~16:10 UTC: quick search returned old RFEF PDFs; extended search returned iusport (01/01/2027, fetched): round 18 appointments, Real Sociedad-Osasuna (18:30) Isidro Díaz de Mera, VAR Raúl Martín González; confirmed by anecdotarios.com (02/01/2027)."
     },
     "lineups": {
      "status": "probable",
-     "source": "https://www.comuniate.com/noticias/39963/real-sociedad-osasuna-previa-alineaciones-probables-y-consejos-fantasy-jornada-18-de-laliga",
-     "searched": "comuniate probable XIs, 30/12/2026 (one fantasy network)."
+     "source": "https://www.sportsmole.co.uk/football/real-sociedad/preview/real-sociedad-vs-osasuna-prediction-team-news-lineups_612219.html",
+     "searched": "Sports Mole probable XIs (31/12): Real Sociedad Remiro; Aramburu, Sarr, Martin, Gomez; Turrientes, Gorrotxategi; Sucic, Oyarzabal, Guedes; Oskarsson. Osasuna Herrera; Rosier, Herrando, Catena, Rico; Torro, Gomez; Rubén García, Oroz, Moro; Budimir."
     }
    },
-   "written_at": "2027-01-02T09:20:00Z"
+   "written_at": "2027-01-02T16:12:46Z"
   },
   "401883077": {
    "overall": "Eibar, 4th with 32 points from 19 games, host Real Sociedad II, 19th with 17 and in the relegation places, so both have plenty to play for at Ipurua. Two sites (FotMob's match page and jornadaperfecta's lists, 2 January) now agree that the visitors are without goalkeeper Aitor Fraga (straight red) and Alex Lebarbier (yellow-card ban), which our card record already had, and also Ekain Orobengoa (injured); all three go in as out and the numbers count them. For Eibar, Sergio Álvarez and Peru Nolaskoain are doubts with muscle problems on both sites, so they are shown but not counted. Eibar's attack has cooled at home lately (1.0 goals and 12 shots a game in their last five), no preview or press conference turned up, both play again eight or nine days later, and Daniel Palencia Caballero referees, listed first among the officials on LaLiga's match page.",
@@ -3117,7 +3141,7 @@
    "written_at": "2027-01-02T09:22:06Z"
   },
   "401882284": {
-   "overall": "A regional derby between two sides in the promotion race: Burgos are 3rd with 33 points, Real Valladolid 9th with 28 and three wins in their last four (DWLWW). Our card record has Valladolid without Iván Alejo (ten yellows) and Burgos without Pablo Galdames (five yellows) and Álex Lizancos (sent off); the numbers count all three and already add cards for the derby. The only team news found on 2 January is jornadaperfecta's undated league-wide list (one outlet): it confirms those three bans, adds a ban for Burgos's Unai Vencedor, and lists Kaj de Rooij, Julien Ponceau and Guille Bueno as Valladolid doubts and Gregorio Sierra and David González as Burgos doubts. As a single source it is not enough to replace the card-record bans, so both sides stay as unknown. Both play again six to eight days later, no preview or press conference turned up, and the referee was still not found after an extended search.",
+   "overall": "A regional derby between two sides in the promotion race: Burgos are 3rd with 33 points, Real Valladolid 9th with 28 and three wins in their last four (DWLWW). Our card record has Valladolid without Iván Alejo (ten yellows) and Burgos without Pablo Galdames (five yellows) and Álex Lizancos (sent off); the numbers count all three and already add cards for the derby. The only team news found on 2 January is jornadaperfecta's undated league-wide list (one outlet): it confirms those three bans, adds a ban for Burgos's Unai Vencedor, and lists Kaj de Rooij, Julien Ponceau and Guille Bueno as Valladolid doubts and Gregorio Sierra and David González as Burgos doubts. As a single source it is not enough to replace the card-record bans, so both sides stay as unknown. Both play again six to eight days later, no preview or press conference turned up, and LaLiga's match page names José Luis Guzmán Mansilla as referee, whose record now goes into the cards number.",
    "goals": {
     "lean": "higher",
     "adjust_pct": 5,
@@ -3134,7 +3158,7 @@
     "lean": "same",
     "adjust_pct": 0,
     "call": "Around 6.8 cards",
-    "text": "The numbers say 6.8 cards, high because the numbers add a lot for the derby and for how even the game is. Valladolid pick up 2.6 a game at home and Burgos 2.9 away this season, and Burgos come in with three players banned for cards or a red; the referee was still not found, so the numbers use an average one and I stay at 6.8."
+    "text": "The numbers say 6.8 cards, high because the numbers add a lot for the derby and for how even the game is. Valladolid pick up 2.6 a game at home and Burgos 2.9 away this season, and Burgos come in with players banned for cards or a red. José Luis Guzmán Mansilla, named on LaLiga's match page, referees and his record goes into the numbers, so I stay at 6.8."
    },
    "shots": {
     "lean": "same",
@@ -3150,30 +3174,34 @@
    },
    "sources": [
     "https://www.jornadaperfecta.com/segunda/lesionados/",
-    "https://www.jornadaperfecta.com/segunda/sancionados/"
+    "https://www.jornadaperfecta.com/segunda/sancionados/",
+    "https://www.laliga.com/en-BR/match/temporada-2026-2027-laliga-hypermotion-real-valladolid-cf-burgos-cf-20"
    ],
    "team_news": {
-    "checked": "2027-01-02T09:20:38Z",
+    "checked": "2027-01-02T16:12:46Z",
     "home": null,
     "away": null,
-    "referee": null
+    "referee": {
+     "name": "José Luis Guzmán Mansilla",
+     "source": "https://www.laliga.com/en-BR/match/temporada-2026-2027-laliga-hypermotion-real-valladolid-cf-burgos-cf-20"
+    }
    },
    "inputs": {
     "home": {
-     "searched": "2 Jan 2027 ~09:18 UTC: searches 'Real Valladolid vs Burgos 2 enero 2027 Zorrilla arbitro previa bajas Hypermotion' and 'Valladolid Burgos Segunda jornada 20 Zorrilla Escriba Burgos previa sabado 17:30' returned laliga.com pages, ESPN and prediction sites only (not opened); read jornadaperfecta lesionados/sancionados (undated, one outlet): Iván Alejo suspended, De Rooij, Ponceau and Guille Bueno doubts. No second outlet or club page, so the side is left unknown and the card-record ban keeps counting."
+     "searched": "Deep pass 2 Jan ~16:10 UTC: searches 'Real Valladolid Burgos previa convocatoria bajas sancionados derbi' and 'Burgos CF convocatoria Valladolid Zorrilla sancionados Vencedor Lizancos' returned only laliga.com fixture pages, old-season pages (elgoldigital Feb 2026, jornadaperfecta match page for March 2026, fetched) and ESPN; laliga.com match page (fetched) lists no injuries. Still one outlet (jornadaperfecta) only, so the side stays unknown."
     },
     "away": {
-     "searched": "Same searches and pages (2 Jan 2027): jornadaperfecta lists Vencedor, Lizancos and Galdames suspended, Sierra and David González doubts; one outlet, nothing else found, so left unknown."
+     "searched": "Same searches and pages, 2 Jan ~16:10 UTC: nothing newer than jornadaperfecta's list (Vencedor, Lizancos, Galdames banned; Sierra, David González doubts); left unknown."
     },
     "referee": {
-     "searched": "2 Jan 2027 ~09:12-09:25 UTC (this run's researcher, one group for all Segunda matches): quick search 'designaciones arbitrales Segunda División jornada 20' returned only rfef.es pages of old seasons; the rfef.es page fetched was the 2019-20 jornada 20 list, no names for these matches; then ONE extended search (Segunda, jornada 20, 2-3 Jan 2027, all eight matches) returned fotmob, futbolme, ceroacero, 365scores, siguetuliga (fetch refused), ESPN and an EFE preview (uruguayaldia, 1 Jan, no referee): no official RFEF/CTA list and no outlet quoting an appointment. No official page said the list is not out yet. Still not found after the extended search."
+     "searched": "2 Jan ~16:10 UTC: laliga.com match page for round 20 (fetched) lists the officials with José Luis Guzmán Mansilla first (then Tomé Alonso, Ávalos Barrera, Etayo Herrera, Jiménez Yustos, Almarche González); laliga.com lists the referee first."
     },
     "lineups": {
      "status": "not found",
      "searched": "2 Jan 2027: same searches, no probable XI found."
     }
    },
-   "written_at": "2027-01-02T09:20:38Z"
+   "written_at": "2027-01-02T16:12:46Z"
   },
   "401876367": {
    "overall": "Brest, 9th with 21 points, host Marseille, 2nd with 27 points and four wins in five, in the first league game after the winter break. Brest under Julien Lachuer (4-2-3-1, Ajorque their main outlet with six league goals and a threat in the air) lost their last two league games, 4-3 at Rennes and 1-0 to Troyes, before a Coupe de France win; Bruno Genesio's Marseille rotated through a crowded December but have about two weeks before their next game, as do Brest, so no rotation is expected. Nobody is confirmed out on either side: Brest's Pathé Mboup (sent off in the Coupe de France, ban for this game unclear), Mamady Diambou and Raphaël Le Guen are doubts, and one report says Emerson and Cornelius are not in Marseille's squad, reason not given. Willy Delajod is the official referee, and the numbers will use his card record once he is on file. News was thin: one preview per side and no pre-match press conference found yet.",
